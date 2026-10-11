@@ -25,3 +25,13 @@ The field F3 is represented by the actual ring `ZMod 3`. Each scalar has a uniqu
 For a length bound r≤14 one may append 14-r zero-output summands; all coefficient equalities and the actual polynomial identity remain valid. Any later normalization or auxiliary Boolean encoding must supply its own existence and completeness proof after this unrestricted ordinary representation. The checked semantics alone neither establishes a lower rank nor proves satisfiability equivalence for an unreviewed CNF generator.
 
 Matching public sources: [Polynomial.lean](../../../lean/P_6_3/encoding_semantics/Polynomial.lean), [LinearForms.lean](../../../lean/P_6_3/encoding_semantics/LinearForms.lean), [semantics.md](../../../lean/P_6_3/encoding_semantics/semantics.md), and [verification.json](../../../lean/P_6_3/encoding_semantics/verification.json).
+
+The subsequent public [Gates.lean](../../../lean/P_6_3/encoding_semantics/Gates.lean),
+[SumChain.lean](../../../lean/P_6_3/encoding_semantics/SumChain.lean),
+[Circuit.lean](../../../lean/P_6_3/encoding_semantics/Circuit.lean),
+[ZeroPadding.lean](../../../lean/P_6_3/encoding_semantics/ZeroPadding.lean) and
+[Complete.lean](../../../lean/P_6_3/encoding_semantics/Complete.lean) now close
+the complete one-hot baseline. The complete circuit-existence equivalence
+includes zero padding and both unrestricted field-to-Boolean extension and
+Boolean-to-field soundness. See the matching semantic review and exact
+emitter audit; no search outcome is asserted by these results.

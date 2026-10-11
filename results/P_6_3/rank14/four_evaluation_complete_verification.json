@@ -1,0 +1,135 @@
+{
+  "started_utc": "2026-10-11T03:59:58.284688+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Complete.lean",
+      "source_sha256": "5fd7c48cb2597cb158394b81434166c88596b9d9757a18cbe5bc981c03db18aa",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/four_evaluation_product_normalization/Complete.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/four_evaluation_product_normalization/Complete.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T03:59:58.317482+00:00",
+      "checked_utc": "2026-10-11T04:00:02.314552+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "df7ac28285731af09ef90dc7c9065248e8e1f1a4be023fece55d65ca3694fb7f",
+      "stdout": "'TanukiP63.FourEvaluation.ordinary_polynomial_bound_iff_joint' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/P_6_3/encoding_semantics/Polynomial.lean",
+      "source_sha256": "ed36d15681c0b9c41e467a366e6158318fb0e7696658ed8ddf0d311da4558240",
+      "olean_sha256": "78d0c6e75d6a2a957ebab7767592588ebb9afd80b056f02c30c8820d69d04b0d",
+      "audit": ".work/agent1/P_6_3/base_formal_verification.json",
+      "audit_sha256": "debb9ffc5a6651b343a8cd27788177026cca9180a123216c1ffa47c752bf517d"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/LinearForms.lean",
+      "source_sha256": "68e165abda90f561193d63fc166dbbf3e722af618edd21c4101334c0cb39c611",
+      "olean_sha256": "7eb8429fc8846b3f8f0b7effbe739e5858058094e00fa998377847324f082c6c",
+      "audit": ".work/agent1/P_6_3/base_formal_verification.json",
+      "audit_sha256": "debb9ffc5a6651b343a8cd27788177026cca9180a123216c1ffa47c752bf517d"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Gates.lean",
+      "source_sha256": "bbfc83df9f2bc40d529a9ddc36128057be5c42a98db36458dab265e4b574d740",
+      "olean_sha256": "e71a5916bbaddfb63e0c6cc6cb0f6e42df9c14519804d0430854b8456cfb6aa4",
+      "audit": ".work/agent1/P_6_3/base_formal_verification.json",
+      "audit_sha256": "debb9ffc5a6651b343a8cd27788177026cca9180a123216c1ffa47c752bf517d"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/SumChain.lean",
+      "source_sha256": "d13dfe512d02b3a0c12e82cbbc3cc91f180b9b29c15999fc6a920dd1d365260b",
+      "olean_sha256": "9d59ea7d2d6cd54927b23d537ba9cdab08c23f661af114be7967aa9282e32563",
+      "audit": "results/P_6_3/rank14/base_formal_verification.json",
+      "audit_sha256": "819a145fadd397efb16a2f1e4149bbae9ce572cd99b7e81fa727301b0384c930"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Circuit.lean",
+      "source_sha256": "137b9eda6fced2c2b5ad7cea850e3fe56ff327523eb12f8ed6c8f8a69b7555df",
+      "olean_sha256": "11ac3fb92cb7b340dc5ee23d129a54aa2418bdaaf67ee679edda933e381c0b07",
+      "audit": "results/P_6_3/rank14/base_formal_verification.json",
+      "audit_sha256": "819a145fadd397efb16a2f1e4149bbae9ce572cd99b7e81fa727301b0384c930"
+    },
+    {
+      "source": "lean/P_6_3/projective_factor_normalization/Core.lean",
+      "source_sha256": "4d5f71a448455b6ac1f1c20a3fbb896c316d0b6c5fb81a0375d5ee7df963e5e6",
+      "olean_sha256": "48aa86e55da02eb9d5745f73e47630f381a56fd4b6eb4d3aba11e1a46968368c",
+      "audit": "results/P_6_3/rank14/base_complete_formal_verification.json",
+      "audit_sha256": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+    },
+    {
+      "source": "lean/P_6_3/projective_factor_normalization/Packet.lean",
+      "source_sha256": "5ebaa44814c48f773c7ab13bb792b5398e4502fa2914b8ca61f81c44a8f1dad9",
+      "olean_sha256": "95d21428fcfcad76d425ebefe85ae5cb0da0ee9a0d86eee83062d9b6ba343fc9",
+      "audit": "results/P_6_3/rank14/base_complete_formal_verification.json",
+      "audit_sha256": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Exchange.lean",
+      "source_sha256": "92145302bb958fa5e42d245f889bcb4865dd1330a529d4dd19ea1897c8855006",
+      "olean_sha256": "af0568b7d6770569a611394a64ddbae615eb8c4ff98c7d3d535c84e74d4993ea",
+      "audit": "results/P_6_3/rank14/four_evaluation_formal_verification.json",
+      "audit_sha256": "1918df11040f62552db501ead3e236e0ac1d36b7c98602bceaf056bfff0d7bc6"
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Prefix.lean",
+      "source_sha256": "ee77b3041582aa6c63c567f7d575ced2e0cb4ea0995d1d0a4a2591473aefe5b8",
+      "olean_sha256": "011f609697d0b256fab6a8e07889e16ba6f083c9aae08ed2ad3b6cff5634329f",
+      "audit": "results/P_6_3/rank14/four_evaluation_formal_verification.json",
+      "audit_sha256": "1918df11040f62552db501ead3e236e0ac1d36b7c98602bceaf056bfff0d7bc6"
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Sorting.lean",
+      "source_sha256": "0ff76a5a8d9a2818dbda3eb221c7d4c1278235eaedbf31a098397e88774827ab",
+      "olean_sha256": "4d89a8ee569111394909ba4e5b5cc9428edc5f8c1b13b08d8e499d4a40bac585",
+      "audit": "results/P_6_3/rank14/four_evaluation_formal_verification.json",
+      "audit_sha256": "1918df11040f62552db501ead3e236e0ac1d36b7c98602bceaf056bfff0d7bc6"
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Shape.lean",
+      "source_sha256": "ade60ebd4b1761f760f3fcd3778db3bf7d05067a7e11cde6756ab58455640564",
+      "olean_sha256": "032eace2b9d9e2b7ca722779284138d939d04a8426788ef5cb10639b134e4ec7",
+      "audit": "results/P_6_3/rank14/four_evaluation_formal_verification.json",
+      "audit_sha256": "1918df11040f62552db501ead3e236e0ac1d36b7c98602bceaf056bfff0d7bc6"
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Middle.lean",
+      "source_sha256": "7bda01af90060376a4495b4854f0d4a24b919c6b4f2e15a07c2334362af6cc4e",
+      "olean_sha256": "937dc5414a10a48418661d3d0ddc2f69737c31f8ec732ba42dfad2be124d1db6",
+      "audit": "results/P_6_3/rank14/four_evaluation_formal_verification.json",
+      "audit_sha256": "1918df11040f62552db501ead3e236e0ac1d36b7c98602bceaf056bfff0d7bc6"
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Packet.lean",
+      "source_sha256": "907632f6a93a810fcd9bff153b6ddf07d7de429fd0ec1785eefcd5dd381a104f",
+      "olean_sha256": "a6b3b66ddba4378caa3b99990d16eb842e94f17e7ac699d080b1ad7034b68af7",
+      "audit": "results/P_6_3/rank14/four_evaluation_formal_verification.json",
+      "audit_sha256": "1918df11040f62552db501ead3e236e0ac1d36b7c98602bceaf056bfff0d7bc6"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/ZeroPadding.lean",
+      "source_sha256": "a61c20df2b2b1b0b8ea2e0286eea467c9153fb50b601b88dcc37ddc3b1129f6a",
+      "olean_sha256": "f86d30fdad96e2c291aa8462f21ca30cb274101141b643d8df6ed1a11378a125",
+      "audit": "results/P_6_3/rank14/base_complete_formal_verification.json",
+      "audit_sha256": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Complete.lean",
+      "source_sha256": "e8818e44a4a2463afca3f0af0ffbbf43f31d3cbc7de35c4a74b178779e4c60c8",
+      "olean_sha256": "e6156500ef42e9cf23d1e4194170ae55de04f5598f388cf36354241b3dcfd895",
+      "audit": "results/P_6_3/rank14/base_complete_formal_verification.json",
+      "audit_sha256": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+    }
+  ],
+  "scope": "Mathematical Lean sources and objects; executable numbering remains a separately reviewed implementation",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T04:00:02.315367+00:00"
+}

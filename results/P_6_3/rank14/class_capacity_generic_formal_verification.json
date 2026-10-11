@@ -1,0 +1,79 @@
+{
+  "started_utc": "2026-10-11T04:32:07.583249+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_3/factor_class_capacity/FactorClassCapacity.lean",
+      "source_sha256": "810683fbb0b559ab53b24f6d9d758f199758619e17821a8f28c1ae10954cb3d8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/factor_class_capacity/FactorClassCapacity.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/factor_class_capacity/FactorClassCapacity.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T04:32:07.598620+00:00",
+      "checked_utc": "2026-10-11T04:32:13.393085+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "686f9b25867df92c6acd1011e3dbdde165e1acef25704ca82d573c65781d1c55",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/P_6_3/factor_class_capacity/FactorClassCapacity.lean:79:49: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n/hdd/math/wan-chan-ranks/lean/P_6_3/factor_class_capacity/FactorClassCapacity.lean:97:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n/hdd/math/wan-chan-ranks/lean/P_6_3/factor_class_capacity/FactorClassCapacity.lean:113:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n/hdd/math/wan-chan-ranks/lean/P_6_3/factor_class_capacity/FactorClassCapacity.lean:125:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n'TanukiP63.FactorClassCapacity.no_fourteen_classification' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FactorClassCapacity.extend_exactly_one' depends on axioms: [propext]\n'TanukiP63.FactorClassCapacity.extend_capacity_cnf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FactorClassCapacity.capacity_cnf_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FactorClassCapacity.no_label_packet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FactorClassCapacity.row_mismatch_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FactorClassCapacity.extend_match_cnf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FactorClassCapacity.match_forces_class' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FactorClassCapacity.label_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/P_6_3/encoding_semantics/Polynomial.lean",
+      "source_sha256": "ed36d15681c0b9c41e467a366e6158318fb0e7696658ed8ddf0d311da4558240",
+      "olean_sha256": "78d0c6e75d6a2a957ebab7767592588ebb9afd80b056f02c30c8820d69d04b0d",
+      "audit": ".work/agent1/P_6_3/base_formal_verification.json",
+      "audit_sha256": "debb9ffc5a6651b343a8cd27788177026cca9180a123216c1ffa47c752bf517d"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/LinearForms.lean",
+      "source_sha256": "68e165abda90f561193d63fc166dbbf3e722af618edd21c4101334c0cb39c611",
+      "olean_sha256": "7eb8429fc8846b3f8f0b7effbe739e5858058094e00fa998377847324f082c6c",
+      "audit": ".work/agent1/P_6_3/base_formal_verification.json",
+      "audit_sha256": "debb9ffc5a6651b343a8cd27788177026cca9180a123216c1ffa47c752bf517d"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Gates.lean",
+      "source_sha256": "bbfc83df9f2bc40d529a9ddc36128057be5c42a98db36458dab265e4b574d740",
+      "olean_sha256": "e71a5916bbaddfb63e0c6cc6cb0f6e42df9c14519804d0430854b8456cfb6aa4",
+      "audit": ".work/agent1/P_6_3/base_formal_verification.json",
+      "audit_sha256": "debb9ffc5a6651b343a8cd27788177026cca9180a123216c1ffa47c752bf517d"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/SumChain.lean",
+      "source_sha256": "d13dfe512d02b3a0c12e82cbbc3cc91f180b9b29c15999fc6a920dd1d365260b",
+      "olean_sha256": "9d59ea7d2d6cd54927b23d537ba9cdab08c23f661af114be7967aa9282e32563",
+      "audit": "results/P_6_3/rank14/base_formal_verification.json",
+      "audit_sha256": "819a145fadd397efb16a2f1e4149bbae9ce572cd99b7e81fa727301b0384c930"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Circuit.lean",
+      "source_sha256": "137b9eda6fced2c2b5ad7cea850e3fe56ff327523eb12f8ed6c8f8a69b7555df",
+      "olean_sha256": "11ac3fb92cb7b340dc5ee23d129a54aa2418bdaaf67ee679edda933e381c0b07",
+      "audit": "results/P_6_3/rank14/base_formal_verification.json",
+      "audit_sha256": "819a145fadd397efb16a2f1e4149bbae9ce572cd99b7e81fa727301b0384c930"
+    },
+    {
+      "source": "lean/P_6_3/projective_factor_normalization/Core.lean",
+      "source_sha256": "4d5f71a448455b6ac1f1c20a3fbb896c316d0b6c5fb81a0375d5ee7df963e5e6",
+      "olean_sha256": "48aa86e55da02eb9d5745f73e47630f381a56fd4b6eb4d3aba11e1a46968368c",
+      "audit": "results/P_6_3/rank14/base_complete_formal_verification.json",
+      "audit_sha256": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+    },
+    {
+      "source": "lean/P_6_3/projective_factor_normalization/Packet.lean",
+      "source_sha256": "5ebaa44814c48f773c7ab13bb792b5398e4502fa2914b8ca61f81c44a8f1dad9",
+      "olean_sha256": "95d21428fcfcad76d425ebefe85ae5cb0da0ee9a0d86eee83062d9b6ba343fc9",
+      "audit": "results/P_6_3/rank14/base_complete_formal_verification.json",
+      "audit_sha256": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+    }
+  ],
+  "scope": "Mathematical Lean sources and objects; executable numbering remains a separately reviewed implementation",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T04:32:13.394691+00:00"
+}

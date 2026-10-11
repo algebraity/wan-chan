@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "packet": "ten_tail_first_input_numeric_order",
+  "clauses": 1521,
+  "fresh_variables": 162,
+  "state_trits": 54,
+  "initial_gates": 9,
+  "refinement_gates": 45,
+  "negative_greater_units": 9,
+  "primary_term_indices_compared": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "coordinates_compared_in_order": [
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "all_ordered_clause_literals_match": true,
+  "fresh_disjoint_auxiliaries_in_topological_order": true,
+  "sources_sha256": {
+    "code/P_6_3/tail_sorting.py": "ba6d561064851a2f1214652f897090ba0ed109e4705786883b25895666a25bee",
+    "code/P_6_3/audit_tail_sorting.py": "2fcd48b53f6561716a324067939bf93b3dc3aeff43484440568a1fb5d1437415",
+    "lean/P_6_3/tail_sorting/Shape.lean": "9ef8a6ffa115d791e3ca39f7afb5bbb6988b9413c561640cce7c2dad23f24f27",
+    "lean/P_6_3/tail_sorting/Gates.lean": "4e181fa90318a08dc04e6448c3d566400b1968bcf98c0f799b029776d49cac12",
+    "lean/P_6_3/tail_sorting/Comparison.lean": "455d576e7a11b5f7c854f8485dbe5c17c0f100fac2114be9891ae85e248ad1f8",
+    "lean/P_6_3/tail_sorting/Packet.lean": "d5ed8b28e77e30a3f8fc9379b45a50a3e402b27d58250f4f45d5c26795bbedb0"
+  }
+}

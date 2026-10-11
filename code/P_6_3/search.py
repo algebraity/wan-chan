@@ -21,6 +21,32 @@ sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
 from encode import CNF, encode, check_model
 
+BASE_MODULES = ["Polynomial", "LinearForms", "Gates", "SumChain", "Circuit",
+                "ZeroPadding", "Complete"]
+BASE_AUDIT = "results/P_6_3/rank14/base_complete_formal_verification.json"
+
+
+def baseline_approval():
+    """Bind the production instance to Agent1's reviewed, checked baseline."""
+    audit = json.loads((ROOT / BASE_AUDIT).read_text())
+    if audit.get("status") != "CHECKED":
+        raise ValueError("production baseline lacks completed root formal checking")
+    checks = {c["source"]: c for c in audit["checks"] + audit["reused_compilations"]}
+    sources = [f"lean/P_6_3/encoding_semantics/{name}.lean" for name in BASE_MODULES]
+    for source in sources:
+        if checks.get(source, {}).get("source_sha256") != hashlib.sha256((ROOT / source).read_bytes()).hexdigest():
+            raise ValueError(f"baseline source changed after root checking: {source}")
+    artifacts = sources + ["lean/P_6_3/encoding_semantics/semantics.md",
+        "lean/P_6_3/encoding_semantics/verification.json",
+        "lean/P_6_3/encoding_semantics/emitter_audit.json", BASE_AUDIT]
+    emitter = json.loads((ROOT / artifacts[-2]).read_text())
+    if emitter.get("status") != "PASS":
+        raise ValueError("baseline emitter audit is incomplete")
+    for source, expected in emitter["sources_sha256"].items():
+        if hashlib.sha256((ROOT / source).read_bytes()).hexdigest() != expected:
+            raise ValueError(f"baseline emitter source changed: {source}")
+    return {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in artifacts}
+
 
 def write_all(stream, contents):
     remaining = memoryview(contents)
@@ -56,6 +82,7 @@ def main():
     resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
     if not 1 <= args.workers <= 20 or args.seconds < 0:
         parser.error("workers must be 1..20, seconds >= 0")
+    approval = baseline_approval() if (args.dimension, args.rank) == (6, 14) else {}
     scratch = args.scratch
     scratch.mkdir(parents=True, exist_ok=True)
     packet_directory = scratch / "packets"
@@ -79,6 +106,11 @@ def main():
              "constraint_packets": [], "worker_states": {}}
     state["primary_variables"] = cnf.primary_variables
     state["solver_binary_sha256"] = hashlib.sha256(args.binary.read_bytes()).hexdigest()
+    state["baseline_artifact_sha256"] = approval
+    state["implementation_sha256"] = {
+        p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in
+        ["code/P_6_3/search.py", "code/P_6_3/encode.py",
+         "code/P_6_3/audit_encoding.py", "code/C_6_2/live_cadical.cpp"]}
     selector = selectors.DefaultSelector()
     workers = []
     logs = []

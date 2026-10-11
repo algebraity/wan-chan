@@ -61,8 +61,85 @@
       "stdout": "'TanukiP63.Ternary.domain_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.add_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.mul_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.read_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.add_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.mul_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
       "stderr": "",
       "output_streams_merged": true
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/SumChain.lean",
+      "source_sha256": "d13dfe512d02b3a0c12e82cbbc3cc91f180b9b29c15999fc6a920dd1d365260b",
+      "olean": ".work/agent3/olean/P_6_3/encoding_semantics/SumChain.olean",
+      "olean_sha256": "c27137906d843ab2c479225ff4dd492686430b9519cd31643b6f57244f155831",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "d13dfe512d02b3a0c12e82cbbc3cc91f180b9b29c15999fc6a920dd1d365260b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/encoding_semantics/SumChain.olean",
+        ".work/agent3/P_6_3/SumChain.lean"
+      ],
+      "started_utc": "2026-10-11T03:39:26.477892+00:00",
+      "finished_utc": "2026-10-11T03:39:30.061883+00:00",
+      "stdout": "'TanukiP63.Ternary.chain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.chain_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.thirteen_chain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true,
+      "original_source": ".work/agent3/P_6_3/SumChain.lean",
+      "promotion": "byte-identical public source"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Circuit.lean",
+      "source_sha256": "137b9eda6fced2c2b5ad7cea850e3fe56ff327523eb12f8ed6c8f8a69b7555df",
+      "source_sha256_after": "137b9eda6fced2c2b5ad7cea850e3fe56ff327523eb12f8ed6c8f8a69b7555df",
+      "olean": ".work/agent3/olean/P_6_3/encoding_semantics/Circuit.olean",
+      "olean_sha256": "a30d29512804819be23f01c5ef974efeca8e6b376c4a95f0ffbf767b0385d067",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/encoding_semantics/Circuit.olean",
+        "lean/P_6_3/encoding_semantics/Circuit.lean"
+      ],
+      "started_utc": "2026-10-11T03:43:48.891836+00:00",
+      "finished_utc": "2026-10-11T03:43:55.051646+00:00",
+      "stdout": "lean/P_6_3/encoding_semantics/Circuit.lean:109:15: warning: This simp argument is unused:\n  pairs\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [terms, read_encode]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiP63.Ternary.indicator_value_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.circuit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.circuit_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.circuit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.field_formula_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/ZeroPadding.lean",
+      "source_sha256": "a61c20df2b2b1b0b8ea2e0286eea467c9153fb50b601b88dcc37ddc3b1129f6a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/encoding_semantics/ZeroPadding.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/encoding_semantics/ZeroPadding.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T03:49:26.716677+00:00",
+      "checked_utc": "2026-10-11T03:49:32.539273+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "f86d30fdad96e2c291aa8462f21ca30cb274101141b643d8df6ed1a11378a125",
+      "stdout": "'TanukiP63.ZeroPadding.append_zero_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ZeroPadding.extend_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ZeroPadding.extend_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Complete.lean",
+      "source_sha256": "e8818e44a4a2463afca3f0af0ffbbf43f31d3cbc7de35c4a74b178779e4c60c8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/encoding_semantics/Complete.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/encoding_semantics/Complete.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T03:49:32.540281+00:00",
+      "checked_utc": "2026-10-11T03:49:37.782134+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e6156500ef42e9cf23d1e4194170ae55de04f5598f388cf36354241b3dcfd895",
+      "stdout": "'TanukiP63.Ternary.ordinary_bound_iff_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.ordinary_polynomial_bound_iff_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
     }
   ],
   "status": "CHECKED",
-  "scope": "Current public sources and corresponding objects passed fresh Lean kernel checks; no ternary CNF or lower-bound result is certified by this manifest."
+  "scope": "Complete exact ordinary full-polynomial rank\u226414 existence equivalence with the actual one-hot baseline circuit: polynomial target, independent functional/scalar coordinates, one-hot domains and genuine F3 gates, thirteen-add chains, shared full circuit and zero padding. Integer numbering and every emitted literal are reviewed in emitter_audit.json. No search result or additional constraint is asserted."
 }

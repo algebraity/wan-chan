@@ -1,0 +1,339 @@
+{
+  "started_utc": "2026-10-11T03:51:08.076932+00:00",
+  "stopped_utc": null,
+  "status": "RUNNING",
+  "algebra": "P_6_3",
+  "tensor": "full_polynomial",
+  "field": 3,
+  "dimension": 6,
+  "output_dimension": 11,
+  "tensor_dimensions": [
+    6,
+    6,
+    11
+  ],
+  "rank": 14,
+  "workers": 20,
+  "controller_pid": 1812617,
+  "seconds_limit": 0,
+  "variables": 35010,
+  "clauses": 151887,
+  "cnf_sha256": "3146a101c1872d9dc1ca9077b5d800b7c870b4b1eed3597c6389c8030b4e5bea",
+  "verification": "Inline CaDiCaL LRAT RAM checking enabled; no conclusion yet",
+  "constraint_packets": [
+    {
+      "file": "0001_projective_normalization.json",
+      "sha256": "e69cb71ae8d48a29bc3ecc86589a803bc4e0528980c315c8c01065de500cd8cd",
+      "lean_artifacts": [
+        "lean/P_6_3/projective_factor_normalization/Core.lean",
+        "lean/P_6_3/projective_factor_normalization/Packet.lean",
+        "lean/P_6_3/projective_factor_normalization/semantics.md",
+        "lean/P_6_3/projective_factor_normalization/verification.json",
+        "lean/P_6_3/projective_factor_normalization/emitter_audit.json",
+        "results/P_6_3/rank14/base_complete_formal_verification.json"
+      ],
+      "epoch": 1,
+      "clauses": 168,
+      "added_utc": "2026-10-11T03:51:24.852779+00:00"
+    },
+    {
+      "file": "0002_four_evaluation_shape.json",
+      "sha256": "225b0fbac0e405c321807cc18043eb51847f76218dc93a7702bce582fc61d900",
+      "lean_artifacts": [
+        "lean/P_6_3/four_evaluation_product_normalization/Exchange.lean",
+        "lean/P_6_3/four_evaluation_product_normalization/Prefix.lean",
+        "lean/P_6_3/four_evaluation_product_normalization/Sorting.lean",
+        "lean/P_6_3/four_evaluation_product_normalization/Shape.lean",
+        "lean/P_6_3/four_evaluation_product_normalization/Middle.lean",
+        "lean/P_6_3/four_evaluation_product_normalization/Packet.lean",
+        "lean/P_6_3/four_evaluation_product_normalization/Complete.lean",
+        "lean/P_6_3/four_evaluation_product_normalization/semantics.md",
+        "lean/P_6_3/four_evaluation_product_normalization/verification.json",
+        "lean/P_6_3/four_evaluation_product_normalization/emitter_audit.json",
+        "results/P_6_3/rank14/four_evaluation_formal_verification.json",
+        "results/P_6_3/rank14/four_evaluation_complete_verification.json"
+      ],
+      "epoch": 2,
+      "clauses": 1406,
+      "added_utc": "2026-10-11T04:01:04.584554+00:00"
+    },
+    {
+      "file": "0003_tail_sorting.json",
+      "sha256": "8a61c6929059b497b13b66e467f8ed4712479b1a45bdb62d5fb01492e57189ab",
+      "lean_artifacts": [
+        "lean/P_6_3/tail_sorting/Shape.lean",
+        "lean/P_6_3/tail_sorting/Gates.lean",
+        "lean/P_6_3/tail_sorting/Comparison.lean",
+        "lean/P_6_3/tail_sorting/Packet.lean",
+        "lean/P_6_3/tail_sorting/semantics.md",
+        "lean/P_6_3/tail_sorting/verification.json",
+        "lean/P_6_3/tail_sorting/emitter_audit.json",
+        "results/P_6_3/rank14/tail_sorting_formal_verification.json"
+      ],
+      "epoch": 3,
+      "clauses": 1521,
+      "added_utc": "2026-10-11T04:07:30.457463+00:00"
+    },
+    {
+      "file": "0004_monomial_input_tail_support.json",
+      "sha256": "6bdaf8f846da52b0d030bd37c94557dd553e8c294cb4898b38807ff9d2d21cf2",
+      "lean_artifacts": [
+        "lean/P_6_3/compact_support_averaging_lower_bound/Support.lean",
+        "lean/P_6_3/compact_support_averaging_lower_bound/Averaging.lean",
+        "lean/P_6_3/monomial_input_tail_support/Packet.lean",
+        "lean/P_6_3/monomial_input_tail_support/Complete.lean",
+        "lean/P_6_3/monomial_input_tail_support/semantics.md",
+        "lean/P_6_3/monomial_input_tail_support/verification.json",
+        "lean/P_6_3/monomial_input_tail_support/emitter_audit.json",
+        "results/P_6_3/rank14/monomial_input_tail_support_formal_verification.json"
+      ],
+      "epoch": 4,
+      "clauses": 1140,
+      "added_utc": "2026-10-11T04:18:54.552807+00:00"
+    },
+    {
+      "file": "0005_endpoint_plane_tail_support.json",
+      "sha256": "ccba1b70e9b6f3311b632d114d964e8949cee53c6ceb755877ab33e358c4429f",
+      "lean_artifacts": [
+        "lean/P_6_3/compact_support_averaging_lower_bound/Support.lean",
+        "lean/P_6_3/compact_support_averaging_lower_bound/Averaging.lean",
+        "lean/P_6_3/monomial_input_tail_support/Packet.lean",
+        "lean/P_6_3/monomial_input_tail_support/Complete.lean",
+        "lean/P_6_3/endpoint_plane_tail_support/Packet.lean",
+        "lean/P_6_3/endpoint_plane_tail_support/Complete.lean",
+        "lean/P_6_3/endpoint_plane_tail_support/semantics.md",
+        "lean/P_6_3/endpoint_plane_tail_support/verification.json",
+        "lean/P_6_3/endpoint_plane_tail_support/emitter_audit.json",
+        "results/P_6_3/rank14/endpoint_plane_tail_support_formal_verification.json"
+      ],
+      "epoch": 5,
+      "clauses": 420,
+      "added_utc": "2026-10-11T04:41:27.590030+00:00"
+    }
+  ],
+  "worker_states": {
+    "0": {
+      "pid": 1812651,
+      "cpu": 0,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 5961776,
+      "decisions": 26334876,
+      "redundant": 92912,
+      "updated_utc": "2026-10-11T04:51:10.186695+00:00"
+    },
+    "1": {
+      "pid": 1812664,
+      "cpu": 1,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 5629802,
+      "decisions": 41758782,
+      "redundant": 157125,
+      "updated_utc": "2026-10-11T04:51:11.570118+00:00"
+    },
+    "2": {
+      "pid": 1812686,
+      "cpu": 2,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 4089757,
+      "decisions": 5235747,
+      "redundant": 122670,
+      "updated_utc": "2026-10-11T04:50:43.143436+00:00"
+    },
+    "3": {
+      "pid": 1812739,
+      "cpu": 3,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 5343826,
+      "decisions": 24579878,
+      "redundant": 104854,
+      "updated_utc": "2026-10-11T04:51:11.063789+00:00"
+    },
+    "4": {
+      "pid": 1812810,
+      "cpu": 4,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3440082,
+      "decisions": 17040220,
+      "redundant": 68714,
+      "updated_utc": "2026-10-11T04:50:43.896879+00:00"
+    },
+    "5": {
+      "pid": 1812839,
+      "cpu": 5,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3987355,
+      "decisions": 30366599,
+      "redundant": 118039,
+      "updated_utc": "2026-10-11T04:50:44.547405+00:00"
+    },
+    "6": {
+      "pid": 1812907,
+      "cpu": 6,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3786625,
+      "decisions": 4843636,
+      "redundant": 98888,
+      "updated_utc": "2026-10-11T04:50:44.351722+00:00"
+    },
+    "7": {
+      "pid": 1812911,
+      "cpu": 7,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3632031,
+      "decisions": 17369658,
+      "redundant": 68829,
+      "updated_utc": "2026-10-11T04:50:43.195104+00:00"
+    },
+    "8": {
+      "pid": 1812985,
+      "cpu": 8,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3995186,
+      "decisions": 18729217,
+      "redundant": 99675,
+      "updated_utc": "2026-10-11T04:50:42.581270+00:00"
+    },
+    "9": {
+      "pid": 1813028,
+      "cpu": 9,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3950500,
+      "decisions": 29715166,
+      "redundant": 151106,
+      "updated_utc": "2026-10-11T04:50:46.527583+00:00"
+    },
+    "10": {
+      "pid": 1813103,
+      "cpu": 10,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 5529799,
+      "decisions": 6939627,
+      "redundant": 136483,
+      "updated_utc": "2026-10-11T04:51:12.676840+00:00"
+    },
+    "11": {
+      "pid": 1813238,
+      "cpu": 11,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3723662,
+      "decisions": 17868884,
+      "redundant": 91383,
+      "updated_utc": "2026-10-11T04:50:45.580417+00:00"
+    },
+    "12": {
+      "pid": 1813299,
+      "cpu": 12,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 5946860,
+      "decisions": 26711663,
+      "redundant": 123859,
+      "updated_utc": "2026-10-11T04:51:10.582707+00:00"
+    },
+    "13": {
+      "pid": 1813361,
+      "cpu": 13,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3836061,
+      "decisions": 29545449,
+      "redundant": 116195,
+      "updated_utc": "2026-10-11T04:50:42.849058+00:00"
+    },
+    "14": {
+      "pid": 1813441,
+      "cpu": 14,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3799678,
+      "decisions": 4894507,
+      "redundant": 85793,
+      "updated_utc": "2026-10-11T04:50:44.152345+00:00"
+    },
+    "15": {
+      "pid": 1813502,
+      "cpu": 15,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3655749,
+      "decisions": 17517262,
+      "redundant": 101557,
+      "updated_utc": "2026-10-11T04:50:43.857257+00:00"
+    },
+    "16": {
+      "pid": 1813525,
+      "cpu": 16,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 4001487,
+      "decisions": 18597840,
+      "redundant": 98312,
+      "updated_utc": "2026-10-11T04:50:42.607880+00:00"
+    },
+    "17": {
+      "pid": 1813621,
+      "cpu": 17,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3899913,
+      "decisions": 29668074,
+      "redundant": 104140,
+      "updated_utc": "2026-10-11T04:50:45.260706+00:00"
+    },
+    "18": {
+      "pid": 1813698,
+      "cpu": 18,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3756320,
+      "decisions": 4822023,
+      "redundant": 112824,
+      "updated_utc": "2026-10-11T04:50:44.774052+00:00"
+    },
+    "19": {
+      "pid": 1813726,
+      "cpu": 19,
+      "status": "RUNNING",
+      "epoch": 5,
+      "conflicts": 3628646,
+      "decisions": 17453171,
+      "redundant": 73545,
+      "updated_utc": "2026-10-11T04:50:43.804699+00:00"
+    }
+  },
+  "primary_variables": 966,
+  "solver_binary_sha256": "eb4ab501a58ac57451c34b96ff4b32a1f18c6d4a603b184a8d2709420c8c165b",
+  "baseline_artifact_sha256": {
+    "lean/P_6_3/encoding_semantics/Polynomial.lean": "ed36d15681c0b9c41e467a366e6158318fb0e7696658ed8ddf0d311da4558240",
+    "lean/P_6_3/encoding_semantics/LinearForms.lean": "68e165abda90f561193d63fc166dbbf3e722af618edd21c4101334c0cb39c611",
+    "lean/P_6_3/encoding_semantics/Gates.lean": "bbfc83df9f2bc40d529a9ddc36128057be5c42a98db36458dab265e4b574d740",
+    "lean/P_6_3/encoding_semantics/SumChain.lean": "d13dfe512d02b3a0c12e82cbbc3cc91f180b9b29c15999fc6a920dd1d365260b",
+    "lean/P_6_3/encoding_semantics/Circuit.lean": "137b9eda6fced2c2b5ad7cea850e3fe56ff327523eb12f8ed6c8f8a69b7555df",
+    "lean/P_6_3/encoding_semantics/ZeroPadding.lean": "a61c20df2b2b1b0b8ea2e0286eea467c9153fb50b601b88dcc37ddc3b1129f6a",
+    "lean/P_6_3/encoding_semantics/Complete.lean": "e8818e44a4a2463afca3f0af0ffbbf43f31d3cbc7de35c4a74b178779e4c60c8",
+    "lean/P_6_3/encoding_semantics/semantics.md": "0e00a7fdeee0106fe4b2bd4c3dacc8c55ac1ab0f5ca0c1f4b2c8741966898894",
+    "lean/P_6_3/encoding_semantics/verification.json": "7f396acd0c0785f17f2beb439f7de94947354fb8c7ad8b4df7843f193d6f2a7a",
+    "lean/P_6_3/encoding_semantics/emitter_audit.json": "8b07b113676b6902a30f91c49a2f158696676a539b6b0d70161ae3a4419a4f44",
+    "results/P_6_3/rank14/base_complete_formal_verification.json": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+  },
+  "implementation_sha256": {
+    "code/P_6_3/search.py": "3779b82e10f7e21464e25f60d77e00a891b161720a5d47bd293a1c8a5d2a1f48",
+    "code/P_6_3/encode.py": "da73744e33ea1a27c4abf6b07de861fcf49bfdf2f6fc81a0ef8766eb3367d78e",
+    "code/P_6_3/audit_encoding.py": "0c69c153feb9af4c003b605225a946b29b2c3a4586ea258f92eaa818ee70fd23",
+    "code/C_6_2/live_cadical.cpp": "1a04db5cd1975cbc2bddff61423f6d17f99d80a162e7ba2633c20662ae55c748"
+  },
+  "elapsed_seconds": 3604.495,
+  "updated_utc": "2026-10-11T04:51:12.676912+00:00"
+}

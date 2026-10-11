@@ -1,0 +1,84 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/Support.lean",
+      "source_sha256": "1190d92e9a3131f3f99d32394cd7a37c7121a829c8742bbd7e5417956be69fdd",
+      "source_sha256_after": "1190d92e9a3131f3f99d32394cd7a37c7121a829c8742bbd7e5417956be69fdd",
+      "olean": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/Support.olean",
+      "olean_sha256": "7a0f3b225c4914d0afa4898bf7287486dccc476fa9e76434bc6072f61118dc41",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/Support.olean",
+        "lean/P_6_3/compact_support_averaging_lower_bound/Support.lean"
+      ],
+      "started_utc": "2026-10-11T04:14:54.217023+00:00",
+      "finished_utc": "2026-10-11T04:15:00.445270+00:00",
+      "stdout": "'TanukiP63.Support.formula_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.product_rank_le_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.inverse_minor_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.point_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.point_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/Averaging.lean",
+      "source_sha256": "0d0b4e0eca54e14debce54be8b0caf9fd679b04721e22ae0843e5d05fe4fb523",
+      "source_sha256_after": "0d0b4e0eca54e14debce54be8b0caf9fd679b04721e22ae0843e5d05fe4fb523",
+      "olean": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/Averaging.olean",
+      "olean_sha256": "903291e6c8685f77090bf09f4f62b81771d1b1b100d43932d10b932f54b233eb",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/Averaging.olean",
+        "lean/P_6_3/compact_support_averaging_lower_bound/Averaging.lean"
+      ],
+      "started_utc": "2026-10-11T04:15:00.445539+00:00",
+      "finished_utc": "2026-10-11T04:15:05.432476+00:00",
+      "stdout": "'TanukiP63.Support.averaging' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.averaged_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.combination_support_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.support_plus_inactive_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/monomial_input_tail_support/Packet.lean",
+      "source_sha256": "8bc1566756167292713ae8edacea5c72a1b7826064dcc97e59adc49c78fb5c90",
+      "source_sha256_after": "8bc1566756167292713ae8edacea5c72a1b7826064dcc97e59adc49c78fb5c90",
+      "olean": ".work/agent3/olean/P_6_3/monomial_input_tail_support/Packet.olean",
+      "olean_sha256": "195f85ae24dd8c39e6eabf3d67e35c690559b7fbb5f2d1dac2492a5f51acf14c",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/monomial_input_tail_support/Packet.olean",
+        "lean/P_6_3/monomial_input_tail_support/Packet.lean"
+      ],
+      "started_utc": "2026-10-11T04:15:05.432660+00:00",
+      "finished_utc": "2026-10-11T04:15:09.274500+00:00",
+      "stdout": "'TanukiP63.PointCardinality.swap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.PointCardinality.nine_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.PointCardinality.nine_both_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.PointCardinality.clause_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.PointCardinality.circuit_satisfies_packet' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/monomial_input_tail_support/Complete.lean",
+      "source_sha256": "ddc8ba23215bb19c9ea1eeb74b4e79d97421b97b5c898dd4adfc67b46c2cc0d7",
+      "source_sha256_after": "ddc8ba23215bb19c9ea1eeb74b4e79d97421b97b5c898dd4adfc67b46c2cc0d7",
+      "olean": ".work/agent3/olean/P_6_3/monomial_input_tail_support/Complete.olean",
+      "olean_sha256": "6357d1f583696f21881654de96d335ecb510291a6e3915b759bca890e2212cd8",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/monomial_input_tail_support/Complete.olean",
+        "lean/P_6_3/monomial_input_tail_support/Complete.lean"
+      ],
+      "started_utc": "2026-10-11T04:15:09.274641+00:00",
+      "finished_utc": "2026-10-11T04:15:12.972263+00:00",
+      "stdout": "'TanukiP63.PointCardinality.joint_circuit_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.PointCardinality.ordinary_polynomial_bound_iff_joint' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "scope": "Necessary point contraction support\u22656 and exact nine-position zero-indicator clauses in both independent inputs; same-model preservation of all current packets. 1140clauses0variables.",
+  "status": "CHECKED"
+}

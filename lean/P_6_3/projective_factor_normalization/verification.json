@@ -5,22 +5,41 @@
     {
       "source": "lean/P_6_3/projective_factor_normalization/Core.lean",
       "source_sha256": "4d5f71a448455b6ac1f1c20a3fbb896c316d0b6c5fb81a0375d5ee7df963e5e6",
-      "olean": ".work/agent3/olean/P_6_3/projective_factor_normalization/Core.olean",
-      "olean_sha256": "48aa86e55da02eb9d5745f73e47630f381a56fd4b6eb4d3aba11e1a46968368c",
-      "exitcode": 0,
-      "source_unchanged_during_check": true,
-      "source_sha256_after": "4d5f71a448455b6ac1f1c20a3fbb896c316d0b6c5fb81a0375d5ee7df963e5e6",
       "command": [
-        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
         "-o",
-        ".work/agent3/olean/P_6_3/projective_factor_normalization/Core.olean",
-        "lean/P_6_3/projective_factor_normalization/Core.lean"
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/projective_factor_normalization/Core.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/projective_factor_normalization/Core.lean"
       ],
-      "started_utc": "2026-10-11T03:36:15.314744+00:00",
-      "finished_utc": "2026-10-11T03:36:29.340997+00:00",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T03:49:37.783225+00:00",
+      "checked_utc": "2026-10-11T03:49:50.418117+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "48aa86e55da02eb9d5745f73e47630f381a56fd4b6eb4d3aba11e1a46968368c",
       "stdout": "'TanukiP63.ProjectiveNormalization.scale_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ProjectiveNormalization.normalize_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ProjectiveNormalization.contribution_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ProjectiveNormalization.normalized_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ProjectiveNormalization.normalize_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
-      "stderr": "",
-      "output_streams_merged": true
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/projective_factor_normalization/Packet.lean",
+      "source_sha256": "5ebaa44814c48f773c7ab13bb792b5398e4502fa2914b8ca61f81c44a8f1dad9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/projective_factor_normalization/Packet.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/projective_factor_normalization/Packet.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T03:49:50.419469+00:00",
+      "checked_utc": "2026-10-11T03:49:54.142103+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "95d21428fcfcad76d425ebefe85ae5cb0da0ee9a0d86eee83062d9b6ba343fc9",
+      "stdout": "'TanukiP63.ProjectiveNormalization.zero_literal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ProjectiveNormalization.row_cnf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ProjectiveNormalization.packet_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ProjectiveNormalization.normalized_model_extension' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.ProjectiveNormalization.normalized_circuit_exists_iff' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
     }
-  ]
+  ],
+  "status": "CHECKED",
+  "scope": "Independent input projective normalization: field invariance, exact168 one-hot clause predicate and full normalized baseline model extension. Integer literals separately reviewed in emitter_audit.json. No sorting or endpoint constraints.",
+  "root_fresh_audit": "results/P_6_3/rank14/base_complete_formal_verification.json"
 }

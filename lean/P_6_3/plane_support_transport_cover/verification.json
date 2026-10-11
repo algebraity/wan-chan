@@ -1,0 +1,66 @@
+{
+  "status": "CHECKED_GENERIC_TRANSPORTED_LIST_INCLUSION",
+  "scope": "Actual ProductTransport, left output compensation and explicit source-image row inclusion transfer ordinary length14 support to a target list. No finite cover is proved.",
+  "source": "lean/P_6_3/plane_support_transport_cover/PlaneTransportCover.lean",
+  "source_sha256": "d9338ac4e9390ecc5f279ec8da07b338cc6fe10541f8ca0fab2430bc2f14bf43",
+  "promotion_source": ".work/agent2_recovery/P_6_3/PlaneTransportCover.lean",
+  "promotion_byte_identical": true,
+  "original_kernel_manifest": ".work/agent2_recovery/P_6_3/PlaneTransportCover.verification.json",
+  "original_kernel_manifest_sha256": "8e9424c0e0b32e69531a802f666f3336b9154519076e91c1e29da8133a5ab2e3",
+  "original_kernel_check": {
+    "status": "CHECKED_GENERIC_TRANSPORTED_LIST_INCLUSION",
+    "scope": "Actual product transport plus compensated outputs and explicit source-image inclusion transfer ordinary length14 support; finite cover identities remain pending",
+    "source": ".work/agent2_recovery/P_6_3/PlaneTransportCover.lean",
+    "source_sha256": "d9338ac4e9390ecc5f279ec8da07b338cc6fe10541f8ca0fab2430bc2f14bf43",
+    "object": ".work/agent2_recovery/P_6_3/PlaneTransportCover.olean",
+    "object_sha256": "534d43c813f550f1cddd51b0bc64d28cbad26fa51e45dad049ddd7761727cf00",
+    "command": [
+      ".work/agent3/check.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/PlaneTransportCover.olean",
+      ".work/agent2_recovery/P_6_3/PlaneTransportCover.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 3655,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T04:44:53.466552+00:00"
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "public_module_check": {
+    "status": "CHECKED",
+    "audit": ".work/agent3/finite_closure/PlaneTransportCover_public_check.json",
+    "audit_sha256": "032bad4b0396614e5ad7c9cbe63dc25cbba29d1e6b94359903326c23b103e445",
+    "check": {
+      "source": "lean/P_6_3/plane_support_transport_cover/PlaneTransportCover.lean",
+      "source_sha256": "d9338ac4e9390ecc5f279ec8da07b338cc6fe10541f8ca0fab2430bc2f14bf43",
+      "source_sha256_after": "d9338ac4e9390ecc5f279ec8da07b338cc6fe10541f8ca0fab2430bc2f14bf43",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_transport_cover/PlaneTransportCover.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_transport_cover/PlaneTransportCover.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/plane_support_transport_cover/PlaneTransportCover.olean",
+      "object_sha256": "04050a43f025fa343403ff825c20e735448b0f7c989cd08e74a98e3be7136371",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T04:48:25.973171+00:00",
+      "finished_utc": "2026-10-11T04:48:30.189397+00:00",
+      "elapsed_seconds": 4.2162393080070615,
+      "max_rss_kb": 3376356,
+      "stdout": "'TanukiP63.Support.transported_included_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.transported_included_weaker_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    }
+  },
+  "finite_numerical_batch": false,
+  "search_packet_approval": false
+}

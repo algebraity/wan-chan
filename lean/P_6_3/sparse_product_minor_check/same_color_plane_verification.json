@@ -1,0 +1,66 @@
+{
+  "status": "CHECKED_CONDITIONAL_SAME_COLOR_PLANE_NAT_BRIDGE",
+  "scope": "Structural copy of all unchanged same-color witness fields; natural checks imply original actual plane support max(8,q) at arbitrary ordinary formula length. No whole array is proved.",
+  "source": "lean/P_6_3/sparse_product_minor_check/SameColorPlaneNatCheck.lean",
+  "source_sha256": "22b79eefa1249879b7bb9dec06dded0162784dda1dc653c3162502b2ae773b06",
+  "promotion_source": ".work/agent2_recovery/P_6_3/SameColorPlaneNatCheck.lean",
+  "promotion_byte_identical": true,
+  "original_kernel_manifest": ".work/agent2_recovery/P_6_3/SameColorPlaneNatCheck.verification.json",
+  "original_kernel_manifest_sha256": "476c8856c99cff0c913ee1ca08348ec949e630663c52f90ed7d10bee0258ea14",
+  "original_kernel_check": {
+    "status": "CHECKED_CONDITIONAL_SAME_COLOR_PLANE_NAT_BRIDGE",
+    "scope": "Copies unchanged actual witness fields and transfers naturalmod3 checks to original actual plane support max8q at any ordinary formula length; no complete finite array predicate is proved.",
+    "source": ".work/agent2_recovery/P_6_3/SameColorPlaneNatCheck.lean",
+    "source_sha256": "22b79eefa1249879b7bb9dec06dded0162784dda1dc653c3162502b2ae773b06",
+    "object": ".work/agent2_recovery/P_6_3/SameColorPlaneNatCheck.olean",
+    "object_sha256": "6ffaa1cff44d7a5bad8d5f533533b51ff2209b78d01ca79f627bd4de189bd180",
+    "command": [
+      ".work/agent3/check.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/SameColorPlaneNatCheck.olean",
+      ".work/agent2_recovery/P_6_3/SameColorPlaneNatCheck.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 98952,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T04:43:25.281056+00:00"
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "public_module_check": {
+    "status": "CHECKED",
+    "audit": ".work/agent3/finite_closure/SameColorPlaneNatCheck_public_check.json",
+    "audit_sha256": "867134f54dcda723256c7974e23cc0d0f3c5204e156b2357c4de702551c3be14",
+    "check": {
+      "source": "lean/P_6_3/sparse_product_minor_check/SameColorPlaneNatCheck.lean",
+      "source_sha256": "22b79eefa1249879b7bb9dec06dded0162784dda1dc653c3162502b2ae773b06",
+      "source_sha256_after": "22b79eefa1249879b7bb9dec06dded0162784dda1dc653c3162502b2ae773b06",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/sparse_product_minor_check/SameColorPlaneNatCheck.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/sparse_product_minor_check/SameColorPlaneNatCheck.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/sparse_product_minor_check/SameColorPlaneNatCheck.olean",
+      "object_sha256": "b1d6ee878e6a55cd482ca23e86b42225119483047a610be586b0d400861b0528",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T04:48:34.930455+00:00",
+      "finished_utc": "2026-10-11T04:48:39.068349+00:00",
+      "elapsed_seconds": 4.137895351974294,
+      "max_rss_kb": 3384212,
+      "stdout": "'TanukiP63.Support.same_color_plane_valid_of_nat_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.same_color_plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    }
+  },
+  "finite_numerical_batch": false,
+  "search_packet_approval": false
+}

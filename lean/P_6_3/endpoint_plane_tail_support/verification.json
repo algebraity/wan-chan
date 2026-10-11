@@ -1,0 +1,186 @@
+{
+  "status": "CHECKED_PUBLIC_PACKET_AND_COMPLETE",
+  "scope": "Actual F3 endpoint-plane identity minor; support >= 11 in both independent input slots; every four-position zero-atom clause holds on the same existing Circuit assignment. No new tensor rank bound.",
+  "source": "lean/P_6_3/endpoint_plane_tail_support/Packet.lean",
+  "source_sha256": "44711fe2c0fcacf321dcff5013aa3bc1bd6e72d1b78d457044d5ead43dbe283f",
+  "promotion_source": ".work/agent2_recovery/P_6_3/EndpointTailSupport.lean",
+  "promotion_byte_identical": true,
+  "promotion_recorded_utc": "2026-10-11T04:36:19.843607+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_verification_manifest": ".work/agent2_recovery/P_6_3/EndpointTailSupport.verification.json",
+  "original_verification_manifest_sha256": "ecfd0e070be2fefc6219fc0be586cb700baae0f1e8606c900acc3eb821106328",
+  "original_kernel_check": {
+    "status": "CHECKED_COMPLETE_ENDPOINT_FIELD_AND_CLAUSE_HELPER",
+    "scope": "Actual11x11identityminor, ordinarybothslotssupport11, arbitraryfourpositionconstraint, exactternaryzeroatombridge, sameassignmentCircuit-to-Packet for anyfourdistinctpositions; publicpromotion/calibrationremain",
+    "source": ".work/agent2_recovery/P_6_3/EndpointTailSupport.lean",
+    "source_sha256": "44711fe2c0fcacf321dcff5013aa3bc1bd6e72d1b78d457044d5ead43dbe283f",
+    "object": ".work/agent2_recovery/P_6_3/EndpointTailSupport.olean",
+    "object_sha256": "eb550b64fdd80a542baba36658817a4825608af2a50a6bfbf5a954a8f8453bb5",
+    "command": [
+      ".work/agent3/check.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/EndpointTailSupport.olean",
+      ".work/agent2_recovery/P_6_3/EndpointTailSupport.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 33108,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T04:32:54.755766+00:00"
+  },
+  "public_module_check": {
+    "status": "CHECKED",
+    "audit": ".work/agent1/P_6_3/endpoint_packet_formal_verification.json",
+    "audit_sha256": "aba8960e473bba751f5f9cff5b5e6b430a911acac1867f1f1da349be0df0cb4c",
+    "object": ".work/agent1/P_6_3/olean/P_6_3/endpoint_plane_tail_support/Packet.olean",
+    "object_sha256": "a452b7e2e5d1a2e7b4bd7b8993bcb770fec24e391b3521ddbd088ab4ab923ed2",
+    "check": {
+      "source": "lean/P_6_3/endpoint_plane_tail_support/Packet.lean",
+      "source_sha256": "44711fe2c0fcacf321dcff5013aa3bc1bd6e72d1b78d457044d5ead43dbe283f",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/endpoint_plane_tail_support/Packet.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/endpoint_plane_tail_support/Packet.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T04:36:30.610734+00:00",
+      "checked_utc": "2026-10-11T04:36:37.321862+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "a452b7e2e5d1a2e7b4bd7b8993bcb770fec24e391b3521ddbd088ab4ab923ed2",
+      "stdout": "'TanukiP63.EndpointTailSupport.endpoint_minor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.EndpointTailSupport.endpoint_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.EndpointTailSupport.endpoint_active' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.EndpointTailSupport.four_endpoint_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.EndpointTailSupport.clause_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.EndpointTailSupport.circuit_satisfies_packet' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  },
+  "dependency_artifacts_at_promotion": [
+    {
+      "path": "lean/P_6_3/compact_support_averaging_lower_bound/Support.lean",
+      "sha256": "1190d92e9a3131f3f99d32394cd7a37c7121a829c8742bbd7e5417956be69fdd"
+    },
+    {
+      "path": "lean/P_6_3/compact_support_averaging_lower_bound/Averaging.lean",
+      "sha256": "0d0b4e0eca54e14debce54be8b0caf9fd679b04721e22ae0843e5d05fe4fb523"
+    },
+    {
+      "path": "lean/P_6_3/monomial_input_tail_support/Packet.lean",
+      "sha256": "8bc1566756167292713ae8edacea5c72a1b7826064dcc97e59adc49c78fb5c90"
+    },
+    {
+      "path": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/Support.olean",
+      "sha256": "7a0f3b225c4914d0afa4898bf7287486dccc476fa9e76434bc6072f61118dc41"
+    },
+    {
+      "path": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/Averaging.olean",
+      "sha256": "903291e6c8685f77090bf09f4f62b81771d1b1b100d43932d10b932f54b233eb"
+    },
+    {
+      "path": ".work/agent3/olean/P_6_3/monomial_input_tail_support/Packet.olean",
+      "sha256": "195f85ae24dd8c39e6eabf3d67e35c690559b7fbb5f2d1dac2492a5f51acf14c"
+    },
+    {
+      "path": "lean/P_6_3/monomial_input_tail_support/Complete.lean",
+      "sha256": "ddc8ba23215bb19c9ea1eeb74b4e79d97421b97b5c898dd4adfc67b46c2cc0d7"
+    },
+    {
+      "path": ".work/agent3/olean/P_6_3/monomial_input_tail_support/Complete.olean",
+      "sha256": "6357d1f583696f21881654de96d335ecb510291a6e3915b759bca890e2212cd8"
+    }
+  ],
+  "emitter_calibration": {
+    "command": [
+      "python3",
+      "code/P_6_3/audit_endpoint_plane_tail_support.py"
+    ],
+    "exitcode": 0,
+    "status": "PASS",
+    "packet": "endpoint_plane_tail_support",
+    "clauses": 420,
+    "fresh_variables": 0,
+    "literals": 3360,
+    "all_ordered_clause_literals_match": true,
+    "every_clause_has_four_distinct_actual_tail_positions": true,
+    "tail_activity_masks_exhausted": 1024,
+    "scope": "Exact emitter literals, numbering and subset cardinalities; formal soundness is recorded separately",
+    "sources_sha256": {
+      "code/P_6_3/endpoint_plane_tail_support.py": "15821c118db125d6b46602edee2a5ad23ebb1c6eac93f14068f1441a1d46208b",
+      "code/P_6_3/audit_endpoint_plane_tail_support.py": "765fa9296a5f90e1d0d9d24e0bdad14b511a8289192bb0dad088433cd84f9006",
+      "lean/P_6_3/compact_support_averaging_lower_bound/Support.lean": "1190d92e9a3131f3f99d32394cd7a37c7121a829c8742bbd7e5417956be69fdd",
+      "lean/P_6_3/compact_support_averaging_lower_bound/Averaging.lean": "0d0b4e0eca54e14debce54be8b0caf9fd679b04721e22ae0843e5d05fe4fb523",
+      "lean/P_6_3/endpoint_plane_tail_support/Packet.lean": "44711fe2c0fcacf321dcff5013aa3bc1bd6e72d1b78d457044d5ead43dbe283f",
+      "lean/P_6_3/endpoint_plane_tail_support/Complete.lean": "1e50e829d8e758672c3cf2553422f6a06a9993dd9f01beb2f8cc93c54db54693",
+      "proofs/P_6_3/endpoint_plane_tail_support/proof.md": "e1d8f95693f53ba2c3ed901d6fd3de60f03c46f60a6f7f1f765193cce561d4f3"
+    }
+  },
+  "search_packet_approval": true,
+  "complete_module": {
+    "status": "CHECKED",
+    "source": "lean/P_6_3/endpoint_plane_tail_support/Complete.lean",
+    "source_sha256": "1e50e829d8e758672c3cf2553422f6a06a9993dd9f01beb2f8cc93c54db54693",
+    "promotion_source": ".work/agent2_recovery/P_6_3/EndpointComplete.lean",
+    "promotion_byte_identical": true,
+    "promotion_recorded_utc": "2026-10-11T04:37:32.815847+00:00",
+    "scope": "Ordinary full polynomial multiplication rank <= 14 iff the baseline circuit has all five packet families, with separate cardinality-nine point and cardinality-four endpoint subset premises. Same primary and auxiliary assignment, zero new variables.",
+    "check": {
+      "source": "lean/P_6_3/endpoint_plane_tail_support/Complete.lean",
+      "source_sha256": "1e50e829d8e758672c3cf2553422f6a06a9993dd9f01beb2f8cc93c54db54693",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/endpoint_plane_tail_support/Complete.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/endpoint_plane_tail_support/Complete.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T04:38:20.139526+00:00",
+      "checked_utc": "2026-10-11T04:38:23.845077+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "55f24ebc05237aeeb26c12acad171c91537510e1323d4dab81a719b32d157fde",
+      "stdout": "'TanukiP63.EndpointTailSupport.joint_circuit_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.EndpointTailSupport.ordinary_polynomial_bound_iff_joint' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    "root_formal_audit": "results/P_6_3/rank14/endpoint_plane_tail_support_formal_verification.json"
+  },
+  "root_formal_audit": "results/P_6_3/rank14/endpoint_plane_tail_support_formal_verification.json",
+  "root_manual_semantics_review": "PASS: actual tensor, independent input slots, identity minor, support bound, exact zero indicators, separate subset cardinalities, unchanged complete old model",
+  "native_tensor_calibration": {
+    "status": "PASS",
+    "scope": "Native calibration of actual endpoint identity minor and already certified rank15 witness; no rank14 SAT/UNSAT claim",
+    "checked_utc": "2026-10-11T04:34:18.413855+00:00",
+    "actual_minor_rows": 11,
+    "actual_minor_columns": 11,
+    "all_121_identity_entries_checked": true,
+    "rank15_witness_endpoint_support_first_second": [
+      14,
+      14
+    ],
+    "witness_sha256": "7b2bd2754f21960a80fe985cb41fd8662a738c3390702e2160c93f91a72728dd"
+  },
+  "prior_emitter_calibration": {
+    "command": [
+      "python3",
+      "code/P_6_3/audit_endpoint_plane_tail_support.py"
+    ],
+    "exitcode": 0,
+    "status": "LITERAL_MAPPING_PASS_PREMISES_PENDING",
+    "packet": "endpoint_plane_tail_support",
+    "clauses": 420,
+    "fresh_variables": 0,
+    "literals": 3360,
+    "all_ordered_clause_literals_match": true,
+    "tail_activity_masks_exhausted": 1024,
+    "sources_sha256": {
+      "code/P_6_3/endpoint_plane_tail_support.py": "15821c118db125d6b46602edee2a5ad23ebb1c6eac93f14068f1441a1d46208b",
+      "code/P_6_3/audit_endpoint_plane_tail_support.py": "87aede3f9a1a682a5f28b06edde67f0ba0248b2b4f9ab720fafd301b3c3f789d"
+    }
+  }
+}

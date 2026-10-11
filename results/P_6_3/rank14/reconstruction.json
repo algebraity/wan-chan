@@ -1,0 +1,109 @@
+{
+  "status": "EXACT_RECONSTRUCTION_CHECKED",
+  "algebra": "P_6_3",
+  "dimension": 6,
+  "output_dimension": 11,
+  "rank": 14,
+  "field": 3,
+  "tensor": "full_polynomial",
+  "variables": 35010,
+  "clauses": 151887,
+  "base_cnf_sha256": "3146a101c1872d9dc1ca9077b5d800b7c870b4b1eed3597c6389c8030b4e5bea",
+  "cnf_sha256": "ccda0497203f71701dda59a6c7bd7496428f37ee0e228acf52d4828defb0c165",
+  "constraint_packets": [
+    {
+      "file": "0001_projective_normalization.json",
+      "epoch": 1,
+      "sha256": "e69cb71ae8d48a29bc3ecc86589a803bc4e0528980c315c8c01065de500cd8cd",
+      "clauses": 168,
+      "lean_artifact_sha256": {
+        "lean/P_6_3/projective_factor_normalization/Core.lean": "4d5f71a448455b6ac1f1c20a3fbb896c316d0b6c5fb81a0375d5ee7df963e5e6",
+        "lean/P_6_3/projective_factor_normalization/Packet.lean": "5ebaa44814c48f773c7ab13bb792b5398e4502fa2914b8ca61f81c44a8f1dad9",
+        "lean/P_6_3/projective_factor_normalization/semantics.md": "586af9f90a0b5e34e2aab6a46c8ee911b33e174c61ea349c134167f6bb1d3842",
+        "lean/P_6_3/projective_factor_normalization/verification.json": "ce355e4d70461e0b48be2976b672cc9d854d88ceffd8ef7cf380040cb1684351",
+        "lean/P_6_3/projective_factor_normalization/emitter_audit.json": "501bc0f07b35660a60bfb4d3cbab9c92df029d63d9f8294d268c3e19b0bd17e2",
+        "results/P_6_3/rank14/base_complete_formal_verification.json": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+      }
+    },
+    {
+      "file": "0002_four_evaluation_shape.json",
+      "epoch": 2,
+      "sha256": "225b0fbac0e405c321807cc18043eb51847f76218dc93a7702bce582fc61d900",
+      "clauses": 1406,
+      "lean_artifact_sha256": {
+        "lean/P_6_3/four_evaluation_product_normalization/Exchange.lean": "92145302bb958fa5e42d245f889bcb4865dd1330a529d4dd19ea1897c8855006",
+        "lean/P_6_3/four_evaluation_product_normalization/Prefix.lean": "ee77b3041582aa6c63c567f7d575ced2e0cb4ea0995d1d0a4a2591473aefe5b8",
+        "lean/P_6_3/four_evaluation_product_normalization/Sorting.lean": "0ff76a5a8d9a2818dbda3eb221c7d4c1278235eaedbf31a098397e88774827ab",
+        "lean/P_6_3/four_evaluation_product_normalization/Shape.lean": "ade60ebd4b1761f760f3fcd3778db3bf7d05067a7e11cde6756ab58455640564",
+        "lean/P_6_3/four_evaluation_product_normalization/Middle.lean": "7bda01af90060376a4495b4854f0d4a24b919c6b4f2e15a07c2334362af6cc4e",
+        "lean/P_6_3/four_evaluation_product_normalization/Packet.lean": "907632f6a93a810fcd9bff153b6ddf07d7de429fd0ec1785eefcd5dd381a104f",
+        "lean/P_6_3/four_evaluation_product_normalization/Complete.lean": "5fd7c48cb2597cb158394b81434166c88596b9d9757a18cbe5bc981c03db18aa",
+        "lean/P_6_3/four_evaluation_product_normalization/semantics.md": "83f40aed2b82146fb261cb161502146e49af1fd09d014e75e6adb553cedb78a7",
+        "lean/P_6_3/four_evaluation_product_normalization/verification.json": "4e16854b26c4399c2983e5553566d71db194e0e00a0eb01d818ee294f370bea1",
+        "lean/P_6_3/four_evaluation_product_normalization/emitter_audit.json": "a44ffbf5b8d81a26fdcb9beeb3db5fbeeb6079f7177037a894fc3e06752dd378",
+        "results/P_6_3/rank14/four_evaluation_formal_verification.json": "1918df11040f62552db501ead3e236e0ac1d36b7c98602bceaf056bfff0d7bc6",
+        "results/P_6_3/rank14/four_evaluation_complete_verification.json": "8730bd995240aaf0477cb36669d5e72a39d3ffb5c6ac5486acb97348540cef5d"
+      }
+    },
+    {
+      "file": "0003_tail_sorting.json",
+      "epoch": 3,
+      "sha256": "8a61c6929059b497b13b66e467f8ed4712479b1a45bdb62d5fb01492e57189ab",
+      "clauses": 1521,
+      "lean_artifact_sha256": {
+        "lean/P_6_3/tail_sorting/Shape.lean": "9ef8a6ffa115d791e3ca39f7afb5bbb6988b9413c561640cce7c2dad23f24f27",
+        "lean/P_6_3/tail_sorting/Gates.lean": "4e181fa90318a08dc04e6448c3d566400b1968bcf98c0f799b029776d49cac12",
+        "lean/P_6_3/tail_sorting/Comparison.lean": "455d576e7a11b5f7c854f8485dbe5c17c0f100fac2114be9891ae85e248ad1f8",
+        "lean/P_6_3/tail_sorting/Packet.lean": "d5ed8b28e77e30a3f8fc9379b45a50a3e402b27d58250f4f45d5c26795bbedb0",
+        "lean/P_6_3/tail_sorting/semantics.md": "87741c8242ca5b1a607a35e8df831967ca5f66c3db3419bfe940c5ff1e9361ea",
+        "lean/P_6_3/tail_sorting/verification.json": "8fbf5407c052fd208486ba5f9342aae8b182888b836f61829374d52c7d9bd401",
+        "lean/P_6_3/tail_sorting/emitter_audit.json": "255e77bf368c4fa730b528eb09271fb961ed9a338a0bb4ebc53a18481cb890e6",
+        "results/P_6_3/rank14/tail_sorting_formal_verification.json": "c212a8ff41531874305b0263495b820238f510d2e683a0f98f8da6675f68d46d"
+      }
+    },
+    {
+      "file": "0004_monomial_input_tail_support.json",
+      "epoch": 4,
+      "sha256": "6bdaf8f846da52b0d030bd37c94557dd553e8c294cb4898b38807ff9d2d21cf2",
+      "clauses": 1140,
+      "lean_artifact_sha256": {
+        "lean/P_6_3/compact_support_averaging_lower_bound/Support.lean": "1190d92e9a3131f3f99d32394cd7a37c7121a829c8742bbd7e5417956be69fdd",
+        "lean/P_6_3/compact_support_averaging_lower_bound/Averaging.lean": "0d0b4e0eca54e14debce54be8b0caf9fd679b04721e22ae0843e5d05fe4fb523",
+        "lean/P_6_3/monomial_input_tail_support/Packet.lean": "8bc1566756167292713ae8edacea5c72a1b7826064dcc97e59adc49c78fb5c90",
+        "lean/P_6_3/monomial_input_tail_support/Complete.lean": "ddc8ba23215bb19c9ea1eeb74b4e79d97421b97b5c898dd4adfc67b46c2cc0d7",
+        "lean/P_6_3/monomial_input_tail_support/semantics.md": "5ce95a6e448fff449775e5bf05b9ad874e1c8708ad87aff58e3036d734d7a0ab",
+        "lean/P_6_3/monomial_input_tail_support/verification.json": "598c7badcfb530742b160387c935c7d1248c4eea1d84adb9ab6ea79e3f8f419f",
+        "lean/P_6_3/monomial_input_tail_support/emitter_audit.json": "dbc384bd7ef0929c39485e3c7fcf98c678e613dce153827aa86fdff3c93e1181",
+        "results/P_6_3/rank14/monomial_input_tail_support_formal_verification.json": "e14cd9393bef8cd9ddd3fc7e273f0d858946c9df0377b50641bd7da4c4ab6893"
+      }
+    },
+    {
+      "file": "0005_endpoint_plane_tail_support.json",
+      "epoch": 5,
+      "sha256": "ccba1b70e9b6f3311b632d114d964e8949cee53c6ceb755877ab33e358c4429f",
+      "clauses": 420,
+      "lean_artifact_sha256": {
+        "lean/P_6_3/compact_support_averaging_lower_bound/Support.lean": "1190d92e9a3131f3f99d32394cd7a37c7121a829c8742bbd7e5417956be69fdd",
+        "lean/P_6_3/compact_support_averaging_lower_bound/Averaging.lean": "0d0b4e0eca54e14debce54be8b0caf9fd679b04721e22ae0843e5d05fe4fb523",
+        "lean/P_6_3/monomial_input_tail_support/Packet.lean": "8bc1566756167292713ae8edacea5c72a1b7826064dcc97e59adc49c78fb5c90",
+        "lean/P_6_3/monomial_input_tail_support/Complete.lean": "ddc8ba23215bb19c9ea1eeb74b4e79d97421b97b5c898dd4adfc67b46c2cc0d7",
+        "lean/P_6_3/endpoint_plane_tail_support/Packet.lean": "44711fe2c0fcacf321dcff5013aa3bc1bd6e72d1b78d457044d5ead43dbe283f",
+        "lean/P_6_3/endpoint_plane_tail_support/Complete.lean": "1e50e829d8e758672c3cf2553422f6a06a9993dd9f01beb2f8cc93c54db54693",
+        "lean/P_6_3/endpoint_plane_tail_support/semantics.md": "0c91d8a6e345cd38cb52a3eb69b2e0eab2b9ee29c770137fc9134d43b11a81d1",
+        "lean/P_6_3/endpoint_plane_tail_support/verification.json": "d0820633c0a01a65573006dae51598099099d6fad2c40da7aab16b858764e9f4",
+        "lean/P_6_3/endpoint_plane_tail_support/emitter_audit.json": "09802b324aeaff5596a8eadb71b7294261c11a231f9feba970f97281a60aabee",
+        "results/P_6_3/rank14/endpoint_plane_tail_support_formal_verification.json": "07a0cbdcf6d7c7b2e941022447a754f514f47033c36fcf911da5b6ba63c2573a"
+      }
+    }
+  ],
+  "scope": "Exact target, ordered original clauses and artifact hashes; no SAT/UNSAT conclusion",
+  "artifact_sha256": {
+    "code/P_6_3/encode.py": "da73744e33ea1a27c4abf6b07de861fcf49bfdf2f6fc81a0ef8766eb3367d78e",
+    "code/P_6_3/constraints.py": "4cc7b3fc35e87452339149b3e4425b84a29d5cdfd1bbb71726e3517a2fb16751",
+    "code/P_6_3/four_evaluations.py": "f65a5024768e7d3b73e0679d8087f88bb1f5a7902b7ce9e17c43de99f8331a87",
+    "code/P_6_3/tail_sorting.py": "ba6d561064851a2f1214652f897090ba0ed109e4705786883b25895666a25bee",
+    "code/P_6_3/reconstruct.py": "8840ebeaa0f20df4521e7546d8b6e9bfe42347a1cc1966b6a20d6cc0acf2fe2e",
+    "code/P_6_3/monomial_input_tail_support.py": "5eaed2a5b3e0a12069665b74f02fa4e2f53033d1bf539130e8e8ee8a6596df70",
+    "code/P_6_3/endpoint_plane_tail_support.py": "15821c118db125d6b46602edee2a5ad23ebb1c6eac93f14068f1441a1d46208b"
+  }
+}

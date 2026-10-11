@@ -1,0 +1,69 @@
+{
+  "status": "CHECKED_GENERIC_SPARSE_NAT_MOD3_BRIDGE",
+  "scope": "Generic sparse actual-product equality and natural-mod3 matrix check soundness; CompactPlaneNatValid implies original actual CompactPlaneValid. No complete finite dataset or new tensor rank bound.",
+  "source": "lean/P_6_3/sparse_product_minor_check/SparseMinorCheck.lean",
+  "source_sha256": "3a70f64729bd37cd9e4e67cb48263dcb35710d60bdfd91694ddedd92c4164cd0",
+  "promotion_source": ".work/agent2_recovery/P_6_3/SparseMinorCheck.lean",
+  "promotion_byte_identical": true,
+  "promotion_recorded_utc": "2026-10-11T04:40:33.810772+00:00",
+  "original_verification_manifest": ".work/agent2_recovery/P_6_3/SparseMinorCheck.verification.json",
+  "original_verification_manifest_sha256": "55f5bddd29f5f9ccb164cb37cfde8455ce6d2fee24676cd43c5e2554df7680ad",
+  "original_kernel_check": {
+    "status": "CHECKED_GENERIC_SPARSE_AND_NAT_MOD3_FIELD_BRIDGE",
+    "scope": "Actual fullproduct coefficient equals one shifted coefficient; natural modulo3 dot checks prove field matrix identities; fast conditional compact-plane checker implies original actual field validity. No whole finite batch is proved by this record.",
+    "source": ".work/agent2_recovery/P_6_3/SparseMinorCheck.lean",
+    "source_sha256": "3a70f64729bd37cd9e4e67cb48263dcb35710d60bdfd91694ddedd92c4164cd0",
+    "object": ".work/agent2_recovery/P_6_3/SparseMinorCheck.olean",
+    "object_sha256": "fa0cb7e898963c496ddd2462b226dca5c6f340394abf656e0cc5b0e75be4aea7",
+    "command": [
+      ".work/agent3/check.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/SparseMinorCheck.olean",
+      ".work/agent2_recovery/P_6_3/SparseMinorCheck.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 46038,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T04:38:54.983261+00:00"
+  },
+  "lean_version": "4.34.1",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "public_module_check": {
+    "status": "CHECKED",
+    "audit": ".work/agent3/finite_closure/sparse_bridge_public_check.json",
+    "audit_sha256": "ff2a0a39dd9b7560017ebd9cc52816f7d5e2c4d62587aa9d490ed0692a41c62f",
+    "check": {
+      "source": "lean/P_6_3/sparse_product_minor_check/SparseMinorCheck.lean",
+      "source_sha256": "3a70f64729bd37cd9e4e67cb48263dcb35710d60bdfd91694ddedd92c4164cd0",
+      "source_sha256_after": "3a70f64729bd37cd9e4e67cb48263dcb35710d60bdfd91694ddedd92c4164cd0",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/sparse_product_minor_check/SparseMinorCheck.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/sparse_product_minor_check/SparseMinorCheck.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/sparse_product_minor_check/SparseMinorCheck.olean",
+      "object_sha256": "5bb65c89cf55ba0d2eaf97c9d903c00e4f02cc2f4f3e2a140200de77a7a1ada2",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T04:40:38.120084+00:00",
+      "finished_utc": "2026-10-11T04:40:43.748208+00:00",
+      "elapsed_seconds": 5.628132959129289,
+      "max_rss_kb": 3396092,
+      "stdout": "/hdd/math/wan-chan-ranks/lean/P_6_3/sparse_product_minor_check/SparseMinorCheck.lean:31:24: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n/hdd/math/wan-chan-ranks/lean/P_6_3/sparse_product_minor_check/SparseMinorCheck.lean:40:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n'TanukiP63.Support.productMatrix_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.sparse_column_nat_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.nat_dot_mod_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.nat_product_identity_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.matrix_identity_of_nat_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.sparse_compact_nat_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.compact_plane_valid_of_nat_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    }
+  },
+  "finite_batches_checked": false,
+  "search_packet_approval": false
+}

@@ -1,0 +1,141 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Exchange.lean",
+      "source_sha256": "92145302bb958fa5e42d245f889bcb4865dd1330a529d4dd19ea1897c8855006",
+      "source_sha256_after": "92145302bb958fa5e42d245f889bcb4865dd1330a529d4dd19ea1897c8855006",
+      "olean": ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Exchange.olean",
+      "olean_sha256": "af0568b7d6770569a611394a64ddbae615eb8c4ff98c7d3d535c84e74d4993ea",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Exchange.olean",
+        "lean/P_6_3/four_evaluation_product_normalization/Exchange.lean"
+      ],
+      "started_utc": "2026-10-11T03:58:56.965135+00:00",
+      "finished_utc": "2026-10-11T03:59:06.031202+00:00",
+      "stdout": "'TanukiP63.FourEvaluation.product_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.no_previous_combination' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.formula_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.exchange_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.exchange_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.exchange_unit_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.exchange_preserves_zero_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Prefix.lean",
+      "source_sha256": "ee77b3041582aa6c63c567f7d575ced2e0cb4ea0995d1d0a4a2591473aefe5b8",
+      "source_sha256_after": "ee77b3041582aa6c63c567f7d575ced2e0cb4ea0995d1d0a4a2591473aefe5b8",
+      "olean": ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Prefix.olean",
+      "olean_sha256": "011f609697d0b256fab6a8e07889e16ba6f083c9aae08ed2ad3b6cff5634329f",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Prefix.olean",
+        "lean/P_6_3/four_evaluation_product_normalization/Prefix.lean"
+      ],
+      "started_utc": "2026-10-11T03:59:06.031400+00:00",
+      "finished_utc": "2026-10-11T03:59:11.754216+00:00",
+      "stdout": "'TanukiP63.FourEvaluation.fresh_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.permutation_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.prefix_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.prefix_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.four_fixed_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Sorting.lean",
+      "source_sha256": "0ff76a5a8d9a2818dbda3eb221c7d4c1278235eaedbf31a098397e88774827ab",
+      "source_sha256_after": "0ff76a5a8d9a2818dbda3eb221c7d4c1278235eaedbf31a098397e88774827ab",
+      "olean": ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Sorting.olean",
+      "olean_sha256": "4d89a8ee569111394909ba4e5b5cc9428edc5f8c1b13b08d8e499d4a40bac585",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Sorting.olean",
+        "lean/P_6_3/four_evaluation_product_normalization/Sorting.lean"
+      ],
+      "started_utc": "2026-10-11T03:59:11.754380+00:00",
+      "finished_utc": "2026-10-11T03:59:16.841229+00:00",
+      "stdout": "'TanukiP63.FourEvaluationSorting.sort_remaining_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Shape.lean",
+      "source_sha256": "ade60ebd4b1761f760f3fcd3778db3bf7d05067a7e11cde6756ab58455640564",
+      "source_sha256_after": "ade60ebd4b1761f760f3fcd3778db3bf7d05067a7e11cde6756ab58455640564",
+      "olean": ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Shape.olean",
+      "olean_sha256": "032eace2b9d9e2b7ca722779284138d939d04a8426788ef5cb10639b134e4ec7",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Shape.olean",
+        "lean/P_6_3/four_evaluation_product_normalization/Shape.lean"
+      ],
+      "started_utc": "2026-10-11T03:59:16.841419+00:00",
+      "finished_utc": "2026-10-11T03:59:22.539336+00:00",
+      "stdout": "'TanukiP63.FourEvaluation.selected_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.clean_contribution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.clean_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.shape_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Middle.lean",
+      "source_sha256": "7bda01af90060376a4495b4854f0d4a24b919c6b4f2e15a07c2334362af6cc4e",
+      "source_sha256_after": "7bda01af90060376a4495b4854f0d4a24b919c6b4f2e15a07c2334362af6cc4e",
+      "olean": ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Middle.olean",
+      "olean_sha256": "937dc5414a10a48418661d3d0ddc2f69737c31f8ec732ba42dfad2be124d1db6",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Middle.olean",
+        "lean/P_6_3/four_evaluation_product_normalization/Middle.lean"
+      ],
+      "started_utc": "2026-10-11T03:59:22.539464+00:00",
+      "finished_utc": "2026-10-11T03:59:29.963150+00:00",
+      "stdout": "'TanukiP63.FourEvaluation.middle_even_from_evaluations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.middle_odd_from_evaluations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.shape_output_values' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Packet.lean",
+      "source_sha256": "907632f6a93a810fcd9bff153b6ddf07d7de429fd0ec1785eefcd5dd381a104f",
+      "source_sha256_after": "907632f6a93a810fcd9bff153b6ddf07d7de429fd0ec1785eefcd5dd381a104f",
+      "olean": ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Packet.olean",
+      "olean_sha256": "a6b3b66ddba4378caa3b99990d16eb842e94f17e7ac699d080b1ad7034b68af7",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Packet.olean",
+        "lean/P_6_3/four_evaluation_product_normalization/Packet.lean"
+      ],
+      "started_utc": "2026-10-11T03:59:29.963497+00:00",
+      "finished_utc": "2026-10-11T03:59:34.678538+00:00",
+      "stdout": "'TanukiP63.FourEvaluation.nonzero_clause_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.middle_packet_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.joint_model_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FourEvaluation.joint_circuit_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/four_evaluation_product_normalization/Complete.lean",
+      "source_sha256": "5fd7c48cb2597cb158394b81434166c88596b9d9757a18cbe5bc981c03db18aa",
+      "source_sha256_after": "5fd7c48cb2597cb158394b81434166c88596b9d9757a18cbe5bc981c03db18aa",
+      "olean": ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Complete.olean",
+      "olean_sha256": "df7ac28285731af09ef90dc7c9065248e8e1f1a4be023fece55d65ca3694fb7f",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/four_evaluation_product_normalization/Complete.olean",
+        "lean/P_6_3/four_evaluation_product_normalization/Complete.lean"
+      ],
+      "started_utc": "2026-10-11T03:59:34.678878+00:00",
+      "finished_utc": "2026-10-11T03:59:38.784459+00:00",
+      "stdout": "'TanukiP63.FourEvaluation.ordinary_polynomial_bound_iff_joint' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "scope": "Constructive four evaluation product normalization and exact joint Boolean model extension. Includes48fixed input units,28endpoint units,98ADDgates,28middle target units,28nonzero input clauses. No sorting constraint.",
+  "status": "CHECKED"
+}

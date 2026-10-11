@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "dimension": 6,
+  "rank": 14,
+  "field": 3,
+  "tensor": "full_polynomial",
+  "variables": 34554,
+  "primary_variables": 966,
+  "clauses": 147232,
+  "gates": 11196,
+  "counts": {
+    "pair_multiply": 504,
+    "triple_multiply": 5544,
+    "add": 5148,
+    "unit": 396
+  },
+  "all_clauses_and_ordered_gate_records_match": true,
+  "fresh_disjoint_auxiliaries_in_topological_order": true,
+  "sources_sha256": {
+    "code/P_6_3/encode.py": "da73744e33ea1a27c4abf6b07de861fcf49bfdf2f6fc81a0ef8766eb3367d78e",
+    "code/P_6_3/audit_encoding.py": "0c69c153feb9af4c003b605225a946b29b2c3a4586ea258f92eaa818ee70fd23",
+    "lean/P_6_3/encoding_semantics/Polynomial.lean": "ed36d15681c0b9c41e467a366e6158318fb0e7696658ed8ddf0d311da4558240",
+    "lean/P_6_3/encoding_semantics/LinearForms.lean": "68e165abda90f561193d63fc166dbbf3e722af618edd21c4101334c0cb39c611",
+    "lean/P_6_3/encoding_semantics/Gates.lean": "bbfc83df9f2bc40d529a9ddc36128057be5c42a98db36458dab265e4b574d740",
+    "lean/P_6_3/encoding_semantics/SumChain.lean": "d13dfe512d02b3a0c12e82cbbc3cc91f180b9b29c15999fc6a920dd1d365260b",
+    "lean/P_6_3/encoding_semantics/Circuit.lean": "137b9eda6fced2c2b5ad7cea850e3fe56ff327523eb12f8ed6c8f8a69b7555df"
+  }
+}

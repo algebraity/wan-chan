@@ -1,0 +1,84 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_3/tail_sorting/Shape.lean",
+      "source_sha256": "9ef8a6ffa115d791e3ca39f7afb5bbb6988b9413c561640cce7c2dad23f24f27",
+      "source_sha256_after": "9ef8a6ffa115d791e3ca39f7afb5bbb6988b9413c561640cce7c2dad23f24f27",
+      "olean": ".work/agent3/olean/P_6_3/tail_sorting/Shape.olean",
+      "olean_sha256": "1eff61b19fb649e06b9cee0e807cf1ea506d0142a44837fec9b0a8bed486335e",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/tail_sorting/Shape.olean",
+        "lean/P_6_3/tail_sorting/Shape.lean"
+      ],
+      "started_utc": "2026-10-11T04:05:37.770225+00:00",
+      "finished_utc": "2026-10-11T04:05:41.943314+00:00",
+      "stdout": "'TanukiP63.FourEvaluation.shape_sorted_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/tail_sorting/Gates.lean",
+      "source_sha256": "4e181fa90318a08dc04e6448c3d566400b1968bcf98c0f799b029776d49cac12",
+      "source_sha256_after": "4e181fa90318a08dc04e6448c3d566400b1968bcf98c0f799b029776d49cac12",
+      "olean": ".work/agent3/olean/P_6_3/tail_sorting/Gates.olean",
+      "olean_sha256": "7a96b2bf5a3c429291ac0bec6e478c1320d2a0e0ebc18e998b5589bc7fcd0c10",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/tail_sorting/Gates.olean",
+        "lean/P_6_3/tail_sorting/Gates.lean"
+      ],
+      "started_utc": "2026-10-11T04:05:41.943537+00:00",
+      "finished_utc": "2026-10-11T04:05:46.661799+00:00",
+      "stdout": "'TanukiP63.Lex.initial_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.digit_false_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.next_relation_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.not_greater_exact' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/tail_sorting/Comparison.lean",
+      "source_sha256": "455d576e7a11b5f7c854f8485dbe5c17c0f100fac2114be9891ae85e248ad1f8",
+      "source_sha256_after": "455d576e7a11b5f7c854f8485dbe5c17c0f100fac2114be9891ae85e248ad1f8",
+      "olean": ".work/agent3/olean/P_6_3/tail_sorting/Comparison.olean",
+      "olean_sha256": "aa4103a2bb210b401457bad6c44067a3e309d3252f66aed8458e369b3f7d7a7c",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/tail_sorting/Comparison.olean",
+        "lean/P_6_3/tail_sorting/Comparison.lean"
+      ],
+      "started_utc": "2026-10-11T04:05:46.661960+00:00",
+      "finished_utc": "2026-10-11T04:05:50.698016+00:00",
+      "stdout": "'TanukiP63.Lex.value_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.value_key' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.comparison_states' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.comparison_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.comparison_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.comparison_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/tail_sorting/Packet.lean",
+      "source_sha256": "d5ed8b28e77e30a3f8fc9379b45a50a3e402b27d58250f4f45d5c26795bbedb0",
+      "source_sha256_after": "d5ed8b28e77e30a3f8fc9379b45a50a3e402b27d58250f4f45d5c26795bbedb0",
+      "olean": ".work/agent3/olean/P_6_3/tail_sorting/Packet.olean",
+      "olean_sha256": "d203ff0d885dbc7cfd25cb4d01f7b037d5c487d1f1bc198a4951435f8cb8856f",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/tail_sorting/Packet.olean",
+        "lean/P_6_3/tail_sorting/Packet.lean"
+      ],
+      "started_utc": "2026-10-11T04:05:50.698146+00:00",
+      "finished_utc": "2026-10-11T04:05:54.248015+00:00",
+      "stdout": "'TanukiP63.Lex.packet_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.sorted_packet_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.joint_model_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.joint_circuit_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Lex.ordinary_polynomial_bound_iff_joint' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "scope": "Numeric ordering of only ten unselected complete triples, exact9/27 implication comparator gates, unsigned base3 key bridge and full joint fresh model extension for all baseline and preceding shape constraints. 1521clauses162variables.",
+  "status": "CHECKED"
+}

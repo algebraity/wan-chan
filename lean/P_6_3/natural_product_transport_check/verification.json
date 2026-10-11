@@ -1,0 +1,65 @@
+{
+  "status": "CHECKED_GENERIC_NAT_TRANSPORT_BRIDGE",
+  "source": "lean/P_6_3/natural_product_transport_check/NatTransportCheck.lean",
+  "source_sha256": "dc282bccb7007979611aeb76a371697a58192d3efaa86ccc4c26edf333a9b85e",
+  "promotion_byte_identical": true,
+  "original_kernel_audit": ".work/agent3/finite_closure/nat_transport_generic.json",
+  "original_kernel_audit_sha256": "dc42ca04b37df182d2ffa4079c8e6f188837b1acd91290206baa2727e5192c41",
+  "original_kernel_check": {
+    "source": ".work/agent3/finite_closure/NatTransportCheck.lean",
+    "source_sha256": "dc282bccb7007979611aeb76a371697a58192d3efaa86ccc4c26edf333a9b85e",
+    "source_sha256_after": "dc282bccb7007979611aeb76a371697a58192d3efaa86ccc4c26edf333a9b85e",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/NatTransportCheck.olean",
+      "/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/NatTransportCheck.lean"
+    ],
+    "object": ".work/agent3/finite_closure/NatTransportCheck.olean",
+    "object_sha256": "8f24e23293ba12d485080f9c2f02f6b3d821d943f8db8f2a72e6eee17ff06f26",
+    "exitcode": 0,
+    "started_utc": "2026-10-11T04:45:01.902681+00:00",
+    "finished_utc": "2026-10-11T04:45:07.524905+00:00",
+    "elapsed_seconds": 5.622249679174274,
+    "max_rss_kb": 3387924,
+    "stdout": "/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/NatTransportCheck.lean:42:16: warning: This simp argument is unused:\n  Pi.single_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hb, Ne.symm hb]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/NatTransportCheck.lean:42:35: warning: This simp argument is unused:\n  Ne.symm hb\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Pi.single_apply, hb]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/NatTransportCheck.lean:46:33: warning: This simp argument is unused:\n  Ne.symm ha\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Pi.single_apply, ha]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiP63.Support.fullProduct_sparse_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.fullProduct_single' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.nat_product_transport_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "kernel_decide_only": true
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Natural sparse convolution checks imply the actual ProductTransport identity for arbitrary F3 6x6 input and11x11 output transforms. No finite transform record is asserted by this generic bridge.",
+  "public_module_check": {
+    "status": "CHECKED",
+    "audit": ".work/agent3/finite_closure/nat_transport_public_check.json",
+    "audit_sha256": "d505827780087c48078bab2ad4c3cfd15f5b47396f11e1daaf7d1a505035387d",
+    "check": {
+      "source": "lean/P_6_3/natural_product_transport_check/NatTransportCheck.lean",
+      "source_sha256": "dc282bccb7007979611aeb76a371697a58192d3efaa86ccc4c26edf333a9b85e",
+      "source_sha256_after": "dc282bccb7007979611aeb76a371697a58192d3efaa86ccc4c26edf333a9b85e",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/natural_product_transport_check/NatTransportCheck.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/natural_product_transport_check/NatTransportCheck.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/natural_product_transport_check/NatTransportCheck.olean",
+      "object_sha256": "29ab6448d61df6de62557e6a620f02eebcfaebf7ce798e8b446065f29ccc3844",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T04:46:57.941539+00:00",
+      "finished_utc": "2026-10-11T04:47:03.639212+00:00",
+      "elapsed_seconds": 5.6976976790465415,
+      "max_rss_kb": 3388552,
+      "stdout": "/hdd/math/wan-chan-ranks/lean/P_6_3/natural_product_transport_check/NatTransportCheck.lean:42:16: warning: This simp argument is unused:\n  Pi.single_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hb, Ne.symm hb]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/P_6_3/natural_product_transport_check/NatTransportCheck.lean:42:35: warning: This simp argument is unused:\n  Ne.symm hb\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Pi.single_apply, hb]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/P_6_3/natural_product_transport_check/NatTransportCheck.lean:46:33: warning: This simp argument is unused:\n  Ne.symm ha\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Pi.single_apply, ha]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiP63.Support.fullProduct_sparse_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.fullProduct_single' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.nat_product_transport_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    }
+  },
+  "finite_transform_checks": false,
+  "search_packet_approval": false
+}

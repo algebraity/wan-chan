@@ -1,0 +1,66 @@
+{
+  "status": "CHECKED_GENERIC_NAT_MATRIX_EQUALITY",
+  "scope": "Generic natural modular matrix product equality and equality of two products imply original actual F3 identities in the supplied order. No finite C/D or cover batch is proved.",
+  "source": "lean/P_6_3/sparse_product_minor_check/NatMatrixEquality.lean",
+  "source_sha256": "15e64d117a9dc2ca190d3e4066c6f05d8357a3d890073cce4b12cfc4c42f876f",
+  "promotion_source": ".work/agent2_recovery/P_6_3/NatMatrixEquality.lean",
+  "promotion_byte_identical": true,
+  "original_kernel_manifest": ".work/agent2_recovery/P_6_3/NatMatrixEquality.verification.json",
+  "original_kernel_manifest_sha256": "50b6ed78dca4f782ae47e854dfb2afdbdb1bbc387960462e0eb3f2a62cd84954",
+  "original_kernel_check": {
+    "status": "CHECKED_GENERIC_NAT_MATRIX_EQUALITY",
+    "scope": "Natural modulo-three arbitrary matrix and two-product equalities imply original actualF3 equalities; no numerical batch is claimed",
+    "source": ".work/agent2_recovery/P_6_3/NatMatrixEquality.lean",
+    "source_sha256": "15e64d117a9dc2ca190d3e4066c6f05d8357a3d890073cce4b12cfc4c42f876f",
+    "object": ".work/agent2_recovery/P_6_3/NatMatrixEquality.olean",
+    "object_sha256": "83e33c69800663ae37f9dd0d29958ccf41f22d569ad994a1cd7bb532d66923d5",
+    "command": [
+      ".work/agent3/check.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/NatMatrixEquality.olean",
+      ".work/agent2_recovery/P_6_3/NatMatrixEquality.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 56781,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T04:44:53.466088+00:00"
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "public_module_check": {
+    "status": "CHECKED",
+    "audit": ".work/agent3/finite_closure/NatMatrixEquality_public_check.json",
+    "audit_sha256": "08fdec95b850911afab316a749768343f69d656d279fde7c967312dab4749c67",
+    "check": {
+      "source": "lean/P_6_3/sparse_product_minor_check/NatMatrixEquality.lean",
+      "source_sha256": "15e64d117a9dc2ca190d3e4066c6f05d8357a3d890073cce4b12cfc4c42f876f",
+      "source_sha256_after": "15e64d117a9dc2ca190d3e4066c6f05d8357a3d890073cce4b12cfc4c42f876f",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/sparse_product_minor_check/NatMatrixEquality.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/sparse_product_minor_check/NatMatrixEquality.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/sparse_product_minor_check/NatMatrixEquality.olean",
+      "object_sha256": "53571a3c9d600d2b6d577935cb5b5ae34697200d57a37aea4022b56f1775df61",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T04:48:30.326938+00:00",
+      "finished_utc": "2026-10-11T04:48:34.781401+00:00",
+      "elapsed_seconds": 4.454469864023849,
+      "max_rss_kb": 3382128,
+      "stdout": "'TanukiP63.Support.nat_dot_mod_equal_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.nat_product_equal_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.matrix_product_equal_of_nat_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.nat_products_equal_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.matrix_products_equal_of_nat_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    }
+  },
+  "finite_numerical_batch": false,
+  "search_packet_approval": false
+}

@@ -1,0 +1,122 @@
+{
+  "status": "CHECKED_COMPLETE_CANONICAL_ACTIVITY_CAPS",
+  "scope": "Actual canonical K3 cap12 for all27 restricted F3 functionals and K4 cap39 for all81 restricted F3 functionals, including zero. Finite dataset scope and final support bounds remain separate.",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "checks": [
+    {
+      "public_source": "lean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel3Activity.lean",
+      "source_sha256": "e6fc769cac9c367e382e40262098124af9b2aa9b6307827ca156b2fb1ea8ac50",
+      "promotion_byte_identical": true,
+      "check_audit": ".work/agent3/finite_closure/canonical_kernel3_activity.json",
+      "check_audit_sha256": "45d803f0a44aab28b41a00053a48063a9d9fc97bc08d0a509be1dfb666397b0c",
+      "original_kernel_check": {
+        "source": ".work/agent3/finite_closure/CanonicalKernel3Activity.lean",
+        "source_sha256": "e6fc769cac9c367e382e40262098124af9b2aa9b6307827ca156b2fb1ea8ac50",
+        "source_sha256_after": "e6fc769cac9c367e382e40262098124af9b2aa9b6307827ca156b2fb1ea8ac50",
+        "source_unchanged_during_check": true,
+        "command": [
+          "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+          "-o",
+          "/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/CanonicalKernel3Activity.olean",
+          "/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/CanonicalKernel3Activity.lean"
+        ],
+        "object": ".work/agent3/finite_closure/CanonicalKernel3Activity.olean",
+        "object_sha256": "eeba2c27f37a316d1f76e86c86bf0eb6f87ecb0941f6a54038c2a59cb9602c99",
+        "exitcode": 0,
+        "started_utc": "2026-10-11T04:43:01.935731+00:00",
+        "finished_utc": "2026-10-11T04:43:08.183362+00:00",
+        "elapsed_seconds": 6.247662083944306,
+        "max_rss_kb": 3452580,
+        "stdout": "'TanukiP63.Support.CompactAssembly.canonical_kernel3_activity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+        "stderr": "",
+        "kernel_decide_only": true
+      },
+      "public_module_check": {
+        "audit": ".work/agent3/finite_closure/canonical_kernel3_public_check.json",
+        "audit_sha256": "6574e0b0aa34681cbf47907744341724fa86b485459355315750f2877599d7ca",
+        "check": {
+          "source": "lean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel3Activity.lean",
+          "source_sha256": "e6fc769cac9c367e382e40262098124af9b2aa9b6307827ca156b2fb1ea8ac50",
+          "source_sha256_after": "e6fc769cac9c367e382e40262098124af9b2aa9b6307827ca156b2fb1ea8ac50",
+          "source_unchanged_during_check": true,
+          "command": [
+            "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+            "-o",
+            "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel3Activity.olean",
+            "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel3Activity.lean"
+          ],
+          "object": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel3Activity.olean",
+          "object_sha256": "cda6656c0f1c87c75cf157abad23e38b1a0daf3552eff4f267ad31236edbc79c",
+          "exitcode": 0,
+          "started_utc": "2026-10-11T04:45:52.705613+00:00",
+          "finished_utc": "2026-10-11T04:45:57.634227+00:00",
+          "elapsed_seconds": 4.928631447022781,
+          "max_rss_kb": 3453440,
+          "stdout": "'TanukiP63.Support.CompactAssembly.canonical_kernel3_activity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+          "stderr": "",
+          "kernel_decide_only": true
+        }
+      }
+    },
+    {
+      "public_source": "lean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel4Activity.lean",
+      "source_sha256": "4c433fd6d575697e1aa1981832a3111c738cf13bcb57d6ebb184d1f9625db0be",
+      "promotion_byte_identical": true,
+      "check_audit": ".work/agent3/finite_closure/canonical_kernel4_activity.json",
+      "check_audit_sha256": "fac693a2bedafe8f9a663e2acc2aed8bc65ab8faac4be30a9390c09974f46c09",
+      "original_kernel_check": {
+        "source": ".work/agent3/finite_closure/CanonicalKernel4Activity.lean",
+        "source_sha256": "4c433fd6d575697e1aa1981832a3111c738cf13bcb57d6ebb184d1f9625db0be",
+        "source_sha256_after": "4c433fd6d575697e1aa1981832a3111c738cf13bcb57d6ebb184d1f9625db0be",
+        "source_unchanged_during_check": true,
+        "command": [
+          "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+          "-o",
+          "/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/CanonicalKernel4Activity.olean",
+          "/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/CanonicalKernel4Activity.lean"
+        ],
+        "object": ".work/agent3/finite_closure/CanonicalKernel4Activity.olean",
+        "object_sha256": "cd6cfbaa7380fe7533c79fc95f6a3dc8beaf597bda759329392a48df3d4e1fe2",
+        "exitcode": 0,
+        "started_utc": "2026-10-11T04:43:36.932362+00:00",
+        "finished_utc": "2026-10-11T04:43:56.159257+00:00",
+        "elapsed_seconds": 19.22691630292684,
+        "max_rss_kb": 4342148,
+        "stdout": "'TanukiP63.Support.CompactAssembly.canonical_kernel4_activity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+        "stderr": "",
+        "kernel_decide_only": true
+      },
+      "public_module_check": {
+        "audit": ".work/agent3/finite_closure/canonical_kernel4_public_check.json",
+        "audit_sha256": "041f6ffddc433dfb10e7bf40a5b5c43787692fa86252205ad0ef7880a3685010",
+        "check": {
+          "source": "lean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel4Activity.lean",
+          "source_sha256": "4c433fd6d575697e1aa1981832a3111c738cf13bcb57d6ebb184d1f9625db0be",
+          "source_sha256_after": "4c433fd6d575697e1aa1981832a3111c738cf13bcb57d6ebb184d1f9625db0be",
+          "source_unchanged_during_check": true,
+          "command": [
+            "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+            "-o",
+            "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel4Activity.olean",
+            "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel4Activity.lean"
+          ],
+          "object": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel4Activity.olean",
+          "object_sha256": "3c200f819dc0cc4092d77e634aa809f74cbb945a2af0ab363d4d3fcc8d2f9452",
+          "exitcode": 0,
+          "started_utc": "2026-10-11T04:45:57.741850+00:00",
+          "finished_utc": "2026-10-11T04:46:14.444519+00:00",
+          "elapsed_seconds": 16.702678738860413,
+          "max_rss_kb": 4343520,
+          "stdout": "'TanukiP63.Support.CompactAssembly.canonical_kernel4_activity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+          "stderr": "",
+          "kernel_decide_only": true
+        }
+      }
+    }
+  ],
+  "search_packet_approval": false
+}
