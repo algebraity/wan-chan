@@ -1,0 +1,42 @@
+{
+  "algebra": "T_6(2) = F2[x]/(x^6)",
+  "tensor_dimensions": [
+    6,
+    6,
+    6
+  ],
+  "result_type": "explicit ordinary tensor-rank upper bound",
+  "rank_upper_bound": 14,
+  "exact_rank_claimed": false,
+  "verification_status": "LEAN_APPROVED",
+  "analytic_start_utc": null,
+  "analytic_start_note": "A separate derivation/import start was not recorded. The literal witness was authenticated and independently checked; the earliest saved scratch check is recorded below.",
+  "first_recorded_scratch_check_utc": "2026-10-11T01:46:36.822304+00:00",
+  "public_kernel_check_started_utc": "2026-10-11T01:48:06.656517+00:00",
+  "public_kernel_check_finished_utc": "2026-10-11T01:48:11.614978+00:00",
+  "python_check_started_utc": "2026-10-11T02:14:45.571275+00:00",
+  "python_check_finished_utc": "2026-10-11T02:14:45.636348+00:00",
+  "recorded_utc": "2026-10-11T02:14:45.637112+00:00",
+  "cdcl": {
+    "applicable": false,
+    "search_started_utc": null,
+    "search_stopped_utc": null,
+    "variables": null,
+    "clauses": null,
+    "note": "Not applicable: this bound is an explicit witness checked in Lean and Python, without CDCL."
+  },
+  "theorem": "TanukiT62.Upper14.ordinary_rank_at_most_fourteen",
+  "proof": "proofs/T_6_2/rank_14_upper_bound/proof.md",
+  "witness": "proofs/T_6_2/rank_14_upper_bound/witness.json",
+  "lean_source": "lean/T_6_2/rank_14_upper_bound/Witness.lean",
+  "lean_source_sha256": "b2ef8de5e7da8a95f64d34184e889e51dbc2355f54d92c3481c26a3a8dc4088d",
+  "lean_object_sha256": "d1bfa0226c8afc8fe6a75c2b9d3fcdecf78b91ae17c9a76b61a77f3f71244989",
+  "lean_semantics": "lean/T_6_2/rank_14_upper_bound/semantics.md",
+  "formal_audit": "lean/T_6_2/rank_14_upper_bound/verification.json",
+  "source_certificate": "references/T_6_2/wang_2026/cert_truncated_q02_n06.pb.txt",
+  "source_certificate_sha256": "a7e9a66d7a03c5459cb7a818924e9ac716076bef5b6aecd1ca6bd57199389164",
+  "source_certificate_entry_index": 83,
+  "provenance": "references/T_6_2/wang_2026/notes.md",
+  "source_license": "references/T_6_2/wang_2026/LICENSE",
+  "ordinary_scope": "Independent alpha/beta input forms; gamma is actual output vector in increasing monomial basis."
+}

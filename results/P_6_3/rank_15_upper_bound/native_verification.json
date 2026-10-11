@@ -1,0 +1,22 @@
+{
+  "status": "VERIFIED",
+  "command": [
+    "python3",
+    "proofs/P_6_3/rank_15_upper_bound/verify.py",
+    "--exhaustive"
+  ],
+  "observed_confirmation_utc": "2026-10-11T03:36:08.463594+00:00",
+  "field": 3,
+  "format": [
+    6,
+    6,
+    11
+  ],
+  "terms": 15,
+  "coefficient_identities": 396,
+  "interpolation_matrix_identities": 242,
+  "input_pairs": 531441,
+  "witness_sha256": "7b2bd2754f21960a80fe985cb41fd8662a738c3390702e2160c93f91a72728dd",
+  "verifier_sha256": "da5016caab3390ec0e172cc4c899653aacdc470351d10996c410048a5ac0a602",
+  "scope": "Retained output report from the successful read-only exhaustive native verification; formal correctness is separately established by Lean."
+}

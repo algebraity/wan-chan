@@ -1,0 +1,1011 @@
+problem_name: "truncated_q02_n06"
+characteristic: 2
+extension_degree: 1
+na: 6
+nb: 6
+nc: 6
+constrained_tensors {
+  constraints: "\001\002\004\010\020 "
+  rank_lower_bound: 0
+  rank_lower_bound_proof {
+    flatten_matrix_proof {
+    }
+  }
+  rank_upper_bound: 0
+  rank_upper_bound_proof: "rank=0. "
+}
+constrained_tensors {
+  index: 1
+  constraints: "\001\002\004\010\020"
+  rank_lower_bound: 1
+  rank_lower_bound_proof {
+    flatten_matrix_proof {
+    }
+  }
+  rank_upper_bound: 1
+  rank_upper_bound_proof: "rank=1. (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 2
+  constraints: "\001\002\004\010 "
+  rank_lower_bound: 2
+  rank_lower_bound_proof {
+    flatten_matrix_proof {
+    }
+  }
+  rank_upper_bound: 2
+  rank_upper_bound_proof: "rank=2. (a4)*(b0)*(c4) + (a4)*(b1)*(c5)"
+}
+constrained_tensors {
+  index: 3
+  constraints: "\001\002\004\020 "
+  rank_lower_bound: 3
+  rank_lower_bound_proof {
+    flatten_matrix_proof {
+    }
+  }
+  rank_upper_bound: 3
+  rank_upper_bound_proof: "rank=3. (a3)*(b0)*(c3) + (a3)*(b1)*(c4) + (a3)*(b2)*(c5)"
+}
+constrained_tensors {
+  index: 4
+  constraints: "\001\002\010\020 "
+  rank_lower_bound: 4
+  rank_lower_bound_proof {
+    flatten_matrix_proof {
+    }
+  }
+  rank_upper_bound: 4
+  rank_upper_bound_proof: "rank=4. (a2)*(b0)*(c2) + (a2)*(b1)*(c3) + (a2)*(b2)*(c4) + (a2)*(b3)*(c5)"
+}
+constrained_tensors {
+  index: 5
+  constraints: "\001\004\010\020 "
+  rank_lower_bound: 5
+  rank_lower_bound_proof {
+    flatten_matrix_proof {
+    }
+  }
+  rank_upper_bound: 5
+  rank_upper_bound_proof: "rank=5. (a1)*(b0)*(c1) + (a1)*(b1)*(c2) + (a1)*(b2)*(c3) + (a1)*(b3)*(c4) + (a1)*(b4)*(c5)"
+}
+constrained_tensors {
+  index: 6
+  constraints: "\002\004\010\020 "
+  rank_lower_bound: 6
+  rank_lower_bound_proof {
+    flatten_matrix_proof {
+    }
+  }
+  rank_upper_bound: 6
+  rank_upper_bound_proof: "rank=6. (a0)*(b0)*(c0) + (a0)*(b1)*(c1) + (a0)*(b2)*(c2) + (a0)*(b3)*(c3) + (a0)*(b4)*(c4) + (a0)*(b5)*(c5)"
+}
+constrained_tensors {
+  index: 7
+  constraints: "\001\002\004\010"
+  rank_lower_bound: 3
+  rank_lower_bound_proof {
+    forced_product_proof {
+    }
+  }
+  rank_upper_bound: 3
+  rank_upper_bound_proof: "rank=3. (a4)*(b0)*(c4) + (a4)*(b1)*(c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 8
+  constraints: "\001\002\004\020"
+  rank_lower_bound: 4
+  rank_lower_bound_proof {
+    forced_product_proof {
+    }
+  }
+  rank_upper_bound: 4
+  rank_upper_bound_proof: "rank=4. (a3)*(b0)*(c3) + (a3)*(b1)*(c4) + (a3)*(b2)*(c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 9
+  constraints: "\001\002\004 "
+  rank_lower_bound: 4
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 4
+  rank_upper_bound_proof: "rank=4. (a3)*(b2)*(c3+c4+c5) + (a3)*(b0+b2)*(c3+c4) + (a4)*(b1)*(c4+c5) + (a3+a4)*(b0+b1)*(c4)"
+}
+constrained_tensors {
+  index: 10
+  constraints: "\001\002\010\020"
+  rank_lower_bound: 5
+  rank_lower_bound_proof {
+    forced_product_proof {
+    }
+  }
+  rank_upper_bound: 5
+  rank_upper_bound_proof: "rank=5. (a2)*(b0)*(c2) + (a2)*(b1)*(c3) + (a2)*(b2)*(c4) + (a2)*(b3)*(c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 11
+  constraints: "\001\002\010 "
+  rank_lower_bound: 6
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 6
+  rank_upper_bound_proof: "rank=6. (a2)*(b0)*(c2) + (a2)*(b1)*(c3) + (a2)*(b2)*(c4) + (a2)*(b3)*(c5) + (a4)*(b0)*(c4) + (a4)*(b1)*(c5)"
+}
+constrained_tensors {
+  index: 12
+  constraints: "\001\002\0100"
+  rank_lower_bound: 6
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 6
+  rank_upper_bound_proof: "rank=6. (a2)*(b1)*(c2+c3+c4) + (a2)*(b3)*(c4+c5) + (a2)*(b0+b1+b2+b3)*(c4) + (a4)*(b0+b1)*(c2+c5) + (a2+a4)*(b0)*(c4) + (a2+a4)*(b0+b1)*(c2)"
+}
+constrained_tensors {
+  index: 13
+  constraints: "\001\002\020 "
+  rank_lower_bound: 6
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 6
+  rank_upper_bound_proof: "rank=6. (a2)*(b0+b1)*(c3+c5) + (a2)*(b1+b2+b3)*(c2+c3) + (a2)*(b0+b1+b2+b3)*(c2+c3+c5) + (a3)*(b1+b2)*(c3+c4) + (a3)*(b0+b1+b2)*(c3) + (a2+a3)*(b2)*(c4+c5)"
+}
+constrained_tensors {
+  index: 14
+  constraints: "\001\004\010\020"
+  rank_lower_bound: 6
+  rank_lower_bound_proof {
+    forced_product_proof {
+    }
+  }
+  rank_upper_bound: 6
+  rank_upper_bound_proof: "rank=6. (a1)*(b0)*(c1) + (a1)*(b1)*(c2) + (a1)*(b2)*(c3) + (a1)*(b3)*(c4) + (a1)*(b4)*(c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 15
+  constraints: "\001\004\010 "
+  rank_lower_bound: 7
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 7
+  rank_upper_bound_proof: "rank=7. (a1)*(b0)*(c1) + (a1)*(b1)*(c2) + (a1)*(b2)*(c3) + (a1)*(b3)*(c4) + (a1)*(b4)*(c5) + (a4)*(b0)*(c4) + (a4)*(b1)*(c5)"
+}
+constrained_tensors {
+  index: 16
+  constraints: "\001\004\020 "
+  rank_lower_bound: 7
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 7
+  rank_upper_bound_proof: "rank=7. (a1)*(b0)*(c1) + (a1)*(b2+b3+b4)*(c2+c3+c4+c5) + (a1)*(b1+b2+b3+b4)*(c2+c3+c5) + (a3)*(b0+b1+b2)*(c3+c4+c5) + (a3)*(b0+b4)*(c4+c5) + (a1+a3)*(b1+b4)*(c3+c5) + (a1+a3)*(b2+b4)*(c3+c4)"
+}
+constrained_tensors {
+  index: 17
+  constraints: "\001\004\030 "
+  rank_lower_bound: 7
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 7
+  rank_upper_bound_proof: "rank=7. (a1)*(b0)*(c1+c3) + (a1)*(b1)*(c2+c5) + (a1)*(b0+b1+b2+b3+b4)*(c5) + (a3)*(b2)*(c3+c4+c5) + (a3)*(b0+b1+b2+b3)*(c4+c5) + (a1+a3)*(b0+b2)*(c3+c5) + (a1+a3)*(b3)*(c4+c5)"
+}
+constrained_tensors {
+  index: 18
+  constraints: "\001\010\020 "
+  rank_lower_bound: 7
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 7
+  rank_upper_bound_proof: "rank=7. (a1)*(b0)*(c1+c2) + (a1)*(b2+b3)*(c2+c4) + (a1)*(b4)*(c5) + (a2)*(b3)*(c3+c5) + (a2)*(b1+b2+b3)*(c2+c3) + (a1+a2)*(b2)*(c2+c3+c4) + (a1+a2)*(b0+b1+b3)*(c2)"
+}
+constrained_tensors {
+  index: 19
+  constraints: "\002\004\010\020"
+  rank_lower_bound: 7
+  rank_lower_bound_proof {
+    forced_product_proof {
+    }
+  }
+  rank_upper_bound: 7
+  rank_upper_bound_proof: "rank=7. (a0)*(b0)*(c0) + (a0)*(b1)*(c1) + (a0)*(b2)*(c2) + (a0)*(b3)*(c3) + (a0)*(b4)*(c4) + (a0)*(b5)*(c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 20
+  constraints: "\002\004\010 "
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a0)*(b0)*(c0) + (a0)*(b1)*(c1) + (a0)*(b2)*(c2) + (a0)*(b3)*(c3) + (a0)*(b4)*(c4) + (a0)*(b5)*(c5) + (a4)*(b0)*(c4) + (a4)*(b1)*(c5)"
+}
+constrained_tensors {
+  index: 21
+  constraints: "\002\004\0100"
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a0)*(b0)*(c0) + (a0)*(b1)*(c1+c5) + (a0)*(b3)*(c2+c3+c4) + (a0)*(b2+b3)*(c2) + (a0)*(b0+b5)*(c4+c5) + (a4)*(b3+b4+b5)*(c4) + (a0+a4)*(b0+b1)*(c5) + (a0+a4)*(b0+b3+b4+b5)*(c4)"
+}
+constrained_tensors {
+  index: 22
+  constraints: "\002\004\020 "
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 9
+  rank_upper_bound_proof: "rank=9. (a0)*(b0)*(c0) + (a0)*(b1)*(c1) + (a0)*(b2)*(c2) + (a0)*(b3)*(c3) + (a0)*(b4)*(c4) + (a0)*(b5)*(c5) + (a3)*(b0)*(c3) + (a3)*(b1)*(c4) + (a3)*(b2)*(c5)"
+}
+constrained_tensors {
+  index: 23
+  constraints: "\002\010\020 "
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a0)*(b2+b3+b5)*(c0+c3+c4) + (a0)*(b0+b1+b2+b3+b5)*(c0+c3+c5) + (a0)*(b0+b4+b5)*(c0+c1+c2+c3) + (a0)*(b0+b1+b4+b5)*(c0+c1+c2+c3+c4) + (a2)*(b0+b1+b3)*(c2+c3+c4+c5) + (a2)*(b2+b3)*(c2+c5) + (a0+a2)*(b1+b2)*(c2+c4+c5) + (a0+a2)*(b0+b3)*(c3+c4+c5)"
+}
+constrained_tensors {
+  index: 24
+  constraints: "\002\010\020$"
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a0)*(b0)*(c0+c1+c3+c4) + (a0)*(b0+b1)*(c1+c3+c5) + (a0)*(b0+b2+b4)*(c4) + (a0)*(b0+b1+b2+b5)*(c5) + (a2)*(b0+b2)*(c2+c3) + (a2)*(b0+b2+b3)*(c3+c5) + (a0+a2)*(b2)*(c2+c3+c4+c5) + (a0+a2)*(b1+b2+b3)*(c3)"
+}
+constrained_tensors {
+  index: 25
+  constraints: "\002\014\020 "
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    forced_product_proof {
+      projection_type: 1
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a0)*(b0)*(c0+c4+c5) + (a0)*(b1)*(c1+c4) + (a0)*(b0+b2+b3+b5)*(c4+c5) + (a0)*(b1+b2+b4+b5)*(c4) + (a2)*(b0+b2)*(c2+c3) + (a2)*(b1+b2+b3)*(c3+c4) + (a0+a2)*(b3)*(c2+c3+c4) + (a0+a2)*(b2+b3)*(c2+c5)"
+}
+constrained_tensors {
+  index: 26
+  constraints: "\004\010\020 "
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 13
+    }
+  }
+  rank_upper_bound: 9
+  rank_upper_bound_proof: "rank=9. (a0)*(b0+b1+b5)*(c1+c2+c3+c4) + (a0)*(b1+b2+b3+b5)*(c0+c5) + (a0)*(b0+b1+b2+b3+b5)*(c0+c2+c3+c5) + (a0)*(b0+b1+b3+b4+b5)*(c1+c4+c5) + (a1)*(b0+b4)*(c2+c5) + (a1)*(b0+b1+b3+b4)*(c1+c2+c5) + (a0+a1)*(b3)*(c2+c3+c4) + (a0+a1)*(b1+b2+b4)*(c3) + (a0+a1)*(b1+b3+b4)*(c1+c3+c5)"
+}
+constrained_tensors {
+  index: 27
+  constraints: "\001\002\004"
+  rank_lower_bound: 5
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 5
+  rank_upper_bound_proof: "rank=5. (a3)*(b1+b2)*(c3+c4) + (a3)*(b0+b1+b2)*(c3+c4+c5) + (a4)*(b1)*(c4) + (a3+a4)*(b0+b1)*(c4+c5) + (a4+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 28
+  constraints: "\001\002\010"
+  rank_lower_bound: 7
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 7
+  rank_upper_bound_proof: "rank=7. (a2)*(b0)*(c2) + (a2)*(b1)*(c3) + (a2)*(b2)*(c4) + (a2)*(b3)*(c5) + (a4)*(b0)*(c4) + (a4)*(b1)*(c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 29
+  constraints: "\001\002\020"
+  rank_lower_bound: 7
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 7
+  rank_upper_bound_proof: "rank=7. (a2)*(b1)*(c2+c3) + (a2)*(b0+b1)*(c2) + (a2)*(b2+b3)*(c5) + (a3)*(b0+b1+b2)*(c4) + (a2+a3)*(b2)*(c4+c5) + (a5)*(b0)*(c3+c4+c5) + (a3+a5)*(b0)*(c3+c4)"
+}
+constrained_tensors {
+  index: 30
+  constraints: "\001\002 "
+  rank_lower_bound: 7
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 7
+  rank_upper_bound_proof: "rank=7. (a2)*(b0+b1+b3)*(c5) + (a3)*(b2)*(c4+c5) + (a2+a3)*(b1+b2)*(c4) + (a4)*(b0+b1)*(c3+c4) + (a2+a4)*(b1)*(c3+c4+c5) + (a3+a4)*(b0)*(c2+c3+c5) + (a2+a3+a4)*(b0)*(c2+c5)"
+}
+constrained_tensors {
+  index: 31
+  constraints: "\001\004\010"
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a1)*(b0)*(c1) + (a1)*(b1)*(c2) + (a1)*(b2)*(c3) + (a1)*(b3)*(c4) + (a1)*(b4)*(c5) + (a4)*(b0)*(c4) + (a4)*(b1)*(c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 32
+  constraints: "\001\004\020"
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a1)*(b0)*(c1+c5) + (a1)*(b0+b1+b2+b3)*(c2+c4) + (a1)*(b2+b4)*(c2+c5) + (a1)*(b0+b3+b4)*(c2) + (a3)*(b0+b2)*(c3+c4) + (a1+a3)*(b2)*(c3+c5) + (a1+a3)*(b0+b1+b2)*(c4) + (a1+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 33
+  constraints: "\001\004\030"
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a1)*(b0)*(c1+c2+c4+c5) + (a1)*(b0+b1)*(c2+c3+c4) + (a1)*(b4)*(c4+c5) + (a3)*(b0+b3+b4)*(c3+c4+c5) + (a3)*(b0+b1+b2+b3+b4)*(c3+c5) + (a1+a3)*(b1+b3+b4)*(c3+c4) + (a1+a3)*(b0+b2+b3+b4)*(c3) + (a1+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 34
+  constraints: "\001\004 "
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a1)*(b2+b4)*(c1+c5) + (a1)*(b0+b1+b2+b4)*(c1) + (a3)*(b0+b2)*(c3+c4) + (a1+a3)*(b2)*(c3+c4+c5) + (a4)*(b1)*(c1+c2+c4+c5) + (a1+a4)*(b1)*(c1+c2) + (a3+a4)*(b0+b1+b2+b3)*(c4) + (a1+a3+a4)*(b2+b3)*(c4)"
+}
+constrained_tensors {
+  index: 35
+  constraints: "\001\010\020"
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a1)*(b2+b3)*(c1+c4) + (a1)*(b0+b2+b3)*(c1+c2) + (a1)*(b0+b4)*(c5) + (a2)*(b3)*(c3+c5) + (a2)*(b1+b2+b3)*(c2+c3) + (a1+a2)*(b2)*(c2+c3+c4) + (a1+a2)*(b0+b1+b3)*(c2) + (a1+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 36
+  constraints: "\001\010 "
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a1)*(b0)*(c1+c3) + (a1)*(b0+b1+b2+b4)*(c5) + (a2)*(b0+b1+b2)*(c3) + (a1+a2)*(b0+b2)*(c3+c4+c5) + (a4)*(b1+b2+b3)*(c2) + (a1+a4)*(b0+b1+b2+b3)*(c2+c5) + (a2+a4)*(b2+b3)*(c2+c4) + (a1+a2+a4)*(b0+b2+b3)*(c2+c4+c5)"
+}
+constrained_tensors {
+  index: 37
+  constraints: "\001\0100"
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a1)*(b0)*(c1+c2+c4) + (a1)*(b0+b1+b4)*(c5) + (a2)*(b1+b2)*(c3+c5) + (a1+a2)*(b2)*(c3+c4) + (a4)*(b2+b3)*(c2+c4) + (a1+a4)*(b0+b2+b3)*(c2+c4+c5) + (a2+a4)*(b0+b1+b2+b3)*(c2) + (a1+a2+a4)*(b1+b2+b3)*(c2+c5)"
+}
+constrained_tensors {
+  index: 38
+  constraints: "\001\020 "
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 9
+  rank_upper_bound_proof: "rank=9. (a1)*(b0)*(c1+c2) + (a1)*(b4)*(c5) + (a2)*(b1)*(c2+c4) + (a2)*(b2+b3)*(c4+c5) + (a1+a2)*(b0+b1)*(c2+c3+c4) + (a1+a2)*(b0+b1+b3)*(c4) + (a2+a3)*(b1)*(c3+c4) + (a2+a3)*(b2)*(c3+c5) + (a1+a2+a3)*(b0+b1+b2)*(c3)"
+}
+constrained_tensors {
+  index: 39
+  constraints: "\002\004\010"
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 9
+  rank_upper_bound_proof: "rank=9. (a0)*(b0)*(c0) + (a0)*(b1)*(c1) + (a0)*(b2)*(c2) + (a0)*(b3)*(c3) + (a0)*(b4)*(c4) + (a0)*(b5)*(c5) + (a4)*(b0)*(c4) + (a4)*(b1)*(c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 40
+  constraints: "\002\004\020"
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 17
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b0)*(c0) + (a0)*(b1)*(c1) + (a0)*(b2)*(c2) + (a0)*(b3)*(c3) + (a0)*(b4)*(c4) + (a0)*(b5)*(c5) + (a3)*(b0)*(c3) + (a3)*(b1)*(c4) + (a3)*(b2)*(c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 41
+  constraints: "\002\004 "
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b1)*(c1) + (a0)*(b3)*(c0+c3+c4+c5) + (a0)*(b0+b3)*(c0+c4+c5) + (a0)*(b0+b2+b5)*(c5) + (a3)*(b0)*(c2+c3) + (a3)*(b0+b2)*(c2+c4) + (a0+a3)*(b2)*(c2+c4+c5) + (a4)*(b1)*(c4+c5) + (a3+a4)*(b1+b2+b4)*(c4) + (a0+a3+a4)*(b0+b2+b4)*(c4)"
+}
+constrained_tensors {
+  index: 42
+  constraints: "\002\0040"
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b2)*(c2+c3) + (a0)*(b2+b3)*(c1+c3+c4) + (a0)*(b1+b2+b3)*(c1) + (a0)*(b2+b3+b4)*(c4) + (a3)*(b2+b5)*(c0+c3+c5) + (a3)*(b0+b2+b5)*(c0+c3) + (a0+a3)*(b0)*(c0+c4) + (a0+a3)*(b0+b1+b5)*(c5) + (a0+a4)*(b1)*(c4) + (a0+a3+a4)*(b0+b1)*(c4+c5)"
+}
+constrained_tensors {
+  index: 43
+  constraints: "\002\010\020"
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 9
+  rank_upper_bound_proof: "rank=9. (a0)*(b0+b2+b3+b4)*(c0+c5) + (a0)*(b1+b2+b3+b4)*(c0+c4) + (a0)*(b0+b2+b4+b5)*(c0+c1+c2+c5) + (a0)*(b0+b1+b2+b4+b5)*(c0+c1+c2) + (a2)*(b0+b1+b2)*(c2+c3+c4) + (a2)*(b0+b2+b3)*(c3+c4) + (a0+a2)*(b1+b2)*(c2+c3+c5) + (a0+a2)*(b1+b2+b3)*(c3+c4+c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 44
+  constraints: "\002\010 "
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b1+b2+b3+b4)*(c0+c2+c4) + (a0)*(b3+b5)*(c0+c2+c5) + (a0)*(b0+b1+b2+b4+b5)*(c0+c2) + (a2)*(b1+b2)*(c2+c3+c4) + (a2)*(b1+b2+b3)*(c3+c4) + (a0+a2)*(b0+b1+b2)*(c2+c3+c5) + (a0+a2)*(b0+b2+b3)*(c3+c4+c5) + (a2+a4)*(b1)*(c1+c2+c3+c4) + (a0+a2+a4)*(b0)*(c1+c2+c3+c5) + (a0+a2+a4)*(b0+b1)*(c1+c2+c3+c4+c5)"
+}
+constrained_tensors {
+  index: 45
+  constraints: "\002\010$"
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b0+b1+b3+b4)*(c4+c5) + (a0)*(b3+b4+b5)*(c1+c2+c3) + (a0)*(b1+b3+b4+b5)*(c1+c2+c3+c5) + (a2)*(b0+b1+b2)*(c2+c3+c5) + (a2)*(b1+b2+b3)*(c3+c4+c5) + (a0+a2)*(b0+b1+b3)*(c2+c3+c4) + (a0+a2)*(b0+b2+b3)*(c2) + (a4)*(b1)*(c5) + (a2+a4)*(b0)*(c0+c3+c4+c5) + (a0+a2+a4)*(b0)*(c0+c3+c5)"
+}
+constrained_tensors {
+  index: 46
+  constraints: "\002\0100"
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b0)*(c0+c1+c2+c4+c5) + (a0)*(b2+b4)*(c1+c2+c4) + (a0)*(b0+b1+b2+b4)*(c1+c2+c5) + (a0)*(b0+b2+b3+b4+b5)*(c5) + (a2)*(b0+b1+b2)*(c2) + (a2)*(b1+b3)*(c3) + (a0+a2)*(b3)*(c2+c3+c4+c5) + (a0+a2)*(b1+b2+b3)*(c2+c4) + (a0+a4)*(b0+b1)*(c4+c5) + (a2+a4)*(b1)*(c4)"
+}
+constrained_tensors {
+  index: 47
+  constraints: "\002\014\020"
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 9
+  rank_upper_bound_proof: "rank=9. (a0)*(b2+b3+b4)*(c0+c2+c3+c4) + (a0)*(b0+b1+b2+b3+b4)*(c1+c3+c4) + (a0)*(b0+b2+b5)*(c0+c1+c2+c4+c5) + (a0)*(b3+b4+b5)*(c0+c1+c2+c4) + (a2)*(b3)*(c2+c3+c4+c5) + (a2)*(b2+b3)*(c2) + (a0+a2)*(b0+b2)*(c2+c3+c5) + (a0+a2)*(b1+b2+b3)*(c3+c4) + (a2+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 48
+  constraints: "\002\014 "
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b0+b1)*(c0) + (a0)*(b0+b1+b2+b4)*(c4) + (a0)*(b2+b3+b5)*(c5) + (a2)*(b0+b1+b2)*(c2+c3) + (a2)*(b1+b2+b3)*(c3) + (a0+a2)*(b1+b3)*(c2+c3+c4) + (a0+a2)*(b2+b3)*(c2+c4+c5) + (a4)*(b1)*(c0+c1+c2+c3+c5) + (a0+a4)*(b0)*(c0+c1+c2+c3+c4) + (a0+a4)*(b0+b1)*(c0+c1+c2+c3)"
+}
+constrained_tensors {
+  index: 49
+  constraints: "\002\0140"
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 7
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b0+b1)*(c0+c2+c3+c5) + (a0)*(b0+b2+b3+b5)*(c0+c1+c2+c3+c4) + (a0)*(b0+b1+b2+b3+b5)*(c0+c1+c2+c3+c5) + (a0)*(b0+b2+b3+b4+b5)*(c4) + (a2)*(b2)*(c2+c4) + (a2)*(b1+b3)*(c3) + (a0+a2)*(b0+b2)*(c2+c3) + (a0+a2)*(b2+b3)*(c3+c5) + (a4)*(b0+b1)*(c4+c5) + (a2+a4)*(b1)*(c4)"
+}
+constrained_tensors {
+  index: 50
+  constraints: "\002\020 "
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 63
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b1)*(c1+c4+c5) + (a0)*(b2+b3+b4)*(c4+c5) + (a0)*(b3+b4+b5)*(c0+c2+c3+c4+c5) + (a0)*(b0+b3+b4+b5)*(c0+c2+c3+c4) + (a2)*(b2)*(c2+c3+c4+c5) + (a0+a2)*(b0+b2)*(c2+c3+c5) + (a3)*(b0+b2+b3)*(c3+c4+c5) + (a0+a3)*(b0+b1+b2+b3)*(c3+c4) + (a2+a3)*(b1+b3)*(c5) + (a0+a2+a3)*(b0+b1)*(c3+c5)"
+}
+constrained_tensors {
+  index: 51
+  constraints: "\004\010\020"
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 17
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b1+b4)*(c0+c1+c2) + (a0)*(b0+b2+b3+b4)*(c0+c2+c3+c5) + (a0)*(b0+b1+b5)*(c0) + (a0)*(b0+b2+b3+b5)*(c0+c5) + (a1)*(b0+b3)*(c1+c2+c3) + (a1)*(b3+b4)*(c1+c3+c4) + (a0+a1)*(b0+b2)*(c1+c2+c4+c5) + (a0+a1)*(b1+b2+b3)*(c1+c2+c3+c4+c5) + (a0+a1)*(b0+b1+b3+b4)*(c1+c3+c4+c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 52
+  constraints: "\004\010 "
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b0+b4+b5)*(c3+c5) + (a0)*(b3+b4+b5)*(c3) + (a1)*(b2)*(c2+c3) + (a1)*(b1+b3+b4)*(c4) + (a0+a1)*(b0+b1+b2)*(c2) + (a0+a1)*(b0+b1+b4)*(c4+c5) + (a4)*(b0)*(c0+c2+c3) + (a0+a4)*(b0)*(c0+c1+c3+c5) + (a1+a4)*(b1)*(c1+c2+c4) + (a0+a1+a4)*(b0+b1)*(c1+c2+c4+c5)"
+}
+constrained_tensors {
+  index: 53
+  constraints: "\004\020 "
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 127
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b2+b3)*(c2+c5) + (a0)*(b1+b3+b4)*(c0+c1+c3+c4) + (a0)*(b0+b1+b2+b5)*(c0) + (a0)*(b2+b3+b4+b5)*(c0+c5) + (a1)*(b1+b3)*(c1+c2) + (a1)*(b0+b1+b4)*(c1+c3) + (a0+a1)*(b3)*(c1+c2+c4) + (a0+a1)*(b4)*(c1+c3+c5) + (a3)*(b2)*(c3+c5) + (a0+a3)*(b1)*(c3+c4) + (a1+a3)*(b0+b1+b2)*(c3)"
+}
+constrained_tensors {
+  index: 54
+  constraints: "\004\030 "
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 127
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b1+b2)*(c2+c3+c4+c5) + (a0)*(b4+b5)*(c0+c5) + (a0)*(b0+b4+b5)*(c0+c3) + (a0)*(b0+b3+b4+b5)*(c3) + (a1)*(b0+b1)*(c1+c3) + (a0+a1)*(b1)*(c1+c2+c4+c5) + (a0+a1)*(b1+b4)*(c4+c5) + (a3)*(b0+b2+b3+b4)*(c4) + (a0+a3)*(b1+b2)*(c3+c4+c5) + (a1+a3)*(b0+b1+b2)*(c3+c4) + (a1+a3)*(b0+b1+b2+b3+b4)*(c4)"
+}
+constrained_tensors {
+  index: 55
+  constraints: "\010\020 "
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b0)*(c0+c2+c4) + (a0)*(b0+b1+b4+b5)*(c5) + (a1)*(b0+b2+b4)*(c1+c4+c5) + (a1)*(b1+b2+b4)*(c1+c5) + (a0+a1)*(b0+b3+b4)*(c1+c2+c4) + (a0+a1)*(b0+b1+b3+b4)*(c1+c2+c5) + (a2)*(b1+b2)*(c2+c3) + (a0+a2)*(b0+b1+b2)*(c2) + (a1+a2)*(b2+b3)*(c3+c4) + (a0+a1+a2)*(b3)*(c3+c4+c5)"
+}
+constrained_tensors {
+  index: 56
+  constraints: "\010\020$"
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 11
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a0)*(b0)*(c0+c1+c3+c5) + (a0)*(b1+b2+b3+b4)*(c1+c2) + (a0)*(b3+b4+b5)*(c5) + (a1)*(b2+b3+b4)*(c1+c2+c4) + (a0+a1)*(b0+b2+b3)*(c2+c4+c5) + (a0+a1)*(b0+b2+b3+b4)*(c1+c2+c4+c5) + (a2)*(b0+b1+b2+b3)*(c2+c3) + (a0+a2)*(b0+b3)*(c3+c5) + (a1+a2)*(b2)*(c2+c3+c4) + (a0+a1+a2)*(b1+b3)*(c2)"
+}
+constrained_tensors {
+  index: 57
+  constraints: "\001\002"
+  rank_lower_bound: 8
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 15
+    }
+  }
+  rank_upper_bound: 8
+  rank_upper_bound_proof: "rank=8. (a2)*(b0+b3)*(c5) + (a3)*(b2)*(c4+c5) + (a2+a3)*(b1+b2)*(c4) + (a4)*(b1)*(c3+c4+c5) + (a2+a4)*(b0+b1)*(c3+c4) + (a3+a4)*(b0)*(c2+c4+c5) + (a5)*(b0)*(c2+c3+c4) + (a2+a3+a4+a5)*(b0)*(c2+c3+c4+c5)"
+}
+constrained_tensors {
+  index: 58
+  constraints: "\001\004"
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 15
+    }
+  }
+  rank_upper_bound: 9
+  rank_upper_bound_proof: "rank=9. (a1)*(b0)*(c1+c2+c4) + (a1)*(b0+b1+b4)*(c4+c5) + (a3)*(b1+b2)*(c3+c4+c5) + (a1+a3)*(b0+b1+b2)*(c3+c4) + (a4)*(b2+b3+b4)*(c4) + (a1+a4)*(b1+b2+b3+b4)*(c4) + (a3+a4)*(b0+b1)*(c2+c3) + (a1+a3+a4)*(b0+b1)*(c2+c3+c4+c5) + (a3+a4+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 59
+  constraints: "\001\010"
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 15
+    }
+  }
+  rank_upper_bound: 9
+  rank_upper_bound_proof: "rank=9. (a1)*(b1+b4)*(c1+c5) + (a1)*(b0+b1+b4)*(c1) + (a2)*(b1+b2)*(c3+c5) + (a1+a2)*(b2)*(c3+c4) + (a4)*(b0+b2+b3)*(c2+c4) + (a1+a4)*(b2+b3)*(c2+c4+c5) + (a2+a4)*(b0+b1+b2+b3)*(c2) + (a1+a2+a4)*(b1+b2+b3)*(c2+c5) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 60
+  constraints: "\001\020"
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 15
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a1)*(b0)*(c1+c5) + (a1)*(b1+b3)*(c4+c5) + (a2)*(b0+b1)*(c2+c3+c4) + (a2)*(b2+b3)*(c5) + (a1+a2)*(b1)*(c2+c4) + (a3)*(b0+b1+b2)*(c4) + (a2+a3)*(b0+b2)*(c3+c4+c5) + (a1+a2+a3)*(b2)*(c3) + (a2+a3+a5)*(b1+b3+b4)*(c5) + (a1+a2+a3+a5)*(b0+b1+b3+b4)*(c5)"
+}
+constrained_tensors {
+  index: 61
+  constraints: "\001 "
+  rank_lower_bound: 9
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 15
+    }
+  }
+  rank_upper_bound: 10
+  rank_upper_bound_proof: "rank=10. (a1)*(b2+b3+b4)*(c5) + (a2)*(b0+b1+b2+b3)*(c4) + (a1+a2)*(b0+b3)*(c4+c5) + (a3)*(b0+b1+b2)*(c3) + (a1+a3)*(b0+b2)*(c3+c5) + (a1+a2+a3)*(b0+b1)*(c3+c4+c5) + (a3+a4)*(b0)*(c1+c2+c3+c5) + (a1+a3+a4)*(b0)*(c1+c5) + (a2+a3+a4)*(b0+b1)*(c2+c3+c4) + (a1+a2+a3+a4)*(b1)*(c2+c3+c4+c5)"
+}
+constrained_tensors {
+  index: 62
+  constraints: "\002\004"
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 19
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b0)*(c0+c2+c3+c4) + (a0)*(b1)*(c1) + (a0)*(b0+b2)*(c2) + (a0)*(b3)*(c3) + (a0+a3)*(b0)*(c3+c4) + (a4)*(b1)*(c4+c5) + (a3+a4)*(b0+b1+b4)*(c4) + (a0+a3+a4)*(b4)*(c4) + (a5)*(b0+b5)*(c5) + (a0+a5)*(b2+b5)*(c5) + (a0+a3+a5)*(b2)*(c5)"
+}
+constrained_tensors {
+  index: 63
+  constraints: "\002\010"
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 15
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b1+b2+b4)*(c1) + (a0)*(b0+b1+b2+b3+b5)*(c1+c4+c5) + (a0)*(b1+b3+b4+b5)*(c1+c4) + (a2)*(b2)*(c2+c5) + (a2)*(b0+b1+b3)*(c3) + (a0+a2)*(b0+b2)*(c2+c4+c5) + (a0+a2)*(b0+b3)*(c3+c5) + (a0+a4)*(b0+b1)*(c5) + (a2+a4)*(b0)*(c4+c5) + (a2+a5)*(b0)*(c0+c1+c2+c3+c5) + (a0+a2+a5)*(b0)*(c0+c1+c2+c3)"
+}
+constrained_tensors {
+  index: 64
+  constraints: "\002\014"
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 15
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b1)*(c1+c2) + (a0)*(b1+b2+b4)*(c4) + (a0)*(b2+b3+b5)*(c5) + (a2)*(b0+b1+b2)*(c2) + (a2)*(b0+b1+b3)*(c3) + (a0+a2)*(b1+b2)*(c2+c3+c4) + (a0+a2)*(b1+b2+b3)*(c3+c5) + (a4)*(b0)*(c0+c4+c5) + (a0+a2+a4)*(b1)*(c5) + (a0+a5)*(b0)*(c0) + (a4+a5)*(b0)*(c0+c5)"
+}
+constrained_tensors {
+  index: 65
+  constraints: "\002\020"
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 71
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b0+b1)*(c0+c2+c3) + (a0)*(b1+b4)*(c0+c1) + (a0)*(b0+b1+b3+b5)*(c0+c1+c4+c5) + (a0)*(b0+b1+b3+b4+b5)*(c0+c1+c4) + (a2)*(b1+b2+b3)*(c3) + (a0+a2)*(b2+b3)*(c3+c5) + (a3)*(b1+b2)*(c2+c3+c4+c5) + (a0+a3)*(b0+b1+b2)*(c2+c3+c5) + (a2+a3)*(b2)*(c2+c4) + (a2+a3)*(b0+b2)*(c2+c5) + (a2+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 66
+  constraints: "\002 "
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 71
+    }
+  }
+  rank_upper_bound: 12
+  rank_upper_bound_proof: "rank=12. (a0)*(b0+b4)*(c0+c2+c3+c4+c5) + (a0)*(b0+b2+b4)*(c1+c2+c4) + (a0)*(b3+b5)*(c0+c1+c3+c4) + (a0)*(b3+b4+b5)*(c0+c3+c4) + (a0)*(b0+b1+b2+b3+b4+b5)*(c1+c5) + (a2)*(b0)*(c2+c3) + (a2)*(b0+b1+b3)*(c3) + (a0+a2)*(b2+b3)*(c3+c5) + (a0+a3)*(b0+b2)*(c3+c4) + (a2+a3)*(b2)*(c3+c4+c5) + (a0+a4)*(b1)*(c4+c5) + (a0+a3+a4)*(b0+b1)*(c4)"
+}
+constrained_tensors {
+  index: 67
+  constraints: "\0020"
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 71
+    }
+  }
+  rank_upper_bound: 12
+  rank_upper_bound_proof: "rank=12. (a0)*(b1+b2+b4)*(c1+c5) + (a0)*(b5)*(c1+c4) + (a0)*(b2+b4+b5)*(c1+c4+c5) + (a2)*(b0+b1+b3)*(c3+c5) + (a0+a2)*(b0+b3)*(c3) + (a3)*(b0+b1+b2)*(c4+c5) + (a0+a3)*(b0)*(c0+c2+c3+c4+c5) + (a2+a3)*(b2)*(c2) + (a0+a2+a3)*(b0+b2)*(c2+c4) + (a2+a4)*(b0)*(c0+c5) + (a2+a3+a4)*(b0)*(c0+c4+c5) + (a0+a2+a3+a4)*(b0+b1)*(c5)"
+}
+constrained_tensors {
+  index: 68
+  constraints: "\004\010"
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 19
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b0)*(c0+c1+c3+c4) + (a0)*(b3+b4)*(c2+c4) + (a0)*(b5)*(c5) + (a1)*(b0+b2+b3)*(c2+c3) + (a1)*(b0+b4)*(c2+c5) + (a0+a1)*(b0+b3)*(c2+c3+c4) + (a0+a1)*(b1+b2+b4)*(c2) + (a4)*(b1)*(c1+c2+c5) + (a0+a4)*(b0+b1)*(c1+c2) + (a1+a4)*(b0)*(c1+c2+c4+c5) + (a4+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 69
+  constraints: "\004\020"
+  rank_lower_bound: 12
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 135
+    }
+  }
+  rank_upper_bound: 12
+  rank_upper_bound_proof: "rank=12. (a0)*(b2+b4)*(c0+c3+c4+c5) + (a0)*(b2+b3+b4)*(c1+c5) + (a0)*(b0+b5)*(c0+c1+c2+c4) + (a0)*(b2+b4+b5)*(c0+c1+c2+c4+c5) + (a1)*(b1+b3)*(c1+c2+c5) + (a1)*(b0+b3+b4)*(c2+c3+c4) + (a0+a1)*(b0+b1+b3)*(c1+c3+c5) + (a0+a1)*(b0+b4)*(c2+c3+c4+c5) + (a3)*(b1)*(c4+c5) + (a0+a3)*(b1+b2)*(c3+c5) + (a1+a3)*(b0+b1+b2)*(c3) + (a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 70
+  constraints: "\004\030"
+  rank_lower_bound: 12
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 135
+    }
+  }
+  rank_upper_bound: 12
+  rank_upper_bound_proof: "rank=12. (a0)*(b0+b1+b2)*(c0+c3) + (a0)*(b3+b5)*(c5) + (a1)*(b0+b1)*(c1+c5) + (a1)*(b0+b4)*(c4+c5) + (a0+a1)*(b2+b4)*(c1+c2+c3+c5) + (a0+a1)*(b1+b2+b4)*(c1+c2+c3+c4+c5) + (a3)*(b2+b3)*(c3+c4+c5) + (a0+a3)*(b0+b1+b3)*(c3+c5) + (a1+a3)*(b1+b2)*(c0+c2) + (a1+a3)*(b0+b3)*(c4) + (a0+a1+a3)*(b1+b2)*(c0+c2+c3+c4) + (a0+a3+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 71
+  constraints: "\004 "
+  rank_lower_bound: 12
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 135
+    }
+  }
+  rank_upper_bound: 12
+  rank_upper_bound_proof: "rank=12. (a0)*(b0+b2)*(c0+c1+c4+c5) + (a0)*(b0+b1+b2+b3)*(c3+c4+c5) + (a0)*(b0+b1+b3+b5)*(c0+c1+c2+c4+c5) + (a0)*(b0+b1+b2+b3+b5)*(c0+c1+c2+c4) + (a1)*(b0+b2+b4)*(c1+c2+c3+c5) + (a1)*(b0+b1+b2+b4)*(c1+c2+c3+c4) + (a0+a1)*(b0+b1)*(c1+c5) + (a0+a3)*(b0+b1+b2)*(c3) + (a1+a3)*(b1+b2)*(c3+c5) + (a0+a4)*(b2+b3+b4)*(c4) + (a1+a4)*(b0+b1+b2+b3+b4)*(c4) + (a0+a3+a4)*(b1)*(c4+c5)"
+}
+constrained_tensors {
+  index: 72
+  constraints: "\010\020"
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 19
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b0)*(c0+c1) + (a0)*(b0+b1+b2+b3+b5)*(c5) + (a1)*(b1)*(c1+c3) + (a1)*(b4)*(c4+c5) + (a0+a1)*(b0+b1)*(c1+c2+c4) + (a0+a1)*(b0+b1+b3+b4)*(c4) + (a2)*(b2+b3)*(c3+c4) + (a0+a2)*(b3)*(c3+c4+c5) + (a1+a2)*(b1+b2)*(c2+c3+c5) + (a0+a1+a2)*(b0+b1+b2)*(c2+c5) + (a1+a2+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 73
+  constraints: "\010 "
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 19
+    }
+  }
+  rank_upper_bound: 12
+  rank_upper_bound_proof: "rank=12. (a0)*(b0)*(c0+c2+c4) + (a0)*(b0+b2+b3+b5)*(c5) + (a1)*(b2+b3+b4)*(c4+c5) + (a0+a1)*(b1+b2+b4)*(c4) + (a2)*(b0+b2)*(c2+c5) + (a1+a2)*(b0+b1+b3)*(c3) + (a0+a1+a2)*(b0+b2+b3)*(c3+c5) + (a4)*(b0+b1)*(c1+c4+c5) + (a0+a4)*(b1)*(c1+c2+c3) + (a1+a4)*(b0)*(c1+c2+c3+c4+c5) + (a0+a1+a4)*(b0+b1+b2)*(c2+c3+c4) + (a1+a2+a4)*(b2)*(c2+c3+c4)"
+}
+constrained_tensors {
+  index: 74
+  constraints: "\010$"
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 19
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b5)*(c0+c2+c5) + (a0)*(b0+b5)*(c0+c2) + (a0+a1)*(b0+b2)*(c3) + (a2)*(b0+b2+b3)*(c2+c3+c4) + (a0+a2)*(b0+b1+b2+b3)*(c2+c3) + (a1+a2)*(b0+b1+b3)*(c2+c5) + (a0+a1+a2)*(b3)*(c2+c4) + (a2+a4)*(b0+b3+b4)*(c1+c2+c3+c4+c5) + (a0+a2+a4)*(b3+b4)*(c1+c2+c3+c4) + (a1+a2+a4)*(b0+b1+b3+b4)*(c1+c2+c3+c5) + (a0+a1+a2+a4)*(b1+b3+b4)*(c1+c2+c3)"
+}
+constrained_tensors {
+  index: 75
+  constraints: "\0100"
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 19
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a0)*(b0)*(c0+c1+c3) + (a0)*(b0+b1+b5)*(c5) + (a0+a1)*(b0+b2+b3)*(c2+c4) + (a2)*(b3)*(c3) + (a0+a2)*(b0+b1+b2+b3)*(c2+c3) + (a1+a2)*(b0+b1+b3)*(c2+c5) + (a0+a1+a2)*(b0+b2)*(c2+c3+c4) + (a2+a4)*(b0+b3+b4)*(c1+c2+c3+c4) + (a0+a2+a4)*(b3+b4)*(c1+c2+c3+c4+c5) + (a1+a2+a4)*(b1+b3+b4)*(c1+c2+c3) + (a0+a1+a2+a4)*(b0+b1+b3+b4)*(c1+c2+c3+c5)"
+}
+constrained_tensors {
+  index: 76
+  constraints: "\020 "
+  rank_lower_bound: 11
+  rank_lower_bound_proof {
+    degenerate_proof {
+      extra_constraint: 4
+      transformation {
+      }
+    }
+  }
+  rank_upper_bound: 12
+  rank_upper_bound_proof: "rank=12. (a0)*(b1+b2+b3+b4+b5)*(c0+c1+c2+c4+c5) + (a0)*(b0+b1+b2+b3+b4+b5)*(c0+c1+c2+c4) + (a1)*(b1)*(c1+c2+c5) + (a1)*(b0+b3+b4)*(c4) + (a0+a1)*(b0+b1)*(c1+c3+c4) + (a0+a1)*(b0+b1+b2+b3+b4)*(c4+c5) + (a2)*(b2)*(c2+c3+c4+c5) + (a0+a2)*(b0+b2)*(c2+c3+c5) + (a3)*(b0+b1+b2+b3)*(c3+c4) + (a0+a1+a3)*(b0+b2+b3)*(c3+c4+c5) + (a0+a2+a3)*(b0+b3)*(c3+c5) + (a0+a1+a2+a3)*(b1+b3)*(c3)"
+}
+constrained_tensors {
+  index: 77
+  constraints: "\001"
+  rank_lower_bound: 10
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 31
+    }
+  }
+  rank_upper_bound: 11
+  rank_upper_bound_proof: "rank=11. (a1)*(b0+b3)*(c1+c4) + (a1)*(b1+b4)*(c1+c2+c4+c5) + (a1)*(b1+b3+b4)*(c1+c2+c4) + (a2)*(b0+b1+b3)*(c2+c4+c5) + (a1+a2)*(b2)*(c3) + (a1+a2)*(b1+b3)*(c2+c4) + (a3)*(b0+b1+b2)*(c3+c4+c5) + (a2+a3)*(b1+b2)*(c3+c4) + (a4)*(b1)*(c4) + (a1+a2+a3+a4)*(b0+b1)*(c4+c5) + (a1+a4+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 78
+  constraints: "\002"
+  rank_lower_bound: 12
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 87
+    }
+  }
+  rank_upper_bound: 13
+  rank_upper_bound_proof: "rank=13. (a0)*(b0+b1+b4)*(c1+c2+c3+c4) + (a0)*(b1+b2+b5)*(c0+c2+c3+c4) + (a0)*(b0+b1+b2+b5)*(c0+c3+c5) + (a0)*(b0+b3+b5)*(c1+c3+c4) + (a0)*(b3+b4+b5)*(c1+c2+c3) + (a2)*(b3)*(c2+c3+c4+c5) + (a0+a2)*(b0+b2)*(c2) + (a0+a2)*(b2+b3)*(c2+c3+c4) + (a0+a3)*(b0+b1+b2)*(c3+c5) + (a2+a3)*(b1+b2)*(c3) + (a4)*(b0+b1)*(c4) + (a3+a4)*(b1)*(c4+c5) + (a3+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 79
+  constraints: "\004"
+  rank_lower_bound: 13
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 151
+    }
+  }
+  rank_upper_bound: 13
+  rank_upper_bound_proof: "rank=13. (a0)*(b0)*(c0+c2) + (a0)*(b0+b3)*(c2) + (a0)*(b1+b2+b3)*(c2+c3+c4) + (a1)*(b0+b1)*(c1+c3+c4) + (a0+a1)*(b1+b2+b3+b4)*(c4) + (a0+a3)*(b2)*(c3) + (a1+a3)*(b0+b2)*(c3+c5) + (a4)*(b1+b2+b4)*(c4+c5) + (a1+a4)*(b0+b2+b4)*(c4+c5) + (a3+a4)*(b1)*(c1+c2+c3+c4) + (a0+a1+a3+a4)*(b1)*(c1+c2+c3) + (a3+a4+a5)*(b0+b5)*(c5) + (a0+a3+a4+a5)*(b5)*(c5)"
+}
+constrained_tensors {
+  index: 80
+  constraints: "\010"
+  rank_lower_bound: 12
+  rank_lower_bound_proof {
+    backtracking_proof {
+      proof_size: 35
+    }
+  }
+  rank_upper_bound: 12
+  rank_upper_bound_proof: "rank=12. (a0)*(b0+b1+b2+b3+b4+b5)*(c5) + (a0+a1)*(b0+b1+b2+b3)*(c2) + (a2)*(b0+b1+b3)*(c2+c4+c5) + (a0+a2)*(b0+b1+b2)*(c2+c3+c4+c5) + (a1+a2)*(b3)*(c3+c4+c5) + (a0+a1+a2)*(b0+b2+b3)*(c2+c3+c5) + (a4)*(b1+b2+b4)*(c1+c3+c4+c5) + (a0+a4)*(b0+b1+b2+b4)*(c1+c3+c4) + (a1+a4)*(b2+b4)*(c1+c3) + (a0+a1+a4)*(b0+b2+b4)*(c1+c3+c5) + (a2+a4+a5)*(b0)*(c0+c2+c5) + (a0+a2+a4+a5)*(b0)*(c0+c2)"
+}
+constrained_tensors {
+  index: 81
+  constraints: "\020"
+  rank_lower_bound: 12
+  rank_lower_bound_proof {
+    degenerate_proof {
+      extra_constraint: 4
+      transformation {
+        store_elem: 16
+      }
+    }
+  }
+  rank_upper_bound: 13
+  rank_upper_bound_proof: "rank=13. (a0)*(b0)*(c0+c2+c3) + (a0)*(b1+b4)*(c1) + (a0)*(b0+b3+b5)*(c5) + (a1)*(b0+b1+b3)*(c4) + (a1)*(b0+b4)*(c1+c4+c5) + (a0+a1)*(b4)*(c1+c4) + (a2)*(b0+b1+b2+b3)*(c3) + (a0+a2)*(b2+b3)*(c3+c5) + (a3)*(b0+b1+b2)*(c2) + (a1+a3)*(b1+b2)*(c2+c4) + (a0+a2+a3)*(b0+b2)*(c2+c3+c5) + (a1+a2+a3)*(b2)*(c2+c3+c4) + (a1+a2+a3+a5)*(b0)*(c5)"
+}
+constrained_tensors {
+  index: 82
+  constraints: " "
+  rank_lower_bound: 12
+  rank_lower_bound_proof {
+    degenerate_proof {
+      extra_constraint: 4
+      transformation {
+        store_elem: 4
+      }
+    }
+  }
+  rank_upper_bound: 13
+  rank_upper_bound_proof: "rank=13. (a0)*(b0)*(c0+c1+c2+c3) + (a0)*(b3+b4)*(c1+c3) + (a0)*(b3+b5)*(c5) + (a1)*(b1+b3+b4)*(c1+c3+c4+c5) + (a0+a1)*(b0+b1+b3+b4)*(c1+c3+c4) + (a2)*(b2+b3)*(c2+c4) + (a0+a2)*(b0+b1+b2+b3)*(c2) + (a1+a2)*(b3)*(c2+c3) + (a0+a1+a2)*(b1+b3)*(c2+c3+c4+c5) + (a3)*(b1+b2)*(c3+c5) + (a1+a3)*(b0+b1+b2)*(c3) + (a0+a1+a4)*(b0+b1)*(c4) + (a0+a2+a3+a4)*(b1)*(c4+c5)"
+}
+constrained_tensors {
+  index: 83
+  rank_lower_bound: 13
+  rank_lower_bound_proof {
+    degenerate_proof {
+      extra_constraint: 4
+      transformation {
+        store_elem: 28
+      }
+    }
+  }
+  rank_upper_bound: 14
+  rank_upper_bound_proof: "rank=14. (a0)*(b1+b2+b4)*(c0+c2+c5) + (a0)*(b0+b1+b5)*(c0+c1+c3+c4+c5) + (a0)*(b2+b4+b5)*(c0+c1+c3+c4) + (a1)*(b2+b4)*(c1+c2+c3) + (a0+a1)*(b0+b2+b4)*(c1+c2+c3+c5) + (a2)*(b0+b1+b2+b3)*(c2+c5) + (a0+a2)*(b0+b2+b3)*(c2+c4) + (a1+a2)*(b0+b3)*(c2+c3) + (a0+a1+a2)*(b1+b3)*(c2+c3+c4) + (a2+a3)*(b0+b1+b2)*(c3) + (a1+a2+a3)*(b1+b2)*(c3+c5) + (a2+a4)*(b0+b1)*(c4) + (a1+a3+a4)*(b1)*(c4+c5) + (a1+a2+a5)*(b0)*(c5)"
+}

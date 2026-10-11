@@ -1,0 +1,68 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/encoding_semantics/Quotient.lean",
+      "source_sha256": "571503439513d2ac828cefd2527299ee48230345c70b6b013b9cdccf7908864c",
+      "olean": ".work/agent3/olean/T_6_2/encoding_semantics/Quotient.olean",
+      "olean_sha256": "3ffd1864d07c660350ce2dd1a4121e71190e42f6cb4bdf075310c40712c3487a",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "571503439513d2ac828cefd2527299ee48230345c70b6b013b9cdccf7908864c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/encoding_semantics/Quotient.olean",
+        "lean/T_6_2/encoding_semantics/Quotient.lean"
+      ],
+      "started_utc": "2026-10-11T01:43:03.467457+00:00",
+      "finished_utc": "2026-10-11T01:43:09.597250+00:00",
+      "stdout": "'TanukiT62.root_power_six' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.basis_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.quotient_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.coefficient_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.coefficient_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.genuine_quotient_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/encoding_semantics/LinearForms.lean",
+      "source_sha256": "38e8cada896bd23c5e2434eba9c1a2046b120fcd631d613044387c7f24292519",
+      "olean": ".work/agent3/olean/T_6_2/encoding_semantics/LinearForms.olean",
+      "olean_sha256": "fba39b98ce6f6dccceffb67a2cc4b3973cf12dcc06e329f37220b60f8f852a9e",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "38e8cada896bd23c5e2434eba9c1a2046b120fcd631d613044387c7f24292519",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/encoding_semantics/LinearForms.olean",
+        "lean/T_6_2/encoding_semantics/LinearForms.lean"
+      ],
+      "started_utc": "2026-10-11T01:44:04.540720+00:00",
+      "finished_utc": "2026-10-11T01:44:08.030486+00:00",
+      "stdout": "lean/T_6_2/encoding_semantics/LinearForms.lean:16:45: warning: This simp argument is unused:\n  ite_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Finset.sum_apply, Pi.single_apply, mul_ite]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiT62.LinearForms.functional_as_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/contraction_rank_constraints/Contraction.lean",
+      "source_sha256": "d502fd4da06bd0ae981ec7cacfe9c3b02a159e1f5d44246c4088ac1d2c4b959b",
+      "olean": ".work/agent3/olean/T_6_2/contraction_rank_constraints/Contraction.olean",
+      "olean_sha256": "f8f9056ef901b965849b4f34616693c1aabfe256973f25c350a2d68d992fba0c",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "d502fd4da06bd0ae981ec7cacfe9c3b02a159e1f5d44246c4088ac1d2c4b959b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/contraction_rank_constraints/Contraction.olean",
+        "lean/T_6_2/contraction_rank_constraints/Contraction.lean"
+      ],
+      "started_utc": "2026-10-11T01:44:13.899128+00:00",
+      "finished_utc": "2026-10-11T01:44:18.593676+00:00",
+      "stdout": "'TanukiT62.Contraction.contraction_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Contraction.contraction_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Contraction.mulVec_is_truncatedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Contraction.minor_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Genuine truncated quotient, ordinary linear-functional completeness, and first-input contraction/minor lemmas only; no rank bound or search outcome."
+}

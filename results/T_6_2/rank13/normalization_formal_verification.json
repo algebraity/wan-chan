@@ -1,0 +1,101 @@
+{
+  "started_utc": "2026-10-11T01:59:43.354420+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/unit_first_form_normalization/Unit.lean",
+      "source_sha256": "4fc751b8b092c665927a3746f165087a50efc85b14b69d14c499e53c67866461",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_6_2/olean/T_6_2/unit_first_form_normalization/Unit.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_6_2/unit_first_form_normalization/Unit.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T01:59:43.363852+00:00",
+      "checked_utc": "2026-10-11T02:00:09.101665+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "76d2629d760da33ad2544bb40e16f2a8240ad6ed5909575e072e1dbc246fb1f6",
+      "stdout": "'TanukiT62.UnitFirstForm.inverse_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n/hdd/math/wan-chan-ranks/lean/T_6_2/unit_first_form_normalization/Unit.lean:189:2: warning: Try `simp at he` instead of `simpa using he`\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n'TanukiT62.UnitFirstForm.masks_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.normalization_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.normalize_covector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.normalization_tensor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.transport_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.selected_product_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.normalize_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/T_6_2/unit_first_form_normalization/TailSorting.lean",
+      "source_sha256": "88d99800dec70a6caca905c5b350770a0df23bfa2aa9c3e5638c036446f72bf3",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_6_2/olean/T_6_2/unit_first_form_normalization/TailSorting.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_6_2/unit_first_form_normalization/TailSorting.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T02:00:09.107956+00:00",
+      "checked_utc": "2026-10-11T02:00:16.387271+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "84adb6b08e89a0cf397a7376b3a52af250577d77edc5a4c0b63117bd502ab5b6",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/T_6_2/unit_first_form_normalization/TailSorting.lean:46:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead\n/hdd/math/wan-chan-ranks/lean/T_6_2/unit_first_form_normalization/TailSorting.lean:48:10: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead\n'TanukiT62.TailSorting.sort_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/T_6_2/unit_first_form_normalization/Normalization.lean",
+      "source_sha256": "045c33329d72b07e461fe27cb131f3e50435aca269691aa771bbf7d0a33b36d9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_6_2/olean/T_6_2/unit_first_form_normalization/Normalization.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_6_2/unit_first_form_normalization/Normalization.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T02:00:16.392898+00:00",
+      "checked_utc": "2026-10-11T02:00:24.163493+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "ff8bdeabc9bdbe585399432f7f92931059cbfec1780311913fd4eb423b908c64",
+      "stdout": "'TanukiT62.NormalizedPacket.fixedFirst_exact' depends on axioms: [propext]\n'TanukiT62.NormalizedPacket.nonzeroClause_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NormalizedPacket.normalized_sorted_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NormalizedPacket.normalized_sorted_masks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NormalizedPacket.packet_preserves_solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/T_6_2/encoding_semantics/Quotient.lean",
+      "source_sha256": "571503439513d2ac828cefd2527299ee48230345c70b6b013b9cdccf7908864c",
+      "olean_sha256": "3ffd1864d07c660350ce2dd1a4121e71190e42f6cb4bdf075310c40712c3487a",
+      "audit": ".work/agent1/T_6_2/base_formal_verification.json",
+      "audit_sha256": "7e4a67d7b3abd1d0f4c9e011423ec048dfee06793fd19601f4e99ff77646278e"
+    },
+    {
+      "source": "lean/T_6_2/encoding_semantics/LinearForms.lean",
+      "source_sha256": "38e8cada896bd23c5e2434eba9c1a2046b120fcd631d613044387c7f24292519",
+      "olean_sha256": "2bd76cb61a9a5469101c4e02a80e51dfb9936efb0e27f3f8cb66fd8b852e5e10",
+      "audit": ".work/agent1/T_6_2/base_formal_verification.json",
+      "audit_sha256": "7e4a67d7b3abd1d0f4c9e011423ec048dfee06793fd19601f4e99ff77646278e"
+    },
+    {
+      "source": "lean/T_6_2/contraction_rank_constraints/Contraction.lean",
+      "source_sha256": "d502fd4da06bd0ae981ec7cacfe9c3b02a159e1f5d44246c4088ac1d2c4b959b",
+      "olean_sha256": "f8f9056ef901b965849b4f34616693c1aabfe256973f25c350a2d68d992fba0c",
+      "audit": ".work/agent1/T_6_2/base_formal_verification.json",
+      "audit_sha256": "7e4a67d7b3abd1d0f4c9e011423ec048dfee06793fd19601f4e99ff77646278e"
+    },
+    {
+      "source": "lean/C_6_2/encoding_semantics/Gates.lean",
+      "source_sha256": "bf97620cff2220413f42bcf4d386add50c0f9af7a0d393cfaebfe8c92a92d45d",
+      "olean_sha256": "c9c15fd0cf0ff7a32ee3be8b881524cc13e3bd03cb889630e9ccf91730b0ebd0",
+      "audit": "results/C_6_2/rank11/base_artifact_verification.json",
+      "audit_sha256": "8d77c5ec9da6711580f9115cc0f5b4a2b9893e101d113538c7819a5f1bc02d12"
+    },
+    {
+      "source": "lean/C_6_2/summand_sorting/Comparator.lean",
+      "source_sha256": "dac7d864f5881cd987bb8dba3a5a140b2350b76273f47e0d076828cf2ebf4790",
+      "olean_sha256": "4d84c483c815114590a8a5b4cc0768d83e22cf449c448a020ee3bcc540fa2a12",
+      "audit": "results/C_6_2/rank11/base_artifact_verification.json",
+      "audit_sha256": "8d77c5ec9da6711580f9115cc0f5b4a2b9893e101d113538c7819a5f1bc02d12"
+    }
+  ],
+  "scope": "Mathematical Lean sources and objects; executable numbering remains a separately reviewed implementation",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T02:00:24.164347+00:00"
+}

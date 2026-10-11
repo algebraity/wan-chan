@@ -1,0 +1,68 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/all_nonzero_contraction_weights/Data.lean",
+      "source_sha256": "be3c2eb6d291ab94874ecad5c98e694af421af0d87648e92d59920787385c122",
+      "olean": ".work/agent3/olean/T_6_2/all_nonzero_contraction_weights/Data.olean",
+      "olean_sha256": "6be05d6bd993e1e6632a2451a9452b6158525a79ae4e317e5d44877d4d263208",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "be3c2eb6d291ab94874ecad5c98e694af421af0d87648e92d59920787385c122",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/all_nonzero_contraction_weights/Data.olean",
+        "lean/T_6_2/all_nonzero_contraction_weights/Data.lean"
+      ],
+      "started_utc": "2026-10-11T02:52:18.794720+00:00",
+      "finished_utc": "2026-10-11T02:52:33.485741+00:00",
+      "stdout": "'TanukiT62.AllContractionWeights.inputMask_exhaustive' depends on axioms: [propext, Quot.sound]\n'TanukiT62.AllContractionWeights.least_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.AllContractionWeights.highest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.AllContractionWeights.reversal_coordinates' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/all_nonzero_contraction_weights/Minors.lean",
+      "source_sha256": "6772e364ad2d8e9b88de11d96d5bc6ed94f118babfddcb930563c5b85a100b57",
+      "olean": ".work/agent3/olean/T_6_2/all_nonzero_contraction_weights/Minors.olean",
+      "olean_sha256": "6edcb93c5dec3ad99fd1f00c60a51d460073ad72def04b6f251132eb8cf264f1",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "6772e364ad2d8e9b88de11d96d5bc6ed94f118babfddcb930563c5b85a100b57",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/all_nonzero_contraction_weights/Minors.olean",
+        "lean/T_6_2/all_nonzero_contraction_weights/Minors.lean"
+      ],
+      "started_utc": "2026-10-11T02:55:12.753974+00:00",
+      "finished_utc": "2026-10-11T02:55:32.801050+00:00",
+      "stdout": "'TanukiT62.AllContractionWeights.minor_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.AllContractionWeights.rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/all_nonzero_contraction_weights/Weights.lean",
+      "source_sha256": "d868a1b8797073445ba5c02a24ff15abd675bbe23ac6e679109ae7bae7b38a35",
+      "olean": ".work/agent3/olean/T_6_2/all_nonzero_contraction_weights/Weights.olean",
+      "olean_sha256": "f133540618a30f18551edb1bf0fab9e4e8962077dd60742e8ff45966c6a70930",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "d868a1b8797073445ba5c02a24ff15abd675bbe23ac6e679109ae7bae7b38a35",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/all_nonzero_contraction_weights/Weights.olean",
+        "lean/T_6_2/all_nonzero_contraction_weights/Weights.lean"
+      ],
+      "started_utc": "2026-10-11T02:58:33.172158+00:00",
+      "finished_utc": "2026-10-11T02:58:38.438370+00:00",
+      "stdout": "'TanukiT62.AllContractionWeights.first_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.AllContractionWeights.second_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.AllContractionWeights.reversal_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.AllContractionWeights.output_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Actual F2 truncated quotient multiplication: all 63 shifted invertible minors and first/second/output support counts for arbitrary ordinary formulas."
+}

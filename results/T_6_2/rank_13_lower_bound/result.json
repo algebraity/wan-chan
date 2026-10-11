@@ -1,0 +1,66 @@
+{
+  "algebra": "T_6_2 = F2[x]/(x^6)",
+  "tensor_dimensions": [
+    6,
+    6,
+    6
+  ],
+  "rank_kind": "ordinary tensor rank over F2; independent input covectors and actual output vectors",
+  "result_type": "independently proved ordinary tensor-rank lower bound",
+  "rank_lower_bound": 13,
+  "exact_rank_claimed": false,
+  "verification_status": "LEAN_APPROVED_AND_ROOT_FRESH_CHECKED",
+  "analytic_start_utc": null,
+  "analytic_start_note": "Exact initial analytic derivation start was not separately recorded.",
+  "manual_review_completed_utc": "2026-10-11T02:39:07.354237Z",
+  "root_kernel_check_started_utc": "2026-10-11T02:50:43.324268+00:00",
+  "root_kernel_check_finished_utc": "2026-10-11T02:54:54.263777+00:00",
+  "recorded_utc": "2026-10-11T02:58:46.831805Z",
+  "cdcl": {
+    "applicable": false,
+    "search_started_utc": null,
+    "search_stopped_utc": null,
+    "variables": null,
+    "clauses": null,
+    "note": "This bound is an analytic/kernel proof, not a CDCL outcome. The rank13 CDCL search is separate and ongoing."
+  },
+  "global_theorem": "TanukiT62.KerA2Exclusions.ordinary_length_at_least_thirteen",
+  "support_theorem": "TanukiT62.KerA2.ker_a2_support_at_least_thirteen",
+  "scope": "At least13 first factors active on ker(a2) in every full exact ordinary T6 formula of arbitrary length; support at most length yields global lower13. No standalone restricted-only rank13 or rank13 UNSAT claim.",
+  "proofs": [
+    "proofs/T_6_2/ker_a2_lower_bound/proof.md",
+    "proofs/T_6_2/ker_a2_exclusion_packet/proof.md",
+    "proofs/T_6_2/square_zero_pencil_bound/proof.md"
+  ],
+  "lean_sources": [
+    "lean/T_6_2/ker_a2_lower_bound/Induction.lean",
+    "lean/T_6_2/ker_a2_exclusion_packet/Exclusions.lean"
+  ],
+  "semantics": [
+    "lean/T_6_2/ker_a2_lower_bound/semantics.md",
+    "lean/T_6_2/ker_a2_exclusion_packet/semantics.md"
+  ],
+  "agent3_audits": [
+    "lean/T_6_2/ker_a2_lower_bound/verification.json",
+    "lean/T_6_2/ker_a2_exclusion_packet/verification.json"
+  ],
+  "root_audit": "results/T_6_2/rank13/ker_a2_packet_formal_verification.json",
+  "root_audit_sha256": "2b1c32649bbacb5b561a6ccc2813ed87ac8e9c4a9296de986e0908601b798d0a",
+  "fresh_kernel_sources": 8,
+  "reused_checked_dependencies": 5,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_lower_bound_used_as_trusted_premise": false,
+  "literature_provenance": "references/T_6_2/wang_2026/notes.md",
+  "associated_rank13_search": "results/T_6_2/rank13/result.md",
+  "associated_published_exclusion_packet": {
+    "id": "0005",
+    "sha256": "ed0881e98287c3b2a13ea7875febaad5cc5f888331757074b361579142e4d843",
+    "expected_total_variables": 5997,
+    "expected_total_clauses": 28556,
+    "note": "Separate live-search packet; these counts are not CDCL fields of the analytic lower-bound proof."
+  }
+}

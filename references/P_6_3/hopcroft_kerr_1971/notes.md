@@ -1,0 +1,9 @@
+# Hopcroft and Kerr (1971): product exchange lead
+
+Reviewed 11 October 2026. J. E. Hopcroft and L. R. Kerr, *On Minimizing the Number of Multiplications Necessary for Matrix Multiplication*, SIAM Journal on Applied Mathematics 20(1), pp. 30–36, January 1971, [DOI 10.1137/0120004](https://doi.org/10.1137/0120004). [Publisher record](https://epubs.siam.org/doi/10.1137/0120004). The earlier Cornell technical report is TR 69-44, September 1969, available through its [institutional record](https://hdl.handle.net/1813/5902).
+
+Wang's primary 2026 manuscript, Section 5.3, Lemma 2, attributes a product-basis exchange lemma to this paper: independent output bilinear forms that are themselves single products may be included literally among the products of an algorithm without increasing its length. This statement and its short vector-space exchange proof are printed in [Wang's manuscript](https://arxiv.org/html/2603.07280v11#S5.SS3). The exact original lemma text has not yet been inspected here; attribution is therefore reported as Wang's attribution, not an independently checked quotation from the 1971 article.
+
+For P_6(3), the extreme output forms a0*b0 and a5*b5 are independent literal products. This supplies a candidate existence normalization with both products selected. It does not force their entire output vectors to coordinate endpoints, because middle output coefficients can depend on either selected product. Any normalization used by the repository needs an independent analytic proof, zero-padding/permutation treatment and complete Lean verification; the outside lemma is not a correctness premise.
+
+The SIAM record retains copyright and a permission-request link, with no redistribution license established in this review. No paper copy is retained in this public directory. The Cornell technical-report record is an access location rather than a redistribution grant; any inspection copy remains private unless a suitable license is confirmed.

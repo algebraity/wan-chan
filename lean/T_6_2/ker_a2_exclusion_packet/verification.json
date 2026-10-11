@@ -1,0 +1,28 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/ker_a2_exclusion_packet/Exclusions.lean",
+      "source_sha256": "c910cd4d2d4a0c08b3f95620b2c0be0ae3a198c0b9908eefce84b84883ebea27",
+      "olean": ".work/agent3/olean/T_6_2/ker_a2_exclusion_packet/Exclusions.olean",
+      "olean_sha256": "a985c98dacede8f9d4ea60d5198e3bb9f1d67c75600ec07b7068d90e49e6a54b",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "c910cd4d2d4a0c08b3f95620b2c0be0ae3a198c0b9908eefce84b84883ebea27",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/ker_a2_exclusion_packet/Exclusions.olean",
+        "lean/T_6_2/ker_a2_exclusion_packet/Exclusions.lean"
+      ],
+      "started_utc": "2026-10-11T02:34:56.975763+00:00",
+      "finished_utc": "2026-10-11T02:35:13.188074+00:00",
+      "stdout": "'TanukiT62.KerA2Exclusions.ordinary_length_at_least_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.KerA2Exclusions.bad_normalizes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.KerA2Exclusions.no_first_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.KerA2Exclusions.no_second_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.KerA2Exclusions.no_output_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.KerA2Exclusions.mask_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.KerA2Exclusions.differentWord_exact' depends on axioms: [propext]\n'TanukiT62.KerA2Exclusions.packet_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Closedglobalordinarylower13, allrank13first/second/output forbiddenword exclusions, exact195 necessary sixliteralprimaryclauses; independentlyreviewedfullsupportsemanticchain andactualprimaryallocator calibration ofprivategeneratorproposal."
+}

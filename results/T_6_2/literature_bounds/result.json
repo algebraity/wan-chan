@@ -1,0 +1,77 @@
+{
+  "algebra": "T_6(2) = F2[x]/(x^6)",
+  "tensor_dimensions": [
+    6,
+    6,
+    6
+  ],
+  "rank_kind": "ordinary tensor rank over F2; independent input forms",
+  "result_type": "primary-literature interval assessment",
+  "reported_lower_bound": 13,
+  "reported_upper_bound": 14,
+  "exact_rank_claimed": false,
+  "status": "LITERATURE_REPORTED",
+  "review_started_utc": null,
+  "review_start_note": "Exact initial start was not separately recorded; review date 2026-10-11 UTC.",
+  "review_completed_utc": "2026-10-11T02:15:34.952039+00:00",
+  "primary_source": {
+    "author": "Chengu Wang",
+    "title": "Automated Lower Bounds for Bilinear Complexity over Finite Fields",
+    "arxiv_id": "2603.07280v11",
+    "version_date": "2026-08-29",
+    "source_type": "published author preprint; no journal venue on arXiv record",
+    "record_url": "https://arxiv.org/abs/2603.07280v11",
+    "text_url": "https://arxiv.org/html/2603.07280v11",
+    "lower_theorem": "Theorem 2",
+    "definition": "Section 1.2",
+    "table": "Appendix A, Table 6, PDF page 18, N=6 over F2",
+    "table_columns": {
+      "previous_lower": 12,
+      "own_lower": 13,
+      "upper": 14
+    }
+  },
+  "upper_attribution": {
+    "authors": [
+      "Murat Cenk",
+      "Ferruh \u00d6zbudak"
+    ],
+    "title": "Multiplication of polynomials modulo x^n",
+    "journal": "Theoretical Computer Science 412(29):3451\u20133462",
+    "year": 2011,
+    "doi": "10.1016/j.tcs.2011.02.031",
+    "metadata_url": "https://open.metu.edu.tr/handle/11511/30894",
+    "full_manuscript_examined": false
+  },
+  "repository_state_at_record": {
+    "upper14": "LEAN_APPROVED; results/T_6_2/rank_14_upper_bound/result.md",
+    "independent_lower13": "Complete analytic ker(a2) argument pending complete Agent 3 kernel/semantic approval; not counted as a checked lower bound here.",
+    "external_lower_used_as_trusted_premise": false,
+    "rank13_search": "Tracked separately in results/T_6_2/rank13."
+  },
+  "cdcl": {
+    "applicable": false,
+    "search_started_utc": null,
+    "search_stopped_utc": null,
+    "variables": null,
+    "clauses": null,
+    "note": "Literature assessment has no CDCL instance."
+  },
+  "references": [
+    "references/T_6_2/wang_2026/notes.md",
+    "references/T_6_2/cenk_ozbudak_2011/notes.md"
+  ],
+  "initial_repository_state_at_record": {
+    "upper14": "LEAN_APPROVED; results/T_6_2/rank_14_upper_bound/result.md",
+    "independent_lower13": "Complete analytic ker(a2) argument pending complete Agent 3 kernel/semantic approval; not counted as a checked lower bound here.",
+    "external_lower_used_as_trusted_premise": false,
+    "rank13_search": "Tracked separately in results/T_6_2/rank13."
+  },
+  "repository_state_current": {
+    "upper14": "LEAN_APPROVED; results/T_6_2/rank_14_upper_bound/result.md",
+    "independent_lower13": "LEAN_APPROVED_AND_ROOT_FRESH_CHECKED; results/T_6_2/rank_13_lower_bound/result.md",
+    "external_lower_used_as_trusted_premise": false,
+    "rank13_search": "Tracked separately in results/T_6_2/rank13."
+  },
+  "repository_state_updated_utc": "2026-10-11T02:58:46.831805Z"
+}

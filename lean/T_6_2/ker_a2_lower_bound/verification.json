@@ -1,0 +1,128 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/ker_a2_lower_bound/Support.lean",
+      "source_sha256": "c66b77ce0a0e23e081fc2dec125893fc7b512e92ba81977db86425dbcef19556",
+      "olean": ".work/agent3/olean/T_6_2/ker_a2_lower_bound/Support.olean",
+      "olean_sha256": "8547687999fd3300a2d9d9556b2c02cc3bb1502d0fa89ab1439ef15cd5bc9f65",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "c66b77ce0a0e23e081fc2dec125893fc7b512e92ba81977db86425dbcef19556",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/ker_a2_lower_bound/Support.olean",
+        "lean/T_6_2/ker_a2_lower_bound/Support.lean"
+      ],
+      "started_utc": "2026-10-11T02:18:38.053030+00:00",
+      "finished_utc": "2026-10-11T02:18:45.122570+00:00",
+      "stdout": "'TanukiT62.RestrictionSupport.strict_support_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.RestrictionSupport.coefficient_active_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.RestrictionSupport.lift_support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.RestrictionSupport.seven_plane_support_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.RestrictionSupport.three_space_support_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.RestrictionSupport.three_contraction_support_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/ker_a2_lower_bound/NativeBase.lean",
+      "source_sha256": "2bc87abd3c2c751e168a271271f74ecdab9cdbae7acad8ad56a19613b6bb468a",
+      "olean": ".work/agent3/olean/T_6_2/ker_a2_lower_bound/NativeBase.olean",
+      "olean_sha256": "bdb5f6aec00ec197b9118a6e784e8452114e77a51bf0fd81148a44c812dcc1fd",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "2bc87abd3c2c751e168a271271f74ecdab9cdbae7acad8ad56a19613b6bb468a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/ker_a2_lower_bound/NativeBase.olean",
+        "lean/T_6_2/ker_a2_lower_bound/NativeBase.lean"
+      ],
+      "started_utc": "2026-10-11T02:22:32.800199+00:00",
+      "finished_utc": "2026-10-11T02:23:08.560305+00:00",
+      "stdout": "'TanukiT62.NativeBase.minor_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NativeBase.minor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NativeBase.input_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/ker_a2_lower_bound/BaseLower.lean",
+      "source_sha256": "8a04df038dc0585f8f60d4f2f9852e15012b20ef121153cfc5d1c0e0efa01cb1",
+      "olean": ".work/agent3/olean/T_6_2/ker_a2_lower_bound/BaseLower.olean",
+      "olean_sha256": "2b27c26723348c88da8a0a9ef867763d521c9cc832638f76a06c8d009872030b",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "8a04df038dc0585f8f60d4f2f9852e15012b20ef121153cfc5d1c0e0efa01cb1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/ker_a2_lower_bound/BaseLower.olean",
+        "lean/T_6_2/ker_a2_lower_bound/BaseLower.lean"
+      ],
+      "started_utc": "2026-10-11T02:23:13.304772+00:00",
+      "finished_utc": "2026-10-11T02:23:27.215092+00:00",
+      "stdout": "'TanukiT62.NativeBase.averaging_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NativeBase.pencil_square_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NativeBase.pencil_unit_slice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NativeBase.pencil_second_slice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NativeBase.pencil_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NativeBase.base_support_at_least_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/ker_a2_lower_bound/Transport.lean",
+      "source_sha256": "c1baa82179ea2674bc2822d393aba30d560844bfef36466e2c6b2a3710f7ceec",
+      "olean": ".work/agent3/olean/T_6_2/ker_a2_lower_bound/Transport.olean",
+      "olean_sha256": "2d8ee598557c2f9f80729a369c9c49b6944575eee1e8a117ff9817cae99b8073",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "c1baa82179ea2674bc2822d393aba30d560844bfef36466e2c6b2a3710f7ceec",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/ker_a2_lower_bound/Transport.olean",
+        "lean/T_6_2/ker_a2_lower_bound/Transport.lean"
+      ],
+      "started_utc": "2026-10-11T02:23:28.872692+00:00",
+      "finished_utc": "2026-10-11T02:23:40.770865+00:00",
+      "stdout": "'TanukiT62.Transport48.coefficientNat_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Transport48.parity_coefficient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Transport48.transport_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/ker_a2_lower_bound/Rows.lean",
+      "source_sha256": "1f9dde3ec97455a03bc9ad371b7f86d299b323a31ca6b37357863e15c54cc99c",
+      "olean": ".work/agent3/olean/T_6_2/ker_a2_lower_bound/Rows.olean",
+      "olean_sha256": "bbc13c0cd4b39771b0d05764d859402db9082c89728f70333560470afc3c7407",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "1f9dde3ec97455a03bc9ad371b7f86d299b323a31ca6b37357863e15c54cc99c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/ker_a2_lower_bound/Rows.olean",
+        "lean/T_6_2/ker_a2_lower_bound/Rows.lean"
+      ],
+      "started_utc": "2026-10-11T02:29:47.185718+00:00",
+      "finished_utc": "2026-10-11T02:32:21.278272+00:00",
+      "stdout": "'TanukiT62.Transport48.rows_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Transport48.rows_tensor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Transport48.selected_row_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Transport48.transpose_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Transport48.dotNat_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Transport48.field_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.Transport48.field_selected_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/ker_a2_lower_bound/Induction.lean",
+      "source_sha256": "b435bae9db416658eb9e1aaf9fce44f5add8f7826cea98d6f7df139f3e77217e",
+      "olean": ".work/agent3/olean/T_6_2/ker_a2_lower_bound/Induction.olean",
+      "olean_sha256": "50090a7f99e7636f9e45a82ed13c185e0b3d093a9c4942da3fcbb0fd52c048f9",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "b435bae9db416658eb9e1aaf9fce44f5add8f7826cea98d6f7df139f3e77217e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/ker_a2_lower_bound/Induction.olean",
+        "lean/T_6_2/ker_a2_lower_bound/Induction.lean"
+      ],
+      "started_utc": "2026-10-11T02:33:46.615064+00:00",
+      "finished_utc": "2026-10-11T02:33:56.804691+00:00",
+      "stdout": "'TanukiT62.KerA2.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.KerA2.lift_parent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.KerA2.four_space_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.KerA2.ker_a2_support_at_least_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Complete arbitrary-length fullordinary T6 formula first-support\u226513 on ker(a2): generic support/pencil, actualnative14planes/twelve minors,48 sparse field transports and actualsupport/selection bridges, closed strictsupport induction. No standalone restricted-tensor rankclaim or rank13UNSAT claim."
+}

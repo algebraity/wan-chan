@@ -1,0 +1,33 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/local_factor_restriction/Restriction.lean",
+      "source_sha256": "5f88f25c17c632b80dc2338f9de89e676b182664afa31bd59920dc7c027f18d9",
+      "olean": ".work/agent3/olean/T_6_2/local_factor_restriction/Restriction.olean",
+      "olean_sha256": "7b08cd2fbc0e3523aa8cd7974f20fe5338784ad15985c5fcb51cb957b68d9b5f",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "5f88f25c17c632b80dc2338f9de89e676b182664afa31bd59920dc7c027f18d9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/local_factor_restriction/Restriction.olean",
+        "lean/T_6_2/local_factor_restriction/Restriction.lean"
+      ],
+      "started_utc": "2026-10-11T02:00:02.166874+00:00",
+      "finished_utc": "2026-10-11T02:00:15.910430+00:00",
+      "stdout": "'TanukiT62.LocalRestriction.mask_coupled_support_at_least_eight' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiT62.LocalRestriction.corrected_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.LocalRestriction.restriction_length_at_least_eight' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiT62.LocalRestriction.coupled_support_at_least_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "New actual truncated-target projection plus one rank-one correction to certified nativeB multiplication; at least8 terms with both low-four input restrictions nonzero, allr.",
+  "certified_dependencies": [
+    "lean/C_6_2/rank_12_lower_bound/Local.lean",
+    "lean/C_6_2/rank_12_lower_bound/Transport.lean"
+  ],
+  "dependency_verification": "lean/C_6_2/rank_12_lower_bound/verification.json"
+}

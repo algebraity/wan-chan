@@ -1,0 +1,28 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/square_zero_pencil_bound/Pencil.lean",
+      "source_sha256": "bec1a68dc5dab137c13920bed1f4feef8f4047e322dfe9356df90974d9019c0e",
+      "olean": ".work/agent3/olean/T_6_2/square_zero_pencil_bound/Pencil.olean",
+      "olean_sha256": "3e59a52ad6cb96c2ac20da35e523bb00564f2d19eb9eb1ba2afe7b9b6a1773c3",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "bec1a68dc5dab137c13920bed1f4feef8f4047e322dfe9356df90974d9019c0e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/square_zero_pencil_bound/Pencil.olean",
+        "lean/T_6_2/square_zero_pencil_bound/Pencil.lean"
+      ],
+      "started_utc": "2026-10-11T02:18:11.468382+00:00",
+      "finished_utc": "2026-10-11T02:18:24.010252+00:00",
+      "stdout": "'TanukiT62.SquareZeroPencil.three_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.SquareZeroPencil.three_matrix_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.SquareZeroPencil.pencil_active_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Unconditional generic actual-F2 linear operator/matrix square-zero rank inequality and ordinary two-slice active-support bound."
+}

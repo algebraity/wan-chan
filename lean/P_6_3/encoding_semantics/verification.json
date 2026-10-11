@@ -1,0 +1,68 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_3/encoding_semantics/Polynomial.lean",
+      "source_sha256": "ed36d15681c0b9c41e467a366e6158318fb0e7696658ed8ddf0d311da4558240",
+      "olean": ".work/agent3/olean/P_6_3/encoding_semantics/Polynomial.olean",
+      "olean_sha256": "78d0c6e75d6a2a957ebab7767592588ebb9afd80b056f02c30c8820d69d04b0d",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "ed36d15681c0b9c41e467a366e6158318fb0e7696658ed8ddf0d311da4558240",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/encoding_semantics/Polynomial.olean",
+        "lean/P_6_3/encoding_semantics/Polynomial.lean"
+      ],
+      "started_utc": "2026-10-11T03:29:56.080436+00:00",
+      "finished_utc": "2026-10-11T03:30:01.888843+00:00",
+      "stdout": "'TanukiP63.product_mem_output' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.polynomial_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.fullProduct_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.coefficient_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.coefficient_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.genuine_polynomial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/LinearForms.lean",
+      "source_sha256": "68e165abda90f561193d63fc166dbbf3e722af618edd21c4101334c0cb39c611",
+      "olean": ".work/agent3/olean/P_6_3/encoding_semantics/LinearForms.olean",
+      "olean_sha256": "7eb8429fc8846b3f8f0b7effbe739e5858058094e00fa998377847324f082c6c",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "68e165abda90f561193d63fc166dbbf3e722af618edd21c4101334c0cb39c611",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/encoding_semantics/LinearForms.olean",
+        "lean/P_6_3/encoding_semantics/LinearForms.lean"
+      ],
+      "started_utc": "2026-10-11T03:33:47.354148+00:00",
+      "finished_utc": "2026-10-11T03:33:53.138114+00:00",
+      "stdout": "'TanukiP63.LinearForms.functional_as_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.LinearForms.output_functional_as_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.LinearForms.scalar_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.LinearForms.scalar_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Gates.lean",
+      "source_sha256": "bbfc83df9f2bc40d529a9ddc36128057be5c42a98db36458dab265e4b574d740",
+      "olean": ".work/agent3/olean/P_6_3/encoding_semantics/Gates.olean",
+      "olean_sha256": "e71a5916bbaddfb63e0c6cc6cb0f6e42df9c14519804d0430854b8456cfb6aa4",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "bbfc83df9f2bc40d529a9ddc36128057be5c42a98db36458dab265e4b574d740",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/encoding_semantics/Gates.olean",
+        "lean/P_6_3/encoding_semantics/Gates.lean"
+      ],
+      "started_utc": "2026-10-11T03:37:26.661787+00:00",
+      "finished_utc": "2026-10-11T03:37:31.633902+00:00",
+      "stdout": "'TanukiP63.Ternary.domain_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.add_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.mul_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.read_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.add_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.mul_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Current public sources and corresponding objects passed fresh Lean kernel checks; no ternary CNF or lower-bound result is certified by this manifest."
+}

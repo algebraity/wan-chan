@@ -1,0 +1,33 @@
+{
+  "algebra": "P_6_3",
+  "field": 3,
+  "tensor_format": [
+    6,
+    6,
+    11
+  ],
+  "scope": "Ordinary full polynomial multiplication: degrees less than 6 produce all degrees 0 through 10.",
+  "status": "LEAN_CHECKED_UPPER_BOUND",
+  "rank_upper_bound": 15,
+  "exact_rank_claim": false,
+  "analytic_recorded_utc": "2026-10-11T03:33:26.635485+00:00",
+  "verification_started_utc": "2026-10-11T03:33:46.212300+00:00",
+  "verification_finished_utc": "2026-10-11T03:33:53.624194+00:00",
+  "verification": "Fresh public-path Lean kernel check, all 396 coefficients and genuine polynomial multiplication; standard axioms only.",
+  "native_exhaustive_confirmed_utc": "2026-10-11T03:36:08.463594+00:00",
+  "native_coefficient_identities": 396,
+  "native_interpolation_identities": 242,
+  "native_input_pairs": 531441,
+  "source_sha256": "84051fdf3aaad7749e90bfa207dc24a6119300e586603193d1b088be3b22e8e1",
+  "olean_sha256": "c8475519b27d9eda06a2b662a456457fe456010e690a1ca24fcf5611d52a4e26",
+  "witness_sha256": "7b2bd2754f21960a80fe985cb41fd8662a738c3390702e2160c93f91a72728dd",
+  "search_started_utc": null,
+  "search_stopped_utc": null,
+  "cdcl_variables": null,
+  "cdcl_clauses": null,
+  "cdcl_fields_reason": "Not applicable: constructive analytic upper-bound proof, no CDCL search.",
+  "proof": "../../../proofs/P_6_3/rank_15_upper_bound/proof.md",
+  "lean": "../../../lean/P_6_3/rank_15_upper_bound/Witness.lean",
+  "semantics": "../../../lean/P_6_3/rank_15_upper_bound/semantics.md",
+  "formal_audit": "../../../lean/P_6_3/rank_15_upper_bound/verification.json"
+}

@@ -1,0 +1,28 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_3/rank_15_upper_bound/Witness.lean",
+      "source_sha256": "84051fdf3aaad7749e90bfa207dc24a6119300e586603193d1b088be3b22e8e1",
+      "olean": ".work/agent3/olean/P_6_3/rank_15_upper_bound/Witness.olean",
+      "olean_sha256": "c8475519b27d9eda06a2b662a456457fe456010e690a1ca24fcf5611d52a4e26",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "84051fdf3aaad7749e90bfa207dc24a6119300e586603193d1b088be3b22e8e1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/P_6_3/rank_15_upper_bound/Witness.olean",
+        "lean/P_6_3/rank_15_upper_bound/Witness.lean"
+      ],
+      "started_utc": "2026-10-11T03:33:46.212300+00:00",
+      "finished_utc": "2026-10-11T03:33:53.624194+00:00",
+      "stdout": "'TanukiP63.Upper15.coefficients_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Upper15.all_products' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Upper15.genuine_products' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Upper15.ordinary_rank_at_most_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Current public sources and corresponding objects passed fresh Lean kernel checks; no ternary CNF or lower-bound result is certified by this manifest."
+}

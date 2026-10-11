@@ -1,0 +1,68 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/canonical_socle_normalization/TailPreserving.lean",
+      "source_sha256": "c6a454cb8056ab5749d87b513371a6038aaf3508bd06c7c10bea97f746fa6dd5",
+      "olean": ".work/agent3/olean/T_6_2/canonical_socle_normalization/TailPreserving.olean",
+      "olean_sha256": "96eeac2bcaf523b93bab597882b816639bec7aaa8dcee6690b6dc1d5b6d6b402",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "c6a454cb8056ab5749d87b513371a6038aaf3508bd06c7c10bea97f746fa6dd5",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/canonical_socle_normalization/TailPreserving.olean",
+        "lean/T_6_2/canonical_socle_normalization/TailPreserving.lean"
+      ],
+      "started_utc": "2026-10-11T02:26:40.474149+00:00",
+      "finished_utc": "2026-10-11T02:26:45.699833+00:00",
+      "stdout": "lean/T_6_2/canonical_socle_normalization/TailPreserving.lean:34:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead\nlean/T_6_2/canonical_socle_normalization/TailPreserving.lean:36:10: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead\n'TanukiT62.CanonicalSocleSorting.sort_tail_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/canonical_socle_normalization/Core.lean",
+      "source_sha256": "940a01db3e4c57c49bd779af0e807fdc27fa1340b4df959f7c6ba8f5a08b6409",
+      "olean": ".work/agent3/olean/T_6_2/canonical_socle_normalization/Core.olean",
+      "olean_sha256": "a647fea04b66936e26f9529ac230afe5b9351f37b2a19ea68cdcc3e3935978b1",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "940a01db3e4c57c49bd779af0e807fdc27fa1340b4df959f7c6ba8f5a08b6409",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/canonical_socle_normalization/Core.olean",
+        "lean/T_6_2/canonical_socle_normalization/Core.lean"
+      ],
+      "started_utc": "2026-10-11T02:26:57.641245+00:00",
+      "finished_utc": "2026-10-11T02:27:03.413300+00:00",
+      "stdout": "lean/T_6_2/canonical_socle_normalization/Core.lean:38:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\nlean/T_6_2/canonical_socle_normalization/Core.lean:30:53: warning: This simp argument is unused:\n  mul_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [canonicalFirst, canonicalSecond, canonicalOutput, Fin.cases_zero, Fin.cases_succ, dropTop,\n    \u2193reduceIte, zero_mul, Finset.sum_const_zero, add_zero]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiT62.CanonicalSocle.canonical_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.CanonicalSocle.canonical_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/canonical_socle_normalization/Packet.lean",
+      "source_sha256": "6e2230db056b19f3daebaf08b3d94ae2d34bd5ef8f758e262ae700fc8f8192f1",
+      "olean": ".work/agent3/olean/T_6_2/canonical_socle_normalization/Packet.olean",
+      "olean_sha256": "c34acd385f8412057497255338c8220faede360d0f169f73a02eb8f1f58c21c1",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "6e2230db056b19f3daebaf08b3d94ae2d34bd5ef8f758e262ae700fc8f8192f1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/canonical_socle_normalization/Packet.olean",
+        "lean/T_6_2/canonical_socle_normalization/Packet.lean"
+      ],
+      "started_utc": "2026-10-11T02:28:11.333961+00:00",
+      "finished_utc": "2026-10-11T02:28:17.345329+00:00",
+      "stdout": "'TanukiT62.CanonicalSocle.existence_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.CanonicalSocle.existence_masks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.CanonicalSocle.canonical_units' depends on axioms: [propext]\n'TanukiT62.CanonicalSocle.packet_preserves_solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Closed actual coefficient existence normalization to canonical selected(32,1,32), every tail first top coefficientzero, whole-tail sorting preserving that predicate, exact23 unit semantics and simultaneous extensions for comparators/coupled/monomial live packets."
+}

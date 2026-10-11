@@ -1,0 +1,1923 @@
+{
+  "status": "Exact corroborating minor certificate; pending complete Lean/semantic approval",
+  "algebra": "T_6_2 = F_2[x]/(x^6)",
+  "ordinary_factors_independent": true,
+  "families_by_minor_size": {
+    "6": 32,
+    "5": 16,
+    "4": 8,
+    "3": 4,
+    "2": 2,
+    "1": 1
+  },
+  "rows": [
+    {
+      "input_mask": 1,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 1,
+      "unit_inverse_mask": 1,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 32,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 2,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 1,
+      "unit_inverse_mask": 1,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "reversed_output_covector_mask": 16,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 3,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 3,
+      "unit_inverse_mask": 63,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        63,
+        62,
+        60,
+        56,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 48,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 4,
+      "least_set_bit": 2,
+      "rank_lower": 4,
+      "unit_mask": 1,
+      "unit_inverse_mask": 1,
+      "minor_rows": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_minor_columns": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "reversed_output_covector_mask": 8,
+      "reversed_output_rank_lower": 4
+    },
+    {
+      "input_mask": 5,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 5,
+      "unit_inverse_mask": 21,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        21,
+        42,
+        20,
+        40,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 40,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 6,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 3,
+      "unit_inverse_mask": 63,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        31,
+        30,
+        28,
+        24,
+        16
+      ],
+      "reversed_output_covector_mask": 24,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 7,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 7,
+      "unit_inverse_mask": 27,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        27,
+        54,
+        44,
+        24,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 56,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 8,
+      "least_set_bit": 3,
+      "rank_lower": 3,
+      "unit_mask": 1,
+      "unit_inverse_mask": 1,
+      "minor_rows": [
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2
+      ],
+      "inverse_minor_columns": [
+        1,
+        2,
+        4
+      ],
+      "reversed_output_covector_mask": 4,
+      "reversed_output_rank_lower": 3
+    },
+    {
+      "input_mask": 9,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 9,
+      "unit_inverse_mask": 9,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        9,
+        18,
+        36,
+        8,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 36,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 10,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 5,
+      "unit_inverse_mask": 21,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        21,
+        10,
+        20,
+        8,
+        16
+      ],
+      "reversed_output_covector_mask": 20,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 11,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 11,
+      "unit_inverse_mask": 23,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        23,
+        46,
+        28,
+        56,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 52,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 12,
+      "least_set_bit": 2,
+      "rank_lower": 4,
+      "unit_mask": 3,
+      "unit_inverse_mask": 63,
+      "minor_rows": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_minor_columns": [
+        15,
+        14,
+        12,
+        8
+      ],
+      "reversed_output_covector_mask": 12,
+      "reversed_output_rank_lower": 4
+    },
+    {
+      "input_mask": 13,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 13,
+      "unit_inverse_mask": 29,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        29,
+        58,
+        52,
+        40,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 44,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 14,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 7,
+      "unit_inverse_mask": 27,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        27,
+        22,
+        12,
+        24,
+        16
+      ],
+      "reversed_output_covector_mask": 28,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 15,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 15,
+      "unit_inverse_mask": 51,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        51,
+        38,
+        12,
+        24,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 60,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 16,
+      "least_set_bit": 4,
+      "rank_lower": 2,
+      "unit_mask": 1,
+      "unit_inverse_mask": 1,
+      "minor_rows": [
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1
+      ],
+      "inverse_minor_columns": [
+        1,
+        2
+      ],
+      "reversed_output_covector_mask": 2,
+      "reversed_output_rank_lower": 2
+    },
+    {
+      "input_mask": 17,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 17,
+      "unit_inverse_mask": 17,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        17,
+        34,
+        4,
+        8,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 34,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 18,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 9,
+      "unit_inverse_mask": 9,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        9,
+        18,
+        4,
+        8,
+        16
+      ],
+      "reversed_output_covector_mask": 18,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 19,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 19,
+      "unit_inverse_mask": 47,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        47,
+        30,
+        60,
+        56,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 50,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 20,
+      "least_set_bit": 2,
+      "rank_lower": 4,
+      "unit_mask": 5,
+      "unit_inverse_mask": 21,
+      "minor_rows": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_minor_columns": [
+        5,
+        10,
+        4,
+        8
+      ],
+      "reversed_output_covector_mask": 10,
+      "reversed_output_rank_lower": 4
+    },
+    {
+      "input_mask": 21,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 21,
+      "unit_inverse_mask": 5,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        5,
+        10,
+        20,
+        40,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 42,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 22,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 11,
+      "unit_inverse_mask": 23,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        23,
+        14,
+        28,
+        24,
+        16
+      ],
+      "reversed_output_covector_mask": 26,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 23,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 23,
+      "unit_inverse_mask": 11,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        11,
+        22,
+        44,
+        24,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 58,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 24,
+      "least_set_bit": 3,
+      "rank_lower": 3,
+      "unit_mask": 3,
+      "unit_inverse_mask": 63,
+      "minor_rows": [
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2
+      ],
+      "inverse_minor_columns": [
+        7,
+        6,
+        4
+      ],
+      "reversed_output_covector_mask": 6,
+      "reversed_output_rank_lower": 3
+    },
+    {
+      "input_mask": 25,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 25,
+      "unit_inverse_mask": 25,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        25,
+        50,
+        36,
+        8,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 38,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 26,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 13,
+      "unit_inverse_mask": 29,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        29,
+        26,
+        20,
+        8,
+        16
+      ],
+      "reversed_output_covector_mask": 22,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 27,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 27,
+      "unit_inverse_mask": 7,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        7,
+        14,
+        28,
+        56,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 54,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 28,
+      "least_set_bit": 2,
+      "rank_lower": 4,
+      "unit_mask": 7,
+      "unit_inverse_mask": 27,
+      "minor_rows": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_minor_columns": [
+        11,
+        6,
+        12,
+        8
+      ],
+      "reversed_output_covector_mask": 14,
+      "reversed_output_rank_lower": 4
+    },
+    {
+      "input_mask": 29,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 29,
+      "unit_inverse_mask": 13,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        13,
+        26,
+        52,
+        40,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 46,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 30,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 15,
+      "unit_inverse_mask": 51,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        19,
+        6,
+        12,
+        24,
+        16
+      ],
+      "reversed_output_covector_mask": 30,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 31,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 31,
+      "unit_inverse_mask": 35,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        35,
+        6,
+        12,
+        24,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 62,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 32,
+      "least_set_bit": 5,
+      "rank_lower": 1,
+      "unit_mask": 1,
+      "unit_inverse_mask": 1,
+      "minor_rows": [
+        5
+      ],
+      "minor_columns": [
+        0
+      ],
+      "inverse_minor_columns": [
+        1
+      ],
+      "reversed_output_covector_mask": 1,
+      "reversed_output_rank_lower": 1
+    },
+    {
+      "input_mask": 33,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 33,
+      "unit_inverse_mask": 33,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        33,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 33,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 34,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 17,
+      "unit_inverse_mask": 17,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        17,
+        2,
+        4,
+        8,
+        16
+      ],
+      "reversed_output_covector_mask": 17,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 35,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 35,
+      "unit_inverse_mask": 31,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        31,
+        62,
+        60,
+        56,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 49,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 36,
+      "least_set_bit": 2,
+      "rank_lower": 4,
+      "unit_mask": 9,
+      "unit_inverse_mask": 9,
+      "minor_rows": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_minor_columns": [
+        9,
+        2,
+        4,
+        8
+      ],
+      "reversed_output_covector_mask": 9,
+      "reversed_output_rank_lower": 4
+    },
+    {
+      "input_mask": 37,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 37,
+      "unit_inverse_mask": 53,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        53,
+        42,
+        20,
+        40,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 41,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 38,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 19,
+      "unit_inverse_mask": 47,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        15,
+        30,
+        28,
+        24,
+        16
+      ],
+      "reversed_output_covector_mask": 25,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 39,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 39,
+      "unit_inverse_mask": 59,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        59,
+        54,
+        44,
+        24,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 57,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 40,
+      "least_set_bit": 3,
+      "rank_lower": 3,
+      "unit_mask": 5,
+      "unit_inverse_mask": 21,
+      "minor_rows": [
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2
+      ],
+      "inverse_minor_columns": [
+        5,
+        2,
+        4
+      ],
+      "reversed_output_covector_mask": 5,
+      "reversed_output_rank_lower": 3
+    },
+    {
+      "input_mask": 41,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 41,
+      "unit_inverse_mask": 41,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        41,
+        18,
+        36,
+        8,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 37,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 42,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 21,
+      "unit_inverse_mask": 5,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        5,
+        10,
+        20,
+        8,
+        16
+      ],
+      "reversed_output_covector_mask": 21,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 43,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 43,
+      "unit_inverse_mask": 55,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        55,
+        46,
+        28,
+        56,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 53,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 44,
+      "least_set_bit": 2,
+      "rank_lower": 4,
+      "unit_mask": 11,
+      "unit_inverse_mask": 23,
+      "minor_rows": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_minor_columns": [
+        7,
+        14,
+        12,
+        8
+      ],
+      "reversed_output_covector_mask": 13,
+      "reversed_output_rank_lower": 4
+    },
+    {
+      "input_mask": 45,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 45,
+      "unit_inverse_mask": 61,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        61,
+        58,
+        52,
+        40,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 45,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 46,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 23,
+      "unit_inverse_mask": 11,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        11,
+        22,
+        12,
+        24,
+        16
+      ],
+      "reversed_output_covector_mask": 29,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 47,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 47,
+      "unit_inverse_mask": 19,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        19,
+        38,
+        12,
+        24,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 61,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 48,
+      "least_set_bit": 4,
+      "rank_lower": 2,
+      "unit_mask": 3,
+      "unit_inverse_mask": 63,
+      "minor_rows": [
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1
+      ],
+      "inverse_minor_columns": [
+        3,
+        2
+      ],
+      "reversed_output_covector_mask": 3,
+      "reversed_output_rank_lower": 2
+    },
+    {
+      "input_mask": 49,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 49,
+      "unit_inverse_mask": 49,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        49,
+        34,
+        4,
+        8,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 35,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 50,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 25,
+      "unit_inverse_mask": 25,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        25,
+        18,
+        4,
+        8,
+        16
+      ],
+      "reversed_output_covector_mask": 19,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 51,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 51,
+      "unit_inverse_mask": 15,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        15,
+        30,
+        60,
+        56,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 51,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 52,
+      "least_set_bit": 2,
+      "rank_lower": 4,
+      "unit_mask": 13,
+      "unit_inverse_mask": 29,
+      "minor_rows": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_minor_columns": [
+        13,
+        10,
+        4,
+        8
+      ],
+      "reversed_output_covector_mask": 11,
+      "reversed_output_rank_lower": 4
+    },
+    {
+      "input_mask": 53,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 53,
+      "unit_inverse_mask": 37,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        37,
+        10,
+        20,
+        40,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 43,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 54,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 27,
+      "unit_inverse_mask": 7,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        7,
+        14,
+        28,
+        24,
+        16
+      ],
+      "reversed_output_covector_mask": 27,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 55,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 55,
+      "unit_inverse_mask": 43,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        43,
+        22,
+        44,
+        24,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 59,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 56,
+      "least_set_bit": 3,
+      "rank_lower": 3,
+      "unit_mask": 7,
+      "unit_inverse_mask": 27,
+      "minor_rows": [
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2
+      ],
+      "inverse_minor_columns": [
+        3,
+        6,
+        4
+      ],
+      "reversed_output_covector_mask": 7,
+      "reversed_output_rank_lower": 3
+    },
+    {
+      "input_mask": 57,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 57,
+      "unit_inverse_mask": 57,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        57,
+        50,
+        36,
+        8,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 39,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 58,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 29,
+      "unit_inverse_mask": 13,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        13,
+        26,
+        20,
+        8,
+        16
+      ],
+      "reversed_output_covector_mask": 23,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 59,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 59,
+      "unit_inverse_mask": 39,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        39,
+        14,
+        28,
+        56,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 55,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 60,
+      "least_set_bit": 2,
+      "rank_lower": 4,
+      "unit_mask": 15,
+      "unit_inverse_mask": 51,
+      "minor_rows": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_minor_columns": [
+        3,
+        6,
+        12,
+        8
+      ],
+      "reversed_output_covector_mask": 15,
+      "reversed_output_rank_lower": 4
+    },
+    {
+      "input_mask": 61,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 61,
+      "unit_inverse_mask": 45,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        45,
+        26,
+        52,
+        40,
+        16,
+        32
+      ],
+      "reversed_output_covector_mask": 47,
+      "reversed_output_rank_lower": 6
+    },
+    {
+      "input_mask": 62,
+      "least_set_bit": 1,
+      "rank_lower": 5,
+      "unit_mask": 31,
+      "unit_inverse_mask": 35,
+      "minor_rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "inverse_minor_columns": [
+        3,
+        6,
+        12,
+        24,
+        16
+      ],
+      "reversed_output_covector_mask": 31,
+      "reversed_output_rank_lower": 5
+    },
+    {
+      "input_mask": 63,
+      "least_set_bit": 0,
+      "rank_lower": 6,
+      "unit_mask": 63,
+      "unit_inverse_mask": 3,
+      "minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_minor_columns": [
+        3,
+        6,
+        12,
+        24,
+        48,
+        32
+      ],
+      "reversed_output_covector_mask": 63,
+      "reversed_output_rank_lower": 6
+    }
+  ]
+}

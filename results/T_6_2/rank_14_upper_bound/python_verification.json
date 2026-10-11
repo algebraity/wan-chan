@@ -1,0 +1,23 @@
+{
+  "status": "CHECKED",
+  "command": [
+    "python3",
+    "proofs/T_6_2/rank_14_upper_bound/verify.py"
+  ],
+  "started_utc": "2026-10-11T02:14:45.571275+00:00",
+  "finished_utc": "2026-10-11T02:14:45.636348+00:00",
+  "exit_code": 0,
+  "stdout": "Verified 216 tensor coefficients and all 4096 ordered products.\n",
+  "stderr": "",
+  "source_sha256_before": {
+    "proofs/T_6_2/rank_14_upper_bound/witness.json": "0c85a03343e9fa121903bc738d2ad8d18b0d69e44f49ad1681af257dbfcfedee",
+    "proofs/T_6_2/rank_14_upper_bound/verify.py": "e9ec7176d5319e5e635b71417536d21119958c2e63d2e2722ee20063dfeb060f",
+    "lean/T_6_2/rank_14_upper_bound/Witness.lean": "b2ef8de5e7da8a95f64d34184e889e51dbc2355f54d92c3481c26a3a8dc4088d"
+  },
+  "source_sha256_after": {
+    "proofs/T_6_2/rank_14_upper_bound/witness.json": "0c85a03343e9fa121903bc738d2ad8d18b0d69e44f49ad1681af257dbfcfedee",
+    "proofs/T_6_2/rank_14_upper_bound/verify.py": "e9ec7176d5319e5e635b71417536d21119958c2e63d2e2722ee20063dfeb060f",
+    "lean/T_6_2/rank_14_upper_bound/Witness.lean": "b2ef8de5e7da8a95f64d34184e889e51dbc2355f54d92c3481c26a3a8dc4088d"
+  },
+  "scope": "216 actual F2 coefficients and all 4096 ordered products; independent corroboration, not a Lean premise."
+}

@@ -1,0 +1,28 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/tail_subspace_pair_clauses/Pairs.lean",
+      "source_sha256": "77b281da7b26ec904ebe496b4d0ee5c1c3824eca09a589ed290d23cc8284533c",
+      "olean": ".work/agent3/olean/T_6_2/tail_subspace_pair_clauses/Pairs.olean",
+      "olean_sha256": "a74dc8fed9059d1a66c4aabb4c05c4f48483c436fa46d369f53d8ace5944cec5",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "77b281da7b26ec904ebe496b4d0ee5c1c3824eca09a589ed290d23cc8284533c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/tail_subspace_pair_clauses/Pairs.olean",
+        "lean/T_6_2/tail_subspace_pair_clauses/Pairs.lean"
+      ],
+      "started_utc": "2026-10-11T03:01:40.042930+00:00",
+      "finished_utc": "2026-10-11T03:02:12.354678+00:00",
+      "stdout": "'TanukiT62.TailSubspacePairs.tail_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.TailSubspacePairs.tail_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.TailSubspacePairs.clause69_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.TailSubspacePairs.clause70_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.TailSubspacePairs.packet_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Complete actual-field support-to-tail counts and exact330 primary-bit pair clauses for canonical ordinary T6 formulas; generator numbering reviewed separately."
+}

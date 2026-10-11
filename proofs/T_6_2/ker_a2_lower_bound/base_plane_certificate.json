@@ -1,0 +1,1478 @@
+{
+  "scope": "Actual T6 first-input base planes; lower ranks have explicit invertible minors; square-zero normalization is ordinary output postcomposition.",
+  "ordinary_not_symmetric": true,
+  "rows": [
+    {
+      "z": 8,
+      "hyperplane_mask": 1,
+      "coordinate_basis_columns": [
+        2,
+        4
+      ],
+      "algebra_basis_columns": [
+        2,
+        8
+      ],
+      "nonzero_inputs": [
+        2,
+        8,
+        10
+      ],
+      "contraction_ranks": [
+        5,
+        3,
+        5
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            21,
+            10,
+            20,
+            8,
+            16
+          ]
+        }
+      ],
+      "support_lower": 7
+    },
+    {
+      "z": 8,
+      "hyperplane_mask": 2,
+      "coordinate_basis_columns": [
+        1,
+        4
+      ],
+      "algebra_basis_columns": [
+        1,
+        8
+      ],
+      "nonzero_inputs": [
+        1,
+        8,
+        9
+      ],
+      "contraction_ranks": [
+        6,
+        3,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        },
+        {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            9,
+            18,
+            36,
+            8,
+            16,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9,
+      "square_zero_pencil": {
+        "unit": 1,
+        "unit_inverse": 1,
+        "normalized_nilpotent": 8,
+        "nilpotent_matrix_columns": [
+          8,
+          16,
+          32,
+          0,
+          0,
+          0
+        ],
+        "nilpotent_rank_lower_minor": {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "z": 8,
+      "hyperplane_mask": 3,
+      "coordinate_basis_columns": [
+        3,
+        4
+      ],
+      "algebra_basis_columns": [
+        3,
+        8
+      ],
+      "nonzero_inputs": [
+        3,
+        8,
+        11
+      ],
+      "contraction_ranks": [
+        6,
+        3,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            63,
+            62,
+            60,
+            56,
+            48,
+            32
+          ]
+        },
+        {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            23,
+            46,
+            28,
+            56,
+            48,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9,
+      "square_zero_pencil": {
+        "unit": 3,
+        "unit_inverse": 63,
+        "normalized_nilpotent": 56,
+        "nilpotent_matrix_columns": [
+          56,
+          48,
+          32,
+          0,
+          0,
+          0
+        ],
+        "nilpotent_rank_lower_minor": {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            3,
+            6,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "z": 8,
+      "hyperplane_mask": 4,
+      "coordinate_basis_columns": [
+        1,
+        2
+      ],
+      "algebra_basis_columns": [
+        1,
+        2
+      ],
+      "nonzero_inputs": [
+        1,
+        2,
+        3
+      ],
+      "contraction_ranks": [
+        6,
+        5,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            63,
+            62,
+            60,
+            56,
+            48,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9
+    },
+    {
+      "z": 8,
+      "hyperplane_mask": 5,
+      "coordinate_basis_columns": [
+        5,
+        2
+      ],
+      "algebra_basis_columns": [
+        9,
+        2
+      ],
+      "nonzero_inputs": [
+        9,
+        2,
+        11
+      ],
+      "contraction_ranks": [
+        6,
+        5,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            9,
+            18,
+            36,
+            8,
+            16,
+            32
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            23,
+            46,
+            28,
+            56,
+            48,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9
+    },
+    {
+      "z": 8,
+      "hyperplane_mask": 6,
+      "coordinate_basis_columns": [
+        1,
+        6
+      ],
+      "algebra_basis_columns": [
+        1,
+        10
+      ],
+      "nonzero_inputs": [
+        1,
+        10,
+        11
+      ],
+      "contraction_ranks": [
+        6,
+        5,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            21,
+            10,
+            20,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            23,
+            46,
+            28,
+            56,
+            48,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9
+    },
+    {
+      "z": 8,
+      "hyperplane_mask": 7,
+      "coordinate_basis_columns": [
+        3,
+        6
+      ],
+      "algebra_basis_columns": [
+        3,
+        10
+      ],
+      "nonzero_inputs": [
+        3,
+        10,
+        9
+      ],
+      "contraction_ranks": [
+        6,
+        5,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            63,
+            62,
+            60,
+            56,
+            48,
+            32
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            21,
+            10,
+            20,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            9,
+            18,
+            36,
+            8,
+            16,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9
+    },
+    {
+      "z": 24,
+      "hyperplane_mask": 1,
+      "coordinate_basis_columns": [
+        2,
+        4
+      ],
+      "algebra_basis_columns": [
+        2,
+        24
+      ],
+      "nonzero_inputs": [
+        2,
+        24,
+        26
+      ],
+      "contraction_ranks": [
+        5,
+        3,
+        5
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            7,
+            6,
+            4
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            29,
+            26,
+            20,
+            8,
+            16
+          ]
+        }
+      ],
+      "support_lower": 7
+    },
+    {
+      "z": 24,
+      "hyperplane_mask": 2,
+      "coordinate_basis_columns": [
+        1,
+        4
+      ],
+      "algebra_basis_columns": [
+        1,
+        24
+      ],
+      "nonzero_inputs": [
+        1,
+        24,
+        25
+      ],
+      "contraction_ranks": [
+        6,
+        3,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        },
+        {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            7,
+            6,
+            4
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            25,
+            50,
+            36,
+            8,
+            16,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9,
+      "square_zero_pencil": {
+        "unit": 1,
+        "unit_inverse": 1,
+        "normalized_nilpotent": 24,
+        "nilpotent_matrix_columns": [
+          24,
+          48,
+          32,
+          0,
+          0,
+          0
+        ],
+        "nilpotent_rank_lower_minor": {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            7,
+            6,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "z": 24,
+      "hyperplane_mask": 3,
+      "coordinate_basis_columns": [
+        3,
+        4
+      ],
+      "algebra_basis_columns": [
+        3,
+        24
+      ],
+      "nonzero_inputs": [
+        3,
+        24,
+        27
+      ],
+      "contraction_ranks": [
+        6,
+        3,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            63,
+            62,
+            60,
+            56,
+            48,
+            32
+          ]
+        },
+        {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            7,
+            6,
+            4
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            7,
+            14,
+            28,
+            56,
+            48,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9,
+      "square_zero_pencil": {
+        "unit": 3,
+        "unit_inverse": 63,
+        "normalized_nilpotent": 8,
+        "nilpotent_matrix_columns": [
+          8,
+          16,
+          32,
+          0,
+          0,
+          0
+        ],
+        "nilpotent_rank_lower_minor": {
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "z": 24,
+      "hyperplane_mask": 4,
+      "coordinate_basis_columns": [
+        1,
+        2
+      ],
+      "algebra_basis_columns": [
+        1,
+        2
+      ],
+      "nonzero_inputs": [
+        1,
+        2,
+        3
+      ],
+      "contraction_ranks": [
+        6,
+        5,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            63,
+            62,
+            60,
+            56,
+            48,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9
+    },
+    {
+      "z": 24,
+      "hyperplane_mask": 5,
+      "coordinate_basis_columns": [
+        5,
+        2
+      ],
+      "algebra_basis_columns": [
+        25,
+        2
+      ],
+      "nonzero_inputs": [
+        25,
+        2,
+        27
+      ],
+      "contraction_ranks": [
+        6,
+        5,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            25,
+            50,
+            36,
+            8,
+            16,
+            32
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            7,
+            14,
+            28,
+            56,
+            48,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9
+    },
+    {
+      "z": 24,
+      "hyperplane_mask": 6,
+      "coordinate_basis_columns": [
+        1,
+        6
+      ],
+      "algebra_basis_columns": [
+        1,
+        26
+      ],
+      "nonzero_inputs": [
+        1,
+        26,
+        27
+      ],
+      "contraction_ranks": [
+        6,
+        5,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            29,
+            26,
+            20,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            7,
+            14,
+            28,
+            56,
+            48,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9
+    },
+    {
+      "z": 24,
+      "hyperplane_mask": 7,
+      "coordinate_basis_columns": [
+        3,
+        6
+      ],
+      "algebra_basis_columns": [
+        3,
+        26
+      ],
+      "nonzero_inputs": [
+        3,
+        26,
+        25
+      ],
+      "contraction_ranks": [
+        6,
+        5,
+        6
+      ],
+      "contraction_lower_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            63,
+            62,
+            60,
+            56,
+            48,
+            32
+          ]
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "inverse_columns": [
+            29,
+            26,
+            20,
+            8,
+            16
+          ]
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "inverse_columns": [
+            25,
+            50,
+            36,
+            8,
+            16,
+            32
+          ]
+        }
+      ],
+      "support_lower": 9
+    }
+  ]
+}

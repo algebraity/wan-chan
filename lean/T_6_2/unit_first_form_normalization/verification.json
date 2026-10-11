@@ -1,0 +1,73 @@
+{
+  "status": "CHECKED",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "scope": "Existential completeness of selected first-mask32, second constant bit1, nonzero output and tail-only unsigned comparisons for every ordinary13-term T6 formula; genuine unit isotopy and exact Boolean packet extension.",
+  "checks": [
+    {
+      "source": "lean/T_6_2/unit_first_form_normalization/Unit.lean",
+      "source_sha256": "4fc751b8b092c665927a3746f165087a50efc85b14b69d14c499e53c67866461",
+      "olean": ".work/agent3/olean/T_6_2/unit_first_form_normalization/Unit.olean",
+      "olean_sha256": "3e2304e0fc55ce342e61185023da60b29732c401e23dd9e40503fee0cb9ab793",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "4fc751b8b092c665927a3746f165087a50efc85b14b69d14c499e53c67866461",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/unit_first_form_normalization/Unit.olean",
+        "lean/T_6_2/unit_first_form_normalization/Unit.lean"
+      ],
+      "started_utc": "2026-10-11T01:54:33.515601+00:00",
+      "finished_utc": "2026-10-11T01:54:53.639941+00:00",
+      "stdout": "'TanukiT62.UnitFirstForm.inverse_product' depends on axioms: [propext, Classical.choice, Quot.sound]\nlean/T_6_2/unit_first_form_normalization/Unit.lean:189:2: warning: Try `simp at he` instead of `simpa using he`\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n'TanukiT62.UnitFirstForm.masks_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.normalization_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.normalize_covector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.normalization_tensor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.transport_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.selected_product_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.UnitFirstForm.normalize_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/unit_first_form_normalization/TailSorting.lean",
+      "source_sha256": "88d99800dec70a6caca905c5b350770a0df23bfa2aa9c3e5638c036446f72bf3",
+      "olean": ".work/agent3/olean/T_6_2/unit_first_form_normalization/TailSorting.olean",
+      "olean_sha256": "84adb6b08e89a0cf397a7376b3a52af250577d77edc5a4c0b63117bd502ab5b6",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "88d99800dec70a6caca905c5b350770a0df23bfa2aa9c3e5638c036446f72bf3",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/unit_first_form_normalization/TailSorting.olean",
+        "lean/T_6_2/unit_first_form_normalization/TailSorting.lean"
+      ],
+      "started_utc": "2026-10-11T01:48:53.842176+00:00",
+      "finished_utc": "2026-10-11T01:48:59.509360+00:00",
+      "stdout": "lean/T_6_2/unit_first_form_normalization/TailSorting.lean:46:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead\nlean/T_6_2/unit_first_form_normalization/TailSorting.lean:48:10: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead\n'TanukiT62.TailSorting.sort_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/unit_first_form_normalization/Normalization.lean",
+      "source_sha256": "045c33329d72b07e461fe27cb131f3e50435aca269691aa771bbf7d0a33b36d9",
+      "olean": ".work/agent3/olean/T_6_2/unit_first_form_normalization/Normalization.olean",
+      "olean_sha256": "ff8bdeabc9bdbe585399432f7f92931059cbfec1780311913fd4eb423b908c64",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "045c33329d72b07e461fe27cb131f3e50435aca269691aa771bbf7d0a33b36d9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/unit_first_form_normalization/Normalization.olean",
+        "lean/T_6_2/unit_first_form_normalization/Normalization.lean"
+      ],
+      "started_utc": "2026-10-11T01:56:40.271249+00:00",
+      "finished_utc": "2026-10-11T01:56:46.813870+00:00",
+      "stdout": "'TanukiT62.NormalizedPacket.fixedFirst_exact' depends on axioms: [propext]\n'TanukiT62.NormalizedPacket.nonzeroClause_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NormalizedPacket.normalized_sorted_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NormalizedPacket.normalized_sorted_masks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.NormalizedPacket.packet_preserves_solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "generic_dependency_audit": "results/C_6_2/rank11/base_artifact_verification.json",
+  "generic_dependency_sources": [
+    "lean/C_6_2/encoding_semantics/Gates.lean",
+    "lean/C_6_2/summand_sorting/Comparator.lean"
+  ]
+}

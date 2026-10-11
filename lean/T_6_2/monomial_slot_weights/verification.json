@@ -1,0 +1,48 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/monomial_slot_weights/Weights.lean",
+      "source_sha256": "4a2492e73b981325cf8a131d8dd50b202ceb527dbee7528a4b0b9405c5ba073d",
+      "olean": ".work/agent3/olean/T_6_2/monomial_slot_weights/Weights.olean",
+      "olean_sha256": "1ef67c75a1e442ab46a0ecdc90aed5a4703a22c51c2edc9901ecd34370a7f970",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "4a2492e73b981325cf8a131d8dd50b202ceb527dbee7528a4b0b9405c5ba073d",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/monomial_slot_weights/Weights.olean",
+        "lean/T_6_2/monomial_slot_weights/Weights.lean"
+      ],
+      "started_utc": "2026-10-11T02:03:45.857320+00:00",
+      "finished_utc": "2026-10-11T02:03:52.722655+00:00",
+      "stdout": "'TanukiT62.MonomialWeights.monomial_minor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.MonomialWeights.first_slot_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.MonomialWeights.second_slot_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.MonomialWeights.coefficient_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.MonomialWeights.output_slot_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/monomial_slot_weights/Clauses.lean",
+      "source_sha256": "c3f3441971ae9e6639384fbe5d90e5460abd8bbe1c049ee918c7f50fcc752a87",
+      "olean": ".work/agent3/olean/T_6_2/monomial_slot_weights/Clauses.olean",
+      "olean_sha256": "9192909eae1a2665c118f361d1cc20c292914cf0a3cb2e109da5ed3deede5020",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "c3f3441971ae9e6639384fbe5d90e5460abd8bbe1c049ee918c7f50fcc752a87",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/monomial_slot_weights/Clauses.olean",
+        "lean/T_6_2/monomial_slot_weights/Clauses.lean"
+      ],
+      "started_utc": "2026-10-11T02:17:52.127707+00:00",
+      "finished_utc": "2026-10-11T02:17:58.726646+00:00",
+      "stdout": "'TanukiT62.MonomialClauses.mask_bit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.MonomialClauses.clauses_of_true_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.MonomialClauses.first_clauses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.MonomialClauses.second_clauses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.MonomialClauses.output_clauses' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "All-length ordinary first/second/output coordinate weight bounds and exact thirteen-position primary bit/positive-subset clause bridge, including generator manual review."
+}

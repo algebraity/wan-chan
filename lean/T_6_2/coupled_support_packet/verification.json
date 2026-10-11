@@ -1,0 +1,88 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/T_6_2/local_factor_restriction/SubsetCardinality.lean",
+      "source_sha256": "619e1af28c63844c3f4de679d3bc3daeccd459abbc52248578b0281787442f80",
+      "olean": ".work/agent3/olean/T_6_2/local_factor_restriction/SubsetCardinality.olean",
+      "olean_sha256": "8be499b1e109ad6debb06325521e2d59d18fe93d65cdd1b08bd05bc7c49e30cd",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "619e1af28c63844c3f4de679d3bc3daeccd459abbc52248578b0281787442f80",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/local_factor_restriction/SubsetCardinality.olean",
+        "lean/T_6_2/local_factor_restriction/SubsetCardinality.lean"
+      ],
+      "started_utc": "2026-10-11T02:03:58.123790+00:00",
+      "finished_utc": "2026-10-11T02:04:03.837982+00:00",
+      "stdout": "lean/T_6_2/local_factor_restriction/SubsetCardinality.lean:27:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n'TanukiT62.SubsetCardinality.clauses_iff_false_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.SubsetCardinality.thirteen_six_iff_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.SubsetCardinality.twelve_five_iff_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/coupled_support_packet/TailCardinality.lean",
+      "source_sha256": "8a9a8a6ba4e2f5f0de23b166f4568c31c46f82c4d437e69912f0fffaf89415dd",
+      "olean": ".work/agent3/olean/T_6_2/coupled_support_packet/TailCardinality.olean",
+      "olean_sha256": "f83a9f8460429af5f615bc78107a7de0e14d238944ba003faa6b27fb3ee43254",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "8a9a8a6ba4e2f5f0de23b166f4568c31c46f82c4d437e69912f0fffaf89415dd",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/coupled_support_packet/TailCardinality.olean",
+        "lean/T_6_2/coupled_support_packet/TailCardinality.lean"
+      ],
+      "started_utc": "2026-10-11T02:06:16.762178+00:00",
+      "finished_utc": "2026-10-11T02:06:21.783748+00:00",
+      "stdout": "lean/T_6_2/coupled_support_packet/TailCardinality.lean:24:13: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n'TanukiT62.CoupledTailCardinality.tail_support_at_least_eight' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiT62.CoupledTailCardinality.five_subset_clauses' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/coupled_support_packet/Clauses.lean",
+      "source_sha256": "b85e81aadc0ac6ed2a845df82c432dcc1016519f4d9a7476c9003c655c50a1df",
+      "olean": ".work/agent3/olean/T_6_2/coupled_support_packet/Clauses.olean",
+      "olean_sha256": "8eb94565da4f034d53aa80aef18b3f82bdd7de0f5afbc6cfc13380f44c146ecb",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "b85e81aadc0ac6ed2a845df82c432dcc1016519f4d9a7476c9003c655c50a1df",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/coupled_support_packet/Clauses.olean",
+        "lean/T_6_2/coupled_support_packet/Clauses.lean"
+      ],
+      "started_utc": "2026-10-11T02:06:15.664142+00:00",
+      "finished_utc": "2026-10-11T02:06:23.408034+00:00",
+      "stdout": "'TanukiT62.CoupledClauses.flagClauses_exact' depends on axioms: [propext]\n'TanukiT62.CoupledClauses.lowWord_bits' depends on axioms: [propext]\n'TanukiT62.CoupledClauses.canonical_flag' depends on axioms: [propext]\n'TanukiT62.CoupledClauses.five_clause_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/T_6_2/coupled_support_packet/Link.lean",
+      "source_sha256": "87661ad9af2539e1277bd3489c81eb5ae98b3bb7b1a48ef45738a2bf2b6d885c",
+      "olean": ".work/agent3/olean/T_6_2/coupled_support_packet/Link.olean",
+      "olean_sha256": "fa7f1caa6b95efe782ec3f0db4b7a63c6c5593f04a8d0efe0e182382e235f315",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "87661ad9af2539e1277bd3489c81eb5ae98b3bb7b1a48ef45738a2bf2b6d885c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/T_6_2/coupled_support_packet/Link.olean",
+        "lean/T_6_2/coupled_support_packet/Link.lean"
+      ],
+      "started_utc": "2026-10-11T02:09:24.004140+00:00",
+      "finished_utc": "2026-10-11T02:09:27.971918+00:00",
+      "stdout": "'TanukiT62.CoupledPacket.packet_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT62.CoupledPacket.packet_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "scope": "Exact18-clause coupled membership, selected-index0 deletion, twelve-tail support\u22658, every5-distinct-positive subset and closed fresh-flag extension for normalized ordinaryT6 formulas; no exhaustive count enumeration."
+}
