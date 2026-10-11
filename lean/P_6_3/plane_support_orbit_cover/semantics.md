@@ -1,7 +1,9 @@
 # Explicit cover of the retained plane-support bounds
 
-Status: new literal witness data promoted byte for byte after independent
-manual API and native reload review. Elaboration and each actual finite field
+Status: new literal witness data promoted after independent manual API and
+native reload review. Shared Nat constructors replace repeated per-record
+index proofs. Every representative literal and every cover triple is retained
+exactly. Elaboration and each actual finite field
 check are recorded separately in [verification.json](verification.json).
 This export itself proves no whole cover theorem, tensor rank result, or
 Boolean packet approval.
@@ -46,3 +48,13 @@ The numeric and typed source hashes are recorded in the manifest.
 
 Matching complete analytic proof:
 [proof.md](../../../proofs/P_6_3/plane_support_orbit_cover/proof.md).
+
+The optimized constructor accepts Nat codes and creates indices using
+`% 526` and `% 48` with shared proven bounds. The independent payload
+comparison verifies all raw codes were already bounded and all records are
+retained. Final kernel checks inspect every actual typed source, transport
+and field embedding; they do not assume the native comparison as a theorem.
+All 48 transports and output-left-inverse identities are separately kernel
+checked in [CompactTransportChecks.lean](../natural_product_transport_check/CompactTransportChecks.lean).
+The failed scaffolding check and stopped repeated-proof build are retained
+separately and contribute no proof evidence.

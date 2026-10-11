@@ -1,0 +1,54 @@
+{
+  "status": "LITERAL_DATA_KERNEL_ELABORATED_FINITE_FIELD_CHECKS_PENDING",
+  "source": "lean/P_6_3/three_support_orbit_cover/ThreeCoverData.lean",
+  "source_sha256": "29cfa8b8f866440bc4be29a7864b9108557be9159792dca359380e69b5350ce3",
+  "promotion_source": ".work/agent2_recovery/P_6_3/ThreeCoverDataNat.lean",
+  "promotion_source_sha256": "29cfa8b8f866440bc4be29a7864b9108557be9159792dca359380e69b5350ce3",
+  "promotion_byte_identical": true,
+  "original_typed_export": ".work/agent4/P_6_3/ThreeCoverData.lean",
+  "original_typed_export_sha256": "91f3278f352a938682941500187730e1990ae89cb2c46b1d7ccb412bdcef4b3e",
+  "numeric_export": ".work/agent4/P_6_3/ThreeCoverData.json",
+  "numeric_export_sha256": "81695b2fb7a16e49aba084f705cf2cb28578d956a5b58f4acb2b71b74ab047d8",
+  "native_reload_audit": ".work/agent4/P_6_3/three_support_orbit_cover_reload_audit.json",
+  "native_reload_audit_sha256": "4c89cc47c30be43428d8ffd9d575792195e231aef2a538b1f96bf4051d76da19",
+  "constructor_payload_audit": ".work/agent2_recovery/P_6_3/nat_cover_constructor_payload_audit.json",
+  "constructor_payload_audit_sha256": "2f91721f696489763d011f882ea3dfe129ef2b035e6268f50d763c5fd5c97084",
+  "scope": {
+    "selected_original_source_indices": 1510,
+    "original_target_indices": 13800,
+    "target_containment_field_entries": 248400,
+    "selected_source_plane_embedding_field_entries": 235560
+  },
+  "public_data_elaboration": {
+    "source": "lean/P_6_3/three_support_orbit_cover/ThreeCoverData.lean",
+    "source_sha256": "29cfa8b8f866440bc4be29a7864b9108557be9159792dca359380e69b5350ce3",
+    "source_sha256_after": "29cfa8b8f866440bc4be29a7864b9108557be9159792dca359380e69b5350ce3",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/ThreeCoverData.olean",
+      "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/ThreeCoverData.lean"
+    ],
+    "object": ".work/agent3/olean/P_6_3/three_support_orbit_cover/ThreeCoverData.olean",
+    "object_sha256": "0632a7d595c161cf96151c82c0acc4bb0f9d9acb86f03b1e63d18957c1c87581",
+    "exitcode": 0,
+    "started_utc": "2026-10-11T05:13:59.832664+00:00",
+    "finished_utc": "2026-10-11T05:15:15.876202+00:00",
+    "elapsed_seconds": 76.04354667197913,
+    "max_rss_kb": 3962240,
+    "stdout": "",
+    "stderr": "",
+    "kernel_decide_only": true
+  },
+  "actual_selected_source_averaging_checks": "PENDING",
+  "actual_target_inclusion_checks": "PENDING",
+  "exact_target_support_theorems": "PENDING",
+  "actual_transport_checks": {
+    "status": "ALL48_KERNEL_CHECKED",
+    "root_audit": "results/P_6_3/rank14/all_transports_formal_verification.json"
+  },
+  "unused_target_averaging_fields": "No premise: inherited support uses only selected original source averaging, actual source-to-target containment and threshold dominance.",
+  "search_packet_approval": false,
+  "independent_constructor_semantic_review": "results/P_6_3/rank14/nat_cover_constructor_semantic_review.json"
+}

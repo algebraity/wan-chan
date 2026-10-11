@@ -1,0 +1,200 @@
+{
+  "started_utc": "2026-10-11T05:09:01.964057+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_3/encoding_semantics/Polynomial.lean",
+      "source_sha256": "ed36d15681c0b9c41e467a366e6158318fb0e7696658ed8ddf0d311da4558240",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/encoding_semantics/Polynomial.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/encoding_semantics/Polynomial.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:09:01.970291+00:00",
+      "checked_utc": "2026-10-11T05:09:08.710892+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "78d0c6e75d6a2a957ebab7767592588ebb9afd80b056f02c30c8820d69d04b0d",
+      "stdout": "'TanukiP63.product_mem_output' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.polynomial_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.fullProduct_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.coefficient_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.coefficient_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.genuine_polynomial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/LinearForms.lean",
+      "source_sha256": "68e165abda90f561193d63fc166dbbf3e722af618edd21c4101334c0cb39c611",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/encoding_semantics/LinearForms.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/encoding_semantics/LinearForms.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:09:08.713152+00:00",
+      "checked_utc": "2026-10-11T05:09:15.284325+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "7eb8429fc8846b3f8f0b7effbe739e5858058094e00fa998377847324f082c6c",
+      "stdout": "'TanukiP63.LinearForms.functional_as_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.LinearForms.output_functional_as_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.LinearForms.scalar_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.LinearForms.scalar_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Gates.lean",
+      "source_sha256": "bbfc83df9f2bc40d529a9ddc36128057be5c42a98db36458dab265e4b574d740",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/encoding_semantics/Gates.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/encoding_semantics/Gates.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:09:15.285245+00:00",
+      "checked_utc": "2026-10-11T05:09:21.306411+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e71a5916bbaddfb63e0c6cc6cb0f6e42df9c14519804d0430854b8456cfb6aa4",
+      "stdout": "'TanukiP63.Ternary.domain_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.add_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.mul_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.read_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.add_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Ternary.mul_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/activity_cap_permutation/ActivityPermutation.lean",
+      "source_sha256": "89e1b4c95d16c3815703ad7486b74863c5e6acf00b1d6c6e50bb7886131e919f",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/activity_cap_permutation/ActivityPermutation.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/activity_cap_permutation/ActivityPermutation.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:09:21.317215+00:00",
+      "checked_utc": "2026-10-11T05:09:28.387259+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "c7f934ee2e660fc402b35fc259e0f44622d2af0e81b7fea51c5633855d8d4744",
+      "stdout": "'TanukiP63.Support.activity_count_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.activity_cap_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.activity_cap_of_permuted_row_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedInterfaces.lean",
+      "source_sha256": "9e7e64a1ad83d29e0669195963b3e0e041ae4267e50cd1da137153343bd41bc5",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedInterfaces.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedInterfaces.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:09:28.518356+00:00",
+      "checked_utc": "2026-10-11T05:09:34.486283+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "9ea5409994fbf377bbe79cd6d09c3e9a6ceb2413c71e93695e200f56d22bc052",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedInterfaces.lean:63:50: warning: Variable name `he` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _he\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'TanukiP63.Support.CompactAssembly.nat_matrix_mul_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.CompactAssembly.compact_seed_scope_of_nat_check' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.Support.CompactAssembly.compact_three_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.CompactAssembly.compact_seed_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/P_6_3/encoding_semantics/SumChain.lean",
+      "source_sha256": "d13dfe512d02b3a0c12e82cbbc3cc91f180b9b29c15999fc6a920dd1d365260b",
+      "olean_sha256": "9d59ea7d2d6cd54927b23d537ba9cdab08c23f661af114be7967aa9282e32563",
+      "audit": "results/P_6_3/rank14/base_formal_verification.json",
+      "audit_sha256": "819a145fadd397efb16a2f1e4149bbae9ce572cd99b7e81fa727301b0384c930"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Circuit.lean",
+      "source_sha256": "137b9eda6fced2c2b5ad7cea850e3fe56ff327523eb12f8ed6c8f8a69b7555df",
+      "olean_sha256": "11ac3fb92cb7b340dc5ee23d129a54aa2418bdaaf67ee679edda933e381c0b07",
+      "audit": "results/P_6_3/rank14/base_formal_verification.json",
+      "audit_sha256": "819a145fadd397efb16a2f1e4149bbae9ce572cd99b7e81fa727301b0384c930"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/ZeroPadding.lean",
+      "source_sha256": "a61c20df2b2b1b0b8ea2e0286eea467c9153fb50b601b88dcc37ddc3b1129f6a",
+      "olean_sha256": "f86d30fdad96e2c291aa8462f21ca30cb274101141b643d8df6ed1a11378a125",
+      "audit": "results/P_6_3/rank14/base_complete_formal_verification.json",
+      "audit_sha256": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Complete.lean",
+      "source_sha256": "e8818e44a4a2463afca3f0af0ffbbf43f31d3cbc7de35c4a74b178779e4c60c8",
+      "olean_sha256": "e6156500ef42e9cf23d1e4194170ae55de04f5598f388cf36354241b3dcfd895",
+      "audit": "results/P_6_3/rank14/base_complete_formal_verification.json",
+      "audit_sha256": "250fa996ae43e916b517d10a50b8db7da4743d8e74cb6cf00277272fe4e6e6c9"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/Support.lean",
+      "source_sha256": "1190d92e9a3131f3f99d32394cd7a37c7121a829c8742bbd7e5417956be69fdd",
+      "olean_sha256": "7a0f3b225c4914d0afa4898bf7287486dccc476fa9e76434bc6072f61118dc41",
+      "audit": "results/P_6_3/rank14/monomial_input_tail_support_formal_verification.json",
+      "audit_sha256": "e14cd9393bef8cd9ddd3fc7e273f0d858946c9df0377b50641bd7da4c4ab6893"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/Averaging.lean",
+      "source_sha256": "0d0b4e0eca54e14debce54be8b0caf9fd679b04721e22ae0843e5d05fe4fb523",
+      "olean_sha256": "903291e6c8685f77090bf09f4f62b81771d1b1b100d43932d10b932f54b233eb",
+      "audit": "results/P_6_3/rank14/monomial_input_tail_support_formal_verification.json",
+      "audit_sha256": "e14cd9393bef8cd9ddd3fc7e273f0d858946c9df0377b50641bd7da4c4ab6893"
+    },
+    {
+      "source": "lean/P_6_3/activity_cap_transfer/ActivityTransfer.lean",
+      "source_sha256": "ba5a9585e54aba3937852198393f7254949853841e8bac981dad44e8cd5ae8ba",
+      "olean_sha256": "20bf42ddda8bd1782d6aefc922abd8a52451b06549425b0e197066fe68618c8b",
+      "audit": "results/P_6_3/rank14/generic_support_formal_verification.json",
+      "audit_sha256": "e33b5e9a1237b2b2c697b1242be36b538b9431b28c33519b831a31e6b3712d4a"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/Planes.lean",
+      "source_sha256": "ff3f8aa0e3371a2de8a2ff59d14429333fa440ca4266bd29b7547b8e51bc214c",
+      "olean_sha256": "385b9c1400707e24cc1ca28d5a081539f3ce8681cd7201ec7eeb88a7e0abf716",
+      "audit": "results/P_6_3/rank14/sparse_minor_generic_formal_verification.json",
+      "audit_sha256": "a174319e385ec77edaf4774f49a77353f0650461323947fab549f32223eb67c8"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupportData.lean",
+      "source_sha256": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef",
+      "olean_sha256": "1e58a683b827374d25b6ee06aee85377176a4a464f171618a336ff856a75a982",
+      "audit": "results/P_6_3/rank14/sparse_minor_generic_formal_verification.json",
+      "audit_sha256": "a174319e385ec77edaf4774f49a77353f0650461323947fab549f32223eb67c8"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/FiniteInterfaces.lean",
+      "source_sha256": "bbebcdff67411ce998c2dcb198ad1a684923fce6fff1e06287a97042b2efb4cd",
+      "olean_sha256": "08499d1abff6f87196cb9b48e346f6844b85919f0569b1d019f35a3a37b8da35",
+      "audit": "results/P_6_3/rank14/sparse_minor_generic_formal_verification.json",
+      "audit_sha256": "a174319e385ec77edaf4774f49a77353f0650461323947fab549f32223eb67c8"
+    },
+    {
+      "source": "lean/P_6_3/sparse_product_minor_check/SparseMinorCheck.lean",
+      "source_sha256": "3a70f64729bd37cd9e4e67cb48263dcb35710d60bdfd91694ddedd92c4164cd0",
+      "olean_sha256": "5bb65c89cf55ba0d2eaf97c9d903c00e4f02cc2f4f3e2a140200de77a7a1ada2",
+      "audit": "results/P_6_3/rank14/sparse_minor_generic_formal_verification.json",
+      "audit_sha256": "a174319e385ec77edaf4774f49a77353f0650461323947fab549f32223eb67c8"
+    },
+    {
+      "source": "lean/P_6_3/sparse_product_minor_check/NatMatrixEquality.lean",
+      "source_sha256": "15e64d117a9dc2ca190d3e4066c6f05d8357a3d890073cce4b12cfc4c42f876f",
+      "olean_sha256": "53571a3c9d600d2b6d577935cb5b5ae34697200d57a37aea4022b56f1775df61",
+      "audit": "results/P_6_3/rank14/plane_cover_generic_formal_verification.json",
+      "audit_sha256": "954c43b7f7151a71f83a96f07a0781e5786a9b142cc50e9234c956e2f3ac87c4"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel3Activity.lean",
+      "source_sha256": "e6fc769cac9c367e382e40262098124af9b2aa9b6307827ca156b2fb1ea8ac50",
+      "olean_sha256": "cda6656c0f1c87c75cf157abad23e38b1a0daf3552eff4f267ad31236edbc79c",
+      "audit": "results/P_6_3/rank14/transport_and_activity_formal_verification.json",
+      "audit_sha256": "c813177570224456d4072d3c5451f773d9d82ee1ea3162b50a9d1c711b67840f"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CanonicalKernel4Activity.lean",
+      "source_sha256": "4c433fd6d575697e1aa1981832a3111c738cf13bcb57d6ebb184d1f9625db0be",
+      "olean_sha256": "3c200f819dc0cc4092d77e634aa809f74cbb945a2af0ab363d4d3fcc8d2f9452",
+      "audit": "results/P_6_3/rank14/transport_and_activity_formal_verification.json",
+      "audit_sha256": "c813177570224456d4072d3c5451f773d9d82ee1ea3162b50a9d1c711b67840f"
+    }
+  ],
+  "scope": "Mathematical Lean sources and objects; executable numbering remains a separately reviewed implementation",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T05:09:34.487157+00:00"
+}

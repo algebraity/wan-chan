@@ -1,0 +1,180 @@
+{
+  "status": "MATHEMATICAL_FINITE_CERTIFICATE_ROUTE_COMPLETE_KERNEL_CLOSURE_PENDING",
+  "reviewed_utc": "2026-10-11T05:12:16.973189+00:00",
+  "reviewer": "Agent 4",
+  "new_mathematical_gap_found": false,
+  "ordinary_full6_by6_to11_over_F3": true,
+  "native_evidence_is_not_kernel_approval": true,
+  "rank15_declared": false,
+  "search_packet_approval": false,
+  "cdcl_variables": null,
+  "cdcl_clauses": null,
+  "review_report_sha256": "2ebe01c4b7fe0945b8fca42d3dd749f393120c8bcdee2c3ba6c7c228eb218b75",
+  "proof_bindings": {
+    "proofs/P_6_3/same_color_support_rank_15/proof.md": "d62f751328104873f3fa8ad77c04790478e4d9a72234ee2016408f9bc83f46e4",
+    "proofs/P_6_3/plane_support_orbit_cover/proof.md": "b6f54f8c98aa6c92ece3026303c7033b3d445402f00639a4071c19cbdd366756",
+    "proofs/P_6_3/d_family_activity_alignment/proof.md": "175ceff880ac98bbd119ee50d7b610121a3ccfa390015b8a1c64bc4b1e00e522",
+    "proofs/P_6_3/three_support_orbit_cover/proof.md": "36091e7173a2ada92334379008e2e1b18ed860303877752b9551f0319c3dafbe",
+    "proofs/P_6_3/factor_class_capacity/proof.md": "df5c02fbfd0942c9036a78e6cac288f6964e79cae9b55b8fcca1aef78977cf46"
+  },
+  "native_audits": {
+    "compact_certificate_audit.json": {
+      "retained_path": ".work/agent4/P_6_3/compact_certificate_audit.json",
+      "sha256": "4fa353f902d78489e56e0e85f6cd7ee5d6708177b8064bcc033f11726633757a",
+      "summary": {
+        "status": "INDEPENDENT_EXACT_COMPACT_EXPORT_AUDIT_PASSED_PENDING_LEAN",
+        "started_utc": "2026-10-11T04:03:11.344205+00:00",
+        "finished_utc": "2026-10-11T04:03:12.548056+00:00",
+        "seconds": 1.2038595711346716,
+        "scope": "Actual field matrix ranks and both-direction minor inverse identities; all local kernel incidences, all polynomial transports and complete hyperplane containment cover. Not a Lean theorem.",
+        "planes": 946,
+        "seeds": 9,
+        "seed_three_sums": [
+          476,
+          475,
+          476,
+          476,
+          475,
+          476,
+          474,
+          476,
+          435
+        ],
+        "transport_count": 48,
+        "hyperplane_cover_count": 364,
+        "certificate_sha256": "8cf2999bd7459649795da92de0c86326f5f98e0dabba8f87844bbbc0a2cca6d7",
+        "all_checks_passed": true
+      }
+    },
+    "same_color_exact_audit.json": {
+      "retained_path": ".work/agent4/P_6_3/same_color_exact_audit.json",
+      "sha256": "794fdd78204775f283733b2b33089ea19f50d863814ddfa98357001d9f690310",
+      "summary": {
+        "status": "INDEPENDENT_EXACT_SAME_COLOR_EXPORT_AUDIT_PASSED_PENDING_LEAN",
+        "scope": "All actual F3 minor/inverse, explicit embedding/activity, transport and conditional same-color pair coverage identities. No Gaussian elimination generator correctness, graph completeness or native certificate correctness is a Lean premise.",
+        "started_utc": "2026-10-11T04:18:00.650161+00:00",
+        "finished_utc": "2026-10-11T04:18:19.048610+00:00",
+        "seconds": 18.398482483113185,
+        "planes": 10706,
+        "three_spaces": 13800,
+        "seeds": 492,
+        "pairs": 16218,
+        "projective_words": 364,
+        "plane_rank_distribution": {
+          "7": 114,
+          "10": 2846,
+          "9": 1029,
+          "8": 348,
+          "11": 6369
+        },
+        "seed_three_sum_distribution": {
+          "474": 41,
+          "475": 71,
+          "476": 337,
+          "473": 25,
+          "472": 13,
+          "471": 5
+        },
+        "distinct_exact_three_families": 1,
+        "distinct_exact_four_families": 422,
+        "all_actual_field_inverses_and_embeddings_checked": true,
+        "all_actual_field_activity_caps_checked": true,
+        "all_conditionally_required_pairs_checked": true,
+        "certificate_sha256": "7faf39ea81b1db19a9a6db99e4963cf7f7ae1e77c8379551f612243090c385c4"
+      }
+    },
+    "plane_support_orbit_cover_reload_audit.json": {
+      "retained_path": ".work/agent4/P_6_3/plane_support_orbit_cover_reload_audit.json",
+      "sha256": "111ee733e7c1e4df41bd4141a7b9cacedf17f299c6235a659b801d2af39c3cc9",
+      "summary": {
+        "status": "INDEPENDENT_SERIALIZED_SCOPE_AUDIT_PASSED_PENDING_LEAN",
+        "started_utc": "2026-10-11T04:48:40.599560+00:00",
+        "finished_utc": "2026-10-11T04:48:42.991451+00:00",
+        "seconds": 2.391975871985778,
+        "certificate_sha256": "5b55f6fd900f0ae91eb4e9cd157886af29920effcf23f4b0828275f4e8d216b3",
+        "typed_source_sha256": "15154cc175c53c7f35b9b7e33a2757b4e76dca4a6bd271c513dd644540ba3ecd",
+        "reviewer_script_sha256": "68aa6c67c0b9832c06c0c7f347d634d533312d4adf05039da68856ff4a56c292",
+        "source_bindings": {
+          "proofs/P_6_3/compact_support_averaging_lower_bound/certificate.json": "8cf2999bd7459649795da92de0c86326f5f98e0dabba8f87844bbbc0a2cca6d7",
+          ".work/agent2_recovery/P_6_3/SameColorSupportData.json": "7faf39ea81b1db19a9a6db99e4963cf7f7ae1e77c8379551f612243090c385c4",
+          "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupportData.lean": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef",
+          "lean/P_6_3/same_color_support_rank_15/SameColorSupportData.lean": "d31234678ee2c82a5f10567ca34c498f6599af5950dfe32474e00d7912bdf3b6"
+        },
+        "representatives": 526,
+        "original_target_entries": 11652,
+        "actual_containment_entries": 139824,
+        "orbit_or_rref_algorithm_used": false,
+        "typed_literal_export_matches_json": true,
+        "source_target_orientation": "P*source[a]=sum_b W[a,b]*target[b]",
+        "all_numeric_thresholds_and_finite_scopes_checked": true,
+        "no_lean_or_solver_launched": true
+      }
+    },
+    "d_family_alignment_reload_audit.json": {
+      "retained_path": ".work/agent4/P_6_3/d_family_alignment_reload_audit.json",
+      "sha256": "d9e1316aea067481fcd195db717fff89abf8b71db0bbaeb31ac14ec3b806ef67",
+      "summary": {
+        "status": "INDEPENDENT_SAVED_D_ALIGNMENT_AUDIT_PASSED_PENDING_LEAN",
+        "started_utc": "2026-10-11T04:52:45.301842+00:00",
+        "finished_utc": "2026-10-11T04:52:46.993586+00:00",
+        "seconds": 1.6917522770818323,
+        "certificate_sha256": "9675459fdadb42a3977d027d410dd0e5a276c5b2461df8f201421a5bf10c64f5",
+        "typed_source_sha256": "5c71a5067149465face246464671b8f1e262ed8cd723fdb2104a909fe3158e53",
+        "reviewer_sha256": "ebef1a9ad3542c8ee15126910e158440ea438a69a8952eec44998ac223a9b39b",
+        "source_bindings": {
+          ".work/agent2_recovery/P_6_3/SameColorSupportData.json": "7faf39ea81b1db19a9a6db99e4963cf7f7ae1e77c8379551f612243090c385c4",
+          "lean/P_6_3/same_color_support_rank_15/SameColorSupportData.lean": "d31234678ee2c82a5f10567ca34c498f6599af5950dfe32474e00d7912bdf3b6",
+          "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupportData.lean": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef"
+        },
+        "all13800_original_index_bindings_checked": true,
+        "actual_field_entry_equalities": 1076400,
+        "all13800_original_typed_constructor_words_checked": true,
+        "sole_unique_permutation_is_identity": true,
+        "both_inverse_laws_checked": true,
+        "typed_constants_match_all_json_selectors": true,
+        "no_generator_or_row_reduction_used": true,
+        "field_function_equality_in_lean_still_pending": true,
+        "no_solver_or_compiler_launched": true
+      }
+    },
+    "three_support_orbit_cover_reload_audit.json": {
+      "retained_path": ".work/agent4/P_6_3/three_support_orbit_cover_reload_audit.json",
+      "sha256": "4c89cc47c30be43428d8ffd9d575792195e231aef2a538b1f96bf4051d76da19",
+      "summary": {
+        "status": "INDEPENDENT_SAVED_THREE_COVER_AUDIT_PASSED_PENDING_LEAN",
+        "started_utc": "2026-10-11T04:57:49.040256+00:00",
+        "finished_utc": "2026-10-11T04:57:51.623973+00:00",
+        "seconds": 2.5837295569945127,
+        "source_bindings": {
+          ".work/agent2_recovery/P_6_3/SameColorSupportData.json": "7faf39ea81b1db19a9a6db99e4963cf7f7ae1e77c8379551f612243090c385c4",
+          "lean/P_6_3/same_color_support_rank_15/SameColorSupportData.lean": "d31234678ee2c82a5f10567ca34c498f6599af5950dfe32474e00d7912bdf3b6",
+          "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupportData.lean": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef",
+          ".work/agent4/P_6_3/PlaneCoverData.json": "5b55f6fd900f0ae91eb4e9cd157886af29920effcf23f4b0828275f4e8d216b3"
+        },
+        "certificate_sha256": "81695b2fb7a16e49aba084f705cf2cb28578d956a5b58f4acb2b71b74ab047d8",
+        "typed_source_sha256": "91f3278f352a938682941500187730e1990ae89cb2c46b1d7ccb412bdcef4b3e",
+        "reviewer_sha256": "2ca6b41dfb32be0f7b79b0edccca16e8da5773fdfae945d77e93145bc045c213",
+        "original_targets": 13800,
+        "original_source_representatives": 1510,
+        "target_actual_containment_entries": 248400,
+        "source_actual_plane_embedding_entries": 235560,
+        "all_source_canonical_D_codes_checked": true,
+        "all_source_sum_thresholds_and_index_bounds_checked": true,
+        "all_numeric_lower_dominance_checked": true,
+        "typed_original_index_and_cover_exports_match": true,
+        "no_orbit_or_rref_algorithm_used": true,
+        "no_compiler_or_solver_launched": true
+      }
+    }
+  },
+  "remaining_kernel_obligations": [
+    "representative plane inverse identities",
+    "all plane and three source-image-in-target inclusions and numeric dominance",
+    "selected nested source embeddings and integer thresholds",
+    "D and C activity-family field scope",
+    "all 492 seed support conclusions",
+    "complete hyperplane and same-color pair lookup/annihilation scopes",
+    "normalized nonzero actual F3/Trit classification and capacities",
+    "final closed ordinary lower15 composition"
+  ]
+}

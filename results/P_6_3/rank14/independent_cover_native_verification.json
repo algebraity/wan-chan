@@ -1,0 +1,54 @@
+{
+  "status": "NATIVE_COVER_RELOADS_PASSED_LEAN_PENDING",
+  "scope": "Fresh independent reload of immutable original numerical and typed exports. No formal certificate, rank conclusion, search approval, compiler or solver invocation. Promoted constructor changes retain their separate audits.",
+  "checks": [
+    {
+      "status": "INDEPENDENT_SERIALIZED_SCOPE_AUDIT_PASSED_PENDING_LEAN",
+      "started_utc": "2026-10-11T05:12:56.542615+00:00",
+      "finished_utc": "2026-10-11T05:12:58.819991+00:00",
+      "seconds": 2.2773893820121884,
+      "certificate_sha256": "5b55f6fd900f0ae91eb4e9cd157886af29920effcf23f4b0828275f4e8d216b3",
+      "typed_source_sha256": "15154cc175c53c7f35b9b7e33a2757b4e76dca4a6bd271c513dd644540ba3ecd",
+      "reviewer_script_sha256": "68aa6c67c0b9832c06c0c7f347d634d533312d4adf05039da68856ff4a56c292",
+      "source_bindings": {
+        "proofs/P_6_3/compact_support_averaging_lower_bound/certificate.json": "8cf2999bd7459649795da92de0c86326f5f98e0dabba8f87844bbbc0a2cca6d7",
+        ".work/agent2_recovery/P_6_3/SameColorSupportData.json": "7faf39ea81b1db19a9a6db99e4963cf7f7ae1e77c8379551f612243090c385c4",
+        "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupportData.lean": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef",
+        "lean/P_6_3/same_color_support_rank_15/SameColorSupportData.lean": "d31234678ee2c82a5f10567ca34c498f6599af5950dfe32474e00d7912bdf3b6"
+      },
+      "representatives": 526,
+      "original_target_entries": 11652,
+      "actual_containment_entries": 139824,
+      "orbit_or_rref_algorithm_used": false,
+      "typed_literal_export_matches_json": true,
+      "source_target_orientation": "P*source[a]=sum_b W[a,b]*target[b]",
+      "all_numeric_thresholds_and_finite_scopes_checked": true,
+      "no_lean_or_solver_launched": true
+    },
+    {
+      "status": "INDEPENDENT_SAVED_THREE_COVER_AUDIT_PASSED_PENDING_LEAN",
+      "started_utc": "2026-10-11T05:12:58.972849+00:00",
+      "finished_utc": "2026-10-11T05:13:01.791019+00:00",
+      "seconds": 2.818191129947081,
+      "source_bindings": {
+        ".work/agent2_recovery/P_6_3/SameColorSupportData.json": "7faf39ea81b1db19a9a6db99e4963cf7f7ae1e77c8379551f612243090c385c4",
+        "lean/P_6_3/same_color_support_rank_15/SameColorSupportData.lean": "d31234678ee2c82a5f10567ca34c498f6599af5950dfe32474e00d7912bdf3b6",
+        "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupportData.lean": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef",
+        ".work/agent4/P_6_3/PlaneCoverData.json": "5b55f6fd900f0ae91eb4e9cd157886af29920effcf23f4b0828275f4e8d216b3"
+      },
+      "certificate_sha256": "81695b2fb7a16e49aba084f705cf2cb28578d956a5b58f4acb2b71b74ab047d8",
+      "typed_source_sha256": "91f3278f352a938682941500187730e1990ae89cb2c46b1d7ccb412bdcef4b3e",
+      "reviewer_sha256": "2ca6b41dfb32be0f7b79b0edccca16e8da5773fdfae945d77e93145bc045c213",
+      "original_targets": 13800,
+      "original_source_representatives": 1510,
+      "target_actual_containment_entries": 248400,
+      "source_actual_plane_embedding_entries": 235560,
+      "all_source_canonical_D_codes_checked": true,
+      "all_source_sum_thresholds_and_index_bounds_checked": true,
+      "all_numeric_lower_dominance_checked": true,
+      "typed_original_index_and_cover_exports_match": true,
+      "no_orbit_or_rref_algorithm_used": true,
+      "no_compiler_or_solver_launched": true
+    }
+  ]
+}

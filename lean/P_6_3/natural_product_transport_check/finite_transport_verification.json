@@ -1,0 +1,41 @@
+{
+  "status": "CHECKED_COMPLETE_48_ACTUAL_TRANSPORTS_AND_OUTPUT_LEFT_INVERSES",
+  "scope": "All48 original transforms:19008 actual full-product coefficient identities and48 original outputInverse*output=I11 identities. Input inverse matrices are not claimed or needed.",
+  "source": "lean/P_6_3/natural_product_transport_check/CompactTransportChecks.lean",
+  "source_sha256": "91b06541f9e45c6013f7cf605dfa3c9927c96d6de2e7f6a624a7bd40987d954c",
+  "promotion_byte_identical": true,
+  "original_kernel_audit": ".work/agent3/finite_closure/compact_transport_checks.json",
+  "original_kernel_audit_sha256": "a425a5ef442febcb0b40c1f6e927bf3018c788b821797e18c4f8d7fa8121906b",
+  "original_kernel_check": {
+    "source": ".work/agent3/finite_closure/CompactTransportChecks.lean",
+    "source_sha256": "91b06541f9e45c6013f7cf605dfa3c9927c96d6de2e7f6a624a7bd40987d954c",
+    "source_sha256_after": "91b06541f9e45c6013f7cf605dfa3c9927c96d6de2e7f6a624a7bd40987d954c",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/CompactTransportChecks.olean",
+      "/hdd/math/wan-chan-ranks/.work/agent3/finite_closure/CompactTransportChecks.lean"
+    ],
+    "object": ".work/agent3/finite_closure/CompactTransportChecks.olean",
+    "object_sha256": "db8d2e5840d45f74e26e5205df2a640c5ed96d83dd8d5e7e588dfd1415429463",
+    "exitcode": 0,
+    "started_utc": "2026-10-11T04:55:48.783412+00:00",
+    "finished_utc": "2026-10-11T04:56:50.668269+00:00",
+    "elapsed_seconds": 61.8848638581112,
+    "max_rss_kb": 7804960,
+    "stdout": "'TanukiP63.Support.CompactAssembly.all_compact_transport_nat_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.Support.CompactAssembly.all_compact_transport_actual_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "stderr": "",
+    "kernel_decide_only": true
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "public_module_check": {
+    "status": "PENDING"
+  },
+  "cover_and_support_closure": "PENDING",
+  "search_packet_approval": false
+}

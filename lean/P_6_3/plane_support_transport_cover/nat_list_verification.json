@@ -1,0 +1,34 @@
+{
+  "status": "GENERIC_SCRATCH_KERNEL_CHECKED_PUBLIC_RECHECK_PENDING",
+  "scope": "The arbitrary-dimension row-product equation `source * P.transpose = W * target` is checked in natural residues and converted to equality of actual F3 matrices. Entrywise equality then gives `P.mulVec (source a) = combine target (W a)`. This exact source-image containment, the actual ProductTransport equations, output left inverse, numerical bound dominance and a universal source support bound imply the target support bound for every ordinary length14 formula with independent factors. The module checks no finite cover record, representative or tensor coefficient.",
+  "source": "lean/P_6_3/plane_support_transport_cover/NatListInclusion.lean",
+  "source_sha256": "66c3cb09a8687532caf1ff95a29dbf396e8e890f7afa9af6c28096f60b54c726",
+  "promotion_byte_identical": true,
+  "scratch_provenance": {
+    "status": "CHECKED_GENERIC_NAT_LIST_INCLUSION",
+    "scope": "Actual modular row-product equality gives transported list inclusion and conditional support transfer in any list dimensions; no finite certificate check claimed",
+    "source": ".work/agent2_recovery/P_6_3/NatListInclusion.lean",
+    "source_sha256": "66c3cb09a8687532caf1ff95a29dbf396e8e890f7afa9af6c28096f60b54c726",
+    "object": ".work/agent2_recovery/P_6_3/NatListInclusion.olean",
+    "object_sha256": "0be03db29fcf883269266b1f049436687bc5315c1160ffaddc89cc100fad51f8",
+    "command": [
+      ".work/agent3/check.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/NatListInclusion.olean",
+      ".work/agent2_recovery/P_6_3/NatListInclusion.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 94441,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T05:09:08.259349+00:00"
+  },
+  "public_recheck": {
+    "status": "PENDING"
+  },
+  "finite_tensor_specific_premises": "EXPLICIT_PENDING",
+  "search_packet_approval": false
+}

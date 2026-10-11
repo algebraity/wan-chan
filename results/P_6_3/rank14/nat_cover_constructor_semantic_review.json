@@ -1,0 +1,36 @@
+{
+  "status": "INDEPENDENT_ADOPTED_NAT_CONSTRUCTOR_PAYLOAD_SEMANTIC_REVIEW_PASSED",
+  "started_utc": "2026-10-11T05:15:07.818390+00:00",
+  "finished_utc": "2026-10-11T05:15:08.348701+00:00",
+  "seconds": 0.53033427009359,
+  "adopted_source_bindings": {
+    "lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean": "172eb0811e6eb4d3cb5fd204d71eb7c5201bc26ba9fafb2d9014d8d58ca6c3bf",
+    "lean/P_6_3/three_support_orbit_cover/ThreeCoverData.lean": "29cfa8b8f866440bc4be29a7864b9108557be9159792dca359380e69b5350ce3"
+  },
+  "plane_json_sha256": "5b55f6fd900f0ae91eb4e9cd157886af29920effcf23f4b0828275f4e8d216b3",
+  "three_json_sha256": "81695b2fb7a16e49aba084f705cf2cb28578d956a5b58f4acb2b71b74ab047d8",
+  "reviewer_sha256": "aa6d15f11e815017de43447b0ece169b23a60111ade7eb570c877f3dba6d0694",
+  "plane_representative_field_payloads": 526,
+  "plane_cover_checks": {
+    "compact": {
+      "records": 946,
+      "exact_raw_payload": true,
+      "all_modulo_indices_unchanged": true
+    },
+    "sameColor": {
+      "records": 10706,
+      "exact_raw_payload": true,
+      "all_modulo_indices_unchanged": true
+    }
+  },
+  "three_original_source_indices": 1510,
+  "three_target_records": 13800,
+  "all_literal_payloads_equal_held_exports": true,
+  "all_raw_indices_bounded_no_modulo_aliases": true,
+  "original_index_scope_and_direct_bounded_accessors_preserved": true,
+  "same_original_field_decoders_no_shadowing_or_transpose": true,
+  "all_original_data_source_hashes_unchanged": true,
+  "finite_field_correctness_or_rank_closure_approved": false,
+  "no_compiler_or_solver_launched": true,
+  "scope": "Adopted natural constructors preserve exact old field payloads and original indices. Actual inverse/inclusion/support theorem closure remains separate."
+}

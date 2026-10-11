@@ -29,7 +29,15 @@ certified, I will write a paper on the program and the tensor ranks it has produ
 rank results it will have produced. Until then, the results contained in this repository must be
 considered pre-release material and are not yet guaranteed to be correct, complete, or final.
 
-# License
+## Current progress
+
+| Algebra | Exact rank | Proof files | Date completed |
+| ---------- | ---------- | ---------- | ---------- |
+| C_6(2) | 12 | [C_6_2](results/C_6_2) | 10/10/26 |
+| T_6(2) | 14 | [T_6_2](results/T_6_2) | 10/10/26 |
+
+
+## License
 
 The contents of this repository, excluding the `references` directory, are provided under the 
 [MIT License](LICENSE). References have their own licenses, which should be checked before use.

@@ -1,10 +1,9 @@
 {
-  "status": "LITERAL_DATA_EXPORT_FINITE_FIELD_CHECKS_PENDING",
+  "status": "LITERAL_DATA_KERNEL_ELABORATED_FINITE_FIELD_CHECKS_PENDING",
   "scope": "526 actual representative witnesses and exact covers of946compact+10706same-color retained indices. Typed elaboration alone proves no representative inverse or target inclusion.",
   "source": "lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean",
-  "source_sha256": "15154cc175c53c7f35b9b7e33a2757b4e76dca4a6bd271c513dd644540ba3ecd",
-  "promotion_source": ".work/agent4/P_6_3/PlaneCoverData.lean",
-  "promotion_byte_identical": true,
+  "source_sha256": "172eb0811e6eb4d3cb5fd204d71eb7c5201bc26ba9fafb2d9014d8d58ca6c3bf",
+  "promotion_byte_identical": false,
   "numeric_export": ".work/agent4/P_6_3/PlaneCoverData.json",
   "numeric_export_sha256": "5b55f6fd900f0ae91eb4e9cd157886af29920effcf23f4b0828275f4e8d216b3",
   "native_reload_audit": ".work/agent4/P_6_3/plane_support_orbit_cover_reload_audit.json",
@@ -33,11 +32,118 @@
     "no_lean_or_solver_launched": true
   },
   "public_data_elaboration": {
-    "status": "PENDING"
+    "source": "lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean",
+    "source_sha256": "172eb0811e6eb4d3cb5fd204d71eb7c5201bc26ba9fafb2d9014d8d58ca6c3bf",
+    "source_sha256_after": "172eb0811e6eb4d3cb5fd204d71eb7c5201bc26ba9fafb2d9014d8d58ca6c3bf",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/PlaneCoverData.olean",
+      "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean"
+    ],
+    "object": ".work/agent3/olean/P_6_3/plane_support_orbit_cover/PlaneCoverData.olean",
+    "object_sha256": "0157d9ef268d36cc60bb656c33f7b4279ccc0f46b067cb88857017205418ffcc",
+    "exitcode": 0,
+    "started_utc": "2026-10-11T05:14:00.240718+00:00",
+    "finished_utc": "2026-10-11T05:14:59.513930+00:00",
+    "elapsed_seconds": 59.27321418002248,
+    "max_rss_kb": 3812900,
+    "stdout": "",
+    "stderr": "",
+    "kernel_decide_only": true
   },
   "actual_representative_inverse_checks": "PENDING",
-  "actual_transport_checks": "PENDING",
+  "actual_transport_checks": {
+    "status": "ALL48_KERNEL_CHECKED",
+    "root_audit": "results/P_6_3/rank14/all_transports_formal_verification.json"
+  },
   "actual_target_inclusion_checks": "PENDING",
   "exact_target_support_theorems": "PENDING",
-  "search_packet_approval": false
+  "search_packet_approval": false,
+  "promotion_edits": [
+    "Adopt independently audited shared Nat bounds r%526 and t%48; all526 makePlane literals and all11652 cover triples preserved exactly.",
+    "Convert first consecutive constructor doc comment to ordinary comment; no arithmetic or literal changes."
+  ],
+  "prior_public_data_elaboration": {
+    "source": "lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean",
+    "source_sha256": "15154cc175c53c7f35b9b7e33a2757b4e76dca4a6bd271c513dd644540ba3ecd",
+    "source_sha256_after": "15154cc175c53c7f35b9b7e33a2757b4e76dca4a6bd271c513dd644540ba3ecd",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/PlaneCoverData.olean",
+      "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean"
+    ],
+    "object": ".work/agent3/olean/P_6_3/plane_support_orbit_cover/PlaneCoverData.olean",
+    "object_sha256": null,
+    "exitcode": 1,
+    "started_utc": "2026-10-11T04:50:21.459755+00:00",
+    "finished_utc": "2026-10-11T04:52:41.778534+00:00",
+    "elapsed_seconds": 140.31880387989804,
+    "max_rss_kb": 4821408,
+    "stdout": "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean:6:78: error: unexpected token 'open'; expected 'lemma'\n/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean:11468:34: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (200000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean:1505:30: error: (deterministic) timeout at `\u00absynthesize pending MVars\u00bb`, maximum number of heartbeats (200000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean:12209:2: error(lean.unknownIdentifier): Unknown identifier `sameColorCoverArray`\n",
+    "stderr": "",
+    "kernel_decide_only": true
+  },
+  "original_promotion_source": ".work/agent4/P_6_3/PlaneCoverData.lean",
+  "optimized_promotion_source": ".work/agent2_recovery/P_6_3/PlaneCoverDataNat.lean",
+  "optimized_promotion_source_sha256": "90669cd00f0eaa935f4236dc6808777183ab5a9c53ef4a355f12e84f0c817e69",
+  "constructor_payload_audit": {
+    "path": ".work/agent2_recovery/P_6_3/nat_cover_constructor_payload_audit.json",
+    "sha256": "2f91721f696489763d011f882ea3dfe129ef2b035e6268f50d763c5fd5c97084",
+    "result": {
+      "status": "EXACT_CONSTRUCTOR_PAYLOAD_COMPARISON_PASSED_PENDING_LEAN",
+      "scope": "Only shared index constructors changed; no finite field correctness claim or original export modification.",
+      "plane": {
+        "original": {
+          "path": "lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean",
+          "sha256": "05dedad957f42eb5d4b9b8d22650d7db8f55714b749f620cac3d2c5ebd5d2bfc"
+        },
+        "json": {
+          "path": ".work/agent4/P_6_3/PlaneCoverData.json",
+          "sha256": "5b55f6fd900f0ae91eb4e9cd157886af29920effcf23f4b0828275f4e8d216b3"
+        },
+        "alternative": {
+          "path": ".work/agent2_recovery/P_6_3/PlaneCoverDataNat.lean",
+          "sha256": "90669cd00f0eaa935f4236dc6808777183ab5a9c53ef4a355f12e84f0c817e69"
+        },
+        "representatives": 526,
+        "compact_records": 946,
+        "same_color_records": 10706,
+        "old_per_record_bound_proofs": 23304,
+        "shared_constructor_bound_proofs": 2,
+        "all_raw_records_exact": true,
+        "all_indices_bounded_and_mod_unchanged": true,
+        "payload_sha256": "d3bb95c388009ad37b51598dd927fdb5529903eaa6f3e6f8821c151cf096c94b"
+      },
+      "three": {
+        "original": {
+          "path": ".work/agent4/P_6_3/ThreeCoverData.lean",
+          "sha256": "91f3278f352a938682941500187730e1990ae89cb2c46b1d7ccb412bdcef4b3e"
+        },
+        "json": {
+          "path": ".work/agent4/P_6_3/ThreeCoverData.json",
+          "sha256": "81695b2fb7a16e49aba084f705cf2cb28578d956a5b58f4acb2b71b74ab047d8"
+        },
+        "alternative": {
+          "path": ".work/agent2_recovery/P_6_3/ThreeCoverDataNat.lean",
+          "sha256": "29cfa8b8f866440bc4be29a7864b9108557be9159792dca359380e69b5350ce3"
+        },
+        "representatives": 1510,
+        "target_records": 13800,
+        "old_per_record_bound_proofs": 29110,
+        "shared_constructor_bound_proofs": 3,
+        "all_raw_records_exact": true,
+        "all_indices_bounded_and_mod_unchanged": true,
+        "payload_sha256": "81c8df26ca867015a673636953c09e85fcab01b14fd405a48c92a124d2a8a02b"
+      }
+    }
+  },
+  "retained_prior_audits": [
+    ".work/agent3/finite_closure/plane_cover_data_elaboration.json",
+    ".work/agent3/finite_closure/plane_cover_data_elaboration_corrected.json"
+  ],
+  "independent_constructor_semantic_review": "results/P_6_3/rank14/nat_cover_constructor_semantic_review.json"
 }

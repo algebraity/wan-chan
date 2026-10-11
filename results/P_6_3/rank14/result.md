@@ -11,13 +11,13 @@ Zero-padding makes this an ordinary rank-at-most-fourteen decision problem.
 
 - Started UTC: 2026-10-11T03:51:08.076932+00:00.
 - Stopped UTC: not stopped.
-- Latest update UTC: 2026-10-11T04:51:12.676912+00:00.
+- Latest update UTC: 2026-10-11T05:15:47.950850+00:00.
 - Time limit: 0 (zero means unlimited).
 - Workers: 20 single-thread CaDiCaL workers, with inline checking on the same threads.
 - Current variables: 35010; clauses: 151887.
 - Baseline variables:34,554; clauses:147,232; primary indicators:966.
 - Baseline CNF SHA-256: `3146a101c1872d9dc1ca9077b5d800b7c870b4b1eed3597c6389c8030b4e5bea`.
-- Last recorded cumulative conflicts: 85,595,115.
+- Last recorded cumulative conflicts: 123,419,761.
 - Verification state: Inline CaDiCaL LRAT RAM checking enabled; no conclusion yet.
 
 The [controller](../../../code/P_6_3/search.py) runs the same persistent

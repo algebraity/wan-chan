@@ -1,6 +1,6 @@
 # A proved member permutation preserves activity caps
 
-Status: complete generic analytic argument; new scratch Lean check underway. Numerical alignment and permutation-table scope remain separate finite obligations. The frozen row-inclusion helper is imported without modification.
+Status: complete generic analytic argument with a successful complete-file scratch Lean check and standard axioms only. Public promotion, numerical alignment and permutation-table scope remain separate obligations. The frozen row-inclusion helper is imported without modification.
 
 For an explicit family of row matrices \(K_t\), define activity at a coordinate functional \(h\) by existence of a row with nonzero dot product with \(h\). Its activity count is the sum of the zero-or-one indicators over all member indices \(t\).
 

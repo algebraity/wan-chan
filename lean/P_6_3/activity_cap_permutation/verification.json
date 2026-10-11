@@ -1,0 +1,35 @@
+{
+  "status": "CHECKED_GENERIC_PERMUTED_ACTIVITY_CAP",
+  "source": "lean/P_6_3/activity_cap_permutation/ActivityPermutation.lean",
+  "source_sha256": "89e1b4c95d16c3815703ad7486b74863c5e6acf00b1d6c6e50bb7886131e919f",
+  "promotion_byte_identical": true,
+  "original_kernel_manifest": ".work/agent2_recovery/P_6_3/ActivityPermutation.verification.json",
+  "original_kernel_manifest_sha256": "484d1227af26410e253d9017e8be6ecbe73fdb5bce691e0d77377bdb70f659b0",
+  "original_kernel_check": {
+    "status": "CHECKED_GENERIC_PERMUTED_ACTIVITY_CAP",
+    "scope": "Proved finite permutation preserves activity count; actual field row inclusion against permuted family transfers cap. No alignment table or inverse-identity batch is claimed.",
+    "source": ".work/agent2_recovery/P_6_3/ActivityPermutation.lean",
+    "source_sha256": "89e1b4c95d16c3815703ad7486b74863c5e6acf00b1d6c6e50bb7886131e919f",
+    "object": ".work/agent2_recovery/P_6_3/ActivityPermutation.olean",
+    "object_sha256": "653bcb0389d1a86efd1ca90cb9d2c63449fbc46067960402c97db8b1d7226050",
+    "command": [
+      ".work/agent3/check.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/ActivityPermutation.olean",
+      ".work/agent2_recovery/P_6_3/ActivityPermutation.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 50859,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T04:56:53.554285+00:00"
+  },
+  "scope": "Proved finite permutation preserves activity count; actual field row inclusion against permuted family transfers cap. No alignment table or inverse-identity batch is claimed.",
+  "public_module_check": {
+    "status": "PENDING"
+  },
+  "search_packet_approval": false
+}
