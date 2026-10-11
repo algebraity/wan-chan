@@ -1,0 +1,44 @@
+{
+  "malformed_stream_checks": {
+    "valid": {
+      "exitcode": 0,
+      "statistics": "UNSAT_RUP_RAM_CHECKED originals=2 derived=1 deletions=0 live=3\n",
+      "diagnostic": ""
+    },
+    "unauthorized_original": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: unauthorized original\n"
+    },
+    "unknown_hint": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: unknown or nonpositive antecedent\n"
+    },
+    "unproved_empty": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: RUP check failed\n"
+    },
+    "omitted_original": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: omitted original clauses\n"
+    }
+  },
+  "C2_rank2": {
+    "started_utc": "2026-10-10T23:59:30.323718+00:00",
+    "stopped_utc": "2026-10-10T23:59:30.328621+00:00",
+    "variables": 36,
+    "clauses": 88,
+    "cnf_sha256": "829c89ec3151bc517e823d73cae5619b410ae2104e6006641c2ef8bbeb38c132",
+    "solver_exitcode": 20,
+    "checker_exitcode": 0,
+    "solver_statistics": "result 20 conflicts 0\n",
+    "solver_stderr": "",
+    "checker_statistics": "UNSAT_RUP_RAM_CHECKED originals=88 derived=27 deletions=0 live=115\n",
+    "checker_stderr": "",
+    "proof_transport": "anonymous pipe; authenticated axioms in sealed memfd; no proof bytes stored",
+    "status": "UNSAT_INDEPENDENT_RUP_RAM_CHECKED"
+  }
+}

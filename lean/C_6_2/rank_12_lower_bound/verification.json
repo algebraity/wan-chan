@@ -1,0 +1,598 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/C_6_2/rank_12_lower_bound/Wrapper.lean",
+      "source_sha256": "c51bc23e2d383fb219f54e26b7877bdbee8f341207b43bda407240fdc32397d9",
+      "olean": ".work/agent3/olean/C_6_2/rank_12_lower_bound/Wrapper.olean",
+      "olean_sha256": "c72e755b34cea87f3b0f3f718ea9bdc823a3b55ff09f4ec5a637b4ed3306f4c7",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "c51bc23e2d383fb219f54e26b7877bdbee8f341207b43bda407240fdc32397d9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/rank_12_lower_bound/Wrapper.olean",
+        "lean/C_6_2/rank_12_lower_bound/Wrapper.lean"
+      ],
+      "started_utc": "2026-10-11T00:08:17.969021+00:00",
+      "finished_utc": "2026-10-11T00:08:49.034572+00:00",
+      "stdout": "lean/C_6_2/rank_12_lower_bound/Wrapper.lean:67:2: warning: Try `simp at he` instead of `simpa using he`\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n'TanukiC62.LocalRankNine.transport_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.LocalRankNine.first_active_on_epsilon' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.LocalRankNine.normalization_tensor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.LocalRankNine.no_b_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.LocalRankNine.no_b_at_most_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/rank_12_lower_bound/Transport.lean",
+      "source_sha256": "f7396ad35f358e9515c5be8eb2c59fb1aed29061d6a901fe16fd4a3da9250872",
+      "olean": ".work/agent3/olean/C_6_2/rank_12_lower_bound/Transport.olean",
+      "olean_sha256": "87cd240545c0d65bd5329b6ed9be9f44365d2e3ae19dc49b386cad6a2191d126",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "f7396ad35f358e9515c5be8eb2c59fb1aed29061d6a901fe16fd4a3da9250872",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/rank_12_lower_bound/Transport.olean",
+        "lean/C_6_2/rank_12_lower_bound/Transport.lean"
+      ],
+      "started_utc": "2026-10-11T00:09:01.838817+00:00",
+      "finished_utc": "2026-10-11T00:09:07.324215+00:00",
+      "stdout": "'TanukiC62.CRTTransport.exact_subfamily' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTTransport.exact_coordinate_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTTransport.transport_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/rank_11_lower_bound/LowerBound.lean",
+      "source_sha256": "92d36b832ff5c9d9e2119b63516397a123d73ecb4d0cb1d0b84a23b32fd61234",
+      "olean": ".work/agent3/olean/C_6_2/rank_11_lower_bound/LowerBound.olean",
+      "olean_sha256": "f4e7d835248240be7ee2f1b5d0e85a84ec04e13674dbce6ab1cb9e5070e6651e",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "92d36b832ff5c9d9e2119b63516397a123d73ecb4d0cb1d0b84a23b32fd61234",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/rank_11_lower_bound/LowerBound.olean",
+        "lean/C_6_2/rank_11_lower_bound/LowerBound.lean"
+      ],
+      "started_utc": "2026-10-11T00:09:45.180698+00:00",
+      "finished_utc": "2026-10-11T00:09:50.530118+00:00",
+      "stdout": "'TanukiC62.Lower11.no_at_most_ten_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Lower11.at_least_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/rank_12_lower_bound/Counts.lean",
+      "source_sha256": "f13656ddc2be8b7479d97f2e20b3c74f19f7b044b087a96e12b705de5ef637c1",
+      "olean": ".work/agent3/olean/C_6_2/rank_12_lower_bound/Counts.olean",
+      "olean_sha256": "15d8479bc79532a8b36e5a0de71aef92356e1c5a08a10b2512741708ec6190af",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "f13656ddc2be8b7479d97f2e20b3c74f19f7b044b087a96e12b705de5ef637c1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/rank_12_lower_bound/Counts.olean",
+        "lean/C_6_2/rank_12_lower_bound/Counts.lean"
+      ],
+      "started_utc": "2026-10-11T00:10:34.123337+00:00",
+      "finished_utc": "2026-10-11T00:10:39.514295+00:00",
+      "stdout": "'TanukiC62.CRTCounts.no_rank_eleven_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTCounts.at_least_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTCounts.support_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTCounts.no_rank_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/Generic.lean",
+      "source_sha256": "f0c9b78bfab9d13f31a123543e1137e907aeff3601cfb6fb3c46d73b2d5e4cf4",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Generic.olean",
+      "olean_sha256": "02667038fd416baab68c74f98de6e17568328e1d71c1045ec0781fca286f9ea5",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "f0c9b78bfab9d13f31a123543e1137e907aeff3601cfb6fb3c46d73b2d5e4cf4",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Generic.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/Generic.lean"
+      ],
+      "started_utc": "2026-10-11T00:11:26.683641+00:00",
+      "finished_utc": "2026-10-11T00:11:34.051570+00:00",
+      "stdout": "'TanukiC62.LocalGeneric.active_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.LocalGeneric.minor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/Native.lean",
+      "source_sha256": "170c68179dadcffee4b2428c9d06a53704666d1ab16587f4dc96dea8bf57b99a",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Native.olean",
+      "olean_sha256": "0cc61943103cb5cf2d6b5f7b5a5167eb19fa97062b38ea5f3c482c17983bef26",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "170c68179dadcffee4b2428c9d06a53704666d1ab16587f4dc96dea8bf57b99a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Native.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/Native.lean"
+      ],
+      "started_utc": "2026-10-11T00:12:33.420295+00:00",
+      "finished_utc": "2026-10-11T00:12:50.247717+00:00",
+      "stdout": "'TanukiC62.LocalB.h_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.LocalB.normalize_covector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.LocalB.masks4_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_profiles/Profiles.lean",
+      "source_sha256": "f94416b4fd5fab972aa3575a8549f1e071576da1797991b4618b5fb8bcc650f8",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_profiles/Profiles.olean",
+      "olean_sha256": "706672199cd12b8557b5baa0af006df2094831fec8e3b010b4022b55b0542a5a",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "f94416b4fd5fab972aa3575a8549f1e071576da1797991b4618b5fb8bcc650f8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_profiles/Profiles.olean",
+        "lean/C_6_2/local_hyperplane_profiles/Profiles.lean"
+      ],
+      "started_utc": "2026-10-11T00:13:16.059663+00:00",
+      "finished_utc": "2026-10-11T00:17:33.005967+00:00",
+      "stdout": "'TanukiC62.HyperplaneProfiles.profile_arith' depends on axioms: [propext, Quot.sound]\n'TanukiC62.HyperplaneProfiles.forms_perm_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_profiles/Reordering.lean",
+      "source_sha256": "be0ea6314cdf65c8b64072a5017787938bc80cd72fbd16a8ac092382ec3b7ca0",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_profiles/Reordering.olean",
+      "olean_sha256": "d2dd29c204393ab8ded69f9142b77f55e60d71cb56ef2511f015314b827e506c",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "be0ea6314cdf65c8b64072a5017787938bc80cd72fbd16a8ac092382ec3b7ca0",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_profiles/Reordering.olean",
+        "lean/C_6_2/local_hyperplane_profiles/Reordering.lean"
+      ],
+      "started_utc": "2026-10-11T00:18:44.557027+00:00",
+      "finished_utc": "2026-10-11T00:18:52.187124+00:00",
+      "stdout": "'TanukiC62.HyperplaneProfiles.exact_h_reordered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneProfiles.forms_reordered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneProfiles.exact_reindexed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/crt_support_cardinality_packet/Clauses.lean",
+      "source_sha256": "5de1ad1851438bbb9194d6a64d6cd4c8ce90c6694cc57e0b76a6a8db7801d140",
+      "olean": ".work/agent3/olean/C_6_2/crt_support_cardinality_packet/Clauses.olean",
+      "olean_sha256": "27b18c7e71993f835d498e1b88c871b701aa5bb567b4b8d91cc4faa624f50cbd",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "5de1ad1851438bbb9194d6a64d6cd4c8ce90c6694cc57e0b76a6a8db7801d140",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/crt_support_cardinality_packet/Clauses.olean",
+        "lean/C_6_2/crt_support_cardinality_packet/Clauses.lean"
+      ],
+      "started_utc": "2026-10-11T00:23:14.922717+00:00",
+      "finished_utc": "2026-10-11T00:27:11.084434+00:00",
+      "stdout": "lean/C_6_2/crt_support_cardinality_packet/Clauses.lean:60:45: warning: This simp argument is unused:\n  List.count_cons\n\nHint: Omit it from the simp argument list.\n  [apply] simp_all\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiC62.CRTCardinality.membership_exact' depends on axioms: [propext, Quot.sound]\n'TanukiC62.CRTCardinality.positive_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTCardinality.negative_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTCardinality.packet_unsatisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/crt_support_cardinality_packet/CountBridge.lean",
+      "source_sha256": "8e78e6e964295869592f3eb3a397fdd3cd77230af8f7459ea0ce8594c1e58be7",
+      "olean": ".work/agent3/olean/C_6_2/crt_support_cardinality_packet/CountBridge.olean",
+      "olean_sha256": "11d8d0f9cae8eca237c95caa81071ca9364ebee9f54c70613729496e615e4851",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "8e78e6e964295869592f3eb3a397fdd3cd77230af8f7459ea0ce8594c1e58be7",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/crt_support_cardinality_packet/CountBridge.olean",
+        "lean/C_6_2/crt_support_cardinality_packet/CountBridge.lean"
+      ],
+      "started_utc": "2026-10-11T00:30:21.109979+00:00",
+      "finished_utc": "2026-10-11T00:31:04.750186+00:00",
+      "stdout": "'TanukiC62.CRTCardinalityCountBridge.true_count_masks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTCardinalityCountBridge.false_count_masks' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/rank_12_upper_bound/F2Witness.lean",
+      "source_sha256": "c3e558a7e54ed4fffbe768988b719a3fdd7d61bddfb963875abe2de1480dd11d",
+      "olean": ".work/agent3/olean/C_6_2/rank_12_upper_bound/F2Witness.olean",
+      "olean_sha256": "3f27e7e1f182eed6efbb1301c5f96ab60397e785602a20d15fd21f1cdbb1d2b0",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "c3e558a7e54ed4fffbe768988b719a3fdd7d61bddfb963875abe2de1480dd11d",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/rank_12_upper_bound/F2Witness.olean",
+        "lean/C_6_2/rank_12_upper_bound/F2Witness.lean"
+      ],
+      "started_utc": "2026-10-11T00:36:12.976357+00:00",
+      "finished_utc": "2026-10-11T00:36:23.762698+00:00",
+      "stdout": "'TanukiC62.Rank12F2.coefficients_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Rank12F2.quotient_products' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/rank_12_lower_bound/LocalUpper.lean",
+      "source_sha256": "7b9aeefce00115690ce6d1a2e187bf43c85a659ac97e587fbc26f11544ef6821",
+      "olean": ".work/agent3/olean/C_6_2/rank_12_lower_bound/LocalUpper.olean",
+      "olean_sha256": "b9879497e3376c002e2de6199ea1d44ff95a6d4a1510291268442fec54996053",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "7b9aeefce00115690ce6d1a2e187bf43c85a659ac97e587fbc26f11544ef6821",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/rank_12_lower_bound/LocalUpper.olean",
+        "lean/C_6_2/rank_12_lower_bound/LocalUpper.lean"
+      ],
+      "started_utc": "2026-10-11T00:36:33.892735+00:00",
+      "finished_utc": "2026-10-11T00:40:50.497532+00:00",
+      "stdout": "'TanukiC62.LocalNineWitness.exact_native' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/LeftRelations.lean",
+      "source_sha256": "20c914768eda1e957dd959d12cd57c6fc832213b0974776b44214fa0540cecc7",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/LeftRelations.olean",
+      "olean_sha256": "ae2f7a7b9439f850eec7860f8cd6430a894f0e4ee66c07f8f36aa4b29c9ce020",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "20c914768eda1e957dd959d12cd57c6fc832213b0974776b44214fa0540cecc7",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/LeftRelations.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/LeftRelations.lean"
+      ],
+      "started_utc": "2026-10-11T00:54:11.934339+00:00",
+      "finished_utc": "2026-10-11T00:57:26.129452+00:00",
+      "stdout": "'TanukiC62.HyperplaneLeftRelations.count_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneLeftRelations.parity_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneLeftRelations.rows_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneLeftRelations.left_relations' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/EquationBridge.lean",
+      "source_sha256": "99fbe73e8bffe2aa2bb4e0bb8163cc689c146e1c99d41bf91868a6e704e8345c",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/EquationBridge.olean",
+      "olean_sha256": "36cb820001736e8db8e8f90969bacf4b01ca487effcf37d4563ba18039e272c5",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "99fbe73e8bffe2aa2bb4e0bb8163cc689c146e1c99d41bf91868a6e704e8345c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/EquationBridge.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/EquationBridge.lean"
+      ],
+      "started_utc": "2026-10-11T00:59:21.620357+00:00",
+      "finished_utc": "2026-10-11T00:59:28.272790+00:00",
+      "stdout": "lean/C_6_2/local_hyperplane_rank_8_direct/EquationBridge.lean:12:0: warning: automatically included section variable(s) unused in theorem `TanukiC62.HyperplaneEquation.left_relation_equation`:\n  [Fintype C]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype C] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nlean/C_6_2/local_hyperplane_rank_8_direct/EquationBridge.lean:28:0: warning: automatically included section variable(s) unused in theorem `TanukiC62.HyperplaneEquation.expand_slice_relation`:\n  [Fintype C]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype C] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'TanukiC62.HyperplaneEquation.left_relation_equation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneEquation.expand_slice_relation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneEquation.equation_linear_combination' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneEquation.maskCoefficient_xor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneEquation.selected_mask_equations_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/Normalization.lean",
+      "source_sha256": "d996cae8c25e383112324565e455b7ba70cc66b70db82bb9b112eacb1215a344",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Normalization.olean",
+      "olean_sha256": "eb68a6a9811516bcb0259a11f8fa10fa9d2fa40251a9bb6ea782569e6bba5f6a",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "d996cae8c25e383112324565e455b7ba70cc66b70db82bb9b112eacb1215a344",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Normalization.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/Normalization.lean"
+      ],
+      "started_utc": "2026-10-11T00:59:57.606672+00:00",
+      "finished_utc": "2026-10-11T01:00:02.310847+00:00",
+      "stdout": "'TanukiC62.HyperplaneNormalization.active_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneNormalization.active_output_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneNormalization.normalized_support_noKernel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiC62.HyperplaneNormalization.normalized_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneNormalization.normalized_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/Support.lean",
+      "source_sha256": "ab8b8e8df895ee113d7934959c48267264133ddea7d36db76cdc36d620bda486",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Support.olean",
+      "olean_sha256": "8a63e3be333700ce7824cf48c626c54b6895e413188044f3edf84e6a30d70604",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "ab8b8e8df895ee113d7934959c48267264133ddea7d36db76cdc36d620bda486",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Support.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/Support.lean"
+      ],
+      "started_utc": "2026-10-11T01:00:35.396693+00:00",
+      "finished_utc": "2026-10-11T01:00:46.415906+00:00",
+      "stdout": "'TanukiC62.HyperplaneFiniteSupport.dot_evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneFiniteSupport.support_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneFiniteSupport.support_exact_active' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneFiniteSupport.normalization_exact_active' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiC62.HyperplaneFiniteSupport.mask4_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/OutputEncoding.lean",
+      "source_sha256": "2a8c3e846d55d01d18ee6dea051239d2849498efa68af4c0b4d6f26b8b53c182",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/OutputEncoding.olean",
+      "olean_sha256": "6e193e62e591e0ced3581b0bafb389a7d0bfdcabec8007a98875476bae1e677d",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "2a8c3e846d55d01d18ee6dea051239d2849498efa68af4c0b4d6f26b8b53c182",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/OutputEncoding.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/OutputEncoding.lean"
+      ],
+      "started_utc": "2026-10-11T01:01:24.397427+00:00",
+      "finished_utc": "2026-10-11T01:01:55.325597+00:00",
+      "stdout": "lean/C_6_2/local_hyperplane_rank_8_direct/OutputEncoding.lean:22:69: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [output, outputMask, normalizedIndex, normalizedData, mask]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiC62.HyperplaneCertificate.output_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/rank_12_lower_bound/CRT.lean",
+      "source_sha256": "0dada109475367ffc4bee6ba5605054ba150f011b2a82924cb066994f178e0ee",
+      "olean": ".work/agent3/olean/C_6_2/rank_12_lower_bound/CRT.olean",
+      "olean_sha256": "dfcab50b807c6391e359874afc24755d44b4b2a49dec7f151469e8d8bf262331",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "0dada109475367ffc4bee6ba5605054ba150f011b2a82924cb066994f178e0ee",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/rank_12_lower_bound/CRT.olean",
+        "lean/C_6_2/rank_12_lower_bound/CRT.lean"
+      ],
+      "started_utc": "2026-10-11T01:02:17.941690+00:00",
+      "finished_utc": "2026-10-11T01:03:25.485230+00:00",
+      "stdout": "'TanukiC62.DualNumbers.formula_length_at_least_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTCoordinates.C_mul_D' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTCoordinates.inverse_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.CRTCoordinates.forward_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/CoefficientData.lean",
+      "source_sha256": "11d8bc24a4ee04bf4b2e992832a2293e2097833d53139712e0eb726c24118b87",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/CoefficientData.olean",
+      "olean_sha256": "f2ae9bc0bf5bc4b18830a601d0ad27060b4d4ef128beeada449183d075cf1435",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "11d8bc24a4ee04bf4b2e992832a2293e2097833d53139712e0eb726c24118b87",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/CoefficientData.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/CoefficientData.lean"
+      ],
+      "started_utc": "2026-10-11T01:06:24.280356+00:00",
+      "finished_utc": "2026-10-11T01:06:30.302657+00:00",
+      "stdout": "",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/CoefficientChecks.lean",
+      "source_sha256": "0393395165a33ecdb2e60fab8c24b00ccf6859c7c38f7a94b760841228e27c88",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/CoefficientChecks.olean",
+      "olean_sha256": "d2aead57d1da89ca0967099bb87e577707b883701a6c9ebea160f0bbc849a182",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "0393395165a33ecdb2e60fab8c24b00ccf6859c7c38f7a94b760841228e27c88",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/CoefficientChecks.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/CoefficientChecks.lean"
+      ],
+      "started_utc": "2026-10-11T01:07:21.808394+00:00",
+      "finished_utc": "2026-10-11T01:09:23.067128+00:00",
+      "stdout": "'TanukiC62.HyperplaneCoefficients.actual_checked_0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.actual_checked_1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.actual_checked_2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.actual_checked_3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.actual_checked_4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.actual_checked_5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.actual_checked_6' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.actual_checked_7' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.actual_checked_8' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.actual_checked_9' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCoefficients.case_rows_checked' depends on axioms: [propext]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/Coefficients.lean",
+      "source_sha256": "3b3973df62e5340828436179d83c6282d5d1fb4a381f8d69726249e6046cabaf",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Coefficients.olean",
+      "olean_sha256": "903539b977600d43a713fbf8b789d107d8e3c19ee71f2233cd2837e6b96288f8",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "3b3973df62e5340828436179d83c6282d5d1fb4a381f8d69726249e6046cabaf",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Coefficients.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/Coefficients.lean"
+      ],
+      "started_utc": "2026-10-11T01:12:29.636292+00:00",
+      "finished_utc": "2026-10-11T01:12:34.548888+00:00",
+      "stdout": "lean/C_6_2/local_hyperplane_rank_8_direct/Coefficients.lean:40:33: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead\n'TanukiC62.HyperplaneCoefficients.coefficients_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/Combinations.lean",
+      "source_sha256": "6e341df7c1bc9db3400a2fb22f55b52b9b79aa9432dc51beff77a7c5f1dcbf7f",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Combinations.olean",
+      "olean_sha256": "8e94bdbd1015ced1543854fc8f77f22e3736cb116104191270064170c78572a9",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "6e341df7c1bc9db3400a2fb22f55b52b9b79aa9432dc51beff77a7c5f1dcbf7f",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Combinations.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/Combinations.lean"
+      ],
+      "started_utc": "2026-10-11T01:13:07.615105+00:00",
+      "finished_utc": "2026-10-11T01:13:50.592218+00:00",
+      "stdout": "'TanukiC62.HyperplaneCertificate.selected_record' depends on axioms: [propext]\n'TanukiC62.HyperplaneCertificate.combinations_of_rows' depends on axioms: [propext, Quot.sound]\n'TanukiC62.HyperplaneCertificate.rows_checked' depends on axioms: [propext, Quot.sound]\n'TanukiC62.HyperplaneCertificate.combinations_checked' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/Data.lean",
+      "source_sha256": "fd8d90c9884aeb430acf226de4ebc3b91cb057bdbf527a0512417e45a82cafa5",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Data.olean",
+      "olean_sha256": "4face4731b98799c0286d1ba29ea1f5d03895b37440d542f970491b9d7332906",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "fd8d90c9884aeb430acf226de4ebc3b91cb057bdbf527a0512417e45a82cafa5",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Data.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/Data.lean"
+      ],
+      "started_utc": "2026-10-11T01:14:20.276637+00:00",
+      "finished_utc": "2026-10-11T01:15:12.307212+00:00",
+      "stdout": "",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/PackedCoverage.lean",
+      "source_sha256": "6613061e131363896232caabd4b94ea5819b2fe8a014f7af59431b6e8b07a9d5",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/PackedCoverage.olean",
+      "olean_sha256": "52bb87ad02fd38d32d70f52b030cb9ada627daf4b0837f1ead71875e141c981d",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "6613061e131363896232caabd4b94ea5819b2fe8a014f7af59431b6e8b07a9d5",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/PackedCoverage.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/PackedCoverage.lean"
+      ],
+      "started_utc": "2026-10-11T00:43:56.988586+00:00",
+      "finished_utc": "2026-10-11T01:25:31.458376+00:00",
+      "stdout": "'TanukiC62.PackedCoverage.packed_coverage_profile_0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.packed_coverage_profile_1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.packed_coverage_profile_2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.packed_coverage_profile_3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.packed_coverage_profile_4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.packed_coverage_profile_5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.packed_coverage_profile_6' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.packed_product_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.basisValid_implies_packed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.packed_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PackedCoverage.field_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/Finite.lean",
+      "source_sha256": "372dd2642b52a4270482dd8966541e25395939ac0cc8ce33ee7a866b1c9e1445",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Finite.olean",
+      "olean_sha256": "ce4db81c70e1ee8a034c93d3f1da61abaf009c834e9f5717b3843551fdc356cc",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "372dd2642b52a4270482dd8966541e25395939ac0cc8ce33ee7a866b1c9e1445",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Finite.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/Finite.lean"
+      ],
+      "started_utc": "2026-10-11T01:26:52.158520+00:00",
+      "finished_utc": "2026-10-11T01:26:57.443325+00:00",
+      "stdout": "'TanukiC62.HyperplaneCertificate.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCertificate.left_relations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCertificate.coefficients_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCertificate.combinations_checked' depends on axioms: [propext, Quot.sound]\n'TanukiC62.HyperplaneCertificate.unit_bit_equation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCertificate.mask_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/Relations.lean",
+      "source_sha256": "7348e2cd682b83cf23638169ab45599760ab8746bc610c7904c488285f0c8b6a",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Relations.olean",
+      "olean_sha256": "95f4b9679916439d0e6fdf3baa633fd099e94e8a00435f0324494c7920e193ea",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "7348e2cd682b83cf23638169ab45599760ab8746bc610c7904c488285f0c8b6a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/Relations.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/Relations.lean"
+      ],
+      "started_utc": "2026-10-11T01:27:19.685787+00:00",
+      "finished_utc": "2026-10-11T01:27:27.355411+00:00",
+      "stdout": "'TanukiC62.HyperplaneCertificate.normalized_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.HyperplaneCertificate.radical_columns' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/local_hyperplane_rank_8_direct/LowerBound.lean",
+      "source_sha256": "f2db5cc5f8c54fc448f0d899cf9ecc38170ebb08ef04099fb7c83d82fca5d20d",
+      "olean": ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/LowerBound.olean",
+      "olean_sha256": "100e77e05e81518596ec430e12e0ede0574330784a49bdbea5d3b7bd04758fcc",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "f2db5cc5f8c54fc448f0d899cf9ecc38170ebb08ef04099fb7c83d82fca5d20d",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/local_hyperplane_rank_8_direct/LowerBound.olean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/LowerBound.lean"
+      ],
+      "started_utc": "2026-10-11T01:27:42.596432+00:00",
+      "finished_utc": "2026-10-11T01:27:48.443832+00:00",
+      "stdout": "'TanukiC62.HyperplaneCertificate.no_h_seven' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/rank_12_lower_bound/Local.lean",
+      "source_sha256": "492e1dc7bc865b91a2258c66ca602a24371a3634fcae1b08cf58fed33abf9f96",
+      "olean": ".work/agent3/olean/C_6_2/rank_12_lower_bound/Local.olean",
+      "olean_sha256": "fd9bfe72714d2e29437405b148dde6939bcc46d99490acd15fa2ef38029d51a7",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "492e1dc7bc865b91a2258c66ca602a24371a3634fcae1b08cf58fed33abf9f96",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/rank_12_lower_bound/Local.olean",
+        "lean/C_6_2/rank_12_lower_bound/Local.lean"
+      ],
+      "started_utc": "2026-10-11T01:28:06.294484+00:00",
+      "finished_utc": "2026-10-11T01:28:11.240643+00:00",
+      "stdout": "'TanukiC62.LocalRankNine.at_least_nine' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/rank_12_lower_bound/Final.lean",
+      "source_sha256": "d7e006608827a62347d729bdad489976716961c62fdbd09d3759c4680064641f",
+      "olean": ".work/agent3/olean/C_6_2/rank_12_lower_bound/Final.olean",
+      "olean_sha256": "ed4d1a1bf80d60348f906465af5b11cff1c440ae12b38cda804d312a43061f61",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "d7e006608827a62347d729bdad489976716961c62fdbd09d3759c4680064641f",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/rank_12_lower_bound/Final.olean",
+        "lean/C_6_2/rank_12_lower_bound/Final.lean"
+      ],
+      "started_utc": "2026-10-11T01:28:30.082370+00:00",
+      "finished_utc": "2026-10-11T01:28:34.285522+00:00",
+      "stdout": "'TanukiC62.Rank12.hyperplane_at_least_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Rank12.at_least_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Rank12.support_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Rank12.no_rank_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Rank12.genuine_quotient_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Rank12.ordinary_rank_exact_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    },
+    {
+      "source": "lean/C_6_2/crt_support_cardinality_packet/Link.lean",
+      "source_sha256": "5d9caf6df8b3b7d757f44a424de2a2ea1af47336b0f37fd2fb6d80e6575a2b08",
+      "olean": ".work/agent3/olean/C_6_2/crt_support_cardinality_packet/Link.olean",
+      "olean_sha256": "001a8eed9028becebd63da14fe17c5b8fd860e03aa5af7c9c170d283eb5e1fb1",
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "source_sha256_after": "5d9caf6df8b3b7d757f44a424de2a2ea1af47336b0f37fd2fb6d80e6575a2b08",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        ".work/agent3/olean/C_6_2/crt_support_cardinality_packet/Link.olean",
+        "lean/C_6_2/crt_support_cardinality_packet/Link.lean"
+      ],
+      "started_utc": "2026-10-11T01:29:07.933181+00:00",
+      "finished_utc": "2026-10-11T01:29:14.279826+00:00",
+      "stdout": "'TanukiC62.CRTCardinality.packet_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "output_streams_merged": true
+    }
+  ],
+  "status": "CHECKED",
+  "curated_utc": "2026-10-11T01:30:15.580886+00:00",
+  "failed_and_incomplete_attempts_scope": "Preserved privately in .work/agent3; they supply no proof artifact to this record.",
+  "scope": "Complete checked production closure; only current successful source/object bindings are included."
+}

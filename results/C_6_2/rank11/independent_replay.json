@@ -1,0 +1,43 @@
+{
+  "started_utc": "2026-10-11T01:36:05.702102+00:00",
+  "stopped_utc": "2026-10-11T01:36:05.904163+00:00",
+  "variables": 5015,
+  "clauses": 19346,
+  "cnf_sha256": "48e7b313addac544503d830f8fa73789299ee561bf0e954af3b310d4ba7b1125",
+  "solver_exitcode": 20,
+  "checker_exitcode": 0,
+  "solver_statistics": "result 20 conflicts 47\n",
+  "solver_stderr_summary": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "checker_statistics": "UNSAT_RUP_RAM_CHECKED originals=19346 derived=55 deletions=36 live=19365\n",
+  "checker_stderr": "",
+  "proof_transport": "anonymous pipe; authenticated axioms in sealed memfd; no proof bytes stored",
+  "artifact_sha256": {
+    ".work/agent1/replay_cadical": "91e355c4e2ef5cb8285f9f79e2f6d638b22698c0b40d3d19a29bd7e8e07551ee",
+    ".work/agent1/rup_check": "65f11a908551e981abcbbf38fed627eb30d85019bf929c612ad89754144d351d",
+    "code/C_6_2/replay_cadical.cpp": "c79ce136030fa1ab0918367273d58e27a0f15b4bdf43857bd318dc080581fe6e",
+    "code/C_6_2/rup_check.cpp": "a03b389a57b486bb5d03ed810d12195b9dc23e14ba0081d153a9d4e70e7b35e1",
+    "code/C_6_2/stream_verify.py": "197f1977f2d10de74b0c5f0f343d6e766855208b84de0f44f6893dc24d8ae663"
+  },
+  "status": "UNSAT_INDEPENDENT_RUP_RAM_CHECKED",
+  "constraint_packets": [
+    {
+      "file": "0001_sorting.json",
+      "sha256": "249b06eab448c3884206df1a142cff4cedb92b08652955c50a8a8435b69847f1"
+    },
+    {
+      "file": "0002_pure_inputs.json",
+      "sha256": "bb987f6ca6e3df4e7d30f436544ca7b6e087b9f40ed82f814e31925d5aa4ec9c"
+    },
+    {
+      "file": "0003_pure_outputs.json",
+      "sha256": "5514c15d1a31557184e3b44a128cb667fbebe1d8f83091c8ee390b8bc313546b"
+    },
+    {
+      "file": "0004_cardinality.json",
+      "sha256": "f2c350cb4dc87f83e19683774d76c370b503e00ebcf25adc0891236a41009ca0"
+    }
+  ]
+}

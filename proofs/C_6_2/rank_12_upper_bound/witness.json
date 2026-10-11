@@ -1,0 +1,79 @@
+{
+  "algebra": "F_2[x]/(x^6 - 1)",
+  "basis": [
+    "1",
+    "x",
+    "x^2",
+    "x^3",
+    "x^4",
+    "x^5"
+  ],
+  "encoding": "integer bit i is coefficient of x^i; alpha/beta are linear-form masks; gamma is an output-vector mask",
+  "rank_upper_bound": 12,
+  "terms": [
+    {
+      "alpha": 63,
+      "beta": 63,
+      "gamma": 42
+    },
+    {
+      "alpha": 42,
+      "beta": 42,
+      "gamma": 63
+    },
+    {
+      "alpha": 21,
+      "beta": 21,
+      "gamma": 63
+    },
+    {
+      "alpha": 45,
+      "beta": 45,
+      "gamma": 39
+    },
+    {
+      "alpha": 54,
+      "beta": 54,
+      "gamma": 57
+    },
+    {
+      "alpha": 27,
+      "beta": 27,
+      "gamma": 30
+    },
+    {
+      "alpha": 10,
+      "beta": 10,
+      "gamma": 54
+    },
+    {
+      "alpha": 40,
+      "beta": 40,
+      "gamma": 45
+    },
+    {
+      "alpha": 34,
+      "beta": 34,
+      "gamma": 27
+    },
+    {
+      "alpha": 39,
+      "beta": 39,
+      "gamma": 54
+    },
+    {
+      "alpha": 30,
+      "beta": 30,
+      "gamma": 45
+    },
+    {
+      "alpha": 57,
+      "beta": 57,
+      "gamma": 27
+    }
+  ],
+  "verification": {
+    "input_pairs_checked": 4096,
+    "result": "all products match cyclic convolution"
+  }
+}

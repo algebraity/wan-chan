@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-10-11T00:22:51+00:00",
+  "host_model": "Dell PowerEdge T440",
+  "cpu_model": "Intel Xeon Gold 6148",
+  "sockets": 2,
+  "authorized_solver_threads": 20,
+  "solver_cpu_affinities": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "solver": "CaDiCaL 3.0.1",
+  "cadical_source_revision": "c60730422e758ef1cebe7aeddf2dda31c996bf04",
+  "cadical_source_tracked_changes": false,
+  "libcadical_a_sha256": "ada27367133ada8041b7fb5352c181e786e85db4751ffce8afa0ea68d6c77da9",
+  "live_worker_sha256": "8ee619d14576aa25f48766d314202989d61373770779f8e93f07116b08357d36",
+  "hardened_worker_sha256": "eb4ab501a58ac57451c34b96ff4b32a1f18c6d4a603b184a8d2709420c8c165b",
+  "worker_difference": "The hardened rebuild explicitly disables core dumps; all original live workers already have both core-file limits zero. They were not replaced or restarted.",
+  "compiler": "g++ (GCC) 16.2.1 20260810",
+  "lean_version": "Lean 4.34.1",
+  "lean_revision": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "mathlib_source_tracked_changes": false,
+  "proof_memory": {
+    "all_live_worker_core_file_limits": 0,
+    "swap_device": "/dev/zram0",
+    "swap_kind": "compressed RAM",
+    "zram_backing_device": "none",
+    "clausal_proof_files_created": false,
+    "fresh_replay_transport": "anonymous pipe",
+    "fresh_replay_authentic_axioms": "sealed memfd"
+  }
+}

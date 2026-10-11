@@ -1,0 +1,154 @@
+{
+  "started_utc": "2026-10-10T23:37:01.806150+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/C_6_2/encoding_semantics/Gates.lean",
+      "source_sha256": "bf97620cff2220413f42bcf4d386add50c0f9af7a0d393cfaebfe8c92a92d45d",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/encoding_semantics/Gates.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/Gates.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiC62.and_cnf_exact' does not depend on any axioms\n'TanukiC62.xor_cnf_exact' does not depend on any axioms\n'TanukiC62.triple_product_exact' does not depend on any axioms\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:37:03.097520+00:00"
+    },
+    {
+      "source": "lean/C_6_2/encoding_semantics/Quotient.lean",
+      "source_sha256": "754351cfc1718df1afe1e6f9a2a7ae0c7afff69ac066b887c67b4e6f1f70f780",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/encoding_semantics/Quotient.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/Quotient.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "stdout": "/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/Quotient.lean:43:22: warning: This simp argument is unused:\n  map_sub\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [modulus, map_pow, AdjoinRoot.mk_X, map_one] at h\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/Quotient.lean:43:31: warning: This simp argument is unused:\n  map_pow\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [modulus, map_sub, AdjoinRoot.mk_X, map_one] at h\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/Quotient.lean:43:40: warning: This simp argument is unused:\n  AdjoinRoot.mk_X\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [modulus, map_sub, map_pow, map_one] at h\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/Quotient.lean:43:57: warning: This simp argument is unused:\n  map_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [modulus, map_sub, map_pow, AdjoinRoot.mk_X] at h\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/Quotient.lean:74:4: warning: This simp argument is unused:\n  RingHom.id_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [map_sum, map_smul, Finset.sum_apply, Pi.smul_apply, Basis.equivFun_self, smul_eq_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/Quotient.lean:79:8: warning: This simp argument is unused:\n  convolution\n\nHint: Omit it from the simp argument list.\n  [apply] simp [tensor, Fin.ext_iff]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiC62.root_power_six' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.basis_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.quotient_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.coefficient_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.coefficient_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:37:09.068425+00:00"
+    },
+    {
+      "source": "lean/C_6_2/encoding_semantics/Parity.lean",
+      "source_sha256": "1538ee02642beee6dbe77dc46c2198b9e63871175d5b4dd44b86d8759493a97e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/encoding_semantics/Parity.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/Parity.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiC62.Parity.final_exact' does not depend on any axioms\n'TanukiC62.Parity.parity_chain_exact' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:37:10.647888+00:00"
+    },
+    {
+      "source": "lean/C_6_2/encoding_semantics/BooleanField.lean",
+      "source_sha256": "b7243f460b4bb4d8da2674d4d0c22a56e84dafbadd3b68275fc94541741e7732",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/encoding_semantics/BooleanField.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/BooleanField.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiC62.BooleanField.xor_is_addition' depends on axioms: [propext, Quot.sound]\n'TanukiC62.BooleanField.and_is_multiplication' depends on axioms: [propext, Quot.sound]\n'TanukiC62.BooleanField.fold_is_sum' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:37:14.849437+00:00"
+    },
+    {
+      "source": "lean/C_6_2/summand_sorting/Sorting.lean",
+      "source_sha256": "11fb6ad725526b86d65858fdd4b7b53ca34591b11a4f918810c781a4f478c3ac",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/summand_sorting/Sorting.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/summand_sorting/Sorting.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiC62.Sorting.sorted_solution_exists' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:37:16.346385+00:00"
+    },
+    {
+      "source": "lean/C_6_2/summand_sorting/Comparator.lean",
+      "source_sha256": "dac7d864f5881cd987bb8dba3a5a140b2350b76273f47e0d076828cf2ebf4790",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/summand_sorting/Comparator.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/summand_sorting/Comparator.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiC62.Comparator.comparator_exact' depends on axioms: [propext]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:37:27.979260+00:00"
+    },
+    {
+      "source": "lean/C_6_2/rank_12_upper_bound/Witness.lean",
+      "source_sha256": "973bc0edac29cc45da2202772383b5e091554c22a803caf3c567479ab31368f4",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/rank_12_upper_bound/Witness.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/rank_12_upper_bound/Witness.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiC62.Rank12.all_coefficients_exact' depends on axioms: [propext]\n'TanukiC62.Rank12.has_twelve_term_decomposition' depends on axioms: [propext]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:37:30.941890+00:00"
+    },
+    {
+      "source": "lean/C_6_2/rank_12_upper_bound/F2Witness.lean",
+      "source_sha256": "c3e558a7e54ed4fffbe768988b719a3fdd7d61bddfb963875abe2de1480dd11d",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/rank_12_upper_bound/F2Witness.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/rank_12_upper_bound/F2Witness.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiC62.Rank12F2.coefficients_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Rank12F2.quotient_products' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:37:39.843500+00:00"
+    },
+    {
+      "source": "lean/C_6_2/contraction_rank_constraints/Contraction.lean",
+      "source_sha256": "dc06760276a8a7caa015aad9d744b52d4c39d06a638239a96ed87e73a4f7f6f7",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/contraction_rank_constraints/Contraction.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/contraction_rank_constraints/Contraction.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiC62.Contraction.contraction_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Contraction.contraction_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Contraction.mulVec_is_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Contraction.minor_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:37:45.364153+00:00"
+    }
+  ],
+  "scope": "Lean mathematical artifact compilation; source numbering and executable remain separate trust boundaries",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-10T23:37:45.364229+00:00"
+}

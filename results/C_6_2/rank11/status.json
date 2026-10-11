@@ -1,0 +1,305 @@
+{
+  "started_utc": "2026-10-10T23:22:45.708170+00:00",
+  "stopped_utc": "2026-10-11T01:35:53.051970+00:00",
+  "status": "UNSAT_VERIFIED",
+  "dimension": 6,
+  "rank": 11,
+  "workers": 20,
+  "controller_pid": 704326,
+  "seconds_limit": 0,
+  "variables": 5015,
+  "clauses": 19346,
+  "cnf_sha256": "eb83ae225f74dd3d67ce90ba948cfbe5a4a9a2736542aec7e58d78406bbc25ad",
+  "verification": "CaDiCaL inline LRAT checker accepted global empty clause in RAM",
+  "constraint_packets": [
+    {
+      "file": "0001_sorting.json",
+      "sha256": "249b06eab448c3884206df1a142cff4cedb92b08652955c50a8a8435b69847f1",
+      "lean_artifacts": [
+        "lean/C_6_2/summand_sorting/Sorting.lean",
+        "lean/C_6_2/summand_sorting/Comparator.lean",
+        "lean/C_6_2/summand_sorting/semantics.md"
+      ],
+      "epoch": 1,
+      "clauses": 380,
+      "added_utc": "2026-10-10T23:28:35.348226+00:00"
+    },
+    {
+      "file": "0002_pure_inputs.json",
+      "sha256": "bb987f6ca6e3df4e7d30f436544ca7b6e087b9f40ed82f814e31925d5aa4ec9c",
+      "lean_artifacts": [
+        "lean/C_6_2/pure_crt_factor_constraints/Data.lean",
+        "lean/C_6_2/pure_crt_factor_constraints/GlobalData.lean",
+        "lean/C_6_2/pure_crt_factor_constraints/WeightedCode.lean",
+        "lean/C_6_2/pure_crt_factor_constraints/CodeBridge.lean",
+        "lean/C_6_2/pure_crt_factor_constraints/Interface.lean",
+        "lean/C_6_2/pure_crt_factor_constraints/MaskTools.lean",
+        "lean/C_6_2/pure_crt_factor_constraints/Certificate.lean",
+        "lean/C_6_2/pure_crt_factor_constraints/Exclusion.lean",
+        "lean/C_6_2/pure_crt_factor_constraints/semantics.md"
+      ],
+      "epoch": 2,
+      "clauses": 1012,
+      "added_utc": "2026-10-10T23:46:41.269589+00:00"
+    },
+    {
+      "file": "0003_pure_outputs.json",
+      "sha256": "5514c15d1a31557184e3b44a128cb667fbebe1d8f83091c8ee390b8bc313546b",
+      "lean_artifacts": [
+        "lean/C_6_2/pure_crt_output_constraints/Output.lean",
+        "lean/C_6_2/pure_crt_output_constraints/semantics.md",
+        "lean/C_6_2/pure_crt_factor_constraints/Blocking.lean"
+      ],
+      "epoch": 3,
+      "clauses": 506,
+      "added_utc": "2026-10-10T23:48:44.901738+00:00"
+    },
+    {
+      "file": "0004_cardinality.json",
+      "sha256": "f2c350cb4dc87f83e19683774d76c370b503e00ebcf25adc0891236a41009ca0",
+      "lean_artifacts": [
+        "lean/C_6_2/local_hyperplane_profiles/Profiles.lean",
+        "lean/C_6_2/local_hyperplane_profiles/Reordering.lean",
+        "lean/C_6_2/local_hyperplane_profiles/semantics.md",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/LowerBound.lean",
+        "lean/C_6_2/local_hyperplane_rank_8_direct/semantics.md",
+        "lean/C_6_2/rank_12_lower_bound/Final.lean",
+        "lean/C_6_2/rank_12_lower_bound/LocalUpper.lean",
+        "lean/C_6_2/rank_12_lower_bound/semantics.md",
+        "lean/C_6_2/crt_support_cardinality_packet/Clauses.lean",
+        "lean/C_6_2/crt_support_cardinality_packet/CountBridge.lean",
+        "lean/C_6_2/crt_support_cardinality_packet/Link.lean",
+        "lean/C_6_2/crt_support_cardinality_packet/semantics.md"
+      ],
+      "epoch": 4,
+      "clauses": 924,
+      "added_utc": "2026-10-11T01:35:50.765088+00:00"
+    }
+  ],
+  "worker_states": {
+    "0": {
+      "pid": 704344,
+      "cpu": 0,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 21349755,
+      "decisions": 46185619,
+      "redundant": 171412,
+      "updated_utc": "2026-10-11T01:35:51.400879+00:00",
+      "exitcode": 20
+    },
+    "1": {
+      "pid": 704346,
+      "cpu": 1,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 18824985,
+      "decisions": 56082140,
+      "redundant": 234729,
+      "updated_utc": "2026-10-11T01:35:51.216644+00:00",
+      "exitcode": 0
+    },
+    "2": {
+      "pid": 704348,
+      "cpu": 2,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 18873848,
+      "decisions": 21082794,
+      "redundant": 260929,
+      "updated_utc": "2026-10-11T01:35:51.770418+00:00",
+      "exitcode": 20
+    },
+    "3": {
+      "pid": 704349,
+      "cpu": 3,
+      "status": "UNSAT",
+      "epoch": 4,
+      "conflicts": 17105025,
+      "decisions": 41411858,
+      "redundant": 150045,
+      "updated_utc": "2026-10-11T01:35:51.903203+00:00",
+      "result": 20,
+      "exitcode": 20
+    },
+    "4": {
+      "pid": 704350,
+      "cpu": 4,
+      "status": "RUNNING",
+      "epoch": 3,
+      "conflicts": 12555951,
+      "decisions": 28495330,
+      "redundant": 190897,
+      "updated_utc": "2026-10-11T01:35:28.937557+00:00",
+      "exitcode": 0
+    },
+    "5": {
+      "pid": 704352,
+      "cpu": 5,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 15091878,
+      "decisions": 47002021,
+      "redundant": 156315,
+      "updated_utc": "2026-10-11T01:35:51.551709+00:00",
+      "exitcode": 20
+    },
+    "6": {
+      "pid": 704359,
+      "cpu": 6,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 18045628,
+      "decisions": 20083990,
+      "redundant": 177010,
+      "updated_utc": "2026-10-11T01:35:51.442759+00:00",
+      "exitcode": 0
+    },
+    "7": {
+      "pid": 704370,
+      "cpu": 7,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 13858244,
+      "decisions": 33702464,
+      "redundant": 150548,
+      "updated_utc": "2026-10-11T01:35:51.379466+00:00",
+      "exitcode": 20
+    },
+    "8": {
+      "pid": 704385,
+      "cpu": 8,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 15411602,
+      "decisions": 34936133,
+      "redundant": 169018,
+      "updated_utc": "2026-10-11T01:35:51.604762+00:00",
+      "exitcode": 20
+    },
+    "9": {
+      "pid": 704403,
+      "cpu": 9,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 15186708,
+      "decisions": 47176990,
+      "redundant": 172006,
+      "updated_utc": "2026-10-11T01:35:51.667044+00:00",
+      "exitcode": 0
+    },
+    "10": {
+      "pid": 704423,
+      "cpu": 10,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 21979422,
+      "decisions": 24464312,
+      "redundant": 244554,
+      "updated_utc": "2026-10-11T01:35:51.650775+00:00",
+      "exitcode": 0
+    },
+    "11": {
+      "pid": 704432,
+      "cpu": 11,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 12005111,
+      "decisions": 29535237,
+      "redundant": 162434,
+      "updated_utc": "2026-10-11T01:35:51.585745+00:00",
+      "exitcode": 20
+    },
+    "12": {
+      "pid": 704444,
+      "cpu": 12,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 23732621,
+      "decisions": 50985190,
+      "redundant": 188433,
+      "updated_utc": "2026-10-11T01:35:51.447179+00:00",
+      "exitcode": 0
+    },
+    "13": {
+      "pid": 704445,
+      "cpu": 13,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 15183754,
+      "decisions": 48566568,
+      "redundant": 163959,
+      "updated_utc": "2026-10-11T01:35:51.565285+00:00",
+      "exitcode": 0
+    },
+    "14": {
+      "pid": 704447,
+      "cpu": 14,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 16126817,
+      "decisions": 18077083,
+      "redundant": 217402,
+      "updated_utc": "2026-10-11T01:35:51.820242+00:00",
+      "exitcode": 0
+    },
+    "15": {
+      "pid": 704451,
+      "cpu": 15,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 12719371,
+      "decisions": 30951724,
+      "redundant": 165221,
+      "updated_utc": "2026-10-11T01:35:51.605680+00:00",
+      "exitcode": 20
+    },
+    "16": {
+      "pid": 704466,
+      "cpu": 16,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 16188159,
+      "decisions": 36571955,
+      "redundant": 157344,
+      "updated_utc": "2026-10-11T01:35:51.522240+00:00",
+      "exitcode": 20
+    },
+    "17": {
+      "pid": 704491,
+      "cpu": 17,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 14222643,
+      "decisions": 45292467,
+      "redundant": 146053,
+      "updated_utc": "2026-10-11T01:35:51.467751+00:00",
+      "exitcode": 0
+    },
+    "18": {
+      "pid": 704495,
+      "cpu": 18,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 15923160,
+      "decisions": 17850875,
+      "redundant": 221132,
+      "updated_utc": "2026-10-11T01:35:50.818098+00:00",
+      "exitcode": 20
+    },
+    "19": {
+      "pid": 704520,
+      "cpu": 19,
+      "status": "RUNNING",
+      "epoch": 4,
+      "conflicts": 14834134,
+      "decisions": 36478813,
+      "redundant": 168217,
+      "updated_utc": "2026-10-11T01:35:51.568020+00:00",
+      "exitcode": 20
+    }
+  },
+  "elapsed_seconds": 7987.344,
+  "updated_utc": "2026-10-11T01:35:45.485911+00:00",
+  "decisive_worker": 3
+}

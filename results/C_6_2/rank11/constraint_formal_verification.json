@@ -1,0 +1,265 @@
+{
+  "started_utc": "2026-10-10T23:57:05.934561+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/C_6_2/encoding_semantics/LinearForms.lean",
+      "source_sha256": "f480414f2ba7266118adfd6d74801a26ef239438c7048053fc9883f1c5bc9ffd",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/encoding_semantics/LinearForms.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/LinearForms.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "3f296aa5b20b15a6f998c44b2cd7db70bdab47de79bb0e40d9c9b8737835f4de",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/C_6_2/encoding_semantics/LinearForms.lean:16:45: warning: This simp argument is unused:\n  ite_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Finset.sum_apply, Pi.single_apply, mul_ite]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiC62.LinearForms.functional_as_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:57:09.187104+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_factor_constraints/Data.lean",
+      "source_sha256": "a0116f2c936d13c821b4e7f23a4e9ea50c0a5a68923247ff65a0acfdd612b017",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_factor_constraints/Data.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/Data.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "9472123752ab53e4979e052a8f8bce9c789e2224e20668fed16ce15724adb249",
+      "stdout": "",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:57:24.838382+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_factor_constraints/GlobalData.lean",
+      "source_sha256": "6f151fd3c42a86685b3ca08cb2458cafdce00151bac6ca2139e6ff5e79005590",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_factor_constraints/GlobalData.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/GlobalData.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "6b4da75e3ea0b4cee54e687a114bb510d57fa7ee5a5ca81b1b1b87b401efa1c2",
+      "stdout": "",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:57:31.207154+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_factor_constraints/WeightedCode.lean",
+      "source_sha256": "8da528ef2f3d892b43f8a6951c9f2e3e8143514fa4e64f0b31446fc4c79122ac",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_factor_constraints/WeightedCode.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/WeightedCode.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "3aecd5f17099b769ff0003afa17386a541d53efd180b5f7577c353adb718e036",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/WeightedCode.lean:38:45: warning: Variable name `hd` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hd\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/WeightedCode.lean:67:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/WeightedCode.lean:71:42: warning: Try `simp at hj` instead of `simpa using hj`\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n'TanukiC62.PureCRT.WeightedCode.no_ten_column_code' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.WeightedCode.finite_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:57:44.367644+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_factor_constraints/CodeBridge.lean",
+      "source_sha256": "c734543bdb33d74d03cb7a9252de8d38701d1aedbf98ab8f5049d379ef7ae372",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_factor_constraints/CodeBridge.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/CodeBridge.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "39bc3614e9ae57f2f725a3695b990558b7cd9b213c40c657e0c742abb7a48e6f",
+      "stdout": "'TanukiC62.PureCRT.CodeBridge.inactive_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.CodeBridge.weight_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-10T23:57:48.923924+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_factor_constraints/Interface.lean",
+      "source_sha256": "ff76d9fb0ed285e90a0ae06881b2f68849f41a52967b18bae3d561c2a14bb024",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_factor_constraints/Interface.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/Interface.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "c96b7d84b222bc87ed733e14be1512d163cfa912281274e0777019c9a0c05e47",
+      "stdout": "'TanukiC62.PureCRT.Interface.basis_evaluations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.Interface.active_iff_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.Interface.lower_pattern' depends on axioms: [propext]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T00:00:12.070593+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_factor_constraints/MaskTools.lean",
+      "source_sha256": "c88c30bdbf7a9a0961a428c0b05a3d570a05dfa86bc5eeadd3c38183a57f75f8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_factor_constraints/MaskTools.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/MaskTools.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e90616ce67b679d410e4a92bf1a86b58c8d20cba8f29fca59a610457e20b090c",
+      "stdout": "'TanukiC62.PureCRT.MaskTools.exclusions_complete' depends on axioms: [propext, Quot.sound]\n'TanukiC62.PureCRT.MaskTools.masks_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T00:00:29.011082+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_factor_constraints/Certificate.lean",
+      "source_sha256": "de1e410b464cfa387237621956a0f848e514db2cb80c44474b5456c50e37f567",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_factor_constraints/Certificate.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/Certificate.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "2124f4a9e2e1c4e3611bdddb7f3806e296fe8912d2d6d03c5d2176326963497a",
+      "stdout": "'TanukiC62.PureCRT.Certificate.global_inverses_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.Certificate.global_actual_minors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.Certificate.embeddings_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.Certificate.lower_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T00:01:43.951098+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_factor_constraints/Exclusion.lean",
+      "source_sha256": "126767f340fbd3a27c2f7a80d5a04f4c927283639a6ceae7ef7279277b818f90",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_factor_constraints/Exclusion.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/Exclusion.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "abf2881306dc1a3d4fd2c4d0b1dccd77694da8cb396169db0a7ebb816f5654ec",
+      "stdout": "'TanukiC62.PureCRT.Exclusion.forbidden_first_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.Exclusion.first_forms_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.Exclusion.input_masks_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T00:01:50.050576+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_factor_constraints/Blocking.lean",
+      "source_sha256": "9bfc0fb55caa98de6f4a6068c4e6219a99b9cde31ec18162cd392d255fb6b245",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_factor_constraints/Blocking.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_factor_constraints/Blocking.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "8ca5cb9928272317351caf077c1b10a08ee6e94e8adc9d25e81e1353632b2ed7",
+      "stdout": "'TanukiC62.PureCRT.Blocking.permitted_masks_exact' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T00:02:08.048409+00:00"
+    },
+    {
+      "source": "lean/C_6_2/pure_crt_output_constraints/Output.lean",
+      "source_sha256": "2c97bd7a3e50df8d0d2a7a09747dfdad5fcb947146fd8601ba96edc6fe39a531",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/pure_crt_output_constraints/Output.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/pure_crt_output_constraints/Output.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "44f8385818978328224df9ce10058eb549ef10cee1d55aacadd18abb6968f42f",
+      "stdout": "'TanukiC62.PureCRT.OutputSymmetry.coefficient_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.OutputSymmetry.mask_coefficient_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.OutputSymmetry.pure_reversal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.OutputSymmetry.output_forms_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.PureCRT.OutputSymmetry.output_masks_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T00:02:16.414201+00:00"
+    },
+    {
+      "source": "lean/C_6_2/rank_11_lower_bound/LowerBound.lean",
+      "source_sha256": "92d36b832ff5c9d9e2119b63516397a123d73ecb4d0cb1d0b84a23b32fd61234",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/formalizations/olean/C_6_2/rank_11_lower_bound/LowerBound.olean",
+        "/hdd/math/wan-chan-ranks/lean/C_6_2/rank_11_lower_bound/LowerBound.lean"
+      ],
+      "exitcode": 0,
+      "source_unchanged_during_check": true,
+      "olean_sha256": "f4e7d835248240be7ee2f1b5d0e85a84ec04e13674dbce6ab1cb9e5070e6651e",
+      "stdout": "'TanukiC62.Lower11.no_at_most_ten_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiC62.Lower11.at_least_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T00:02:20.615101+00:00"
+    }
+  ],
+  "scope": "Lean mathematical artifact compilation; source numbering and executable remain separate trust boundaries",
+  "reused_base": {
+    "audit": "results/C_6_2/rank11/formal_verification.json",
+    "audit_sha256": "a08bdca282784048441a0a067e0b90f16db1ba07361efe74c1b599e85e26e35c",
+    "modules": [
+      {
+        "source": "lean/C_6_2/encoding_semantics/Gates.lean",
+        "source_sha256": "bf97620cff2220413f42bcf4d386add50c0f9af7a0d393cfaebfe8c92a92d45d",
+        "olean_sha256": "c9c15fd0cf0ff7a32ee3be8b881524cc13e3bd03cb889630e9ccf91730b0ebd0"
+      },
+      {
+        "source": "lean/C_6_2/encoding_semantics/Quotient.lean",
+        "source_sha256": "754351cfc1718df1afe1e6f9a2a7ae0c7afff69ac066b887c67b4e6f1f70f780",
+        "olean_sha256": "404e2126475321449646e434501ae5ddb31c7a8b26d649d14b41905f52477bdf"
+      },
+      {
+        "source": "lean/C_6_2/encoding_semantics/Parity.lean",
+        "source_sha256": "1538ee02642beee6dbe77dc46c2198b9e63871175d5b4dd44b86d8759493a97e",
+        "olean_sha256": "fffdf1ed9b288e4189fb5f49de290e164bcdb668e26c6323ef4266562f181ae5"
+      },
+      {
+        "source": "lean/C_6_2/encoding_semantics/BooleanField.lean",
+        "source_sha256": "b7243f460b4bb4d8da2674d4d0c22a56e84dafbadd3b68275fc94541741e7732",
+        "olean_sha256": "29ed4d1e3ca7a7f6a3d18ad4b55387aa38ab0bdb13a7dcac1ad14485bbdab999"
+      },
+      {
+        "source": "lean/C_6_2/summand_sorting/Sorting.lean",
+        "source_sha256": "11fb6ad725526b86d65858fdd4b7b53ca34591b11a4f918810c781a4f478c3ac",
+        "olean_sha256": "91b4aa0fc1d4c2e53f58c1c2c146f8125bd95ef3cba715ea512c3d90803b8822"
+      },
+      {
+        "source": "lean/C_6_2/summand_sorting/Comparator.lean",
+        "source_sha256": "dac7d864f5881cd987bb8dba3a5a140b2350b76273f47e0d076828cf2ebf4790",
+        "olean_sha256": "4d84c483c815114590a8a5b4cc0768d83e22cf449c448a020ee3bcc540fa2a12"
+      },
+      {
+        "source": "lean/C_6_2/rank_12_upper_bound/Witness.lean",
+        "source_sha256": "973bc0edac29cc45da2202772383b5e091554c22a803caf3c567479ab31368f4",
+        "olean_sha256": "647c4ac6dfe7bab9567f0c6c886854a385c96fc0ae63ce5fec0e7d0b32350c70"
+      },
+      {
+        "source": "lean/C_6_2/rank_12_upper_bound/F2Witness.lean",
+        "source_sha256": "c3e558a7e54ed4fffbe768988b719a3fdd7d61bddfb963875abe2de1480dd11d",
+        "olean_sha256": "3f27e7e1f182eed6efbb1301c5f96ab60397e785602a20d15fd21f1cdbb1d2b0"
+      },
+      {
+        "source": "lean/C_6_2/contraction_rank_constraints/Contraction.lean",
+        "source_sha256": "dc06760276a8a7caa015aad9d744b52d4c39d06a638239a96ed87e73a4f7f6f7",
+        "olean_sha256": "33654932c1b98c89393dec3b5faa7b9501fcef3d7e3a8a3bda422b46d16d2a8f"
+      }
+    ]
+  },
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T00:02:20.615161+00:00"
+}
