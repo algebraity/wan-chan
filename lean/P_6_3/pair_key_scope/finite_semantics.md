@@ -1,0 +1,5 @@
+# Actual original key-list scope closure
+
+[FiniteKeys.lean](FiniteKeys.lean) proves exact equality between every original pairArray key, in original order, and the full lexicographic list of distinct ordered same-color nonevaluation pairs. It first rewrites Array.toList_map, then kernel-checks structural reduction of the actual key projections and required finite enumeration. This equality covers exactly the 16,218 original records; no numerical proxy data, runtime binary lookup or graph discovery completeness is used.
+
+The frozen generic [Coverage.lean](Coverage.lean) then gives, for every requested distinct same-color row pair, a bounded original Fin16218 record with its exact min/max key. [finite_verification.json](finite_verification.json) binds the actual source/object check and standard axiom report. The retained initial failed Array-map reduction attempt is not used. The eight actual annihilation equations and seed lower comparison for every record remain independently checked numeric obligations; exact key coverage is not record validity or support.

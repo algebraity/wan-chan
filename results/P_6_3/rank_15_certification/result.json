@@ -1,0 +1,94 @@
+{
+  "status": "EXACT_RANK_CERTIFIED",
+  "algebra": "P_6_3",
+  "field": 3,
+  "tensor": "full_polynomial",
+  "tensor_dimensions": [
+    6,
+    6,
+    11
+  ],
+  "ordinary_rank": 15,
+  "lower_bound": 15,
+  "upper_bound": 15,
+  "certified_utc": "2026-10-11T13:07:13.374760+00:00",
+  "lean": {
+    "status": "CHECKED",
+    "rank_theorem": "TanukiP63.RankFifteenCertification.Complete.full_polynomial_rank_exact_fifteen",
+    "no_fourteen_theorem": "TanukiP63.RankFifteenCertification.Complete.no_fourteen",
+    "finite_or_external_lower_premises": false,
+    "dependency_count": 431,
+    "fresh_checks": 11,
+    "authenticated_prior_checks": 420,
+    "standard_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "audit": "lean/P_6_3/rank_15_certification/release_verification.json",
+    "endpoint_types": "lean/P_6_3/rank_15_certification/endpoint_types_verification.json",
+    "current_semantics": "lean/P_6_3/rank_15_certification/release_semantics.md",
+    "followup_audit": "lean/P_6_3/rank_15_certification/release_followup_verification.json",
+    "optional_full_library_kernel_replay": "STOPPED_INCONCLUSIVE_NOT_USED_FOR_RANK"
+  },
+  "search": {
+    "status": "UNSAT_VERIFIED",
+    "started_utc": "2026-10-11T12:57:08.423230+00:00",
+    "stopped_utc": "2026-10-11T12:59:25.590209+00:00",
+    "workers": 1,
+    "decisive_worker": 0,
+    "decisive_epoch": 7,
+    "variables": 35122,
+    "clauses": 162485,
+    "cnf_sha256": "cff2b24c7de410958ad00e0092b5e4706b8e22528774a5f00303e14d28662c1b",
+    "record": "results/P_6_3/rank14_certification/status.json"
+  },
+  "independent_ram_verification": {
+    "status": "UNSAT_INDEPENDENT_RUP_RAM_CHECKED",
+    "started_utc": "2026-10-11T12:59:29.469395+00:00",
+    "stopped_utc": "2026-10-11T13:00:11.025103+00:00",
+    "solver_exitcode": 20,
+    "checker_exitcode": 0,
+    "original_clauses": 162485,
+    "derived_clauses": 233569,
+    "proof_transport": "anonymous pipe; authenticated axioms in sealed memfd; no proof bytes stored",
+    "record": "results/P_6_3/rank14_certification/independent_ram_verification.json"
+  },
+  "upper_verification": {
+    "status": "VERIFIED",
+    "coefficient_identities": 396,
+    "ordered_input_pairs": 531441,
+    "record": "results/P_6_3/rank_15_certification/upper_witness_verification.json"
+  },
+  "proofs": [
+    "proofs/P_6_3/rank_15_certification/analytic_release_review.md",
+    "proofs/P_6_3/rank_15_upper_bound/proof.md"
+  ],
+  "formal_semantics": [
+    "lean/P_6_3/rank_15_certification/complete_semantics.md",
+    "lean/P_6_3/factor_class_capacity/complete_semantics.md",
+    "lean/P_6_3/encoding_semantics/semantics.md"
+  ],
+  "references": [
+    "references/P_6_3/wang_2026/notes.md",
+    "references/P_6_3/barbulescu_detrey_estibals_zimmermann_2012/notes.md",
+    "references/P_6_3/hopcroft_kerr_1971/notes.md"
+  ],
+  "reviews": [
+    "results/P_6_3/rank_15_certification/independent_review.md",
+    "results/P_6_3/rank_15_certification/emitter_verification.json"
+  ],
+  "historical_search": {
+    "status": "UNKNOWN_PROCESS_DISAPPEARED",
+    "exact_stop_time_known": false,
+    "record": "results/P_6_3/rank14/status.json"
+  },
+  "reproduction": "results/P_6_3/rank_15_certification/reproduce.md",
+  "summary": "results/P_6_3/SUMMARY.md",
+  "committed": false,
+  "pushed": false,
+  "scope": "Unconditional mathematical ordinary-rank theorem and separately independently RAM-checked numeric refutation; no novelty claim beyond the reviewed interval",
+  "final_manual_audit": "results/P_6_3/rank_15_certification/final_manual_audit.json"
+}

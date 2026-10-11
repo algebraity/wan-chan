@@ -1,0 +1,83 @@
+{
+  "status": "LITERAL_SORTED_TABLE_KERNEL_ELABORATED_FINITE_SCOPE_PENDING",
+  "source": "lean/P_6_3/sorted_factor_classification/Data.lean",
+  "source_sha256": "2e87aca2094989e33401a089e2f7b026ba6d5c8ed928436eff721dc7665b0458",
+  "promotion_source": ".work/agent2_recovery/P_6_3/SortedClassificationData.lean",
+  "promotion_byte_identical": true,
+  "numeric_export": ".work/agent2_recovery/P_6_3/SortedClassificationData.json",
+  "numeric_export_sha256": "691da80391999da0cb9df1c8e7cac2b3b208f3c2c6897bc73da6843e950052f2",
+  "native_payload_audit": ".work/agent2_recovery/P_6_3/sorted_classification_payload_audit.json",
+  "native_payload_audit_sha256": "5da1e9a84bdeabaac96ab5bfe349166210f8c49f706ca56259bfedef248a1ff1",
+  "native_payload_result": {
+    "status": "EXACT_SORTED_EMITTER_ROW_MAPPING_NATIVE_PASSED_PENDING_LEAN",
+    "data_sha256": "691da80391999da0cb9df1c8e7cac2b3b208f3c2c6897bc73da6843e950052f2",
+    "typed_source_sha256": "2e87aca2094989e33401a089e2f7b026ba6d5c8ed928436eff721dc7665b0458",
+    "source_bindings": {
+      "lean/P_6_3/same_color_support_rank_15/SameColorSupportData.lean": "d31234678ee2c82a5f10567ca34c498f6599af5950dfe32474e00d7912bdf3b6",
+      "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupportData.lean": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef",
+      "code/P_6_3/factor_class_capacity.py": "8a70ca57867fdfd92bbe5c578484d3a6d914dcf069f3153af7510c077ed61856",
+      "proofs/P_6_3/factor_compatibility_rank_15/color_certificate.json": "57cc641a43ee0350bd269395f9312f1caec05b6088de1250db99c29c6314b847"
+    },
+    "sorted_rows": 364,
+    "distinct_original_rows": 364,
+    "all_729_coefficient_words_checked": true,
+    "normalized_nonzero_words": 364,
+    "exact_emitter_digit_and_class_order": true,
+    "actual_field_row_equality": true,
+    "original_index_bijection_native": true,
+    "all_indices_bounded_mod_unchanged": true,
+    "evaluation_words": [
+      1,
+      243,
+      364,
+      455
+    ],
+    "evaluation_classes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "evaluation_sorted_indices": [
+      0,
+      121,
+      242,
+      333
+    ],
+    "color_class_sizes": [
+      103,
+      91,
+      91,
+      75
+    ],
+    "scope": "Separate native mapping audit; no Lean field support premise or rank theorem claimed."
+  },
+  "public_elaboration": {
+    "source": "lean/P_6_3/sorted_factor_classification/Data.lean",
+    "source_sha256": "2e87aca2094989e33401a089e2f7b026ba6d5c8ed928436eff721dc7665b0458",
+    "source_sha256_after": "2e87aca2094989e33401a089e2f7b026ba6d5c8ed928436eff721dc7665b0458",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/sorted_factor_classification/Data.olean",
+      "/hdd/math/wan-chan-ranks/lean/P_6_3/sorted_factor_classification/Data.lean"
+    ],
+    "object": ".work/agent3/olean/P_6_3/sorted_factor_classification/Data.olean",
+    "object_sha256": "f12681e8ccf9b53db9cc5d600b15bbf7f35c7513b28688106d0491ef84df111f",
+    "exitcode": 0,
+    "started_utc": "2026-10-11T05:17:50.542208+00:00",
+    "finished_utc": "2026-10-11T05:17:59.404293+00:00",
+    "elapsed_seconds": 8.862097380915657,
+    "max_rss_kb": 3417560,
+    "stdout": "",
+    "stderr": "",
+    "kernel_decide_only": true
+  },
+  "actual_field_row_and_digit_agreement": "PENDING",
+  "index_bijection": "PENDING",
+  "all729_word_lookup_and_normalization": "PENDING",
+  "class_agreement_and_eval_uniqueness": "PENDING",
+  "support_premises": "PENDING",
+  "search_packet_approval": false
+}

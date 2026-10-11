@@ -1,0 +1,351 @@
+{
+  "status": "CHECKED",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "scope": "Completed concrete Agent 3 kernel leaf checks, authenticated source/object/command/audit bindings. This record does not claim independent recomputation of the leaves; the complete representative assembly receives a separate fresh Agent 1 check.",
+  "checks": [
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock0.lean",
+      "source_sha256": "e0830e06b30cde6d87a264f3c7ad396cd4325080e3ecf2a2f35e39460f138caa",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock0.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock0.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:20:28.306188+00:00",
+      "checked_utc": "2026-10-11T05:20:42.756599+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "a4adc9da2fac356510b6498e1cb2d9f8d82eec855e9b4099526b44b9cf0fa2b0",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_0_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock0_public_check.json",
+      "originating_audit_sha256": "4188f3c2fe477a86a8e66468cb1e2a14fe2b6c0ab208131a1d44f15c0afec7a5",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock1.lean",
+      "source_sha256": "cd5ae86123aeb097bb393536ed7959e5b8890e0ecbb11e7ff8c89ccca48228ac",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock1.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock1.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:22:41.813541+00:00",
+      "checked_utc": "2026-10-11T05:22:54.780262+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "c1d2d02870065d5d10793a74135df2fe551dea67f446ecd43828af2ff5a8a3c9",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_1_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock1_public_check.json",
+      "originating_audit_sha256": "ec2c362f3ac5dfe795769b938e32544a57b0d9216b9624016f4d46e52715f208",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock2.lean",
+      "source_sha256": "f1ea2b2a728aed9fe77f3aed72a1866434ee32509b3bb5bebe5b4943141a79a6",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock2.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock2.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:22:54.910461+00:00",
+      "checked_utc": "2026-10-11T05:23:08.912980+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "9d734f29cf32b38c8e47c114582cf71198e6e35e6ec54db8481af2431ffec1e4",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_2_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock2_public_check.json",
+      "originating_audit_sha256": "c9701c31a018d910c769bafdf91553f99567a79a5ece1d1987255c0fc54a94b1",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock3.lean",
+      "source_sha256": "1efd234b4e20627a98b000e501633766e5995cfeb92b7de0e013feb24eb9b119",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock3.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock3.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:23:09.058347+00:00",
+      "checked_utc": "2026-10-11T05:23:24.819099+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "614fd992da90c6562ec1c8441edfa340e920cfc0e286fe17c0076060c9a38368",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_3_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock3_public_check.json",
+      "originating_audit_sha256": "bfed3256cad535564dc33490066625b3b025a1a12d88ee75284294661849c228",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock4.lean",
+      "source_sha256": "6f6553434ef073c806b0fec0332d5e8f71417f8ebcdc2454cb13a5e79083f86e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock4.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock4.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:23:24.940244+00:00",
+      "checked_utc": "2026-10-11T05:23:38.516450+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "ba78ef90c660018a18419732bc45d2e54d90feaf7fd8a06f264d967a7a458df8",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_4_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock4_public_check.json",
+      "originating_audit_sha256": "f1a5a47f56abcdad2d21cde04308323880b21430a9a0df442a971b861f955c0e",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock5.lean",
+      "source_sha256": "a2aa5dd0fba340e612f78c53b33b78ed07b8108f6c7b43fe27aede7bb5039482",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock5.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock5.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:23:38.655195+00:00",
+      "checked_utc": "2026-10-11T05:23:55.905426+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "c0b913fbf92c408551c6378bc09724ed6a809dbf3266bcb633bdb13ac1dea7de",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_5_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock5_public_check.json",
+      "originating_audit_sha256": "9c465596c9ec75c9ce6071754a0edd142d6a21f528de1b5980b8cf7159df76c5",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock6.lean",
+      "source_sha256": "fc43f9db29a8cfd1d52d56d48306ec1f6e7203b0b1f4c7b2c0a1fea85083800e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock6.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock6.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:23:56.042057+00:00",
+      "checked_utc": "2026-10-11T05:24:14.410381+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "dddc3d5eaa6d44d3dcf48a5c4dc4ddd82516f5ceff9e3b629968b442ba40e2d7",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_6_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock6_public_check.json",
+      "originating_audit_sha256": "eb56d4773820775c5fa01544c229bf9d159c0b94a065728d073fad1d4e28b852",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock7.lean",
+      "source_sha256": "9b1110afd7eac4869fb1cdbeccb900e0b5b9e08d358c9ec581814b13c77c9354",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock7.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock7.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:24:14.562677+00:00",
+      "checked_utc": "2026-10-11T05:24:30.350114+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "26392bfe11726b524564d0987e78a55be739b89b3ce6a35657b9c138de4ca279",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_7_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock7_public_check.json",
+      "originating_audit_sha256": "a03bef764feddbc9b9ffb94ea0d10d031407f96973332fbdb30f86d2167bb6b0",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock8.lean",
+      "source_sha256": "342b0e4f9f387140f64d8c2d8aa8c3982abd856b550424b38101d0b2da5e9c08",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock8.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock8.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:24:30.469184+00:00",
+      "checked_utc": "2026-10-11T05:24:48.420544+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "dd27a4c3964d246995ad8e86d6afd375bccbc4c0269a9fa6bad47c1beb588394",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_8_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock8_public_check.json",
+      "originating_audit_sha256": "1d31f33954b273d2afc02eb97a2247319b4e95d76738060298d27a5c2d0e6cca",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock9.lean",
+      "source_sha256": "f77655744d9bba5bafcb96dcb0beeee49a5b6d7fe18665be3c610c04ee615cd8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock9.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock9.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:24:48.623573+00:00",
+      "checked_utc": "2026-10-11T05:25:08.443292+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e178703e60c42fe27e93814adb893e370f345a3254d9048cd691a1d4f6cdb040",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_9_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock9_public_check.json",
+      "originating_audit_sha256": "d67f6080c63cc42a7e4957beee489df8b335ca589371679b5c488bfaf8483a84",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock10.lean",
+      "source_sha256": "f23183cb23801d95711020898541b73ef813bc9d41cc4fa8d76305982ed9f707",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock10.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock10.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:25:08.603134+00:00",
+      "checked_utc": "2026-10-11T05:25:31.668393+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "14353466ac5b06a8f7ae4659ac5874ed205504fb866a6036659e53763419f893",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_10_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock10_public_check.json",
+      "originating_audit_sha256": "5e45839623aa11f6c31970ccaf84a2a41a49b28118adb96f8a5e6abb8393426e",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock11.lean",
+      "source_sha256": "8a72e4a679b20bd7dd7d359b9fc6665fb858d2244b56b295d325df95f20b74cc",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock11.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock11.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:25:31.795945+00:00",
+      "checked_utc": "2026-10-11T05:25:53.899046+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "0565505eebcf85a884a8bb39869cf31b3b2dbbb3565a0a965163ed9238daff10",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_11_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock11_public_check.json",
+      "originating_audit_sha256": "3a151cc5b53a7f8d33c4a3e1e756e904a9e4aed510e30b4c962e50551025fb28",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock12.lean",
+      "source_sha256": "83e4b662d45fc6f7bf19ee0b7f5ca51ac7df7cea49ddeec66c5ee8a8bf3baf88",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock12.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock12.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:25:54.088966+00:00",
+      "checked_utc": "2026-10-11T05:26:15.271204+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "1f509665eea1690a7b758a7d363e0e222fcf008cc6414c4f20742f9c0ec36c19",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_12_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock12_public_check.json",
+      "originating_audit_sha256": "e3afef4c46290a310e0dcd84d2b5f9c7b67afe9b4048d9e5ca982b983b583a4c",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock13.lean",
+      "source_sha256": "857b873ba4fb354f7e5f7e19d868ccbf65a47e7d166661e2b41b664fe99d2929",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock13.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock13.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:26:15.421443+00:00",
+      "checked_utc": "2026-10-11T05:26:37.051639+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "90bcf4245d6eb5252887ac803e215631b654c581d738e4159b2d7aa606bbf001",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_13_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock13_public_check.json",
+      "originating_audit_sha256": "24b9176c5113d18d2db353752a0765795a6e342bb1b2ff4a8294ef50b45f842f",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock14.lean",
+      "source_sha256": "d318b985510dbf5e8ce599ba0b18eced28047b8f0acb1a5d70cd2cd95b7cf99b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock14.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock14.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:26:37.215101+00:00",
+      "checked_utc": "2026-10-11T05:27:01.733609+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "c388799c9a2c7d08c381c3bc3d28efaed04863b3300f95e3f4f132e37b8ec78d",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_14_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock14_public_check.json",
+      "originating_audit_sha256": "2864725eb35edca198e9c139357b25ae2c9747fd5e0cf380a433b072121d012c",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock15.lean",
+      "source_sha256": "bd9b5daa148dbdc688d2e308470b1aa2c6a9047ef9d99921bf3266ccb5ee0637",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock15.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock15.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:27:01.887779+00:00",
+      "checked_utc": "2026-10-11T05:27:27.213879+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "829661a9e366be258e289622ba62aa0211117cafbff9a27f149a01d0f25f7f2b",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_15_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock15_public_check.json",
+      "originating_audit_sha256": "b8395da670fc833de0c72ee29a6ecf1e284c7bc88b10aac959df9d5c4458e631",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock16.lean",
+      "source_sha256": "06daccbe1c7b305788784496ce6615460928daaa8233d8ea8c2e683fac069b21",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/RepresentativeBlock16.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/RepresentativeBlock16.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:27:27.359381+00:00",
+      "checked_utc": "2026-10-11T05:27:56.390002+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "6737e9ac8fe1a97a42c66f0f3b5e0c4812588eab2e81adc04438bc4aa0efb8f9",
+      "stdout": "'TanukiP63.Support.PlaneFinite.representative_block_16_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "originating_audit": ".work/agent3/finite_closure/RepresentativeBlock16_public_check.json",
+      "originating_audit_sha256": "09321c01c6ff05df4c61c7995973bae16591dea22eac2c966fa517eb65ef0909",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    }
+  ],
+  "reused_compilations": [],
+  "wrapper_sha256": "f0e12319e9e6899870987cc099028230b3ee9f9eccf8a6258608926ff1fd68bd",
+  "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+}

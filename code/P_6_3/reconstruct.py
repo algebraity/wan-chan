@@ -12,6 +12,8 @@ from four_evaluations import four_evaluation_packet
 from tail_sorting import tail_sorting_packet
 from monomial_input_tail_support import monomial_input_tail_support_packet
 from endpoint_plane_tail_support import endpoint_plane_tail_support_packet
+from adjacent_tail_distinctness import adjacent_tail_distinctness_packet
+from factor_class_capacity import factor_class_capacity_packet
 
 
 def digest(contents):
@@ -62,6 +64,14 @@ def reconstruct(manifest, packet_directory=None):
             if "0004_monomial_input_tail_support.json" not in {name for name, _ in packets}:
                 raise ValueError("recorded endpoint joint bridge includes all four earlier packets")
             expected = endpoint_plane_tail_support_packet(cnf.variables, artifacts, approved=True)
+        elif entry["file"] == "0006_adjacent_tail_distinctness.json":
+            if "0005_endpoint_plane_tail_support.json" not in {name for name, _ in packets}:
+                raise ValueError("adjacent-tail joint bridge includes all five earlier packets")
+            expected = adjacent_tail_distinctness_packet(cnf.variables, artifacts, approved=True)
+        elif entry["file"] == "0007_factor_class_capacity.json":
+            if "0006_adjacent_tail_distinctness.json" not in {name for name, _ in packets}:
+                raise ValueError("class-label joint bridge includes all six earlier packets")
+            expected = factor_class_capacity_packet(cnf.variables, artifacts, approved=True)
         else:
             raise ValueError(f"no reviewed applied generator for {entry['file']}")
         contents = (json.dumps(expected) + "\n").encode()
@@ -115,6 +125,10 @@ if __name__ == "__main__":
         (ROOT / "code/P_6_3/monomial_input_tail_support.py").read_bytes())
     report["artifact_sha256"]["code/P_6_3/endpoint_plane_tail_support.py"] = digest(
         (ROOT / "code/P_6_3/endpoint_plane_tail_support.py").read_bytes())
+    report["artifact_sha256"]["code/P_6_3/adjacent_tail_distinctness.py"] = digest(
+        (ROOT / "code/P_6_3/adjacent_tail_distinctness.py").read_bytes())
+    report["artifact_sha256"]["code/P_6_3/factor_class_capacity.py"] = digest(
+        (ROOT / "code/P_6_3/factor_class_capacity.py").read_bytes())
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         temporary = args.output.with_suffix(".tmp")

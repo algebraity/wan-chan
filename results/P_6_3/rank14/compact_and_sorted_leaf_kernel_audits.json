@@ -1,0 +1,391 @@
+{
+  "status": "CHECKED",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "wrapper_sha256": "f0e12319e9e6899870987cc099028230b3ee9f9eccf8a6258608926ff1fd68bd",
+  "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "scope": "Completed concrete Agent 3 kernel checks of all nine compact scopes, all nine strict seed sums and all seven sorted-row table interfaces. Agent 1 authenticated exact source/object/command/audit and standard-axiom bindings and manually reviewed predicate scopes. This record does not claim independent leaf recomputation; the full compact assembly has a separate fresh Agent 1 kernel check.",
+  "checks": [
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope0.lean",
+      "source_sha256": "cd5d139a705ebafbdff259a3409ae1233d3a674841913e9da475bf8c24eadc7b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope0.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope0.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:16:18.941213+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_0_nat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:16:40.210078+00:00",
+      "olean_sha256": "670cde3b5e9a7237403b52ba422230dc36cdc2b9774eacade18aa15e58c6da23",
+      "originating_audit": ".work/agent3/finite_closure/compact_seed_scope_0.json",
+      "originating_audit_sha256": "55f5e81306d56f3911b2109da34571d7ab57abf20322a4e3f59af3fe69e98a38",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope1.lean",
+      "source_sha256": "e5961ab9ed8ccd3517eb101ec252597bf7813d673c542c2a5fba9b537e304310",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope1.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope1.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:17:48.273239+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_1_nat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:18:17.668160+00:00",
+      "olean_sha256": "7b621f6d72f93f58f7488a055a0a794123fb046d9cd170198cbf7979c168c503",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedScope1_public_check.json",
+      "originating_audit_sha256": "db948ed2ece3d593c61edfd00e4aa887d2df7a7684c2d9feaa0746da9a18a476",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope2.lean",
+      "source_sha256": "95dc6d24fdd31d2c169e4eb11ea79c76e7f0e0a0565122e07a977e786685a1c6",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope2.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope2.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:18:17.817423+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_2_nat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:18:55.341759+00:00",
+      "olean_sha256": "ba6ba4a467ca500929728634bfe68e42ba5716a588f8f3c6bb39dd9bf79df591",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedScope2_public_check.json",
+      "originating_audit_sha256": "74a15ad03725091b6050fe5ee5c417b3ca269c848ae9517a82b500eb0b4343c5",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope3.lean",
+      "source_sha256": "9f23158e2532dc268885eb4c500a3f6195344bb3ae624f21e3fbaaba51f8b278",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope3.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope3.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:18:55.461580+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_3_nat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:19:38.401925+00:00",
+      "olean_sha256": "73c094100fbd5a5e6f689633329d898da27196f00182f3f8fe8c60876693d5ed",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedScope3_public_check.json",
+      "originating_audit_sha256": "9d8afb550fd5beb4af44f4339326f966764cb092bdd6e4ed75af12d5030409f0",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope4.lean",
+      "source_sha256": "1ff3fb9f8910d56c3c4bcf1d968dbaa83926728c2a425f434fb5bad9498a4f3e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope4.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope4.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:19:38.539202+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_4_nat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:20:45.184496+00:00",
+      "olean_sha256": "9d438e350f364e340aad804e61183be4396d04316d3093f3eb2a4b580b3a080e",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedScope4_public_check.json",
+      "originating_audit_sha256": "5aeca9f3eda0af227ba41ba4ceceefdd6b7ff7d94013196192e610cc293e2f66",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope5.lean",
+      "source_sha256": "aa5d4c9c2b360bc902a665fecd6d6262dbc983b3a8a66f4b8277acbed9b059c3",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope5.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope5.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:20:45.304689+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_5_nat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:21:40.825273+00:00",
+      "olean_sha256": "4a990964e6dede78f3d32de0350c247e99876534a7dd9118cb63122e39306502",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedScope5_public_check.json",
+      "originating_audit_sha256": "376e8a95406f4f1fe45f8adf27555280a07105bb96dc3602359e4a071b06ef80",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope6.lean",
+      "source_sha256": "d6cda1c98cf43791feaa142c335a3ec796e447f2ab246b1affa553026721bdac",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope6.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope6.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:21:40.941734+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_6_nat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:22:38.643555+00:00",
+      "olean_sha256": "0036278bc7604d6e5b60b7ad1e003b72d22a17b51190153a778088b196eadab4",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedScope6_public_check.json",
+      "originating_audit_sha256": "fff2cb0dc51342f98c88919105ddb59c47215d2d5c43a61c21ff92aa8e9a66d3",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope7.lean",
+      "source_sha256": "eac03403d0d9c10fe94a42a814836f0af038a868bdfbdc3e2f0f4d1dbb19f13c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope7.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope7.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:22:38.778507+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_7_nat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:23:48.191379+00:00",
+      "olean_sha256": "e8ff37e6e4de73e7403edd23e2ade9f5eb5496f6ec78564db13c4087b6120117",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedScope7_public_check.json",
+      "originating_audit_sha256": "40eb34ff95c6761672d88f1da8622974d3e0439cf46e1dc96952fa52f7d1a95f",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope8.lean",
+      "source_sha256": "0e8e889088300448963627bbeda8b0570faa3ad312f4c42a3264ca6287124309",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope8.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedScope8.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:23:48.355727+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_8_nat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:25:13.661580+00:00",
+      "olean_sha256": "af18685ffb6dd5aee1b2a0a71eaa024cac6c137fe7ca8a0346879f6f876b775f",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedScope8_public_check.json",
+      "originating_audit_sha256": "19df1337822bf55651853ea6b976ece0053cf503cecfee3cbeb313a54776cd1d",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum0.lean",
+      "source_sha256": "39c7c7475086bec638219bd153e36f7da9fae9dca43d5ae7d949e3a535206134",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum0.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum0.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:32:41.858153+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_0_sum_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:32:53.633543+00:00",
+      "olean_sha256": "faa575fbd5006e3ebdc2334e8e65a152dc74ea5d8c66c29c68015ca2dd5a1173",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedSum0_public_check.json",
+      "originating_audit_sha256": "dc02ee1ce66c0e5e8d70b1208b9c84bb230a6aebe2ee66d8474ebfb342ba77f2",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum1.lean",
+      "source_sha256": "d6a1360dff140459cc6bb9942f7a9fcf79f3918175150fae2621954a32fce0ab",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum1.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum1.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:32:53.751667+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_1_sum_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:33:17.762161+00:00",
+      "olean_sha256": "a473be17dad7398dc29e5b3829fd49595af3df03bc6fa0326d75e1896f24171c",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedSum1_public_check.json",
+      "originating_audit_sha256": "8852e8a5d016b5ad3227a8963069cf51cc8218d89e926db7b51514ec1a18b6f6",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum2.lean",
+      "source_sha256": "5e8e266935451d3d89955739d7c7a503c36d96b01a708f5ececade927e7b58d1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum2.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum2.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:33:17.928278+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_2_sum_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:33:52.275038+00:00",
+      "olean_sha256": "d2a7dd8343b25d3db716be5bb1fd8a276e15045ee05b60041d83d8335999ed0e",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedSum2_public_check.json",
+      "originating_audit_sha256": "1b99af15dcb0c8714d25e4b4cc49673c556f5d2725c6c962a5dfa27702c2088c",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum3.lean",
+      "source_sha256": "951d43e79d48aa5d21048931cfc1a8bdbe6637ec51b0051dcec7d81dc1f9ae8e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum3.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum3.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:33:52.387956+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_3_sum_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:34:37.122887+00:00",
+      "olean_sha256": "b26da0de82e8e29501f8e7d310ce83bba016d777e5bf7a21f8e392b705682252",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedSum3_public_check.json",
+      "originating_audit_sha256": "6a392e0b0cbf508ab35479837d99ecf61f6e18a37985ef9847bc7981420967c4",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum4.lean",
+      "source_sha256": "d672149a54706be7eb51a4056286397d2bf374e6f7f8de15c943af4bf5f901f8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum4.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum4.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:34:37.253306+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_4_sum_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:35:33.686434+00:00",
+      "olean_sha256": "a7890167b4ac2ed193cfe831c6643f09ffba63c017763767231bf362eb49910b",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedSum4_public_check.json",
+      "originating_audit_sha256": "19d461c1af429899af233b15b689fb99571159916e3a9b508769c52ea4fbed99",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum5.lean",
+      "source_sha256": "cb58a0721f63c9b9d9dfe477aaa05ee1e2a79a4d57199334911d8b53a49e0194",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum5.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum5.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:35:33.854128+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_5_sum_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:36:34.429373+00:00",
+      "olean_sha256": "dc5bf68e7b838e147a691a70b86ec1c42a3ab99a908947f1fb8a54153f7fcbbc",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedSum5_public_check.json",
+      "originating_audit_sha256": "2b33f95684a246942db8b085cb6f5d332dc0452992569aadd41354b9849a6a55",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum6.lean",
+      "source_sha256": "cd945d26bd5aa7318107ef9cf3e395d3a2db75b108985db28fa0a711886b6903",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum6.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum6.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:36:34.574280+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_6_sum_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:37:23.625915+00:00",
+      "olean_sha256": "c414088084ac635dbdb408775d71da5cb691f02890fa48dc28cc161dd75cd1b3",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedSum6_public_check.json",
+      "originating_audit_sha256": "818546754f71ed465831ba7f4acf3a87de917a304a6e9668b3d602924dc241d3",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum7.lean",
+      "source_sha256": "ebda4e4e9a2fa14d035212a0519666f929a59abc28b0dee3359293029d60d7e3",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum7.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum7.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:37:23.757322+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_7_sum_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:38:16.574084+00:00",
+      "olean_sha256": "79b42b3b0a5b1c7a0c2919d11fd462dbf357b930249ee8fc2f776e437aa7ce6d",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedSum7_public_check.json",
+      "originating_audit_sha256": "501e35889937141e2cbbbd0069c57d579357d902f9ab1c12700374eb07ae4793",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum8.lean",
+      "source_sha256": "caf00d4358c572c93d71eeee13f8a6cabf5e5fedc8a6d97289c4636c05983848",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum8.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSeedSum8.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:38:16.689380+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.compact_seed_8_sum_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:39:20.856410+00:00",
+      "olean_sha256": "693347b0cfdf1c098eb9e6c363d06fc58ae7f607c67ba8a7de42d8fbaa25b2e8",
+      "originating_audit": ".work/agent3/finite_closure/CompactSeedSum8_public_check.json",
+      "originating_audit_sha256": "76305e775b2ed26b0d8ed3b7f66f53b1ab1db81505566f5bc123724f4560516e",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/sorted_factor_classification/FiniteChecks.lean",
+      "source_sha256": "1a6652446f3356af38ac44c4df5209bfa579e99d099a9736ffc08492df6db9c6",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/sorted_factor_classification/FiniteChecks.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/sorted_factor_classification/FiniteChecks.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:31:07.872386+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.SortedFactorClassification.exact_code_links' depends on axioms: [propext]\n'TanukiP63.SortedFactorClassification.exact_index_inverse' does not depend on any axioms\n'TanukiP63.SortedFactorClassification.exact_lookup_recovery' does not depend on any axioms\n'TanukiP63.SortedFactorClassification.exact_normalized_lookup' depends on axioms: [propext, Quot.sound]\n'TanukiP63.SortedFactorClassification.exact_class_links' does not depend on any axioms\n'TanukiP63.SortedFactorClassification.exact_evaluation_index_recovery' does not depend on any axioms\n'TanukiP63.SortedFactorClassification.exact_lower_links' depends on axioms: [propext]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:34:27.920868+00:00",
+      "olean_sha256": "b4494abfb5cf25ba9629050e855e18af2b7dea29caf9d20e4cedac30c487f26b",
+      "originating_audit": ".work/agent3/finite_closure/sorted_classification_finite_checks.json",
+      "originating_audit_sha256": "2904c78347faf0d0868de074fc778ce1b9f7aa6dcd6abdbd537b37a9bc633c81",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    }
+  ],
+  "reused_compilations": []
+}

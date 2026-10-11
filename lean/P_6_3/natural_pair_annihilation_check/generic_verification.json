@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE_GENERIC_KERNEL_CHECK_PASSED_CONCRETE_FINITE_PREMISES_SEPARATE",
+  "public_source": "lean/P_6_3/natural_pair_annihilation_check/NatPairRecordCheck.lean",
+  "public_source_sha256": "4718e10336b4a6d13488433dada3972721d408635f594c6d972426413fb6d8d4",
+  "reused_object": ".work/agent3/olean/P_6_3/natural_pair_annihilation_check/NatPairRecordCheck.olean",
+  "object_sha256": "699a72ebdffb709cad595ebbfe8c930b424b38a53d68b27d0aa70d683cf2eaf2",
+  "scratch_check": {
+    "status": "CHECKED_GENERIC_NATURAL_PAIR_ANNIHILATION_SOUNDNESS",
+    "scope": "Two natural mod3 dot products imply actual transformed input-image evaluation zero; PairRecordNatValid implies frozenPairRecordValid; all16218recordchecks remainpending",
+    "source": ".work/agent2_recovery/P_6_3/NatPairRecordCheck.lean",
+    "source_sha256": "4718e10336b4a6d13488433dada3972721d408635f594c6d972426413fb6d8d4",
+    "object": ".work/agent2_recovery/P_6_3/NatPairRecordCheck.olean",
+    "object_sha256": "699a72ebdffb709cad595ebbfe8c930b424b38a53d68b27d0aa70d683cf2eaf2",
+    "command": [
+      "bash",
+      ".work/agent2_recovery/P_6_3/check_local.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/NatPairRecordCheck.olean",
+      ".work/agent2_recovery/P_6_3/NatPairRecordCheck.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 31119,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T05:36:49.080702+00:00"
+  },
+  "independent_public_recheck": "Root separate audit; pending unless separately published",
+  "no_new_axioms": true
+}

@@ -1,0 +1,105 @@
+{
+  "status": "MANUAL_SEMANTIC_REVIEW_PASSED",
+  "reviewer": "Agent 2 analytic_recovery",
+  "reviewed_utc": "2026-10-11T05:57:57.102113+00:00",
+  "scope": "Read-only manual semantic review of all eight whole-record cache Scope modules and exact cached-to-original finite predicate equalities; no compiler or numeric certificate check launched.",
+  "reviewed_sources": [
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/UniformBlocks.lean",
+      "source_sha256": "0075133bad1b8ab8d8b75b36bec4c9689a37eae9a95ee887d67f5457486346ad"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/ChunkedSupportData.lean",
+      "source_sha256": "59732012afa87c3c6ca7a9b18edbac11e09bb6a2ef6c8a9974c83f3b0f3ee3eb"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/PairsScope.lean",
+      "source_sha256": "946e69e634f497be08a7cab78fb3b75c12b8b697391d0041eda0dab925ddcea5"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/PlaneCoversScope.lean",
+      "source_sha256": "596624458e41e9f3cb953c2bb8c4694b106d6b82cbdac7764728ea7d8e5f5491"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/PlaneRepresentativesScope.lean",
+      "source_sha256": "8aae384d38fa3398950d8acce07e737743d74bb9546a18448d76c80016d0fb6f"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/PlanesScope.lean",
+      "source_sha256": "b78db710dc124d8990c87a28eaf64eb619f454c93fd2e28a2f1ebec64f351c63"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/SeedsScope.lean",
+      "source_sha256": "737405031487bad1312307cb627399216592537c870d8f30bfc2410f325a653e"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/ThreeCoversScope.lean",
+      "source_sha256": "783c7a200df6cf5d4cf6e8b3ce9ec026275002dfd80934fa95b6d8400e732e8b"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/ThreeRepresentativesScope.lean",
+      "source_sha256": "86b17a2f2f57032f24af69e7cde19157b5c2b6464bf3362e4092149c84f850be"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/ThreesScope.lean",
+      "source_sha256": "783b21c4552d54c0e00980f0943548e4c90118c59769d38d721c1272804a33f1"
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/CheckInterfaces.lean",
+      "source_sha256": "c10974f75f03612f35da9acbed4601254cddb614270a7035c337eac6ce35a616"
+    }
+  ],
+  "retained_original_source_bindings": [
+    {
+      "source": "lean/P_6_3/same_color_support_rank_15/SameColorSupportData.lean",
+      "held_sha256": "d31234678ee2c82a5f10567ca34c498f6599af5950dfe32474e00d7912bdf3b6",
+      "actual_sha256": "d31234678ee2c82a5f10567ca34c498f6599af5950dfe32474e00d7912bdf3b6",
+      "unchanged": true
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupportData.lean",
+      "held_sha256": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef",
+      "actual_sha256": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef",
+      "unchanged": true
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/Interfaces.lean",
+      "held_sha256": "b7e907d9c960bd58bc6d43efcbfbd0f25c4a4a2d3203fafd95b9613b90ae4c6d",
+      "actual_sha256": "b7e907d9c960bd58bc6d43efcbfbd0f25c4a4a2d3203fafd95b9613b90ae4c6d",
+      "unchanged": true
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/Interfaces.lean",
+      "held_sha256": "aec6ce67d688d0685d84b5ee3e2403469fa65af9b505ca7d7cf2b3483962b025",
+      "actual_sha256": "aec6ce67d688d0685d84b5ee3e2403469fa65af9b505ca7d7cf2b3483962b025",
+      "unchanged": true
+    },
+    {
+      "source": "lean/P_6_3/same_color_support_rank_15/SameColorAveraging.lean",
+      "held_sha256": "e2d6d4bfada1daf39ab158be680b5424afe9d76517b08b8ae452f5e064b47c5c",
+      "actual_sha256": "e2d6d4bfada1daf39ab158be680b5424afe9d76517b08b8ae452f5e064b47c5c",
+      "unchanged": true
+    },
+    {
+      "source": "lean/P_6_3/same_color_pair_support/PairRecordSupport.lean",
+      "held_sha256": "592aa9b9d701288c3f121e05efa639ae738b73bc5386fa181f1d0cc938610d8a",
+      "actual_sha256": "592aa9b9d701288c3f121e05efa639ae738b73bc5386fa181f1d0cc938610d8a",
+      "unchanged": true
+    },
+    {
+      "source": "lean/P_6_3/natural_pair_annihilation_check/NatPairRecordCheck.lean",
+      "held_sha256": "4718e10336b4a6d13488433dada3972721d408635f594c6d972426413fb6d8d4",
+      "actual_sha256": "4718e10336b4a6d13488433dada3972721d408635f594c6d972426413fb6d8d4",
+      "unchanged": true
+    }
+  ],
+  "conclusions": {
+    "whole_record_equality": true,
+    "all_original_index_domains_preserved": true,
+    "width32_and_padding_prefix_guards_explicit": true,
+    "original_finite_predicates_unchanged": true,
+    "nested_source_and_target_indices_preserved": true,
+    "original_F3_annihilation_conclusions_preserved": true
+  },
+  "remaining_obligations": "All original finite validity domains must still be completely kernel-checked and assembled. This review does not certify rank15 or imply the large same-color closure is complete."
+}

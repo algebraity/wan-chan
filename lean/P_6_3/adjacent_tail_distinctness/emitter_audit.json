@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "packet": "adjacent_tail_distinctness",
+  "clauses": 3276,
+  "fresh_variables": 0,
+  "literals": 39312,
+  "all_ordered_clause_literals_match": true,
+  "normalized_nonzero_words": 364,
+  "actual_lean_digit_table_and_order_match": true,
+  "actual_one_hot_rows_exhausted": 729,
+  "actual_adjacent_row_pairs_exhausted": 531441,
+  "each_clause_false_exactly_on_its_equal_normalized_row_pair": true,
+  "zero_and_nonnormalized_rows_are_not_excluded_by_this_packet_alone": true,
+  "generator_defaults_to_unapproved": true,
+  "scope": "Exact numbering, finite row scope and emitted clause semantics; compact field support and joint model extension remain separate formal obligations",
+  "sources_sha256": {
+    "code/P_6_3/adjacent_tail_distinctness.py": "f6678cf463870dc3068fd216ec6e9ded00289d37f5250ab737658979383d3a31",
+    "code/P_6_3/audit_adjacent_tail_distinctness.py": "ef0d738b20f06becc8587869062ef5c61e747b828179169a3615959fa8ed7048",
+    "lean/P_6_3/sorted_factor_classification/Data.lean": "2e87aca2094989e33401a089e2f7b026ba6d5c8ed928436eff721dc7665b0458"
+  }
+}

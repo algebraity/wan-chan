@@ -1,0 +1,51 @@
+{
+  "status": "VERIFIED_NATIVE_CORROBORATION",
+  "recorded_utc": "2026-10-11T12:59:59.447798+00:00",
+  "reviewer": "Agent 2",
+  "algebra": "P_6_3",
+  "ordinary_factors_independent": true,
+  "format": [
+    6,
+    6,
+    11
+  ],
+  "checks": [
+    {
+      "command": "python3 proofs/P_6_3/compact_support_averaging_lower_bound/verify.py",
+      "exit_code": 0,
+      "stdout": "PASS: 9 seeds, 946 actual plane pairs, all minor/count/transport/cover checks. Pending Lean closure.\n",
+      "script": "proofs/P_6_3/compact_support_averaging_lower_bound/verify.py",
+      "script_sha256": "6dc24dc670acb00bcddaac11e07577332eda37d8b604dc141ab5fbe05478bff8",
+      "certificate": "proofs/P_6_3/compact_support_averaging_lower_bound/certificate.json",
+      "certificate_sha256": "8cf2999bd7459649795da92de0c86326f5f98e0dabba8f87844bbbc0a2cca6d7",
+      "scope": {
+        "compact_seeds": 9,
+        "original_planes": 946,
+        "actual_transports": 48,
+        "original_hyperplane_rows": 364,
+        "projective_incidence_dimensions": [
+          3,
+          4,
+          6
+        ]
+      },
+      "historical_stdout_status_note": "The frozen script and certificate predate formal closure. Its historical pending label is not the current kernel status; Hyperplanes.lean is closed and is authenticated in the final audit."
+    },
+    {
+      "command": "python3 proofs/P_6_3/rank_15_upper_bound/verify.py --exhaustive",
+      "exit_code": 0,
+      "stdout": "{\"coefficient_identities\": 396, \"field\": 3, \"format\": [6, 6, 11], \"input_pairs\": 531441, \"interpolation_matrix_identities\": 242, \"status\": \"VERIFIED\", \"terms\": 15}\n",
+      "script": "proofs/P_6_3/rank_15_upper_bound/verify.py",
+      "script_sha256": "da5016caab3390ec0e172cc4c899653aacdc470351d10996c410048a5ac0a602",
+      "certificate": "proofs/P_6_3/rank_15_upper_bound/witness.json",
+      "certificate_sha256": "7b2bd2754f21960a80fe985cb41fd8662a738c3390702e2160c93f91a72728dd",
+      "scope": {
+        "coefficient_identities": 396,
+        "input_pairs": 531441,
+        "interpolation_matrix_identities": 242,
+        "terms": 15
+      }
+    }
+  ],
+  "verification_boundary": "Independent native corroboration only. These program outputs are not premises of the unconditional Lean lower or upper theorem; they are separate release evidence. No solver process or proof stream was created."
+}

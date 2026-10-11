@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE_GENERIC_KERNEL_CHECK_PASSED_CONCRETE_FINITE_PREMISES_SEPARATE",
+  "public_source": "lean/P_6_3/pair_key_scope/Coverage.lean",
+  "public_source_sha256": "8d5a160250f63ce950a48d1e57e0d22143c533c71a25e21b2e293b9d7cf7200c",
+  "reused_object": ".work/agent3/olean/P_6_3/pair_key_scope/Coverage.olean",
+  "object_sha256": "a7aa2f6d5b8710de3ffb41c902d710429f99be237c0fd3f6c063d383e6508cc0",
+  "scratch_check": {
+    "status": "CHECKED_GENERIC_STRUCTURAL_PAIR_KEY_COVERAGE",
+    "scope": "Actual mapped key-list equality with exact required lexicographic same-color list implies all requested pairs have bounded original records; finitekey-list equality andannihilationremainexplicit",
+    "source": ".work/agent2_recovery/P_6_3/PairStructuralCoverage.lean",
+    "source_sha256": "8d5a160250f63ce950a48d1e57e0d22143c533c71a25e21b2e293b9d7cf7200c",
+    "object": ".work/agent2_recovery/P_6_3/PairStructuralCoverage.olean",
+    "object_sha256": "a7aa2f6d5b8710de3ffb41c902d710429f99be237c0fd3f6c063d383e6508cc0",
+    "command": [
+      "bash",
+      ".work/agent2_recovery/P_6_3/check_local.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/PairStructuralCoverage.olean",
+      ".work/agent2_recovery/P_6_3/PairStructuralCoverage.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 87391,
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T05:32:55.657152+00:00"
+  },
+  "independent_public_recheck": "Root separate audit; pending unless separately published",
+  "no_new_axioms": true
+}

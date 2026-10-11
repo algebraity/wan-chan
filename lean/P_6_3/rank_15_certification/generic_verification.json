@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE_GENERIC_KERNEL_CHECK_PASSED_CONCRETE_FINITE_PREMISES_SEPARATE",
+  "public_source": "lean/P_6_3/rank_15_certification/Conditional.lean",
+  "public_source_sha256": "29abaede87c56bb48dfffce78f8ee0adf58375a852cb46bf049b45c91f9f5657",
+  "reused_object": ".work/agent3/olean/P_6_3/rank_15_certification/Conditional.olean",
+  "object_sha256": "a73a05dac52e2b21b048f9346330700315a538e104c73834eebf9a6af858b098",
+  "scratch_check": {
+    "status": "CHECKED_COMPLETE_CONDITIONAL_ORDINARY_RANK15_ASSEMBLY",
+    "scope": "Seven concrete finite row/class predicates plus original kernel/pair annihilation-support premises implyNoFourteen; arbitrary-length ordinary and genuine-full-polynomial lower15 and checkedupper15 specification follow; finitepremises remainunclosed",
+    "source": ".work/agent2_recovery/P_6_3/ConditionalRankFifteen.lean",
+    "source_sha256": "29abaede87c56bb48dfffce78f8ee0adf58375a852cb46bf049b45c91f9f5657",
+    "object": ".work/agent2_recovery/P_6_3/ConditionalRankFifteen.olean",
+    "object_sha256": "a73a05dac52e2b21b048f9346330700315a538e104c73834eebf9a6af858b098",
+    "command": [
+      "bash",
+      ".work/agent2_recovery/P_6_3/check_local.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/ConditionalRankFifteen.olean",
+      ".work/agent2_recovery/P_6_3/ConditionalRankFifteen.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 14463,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T05:34:28.075048+00:00"
+  },
+  "independent_public_recheck": "Root separate audit; pending unless separately published",
+  "no_new_axioms": true
+}

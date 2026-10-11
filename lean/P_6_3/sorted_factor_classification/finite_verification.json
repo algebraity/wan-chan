@@ -1,0 +1,29 @@
+{
+  "status": "ALL_SEVEN_ORIGINAL_SORTED_CLASSIFICATION_PREDICATES_KERNEL_CHECKED",
+  "checker": "Lean 4.34.1 pinned -j1; kernel decision procedures only",
+  "checks": [
+    {
+      "source": "lean/P_6_3/sorted_factor_classification/FiniteChecks.lean",
+      "source_sha256": "1a6652446f3356af38ac44c4df5209bfa579e99d099a9736ffc08492df6db9c6",
+      "source_sha256_after": "1a6652446f3356af38ac44c4df5209bfa579e99d099a9736ffc08492df6db9c6",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/sorted_factor_classification/FiniteChecks.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/sorted_factor_classification/FiniteChecks.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/sorted_factor_classification/FiniteChecks.olean",
+      "object_sha256": "b4494abfb5cf25ba9629050e855e18af2b7dea29caf9d20e4cedac30c487f26b",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:31:07.872386+00:00",
+      "finished_utc": "2026-10-11T05:34:27.920868+00:00",
+      "elapsed_seconds": 200.0485013721045,
+      "max_rss_kb": 7617104,
+      "stdout": "'TanukiP63.SortedFactorClassification.exact_code_links' depends on axioms: [propext]\n'TanukiP63.SortedFactorClassification.exact_index_inverse' does not depend on any axioms\n'TanukiP63.SortedFactorClassification.exact_lookup_recovery' does not depend on any axioms\n'TanukiP63.SortedFactorClassification.exact_normalized_lookup' depends on axioms: [propext, Quot.sound]\n'TanukiP63.SortedFactorClassification.exact_class_links' does not depend on any axioms\n'TanukiP63.SortedFactorClassification.exact_evaluation_index_recovery' does not depend on any axioms\n'TanukiP63.SortedFactorClassification.exact_lower_links' depends on axioms: [propext]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    }
+  ],
+  "rank_lower_bound_not_yet_closed": true
+}

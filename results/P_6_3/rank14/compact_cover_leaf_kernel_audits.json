@@ -1,0 +1,91 @@
+{
+  "status": "CHECKED",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "wrapper_sha256": "f0e12319e9e6899870987cc099028230b3ee9f9eccf8a6258608926ff1fd68bd",
+  "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "scope": "All four Agent 3 bounded numeric compact-plane cover checks, authenticated exact unchanged sources, objects, commands, original audits and standard axioms. This records Agent 3 kernel work, without claiming independent leaf recomputation. Agent 1 freshly checks complete-domain and actual support assemblies separately.",
+  "checks": [
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/CompactCoverBlock0.lean",
+      "source_sha256": "a53fb01d2e62f24d4985da944b63e62117a71a159decca49da4983720e20db42",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/CompactCoverBlock0.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/CompactCoverBlock0.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:20:42.877654+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.PlaneFinite.compact_cover_block_0_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:21:21.871415+00:00",
+      "olean_sha256": "e27ee09e39515c40b5da2b487fe6a7073e03a61dd73c1dee854360ab7b0bc229",
+      "originating_audit": ".work/agent3/finite_closure/CompactCoverBlock0_public_check.json",
+      "originating_audit_sha256": "26012d35da69c932f6f36e1b7c8fad5f60436021f1f47937f8cfc48bd419fe70",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/CompactCoverBlock1.lean",
+      "source_sha256": "64d6aea1ddb019d3596dcfd92172de7b49d67ed4e1ad7f87eea160021b5c7fcf",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/CompactCoverBlock1.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/CompactCoverBlock1.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:25:22.653927+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.PlaneFinite.compact_cover_block_1_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:26:30.067178+00:00",
+      "olean_sha256": "3d956b98434ed6e7ea47260efbdaa5e7ece7a3ebe771be9ed1273e4274c4699e",
+      "originating_audit": ".work/agent3/finite_closure/CompactCoverBlock1_public_check.json",
+      "originating_audit_sha256": "e4408d27f3f661f6e711d1c203a15693b45a6332628dcb2cbade97662ba3278b",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/CompactCoverBlock2.lean",
+      "source_sha256": "d0c651e3e9ecb29bb029d7328e0befd1b630cb4a508bef8bc720996e4cdc63ab",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/CompactCoverBlock2.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/CompactCoverBlock2.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:26:30.201117+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.PlaneFinite.compact_cover_block_2_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:28:10.888064+00:00",
+      "olean_sha256": "5d9905b031509fb2f3ee862c56fe5e25ced3fb5d36c9468a78c0560a2e008d20",
+      "originating_audit": ".work/agent3/finite_closure/CompactCoverBlock2_public_check.json",
+      "originating_audit_sha256": "b45a9c8773daaa9bb22090dc2d93a5cb6ccbad7141ef48509c7efa65f600371a",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/CompactCoverBlock3.lean",
+      "source_sha256": "2e3b78bc5fa349c246b8c245a346f5faff6fd8870b66926847f0588e5c338d9a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/CompactCoverBlock3.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/CompactCoverBlock3.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:28:11.031837+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.PlaneFinite.compact_cover_block_3_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:29:50.318347+00:00",
+      "olean_sha256": "6257c6aafd2a4ddaad6abd253276e160edc3f3324e36012e4427055553a6bf8b",
+      "originating_audit": ".work/agent3/finite_closure/CompactCoverBlock3_public_check.json",
+      "originating_audit_sha256": "9bfcb9fdd3d0218588288ce12b0a47fe19fd541119d2596320fe588b985291ea",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    }
+  ],
+  "reused_compilations": []
+}

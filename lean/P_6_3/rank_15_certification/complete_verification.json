@@ -1,0 +1,36 @@
+{
+  "status": "UNCONDITIONAL_ORDINARY_AND_GENUINE_FULL_POLYNOMIAL_RANK_EXACTLY_FIFTEEN_KERNEL_CHECKED_PENDING_ROOT_RELEASE",
+  "check": {
+    "source": "lean/P_6_3/rank_15_certification/Complete.lean",
+    "source_sha256": "31a967efe1eabb14164c8e6d848a1abb9c50575799a523741132f4c7ddddb053",
+    "source_sha256_after": "31a967efe1eabb14164c8e6d848a1abb9c50575799a523741132f4c7ddddb053",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/rank_15_certification/Complete.olean",
+      "/hdd/math/wan-chan-ranks/lean/P_6_3/rank_15_certification/Complete.lean"
+    ],
+    "object": ".work/agent3/olean/P_6_3/rank_15_certification/Complete.olean",
+    "object_sha256": "69120f15174ed306baaa7e297c90b4f3d5b0d27054d056730f556b770b9cb019",
+    "exitcode": 0,
+    "started_utc": "2026-10-11T06:28:13.162101+00:00",
+    "finished_utc": "2026-10-11T06:28:16.170320+00:00",
+    "elapsed_seconds": 3.0082237070892006,
+    "max_rss_kb": 3405568,
+    "stdout": "'TanukiP63.RankFifteenCertification.Complete.no_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.RankFifteenCertification.Complete.ordinary_coefficient_rank_at_least_fifteen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.RankFifteenCertification.Complete.ordinary_full_polynomial_rank_at_least_fifteen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.RankFifteenCertification.Complete.ordinary_rank_exact_fifteen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.RankFifteenCertification.Complete.full_polynomial_rank_exact_fifteen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "stderr": "",
+    "kernel_decide_only": true
+  },
+  "concrete_same_color_support": "../same_color_support_rank_15/complete_verification.json",
+  "concrete_kernel_support": "../compact_support_averaging_lower_bound/hyperplane_verification.json",
+  "concrete_sorted_table": "../sorted_factor_classification/finite_verification.json",
+  "upper_witness": "../rank_15_upper_bound/Witness.lean",
+  "axioms_only": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "independent_root_final_audit": "pending separate Root audit",
+  "no_terminal_cdcl_or_ram_replay_claim": true
+}

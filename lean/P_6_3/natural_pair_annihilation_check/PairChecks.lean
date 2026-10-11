@@ -1,0 +1,85 @@
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock0
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock1
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock2
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock3
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock4
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock5
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock6
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock7
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock8
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock9
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock10
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock11
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock12
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock13
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock14
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock15
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock16
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock17
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock18
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock19
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock20
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock21
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock22
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock23
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock24
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock25
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock26
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock27
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock28
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock29
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock30
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock31
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock32
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock33
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock34
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock35
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock36
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock37
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock38
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock39
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock40
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock41
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock42
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock43
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock44
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock45
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock46
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock47
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock48
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock49
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock50
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock51
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock52
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock53
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock54
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock55
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock56
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock57
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock58
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock59
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock60
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock61
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock62
+import P_6_3.natural_pair_annihilation_check.CachedPairBlock63
+namespace TanukiP63.Support.PairFinite
+noncomputable section
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+theorem all_original_pair_blocks : ∀ b : Fin 64, ∀ k : Fin 256,
+    PairRecordNatValid (SameColorSupportData.pairs (pairIndex b k)) :=
+  (Fin.cases original_pair_block_0_valid (Fin.cases original_pair_block_1_valid (Fin.cases original_pair_block_2_valid (Fin.cases original_pair_block_3_valid (Fin.cases original_pair_block_4_valid (Fin.cases original_pair_block_5_valid (Fin.cases original_pair_block_6_valid (Fin.cases original_pair_block_7_valid (Fin.cases original_pair_block_8_valid (Fin.cases original_pair_block_9_valid (Fin.cases original_pair_block_10_valid (Fin.cases original_pair_block_11_valid (Fin.cases original_pair_block_12_valid (Fin.cases original_pair_block_13_valid (Fin.cases original_pair_block_14_valid (Fin.cases original_pair_block_15_valid (Fin.cases original_pair_block_16_valid (Fin.cases original_pair_block_17_valid (Fin.cases original_pair_block_18_valid (Fin.cases original_pair_block_19_valid (Fin.cases original_pair_block_20_valid (Fin.cases original_pair_block_21_valid (Fin.cases original_pair_block_22_valid (Fin.cases original_pair_block_23_valid (Fin.cases original_pair_block_24_valid (Fin.cases original_pair_block_25_valid (Fin.cases original_pair_block_26_valid (Fin.cases original_pair_block_27_valid (Fin.cases original_pair_block_28_valid (Fin.cases original_pair_block_29_valid (Fin.cases original_pair_block_30_valid (Fin.cases original_pair_block_31_valid (Fin.cases original_pair_block_32_valid (Fin.cases original_pair_block_33_valid (Fin.cases original_pair_block_34_valid (Fin.cases original_pair_block_35_valid (Fin.cases original_pair_block_36_valid (Fin.cases original_pair_block_37_valid (Fin.cases original_pair_block_38_valid (Fin.cases original_pair_block_39_valid (Fin.cases original_pair_block_40_valid (Fin.cases original_pair_block_41_valid (Fin.cases original_pair_block_42_valid (Fin.cases original_pair_block_43_valid (Fin.cases original_pair_block_44_valid (Fin.cases original_pair_block_45_valid (Fin.cases original_pair_block_46_valid (Fin.cases original_pair_block_47_valid (Fin.cases original_pair_block_48_valid (Fin.cases original_pair_block_49_valid (Fin.cases original_pair_block_50_valid (Fin.cases original_pair_block_51_valid (Fin.cases original_pair_block_52_valid (Fin.cases original_pair_block_53_valid (Fin.cases original_pair_block_54_valid (Fin.cases original_pair_block_55_valid (Fin.cases original_pair_block_56_valid (Fin.cases original_pair_block_57_valid (Fin.cases original_pair_block_58_valid (Fin.cases original_pair_block_59_valid (Fin.cases original_pair_block_60_valid (Fin.cases original_pair_block_61_valid (Fin.cases original_pair_block_62_valid (Fin.cases original_pair_block_63_valid (fun i : Fin 0 => Fin.elim0 i)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+
+theorem all_original_pair_nat_valid : ∀ i : Fin 16218, PairRecordNatValid (SameColorSupportData.pairs i) := by
+  intro i
+  obtain ⟨b,k,h⟩ := pair_block_complete i
+  rw [←h]
+  exact all_original_pair_blocks b k
+
+theorem all_original_pair_record_valid : ∀ i : Fin 16218, PairRecordValid (SameColorSupportData.pairs i) :=
+  fun i => pair_record_valid_of_nat_check _ (all_original_pair_nat_valid i)
+#print axioms all_original_pair_nat_valid
+#print axioms all_original_pair_record_valid
+end
+end TanukiP63.Support.PairFinite

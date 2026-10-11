@@ -24,9 +24,15 @@ def record(state, destination):
     conclusion = {
         "RUNNING": "No SAT or UNSAT conclusion. The search continues without a time limit.",
         "SAT_VERIFIED": "An ordinary formula with fourteen slots passed independent clause, coefficient and product checks. Formalizing that witness and an independent lower bound remains necessary for exact-rank certification.",
-        "UNSAT_VERIFIED": "The fourteen-slot CNF was refuted by CaDiCaL's inline RAM checker. Independent RAM replay and complete manual certification remain necessary before publishing exact rank fifteen."
+        "UNSAT_VERIFIED": "The fourteen-slot CNF was refuted by CaDiCaL's inline RAM checker. See the independent replay and final certification records for the completed verification.",
+        "UNKNOWN_PROCESS_DISAPPEARED": "The recorded controller and all workers are absent. No terminal SAT/UNSAT event was retained; the exact stop time is unknown. The completed rank certification is recorded separately."
     }.get(state["status"], "No verified rank conclusion follows from this state.")
     conflicts = sum(w.get("conflicts", 0) for w in state["worker_states"].values())
+    stop = state['stopped_utc'] or ('not stopped' if state['status'] == 'RUNNING'
+                                  else 'unknown; no terminal timestamp retained')
+    observation = state.get('process_observation')
+    observation_text = (f"\n- Controller/worker absence observed UTC: {observation['observed_utc']}."
+                        if observation else '')
     packets = "\n".join(
         f"- Epoch {p['epoch']}: {p['file']}, {p['clauses']} clauses, added {p['added_utc']}; "
         f"SHA-256 `{p['sha256']}`. " + " ".join(
@@ -44,7 +50,7 @@ are independently arbitrary; the fourteen triples may be zero or repeated.
 Zero-padding makes this an ordinary rank-at-most-fourteen decision problem.
 
 - Started UTC: {state['started_utc']}.
-- Stopped UTC: {state['stopped_utc'] or 'not stopped'}.
+- Stopped UTC: {stop}.{observation_text}
 - Latest update UTC: {state.get('updated_utc', state['started_utc'])}.
 - Time limit: {state['seconds_limit']} (zero means unlimited).
 - Workers: {state['workers']} single-thread CaDiCaL workers, with inline checking on the same threads.
@@ -54,8 +60,8 @@ Zero-padding makes this an ordinary rank-at-most-fourteen decision problem.
 - Last recorded cumulative conflicts: {conflicts:,}.
 - Verification state: {state['verification']}.
 
-The [controller](../../../code/P_6_3/search.py) runs the same persistent
-portfolio across packets. Controls, original input clauses and ordinary
+The [controller](../../../code/P_6_3/search.py) retains each portfolio's same
+workers across packets. Controls, original input clauses and ordinary
 worker statistics remain in `.work/agent1/P_6_3`. Derived clausal proof bytes
 and raw failed-checker diagnostics are consumed in RAM and never stored.
 Only the recorded portfolio PIDs are owned by this research run.
@@ -63,7 +69,7 @@ Only the recorded portfolio PIDs are owned by this research run.
 ## Formal baseline and applied constraints
 
 The [complete semantics](../../../lean/P_6_3/encoding_semantics/semantics.md)
-and [root compilation audit](base_complete_formal_verification.json) establish
+and [root compilation audit](../rank14/base_complete_formal_verification.json) establish
 both directions between an arbitrary ordinary rank≤14 formula and the full
 ternary circuit. The [emitter audit](../../../code/P_6_3/audit_encoding.py)
 checks every ordered clause, gate and fresh variable against that circuit.
@@ -87,6 +93,8 @@ Candidate analytic results awaiting complete Lean approval are not applied.
 SAT witnesses are independently checked against every CNF clause, all396
 tensor coefficients and all531,441 ordered input pairs. UNSAT conclusions
 require a separate RAM-only RUP replay in addition to inline CaDiCaL checking.
+The [completed exact-rank record](../SUMMARY.md) gives the final mathematical
+conclusion, the separate terminal CDCL certificate and verification boundaries.
 Lean proves the mathematical and Boolean interfaces; executable variable
 numbering, compilers, solver and independent checker are separately reviewed
 implementation boundaries. A final summary will identify precisely which
@@ -94,7 +102,7 @@ parts have Lean proof terms and which use external checked certificates.
 
 The preceding targets are separately certified in the
 [C_6_2 summary](../../C_6_2/SUMMARY.md) and
-[T_6_2 summary](../../T_6_2/SUMMARY.md). README.md is unchanged; agents do not
+[T_6_2 summary](../../T_6_2/SUMMARY.md). Agents do not
 commit or push.
 """
     atomic(destination / "result.md", text)

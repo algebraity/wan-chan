@@ -1,0 +1,119 @@
+{
+  "status": "ALL_ORIGINAL_364_ACTUAL_KERNEL_SUPPORT_BOUNDS_AND_ANNIHILATION_UNCONDITIONALLY_KERNEL_CHECKED",
+  "finite_leaves": "hyperplane_leaf_verification.json",
+  "source_semantics": "hyperplane_semantics.md",
+  "checks": [
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/CompactCovers.lean",
+      "source_sha256": "346ca5f6ce6054ac52bb71d14a2556e0274f0604d6e0e72eb3e8ce7dc3248ca6",
+      "source_sha256_after": "346ca5f6ce6054ac52bb71d14a2556e0274f0604d6e0e72eb3e8ce7dc3248ca6",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/plane_support_orbit_cover/CompactCovers.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/CompactCovers.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/plane_support_orbit_cover/CompactCovers.olean",
+      "object_sha256": "ad35ccf9c91970f06c49a430a44c4fe699becc316ea9f97a8771613ed5d69bff",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:48:39.040268+00:00",
+      "finished_utc": "2026-10-11T05:48:41.593189+00:00",
+      "elapsed_seconds": 2.55293799797073,
+      "max_rss_kb": 3391536,
+      "stdout": "'TanukiP63.Support.PlaneFinite.all_compact_cover_nat_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupport.lean",
+      "source_sha256": "d5819fdd5cb43d5ffbc56e543e37bb039a100f9bf66d7a7e5a0dddef1fce1a2e",
+      "source_sha256_after": "d5819fdd5cb43d5ffbc56e543e37bb039a100f9bf66d7a7e5a0dddef1fce1a2e",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSupport.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactSupport.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactSupport.olean",
+      "object_sha256": "c89ba4c439b0c5f8a19ea877d1a94f45a200539d16ce48d9469c0d3f54a793ef",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:49:46.663947+00:00",
+      "finished_utc": "2026-10-11T05:49:49.581379+00:00",
+      "elapsed_seconds": 2.917445802129805,
+      "max_rss_kb": 3382212,
+      "stdout": "'TanukiP63.Support.CompactAssembly.all_original_compact_plane_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.Support.CompactAssembly.all_original_compact_seed_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactHyperplaneCoverData.lean",
+      "source_sha256": "0928f58249c3c027aa0cf9ea9c1f38650066ccf7448e8b0c410337d8ff02fcd1",
+      "source_sha256_after": "0928f58249c3c027aa0cf9ea9c1f38650066ccf7448e8b0c410337d8ff02fcd1",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactHyperplaneCoverData.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/CompactHyperplaneCoverData.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/CompactHyperplaneCoverData.olean",
+      "object_sha256": "42770defc5887d4dd2660004878c5a6bd8b0ed471daa112e9adebcdf43c56afb",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:48:41.377133+00:00",
+      "finished_utc": "2026-10-11T05:48:44.151711+00:00",
+      "elapsed_seconds": 2.77459577890113,
+      "max_rss_kb": 3382604,
+      "stdout": "",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneInterfaces.lean",
+      "source_sha256": "1f23ca015ad5bee6ebc80f0dbdcd1c9344d018799f33410e7ce1776c0ab975cd",
+      "source_sha256_after": "1f23ca015ad5bee6ebc80f0dbdcd1c9344d018799f33410e7ce1776c0ab975cd",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneInterfaces.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneInterfaces.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneInterfaces.olean",
+      "object_sha256": "1525260ab4be64c2dd3c131c7ca0a800b382e2d69a19ab4e8a07147fbd1a3cd6",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:01.594960+00:00",
+      "finished_utc": "2026-10-11T05:50:04.635333+00:00",
+      "elapsed_seconds": 3.0403889750596136,
+      "max_rss_kb": 3393784,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_support_of_nat_check' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.Support.CompactAssembly.hyperplane_annihilation_of_nat_check' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.Support.CompactAssembly.hyperplane_block_complete' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/Hyperplanes.lean",
+      "source_sha256": "3d2dd11ba46b5e91e020fa18104fa0a24d795b732a2d47d8eea42b092248463d",
+      "source_sha256_after": "3d2dd11ba46b5e91e020fa18104fa0a24d795b732a2d47d8eea42b092248463d",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/Hyperplanes.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/Hyperplanes.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/Hyperplanes.olean",
+      "object_sha256": "d19a730246c488492777f7c911b2104772b34a9437632d6b3bba4379367d1e7f",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:52:25.460468+00:00",
+      "finished_utc": "2026-10-11T05:52:28.756633+00:00",
+      "elapsed_seconds": 3.2961820140480995,
+      "max_rss_kb": 3394112,
+      "stdout": "'TanukiP63.Support.CompactAssembly.all_original_hyperplane_nat_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.Support.CompactAssembly.all_original_kernel_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.Support.CompactAssembly.all_original_required_kernel_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.Support.CompactAssembly.all_original_kernel_annihilate' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    }
+  ],
+  "independent_root_final_recheck": "pending separate Root audit",
+  "no_rank_fifteen_claim": true
+}

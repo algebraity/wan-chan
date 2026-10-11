@@ -1,0 +1,72 @@
+{
+  "status": "CONCRETE_ADJACENT_PACKET_CLOSURE_AND_CURRENT_BINDING_REVIEW_PASS",
+  "reviewer": "Agent 4",
+  "reviewed_utc": "2026-10-11T06:01:37.760700+00:00",
+  "original_review_json": "results/P_6_3/rank14/adjacent_tail_distinctness_review.json",
+  "original_review_json_sha256": "04f98581545c8d69c63baebe84e316085994be4a622ef435e0d541af54098518",
+  "original_review_md_prefix_sha256": "ee2967c306d579d500c757812ff294f5a0e22689d4a62234c525ed2bbfd2171b",
+  "older_evidence_preserved": true,
+  "root_final_source_bindings_authenticated": 120,
+  "root_final_object_bindings_authenticated": [
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/Hyperplanes.lean",
+      "source_sha256": "3d2dd11ba46b5e91e020fa18104fa0a24d795b732a2d47d8eea42b092248463d",
+      "object_sha256": "d19a730246c488492777f7c911b2104772b34a9437632d6b3bba4379367d1e7f",
+      "checked_utc": "2026-10-11T05:54:37.961638+00:00"
+    },
+    {
+      "source": "lean/P_6_3/adjacent_tail_distinctness/Complete.lean",
+      "source_sha256": "06c8378bffc46765711d21fbdbba29b3f6843160c0b0fbccb457c6d7b026a3af",
+      "object_sha256": "b0c13a4849e628816f1833b75ad35d1d9f879cd5181fc05d45cb7a87ce394446",
+      "checked_utc": "2026-10-11T05:54:40.936656+00:00"
+    }
+  ],
+  "packet_epoch": 6,
+  "packet_name": "adjacent_tail_distinctness",
+  "atomic_publication_utc_reported_by_agent1": "2026-10-11T05:57:37Z",
+  "added_utc_in_running_result": "2026-10-11T05:57:46.487742+00:00",
+  "packet_sha256": "2e12a438408bae69082c4635ec64ca4362e8185a84790e73a9f733554baab4cc",
+  "published_artifact_bindings_authenticated": 130,
+  "clauses": 3276,
+  "fresh_variables": 0,
+  "variables": 35010,
+  "rank_lower_or_exact_claim_from_packet_alone": false,
+  "unresolved_concrete_adjacent_support_or_table_premises": [],
+  "actual_same_assignment_extension_and_full_polynomial_iff_reviewed": true,
+  "current_literal_audit": {
+    "status": "PASS",
+    "packet": "adjacent_tail_distinctness",
+    "clauses": 3276,
+    "fresh_variables": 0,
+    "literals": 39312,
+    "all_ordered_clause_literals_match": true,
+    "normalized_nonzero_words": 364,
+    "actual_lean_digit_table_and_order_match": true,
+    "actual_one_hot_rows_exhausted": 729,
+    "actual_adjacent_row_pairs_exhausted": 531441,
+    "each_clause_false_exactly_on_its_equal_normalized_row_pair": true,
+    "zero_and_nonnormalized_rows_are_not_excluded_by_this_packet_alone": true,
+    "generator_defaults_to_unapproved": true,
+    "scope": "Exact numbering, finite row scope and emitted clause semantics; compact field support and joint model extension remain separate formal obligations",
+    "sources_sha256": {
+      "code/P_6_3/adjacent_tail_distinctness.py": "f6678cf463870dc3068fd216ec6e9ded00289d37f5250ab737658979383d3a31",
+      "code/P_6_3/audit_adjacent_tail_distinctness.py": "ef0d738b20f06becc8587869062ef5c61e747b828179169a3615959fa8ed7048",
+      "lean/P_6_3/sorted_factor_classification/Data.lean": "2e87aca2094989e33401a089e2f7b026ba6d5c8ed928436eff721dc7665b0458"
+    }
+  },
+  "current_source_bindings": {
+    "results/P_6_3/rank14/adjacent_tail_distinctness_formal_verification.json": "40d8f96939556df9a21f285a3ce7c3f1067bccedf4c6ce4bc7e62ad85c5e564d",
+    "lean/P_6_3/adjacent_tail_distinctness/Complete.lean": "06c8378bffc46765711d21fbdbba29b3f6843160c0b0fbccb457c6d7b026a3af",
+    "lean/P_6_3/adjacent_tail_distinctness/Packet.lean": "3fdd781a7de3faf6d1baa68afd14ac7d4f55b0de818595c6e133d211d631c3b5",
+    "lean/P_6_3/adjacent_tail_distinctness/verification.json": "ad3b7b29e50e747c1f8b120a0ecd758315ecaf300af73e003185df6a60fabb0d",
+    "lean/P_6_3/adjacent_tail_distinctness/semantics.md": "47b485cbe63db0b5e02e1e67a6e07a21577f8af3945ae7c5c0ecee978c7298fe",
+    "lean/P_6_3/adjacent_tail_distinctness/emitter_audit.json": "d2db023fcd208616ea95ed117bf7bc5e9d448b87bc6ffa7275c718d89a11c067",
+    "code/P_6_3/adjacent_tail_distinctness.py": "f6678cf463870dc3068fd216ec6e9ded00289d37f5250ab737658979383d3a31",
+    "code/P_6_3/audit_adjacent_tail_distinctness.py": "ef0d738b20f06becc8587869062ef5c61e747b828179169a3615959fa8ed7048",
+    "lean/P_6_3/sorted_factor_classification/Data.lean": "2e87aca2094989e33401a089e2f7b026ba6d5c8ed928436eff721dc7665b0458",
+    "proofs/P_6_3/adjacent_tail_distinctness/proof.md": "9c743a1c61d733c2f04d5ca8f5a90918afd9984e8d9eb99990d7f487d3e74415",
+    "results/P_6_3/rank14/adjacent_tail_distinctness_manual_audit.json": "6ac43206751d165d8fcdd6096c0b9593ad7c51a763c3768a040201b03bfdf859",
+    ".work/agent1/P_6_3/packets/0006_adjacent_tail_distinctness.json": "2e12a438408bae69082c4635ec64ca4362e8185a84790e73a9f733554baab4cc"
+  },
+  "review_launched_compiler_or_solver": false
+}

@@ -1,0 +1,973 @@
+{
+  "status": "CHECKED",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "wrapper_sha256": "f0e12319e9e6899870987cc099028230b3ee9f9eccf8a6258608926ff1fd68bd",
+  "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "scope": "All 48 Agent 3 bounded selected-three-source checks, preserving original SourceBlock0 and using exact cached records for blocks1..47. Every original selected source has its actual input embeddings and strict threshold. Agent 1 authenticated unchanged sources, objects, commands, originating audits and standard axioms; independent leaf recomputation is not claimed. Complete source-domain assembly is freshly checked separately.",
+  "original_selected_source_domain": 1510,
+  "actual_input_embedding_entries": 235560,
+  "checks": [
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/SourceBlock0.lean",
+      "source_sha256": "64ec4e7151de8a90b47e8f1a3dbb09849b43f39ad1dbaa53e0580a7281d5b336",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/SourceBlock0.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/SourceBlock0.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:33:22.428836+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.source_block_0_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:35:22.093513+00:00",
+      "olean_sha256": "e9d7dc3b76f1161083eca95238927a95abc47de4d72bb8850c7168941047f063",
+      "originating_audit": ".work/agent3/finite_closure/ThreeSourceBlock0_public_check.json",
+      "originating_audit_sha256": "4ad14f5620d9763209025c65ffdbb296ea10b2c4d673998917c2f47604073ab3",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock1.lean",
+      "source_sha256": "48d4123789faf57438851442010224436020c2c7b1f825db8b993176abb6f90c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock1.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock1.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:02:46.427087+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_1_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_1_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:00.585346+00:00",
+      "olean_sha256": "c41ac9edf5d835e62da27dd18edf6a49d1da4ceb127abb53b7e1fd0d507c67da",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock1_public_check.json",
+      "originating_audit_sha256": "c6e47a14f57c69473aa4391856ea2b1e7c0590525a6bbdba874daa49d6520c8e",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock2.lean",
+      "source_sha256": "2e7a1ccd3a8fed9ae8c4a7ead4c474314b7177c70a2d3166067f9641f6ca34f5",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock2.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock2.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:01.504467+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_2_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_2_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:16.552087+00:00",
+      "olean_sha256": "1eb1c6ee729550fe3ea19e47c060c8c2b53114d56b81c3218019e4e5f7737b56",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock2_public_check.json",
+      "originating_audit_sha256": "6aa230c5aa5e42e0d5a530e72b53233229367bbfb032765cf05b58a66d5e07a3",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock3.lean",
+      "source_sha256": "2a4da2ac6f1868ece41671730f274dc33e5abc5e883ca20f1ee22bf02dec9d15",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock3.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock3.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:01.553043+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_3_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_3_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:14.181587+00:00",
+      "olean_sha256": "ff95a1dab58680023fba134ab804b53118303432f339bbd2c0c36d6b1bbb9f4a",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock3_public_check.json",
+      "originating_audit_sha256": "c4223327e10d6732c1bf01a6d84f3688631eedfb6e6b208b8dcc3e7ae4de5b27",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock4.lean",
+      "source_sha256": "b2054aa600d2c1a524b18878f86be8e09ceee6d8ddf922685ba08a86b4260aa8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock4.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock4.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:03.608423+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_4_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_4_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:16.179335+00:00",
+      "olean_sha256": "1d738099de0def157ca9ce2687fbd2fd71fb6d7a4b07c044997ccbf3f4a55061",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock4_public_check.json",
+      "originating_audit_sha256": "e242daacaa7aea2b81900adc6d25c11cb9315b6cd8b87b737199b90de20196a7",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock5.lean",
+      "source_sha256": "5a290082f034ed147108ff669abdad17ead743ee76059598154c649dceec229e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock5.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock5.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:12.691324+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_5_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_5_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:25.421631+00:00",
+      "olean_sha256": "ad726575a3c2e88590262fdd5eaede5ebabac2745c31db5597d437d248775c81",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock5_public_check.json",
+      "originating_audit_sha256": "ad8c149286afa22496fa4f63286cafc0dbbbd8d3db0050616627eff4122a0d21",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock6.lean",
+      "source_sha256": "40f2f3a68c4d9eb8b9543574c885bd0c01c8fb87780d938abd8167d163ef4c86",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock6.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock6.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:14.766888+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_6_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_6_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:27.642658+00:00",
+      "olean_sha256": "2eedaed4b9c20428b8bfe7aed359fbd58a3ebc3de7959dafaab03a0ed331ad05",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock6_public_check.json",
+      "originating_audit_sha256": "2c6a5c2f8eebf49c086dde96fd1b35eb8a25d36a2fa26291b43f858b5434d014",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock7.lean",
+      "source_sha256": "cc6763bc85402221ad7b393591dbc7791bc4ef71821a3ed3e3d263ce8923e656",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock7.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock7.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:16.824088+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_7_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_7_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:29.381228+00:00",
+      "olean_sha256": "d9042478d70a6e973e55ab7133123cf443499870b46bb5b885c096f7b3249129",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock7_public_check.json",
+      "originating_audit_sha256": "e2e5aada48cb780037df963aa2a25907baa3240f0db82f4ae996854cb7ce83a4",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock8.lean",
+      "source_sha256": "cb055c30125f7c5d56c33d283bd11312136d0d8af546f12b59dfdc77cfa47fed",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock8.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock8.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:16.875252+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_8_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_8_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:30.413968+00:00",
+      "olean_sha256": "8f5b9d3a8982ed3e6bd174205d6841150b1d17b10b262bddab4f3c85a69d6597",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock8_public_check.json",
+      "originating_audit_sha256": "0cddb72b8b36a2f81d94b78cf05583ebf482209120f529995258e41dc51f8729",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock9.lean",
+      "source_sha256": "f614f94a55c26d8dc7b1f87a025f3fbc7ee09dacf081003d34481149964fd021",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock9.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock9.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:25.940278+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_9_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_9_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:38.642514+00:00",
+      "olean_sha256": "b6517111dc968cf2dba5acb498fad87abca2a93d7203a2efbb7b2a5a33196722",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock9_public_check.json",
+      "originating_audit_sha256": "d28fcdafb8bf4fae97ccbeba9f82fd68d98f7738e82d964d32972ff43f8b5dfa",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock10.lean",
+      "source_sha256": "202b5e2d0a6ba80a7ce4e2397964d414ff71c0320358384573110175331f2e9b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock10.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock10.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:28.002312+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_10_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_10_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:40.690988+00:00",
+      "olean_sha256": "7bbe9ac4888da4d179a8c8a0454beffb0e4776d8310cd8fa7a1038c52d32c90f",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock10_public_check.json",
+      "originating_audit_sha256": "5cc3da0f3b627d1bcaf4ad42d7ae8163bd5844dd54b3350421984fb0c6aa0a79",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock11.lean",
+      "source_sha256": "077c1d5724a649716152b8d08a5e0ca89349b07bdfc3863627bc06591aa40ebc",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock11.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock11.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:30.072630+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_11_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_11_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:46.276152+00:00",
+      "olean_sha256": "2c53d4ea3ab1679518f84dc12063ab0971baeb7b12c1e6188f5f7ec245aed2a2",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock11_public_check.json",
+      "originating_audit_sha256": "61bc08a150f084f55eec19b9b2feec153046120fab8c947035740aaa729bb140",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock12.lean",
+      "source_sha256": "ed144f813edbc70896d81038220f47e17a2b411d15a7dc7a94d30ff78a6f40ee",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock12.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock12.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:31.163110+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_12_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_12_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:47.070032+00:00",
+      "olean_sha256": "a43b7a82d07462d8061fdf2fd9e952bf0a1b17aa51f9728e5aad783a5aba7114",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock12_public_check.json",
+      "originating_audit_sha256": "96c491ff9babfe8fae558f925962d00d7da6ad0c9090418d2dfce85560ecd86e",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock13.lean",
+      "source_sha256": "9f923b4b4e8dc6ecb0111c35f782dc2a4a11086d3096e9e2fa2f5a086f710fb1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock13.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock13.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:39.229586+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_13_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_13_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:55.019688+00:00",
+      "olean_sha256": "39183a3b5d3f2b2f5c50a87f2aa0da3ea871673a53da25affd0178e4e885996b",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock13_public_check.json",
+      "originating_audit_sha256": "966b27e6bc0661540765ff7cec98e5b02157948c3da2e1cef504abeec96daea6",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock14.lean",
+      "source_sha256": "ca8d4248e863f861750a747cbaafb8380dfc5a7b71944c3b9c6757ceef2b21f1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock14.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock14.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:41.289323+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_14_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_14_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:03:58.445095+00:00",
+      "olean_sha256": "c35af524e7ffc96969dbac56bb79a3182bb00ecba996720f43f1560d25c133d0",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock14_public_check.json",
+      "originating_audit_sha256": "b6fb2ee5572120cec22355f61a2f4f4fbdfe93932cea655d24138cae561c8cd5",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock15.lean",
+      "source_sha256": "b8e273d2471ff6b079a1310b6e6b71a22f7b723e9ee4fa57aeef0ba6398b73b9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock15.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock15.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:47.354406+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_15_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_15_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:05.036598+00:00",
+      "olean_sha256": "28376d718b224d846784c4c98daa671b6ad057af69d47b959882ca902cceb398",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock15_public_check.json",
+      "originating_audit_sha256": "7e7ca0ebdb29ada01832c5f607b8180fc91cbdc8a27efb2eab1e47b90fa1d8df",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock16.lean",
+      "source_sha256": "8d1bea485504fdab2e6e8700bedf16e54e35cf07a43d0c2805cbdc7950085561",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock16.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock16.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:47.399755+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_16_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_16_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:04.384807+00:00",
+      "olean_sha256": "2499a447482a328931a05a5bee42c543b86a3f40f4503e17ea6bcbec8d8c6f64",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock16_public_check.json",
+      "originating_audit_sha256": "586a4433294172b2d9865f73ea38da8ff32a7bbbae45b3786115f8a7e51ae362",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock17.lean",
+      "source_sha256": "b4ff89c19fc4d91352c9ccd8783feadcffb0e663ca02ee8cd5c2d86b84a96a0e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock17.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock17.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:55.460940+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_17_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_17_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:12.077023+00:00",
+      "olean_sha256": "3c2627dfc1192407ba7892535f05a403ab08150434489818391fb88bac3d0a5c",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock17_public_check.json",
+      "originating_audit_sha256": "4e01e9a69f5760ea57ed4e2b9f23b38b2f96fd83623cb7799a49f7216d7dbcf8",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock18.lean",
+      "source_sha256": "a45a60f62fe99c8706dd3d62180815eef8434008aeb44c1829e24415e9360822",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock18.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock18.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:03:59.518735+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_18_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_18_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:15.687261+00:00",
+      "olean_sha256": "2d3103064c85f40f50ec2cbf8fbab703561e65a835f565bed33891779a6a3181",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock18_public_check.json",
+      "originating_audit_sha256": "1d7ecf00bedd9dc8e5678a67e83765a4132195b70ebf331d8f0b960448886cff",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock19.lean",
+      "source_sha256": "6607b7243520a0b34128c72d9b0c22c4afa682b34904ccb3623788bd18979da2",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock19.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock19.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:04.578522+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_19_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_19_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:24.246093+00:00",
+      "olean_sha256": "402152d30eeff641e1b7cd71def810e34c600402d3691a6d5594899899ed04bf",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock19_public_check.json",
+      "originating_audit_sha256": "274daff20ca349d6b2bd53e9525f977387a5569f246482c0ec4fb44ecf177b2a",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock20.lean",
+      "source_sha256": "fbc0e9f34208671c7a143b3dd473b5c9faed6c75d3a2a1bf096caa28e46cf840",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock20.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock20.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:05.635413+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_20_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_20_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:24.910886+00:00",
+      "olean_sha256": "cb60bd0888d45b88c2e8f6767e6f7a229ad914f78a6daa126711ce3e4a76846c",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock20_public_check.json",
+      "originating_audit_sha256": "19e61419a662a0193da666e18ababb09440e1d94e2fb94ce0f101f9a3b878ac7",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock21.lean",
+      "source_sha256": "1074fb7a75783919d0b25ba4f0f55ca3167d0713523aff3bf6b43b98f96365f0",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock21.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock21.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:12.702464+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_21_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_21_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:30.624005+00:00",
+      "olean_sha256": "bfc7663a4cb912662d7a2c702d5d6ffeb11dd98bf9fb2b0cde363aec57c653e7",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock21_public_check.json",
+      "originating_audit_sha256": "3183c951a1b7635cc8cf004e75874445ae17e4c97cbceb8029b1f86d0640455f",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock22.lean",
+      "source_sha256": "9dfaf66d45d2f4b88fcdde9198ee400fa64863cfdcd928bb4c2930bbf7296807",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock22.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock22.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:16.761813+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_22_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_22_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:34.760791+00:00",
+      "olean_sha256": "ef64b468157801467624ad5b8b88fa1f12e3bb06381b850c21c9d8e8cd508fd3",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock22_public_check.json",
+      "originating_audit_sha256": "0309362b23bd36ce507e2445101bc9cf59be7037426b141dfbd316f3e5e28b97",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock23.lean",
+      "source_sha256": "8a9a93b57f0a40f040fc57b055c565b2e7f4d6139ee20e4910bd7d4b160bb8a4",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock23.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock23.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:24.821116+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_23_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_23_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:44.190593+00:00",
+      "olean_sha256": "1178f89373a221a48f04a9dab7cb36999aa0d6d8ccbbca827480645579cd88ea",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock23_public_check.json",
+      "originating_audit_sha256": "ce21613317e0ce610e4829b341ad6decf72a095c6278c06c49452d12247076fa",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock24.lean",
+      "source_sha256": "a2a8493bb32e67e747032715610464e56058d2bff559e43894e588a760315a32",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock24.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock24.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:25.881701+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_24_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_24_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:45.378670+00:00",
+      "olean_sha256": "8863d62f24d4b94304f212804e6349e45880ede92401a76a138f65035d41a54b",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock24_public_check.json",
+      "originating_audit_sha256": "d262c5ab3ffd39e4bf6cf5e443eaf8c5a827e9c9d9cee9147de0f99ad50f2ff9",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock25.lean",
+      "source_sha256": "c8a144f1777449c3810606a241866e42babe70d498c9fae07936eeaa43b76f57",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock25.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock25.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:30.942509+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_25_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_25_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:51.533286+00:00",
+      "olean_sha256": "dfee54f52bb3c3c36387e2e76f8c04ef1926a11635f679025748ad8a261fa83a",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock25_public_check.json",
+      "originating_audit_sha256": "69b4c2b23ee9514c4aab1cc94b095958fb43b56f0f1cc9da72a2058bd83e8da0",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock26.lean",
+      "source_sha256": "7003d397926ec2d391f642ec0c5fc07b78e81a0fff37b758d522c8bebce533bd",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock26.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock26.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:34.998551+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_26_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_26_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:52.681678+00:00",
+      "olean_sha256": "3ed5d86e6e9197684a241ab66a3ee20f5baa295616453b779aa78a0609eccda2",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock26_public_check.json",
+      "originating_audit_sha256": "00bb027850f3bc552a23347d97a9d96adff0e05fd58509a954c0d63b80fc0ebb",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock27.lean",
+      "source_sha256": "3687c5afab0e487706d6655e2d460d87fb8f378d8d261c0dc52e2c7f5730dedb",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock27.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock27.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:45.068961+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_27_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_27_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:00.436376+00:00",
+      "olean_sha256": "b57b859a2c6c7cc9c9334ba05897169e88de7f69b5adca6d8eab1fe16219f2bb",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock27_public_check.json",
+      "originating_audit_sha256": "ae778f89912652be80755397fcf05d6919162870a8784f50b8924ff9f8117e65",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock28.lean",
+      "source_sha256": "8314d2435b6af39617a84f024af580478eec9a4ab78579b2bab26ad9223a868b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock28.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock28.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:46.126681+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_28_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_28_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:04:59.617466+00:00",
+      "olean_sha256": "4cbc4c5bc73c561eddd33aa84ccf2c3561336c2a9e7e756d72468a5d526c31b5",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock28_public_check.json",
+      "originating_audit_sha256": "063107f9a17860dfbcaecf9fbdf3191a553c4f8df464be287617d8da09ffff50",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock29.lean",
+      "source_sha256": "3e3d48c1415450a7d92d678765b8fd86fdde85fced51bf9e525436444401c18e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock29.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock29.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:52.189730+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_29_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_29_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:06.737447+00:00",
+      "olean_sha256": "03b852045702cdf503e0612f22850176e75b24a1bcae66be63777964a4f55d54",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock29_public_check.json",
+      "originating_audit_sha256": "67e9a7bc7cbcbc7f3e88a97fca4b7c18985f9fb5555a36583234a919f62b23fa",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock30.lean",
+      "source_sha256": "44816f1a62a98c84edd333620dbab99dc170c677e9870c6902b1f6dccd3f4cae",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock30.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock30.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:04:53.239976+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_30_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_30_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:11.629267+00:00",
+      "olean_sha256": "a7304ffacfb2e594e10e6b9a7f6cbe4cfa31317b52505ba9db48f5ac3848f5a5",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock30_public_check.json",
+      "originating_audit_sha256": "22503bd3f8fd9922e8a9591d1291234e6cba7c7c23a9565a8571ba5da3166b23",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock31.lean",
+      "source_sha256": "29c00defd2e9396b6ae565f622af3b9b28cec2d2c2373cf30b95e326ebb7761a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock31.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock31.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:00.309705+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_31_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_31_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:19.578815+00:00",
+      "olean_sha256": "7dabeb22de906cd4bf21c93a4fa3cf3eb05f1464922c78f896bb7f6b34e8b6da",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock31_public_check.json",
+      "originating_audit_sha256": "74ee2dead9d27e92fd6b3d03812b07748cd7c46a9e6fc11d25395071f962ba2e",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock32.lean",
+      "source_sha256": "bf26e82910cce35f5cae569d9b13e1055856c90c838512f33a9be30040fd1105",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock32.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock32.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:01.369047+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_32_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_32_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:21.925998+00:00",
+      "olean_sha256": "b917d13ae732ef80f94977698285ae1d79e65bea93787673000c21cdebbcada3",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock32_public_check.json",
+      "originating_audit_sha256": "7c9fbd77751209e3e8d2a48a8084090c787a84543318e5a8a86cdfdd9ab96347",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock33.lean",
+      "source_sha256": "83b4f4a28b3914036439480475e7a39a7fd976a6fd8d22c9d8f566e0e7755e1d",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock33.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock33.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:07.430691+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_33_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_33_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:29.308906+00:00",
+      "olean_sha256": "a9c2349861832a48b340b98468ce93a06467030828e4622ca6be5f5237e9926d",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock33_public_check.json",
+      "originating_audit_sha256": "edbfd1bb2ea4d18509574deb733aaab368b9831cef083f10c4fc5b10b3972fea",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock34.lean",
+      "source_sha256": "688afd4ed6c3000250d1ee0fdfde2919e2a9137cec860c26e7708f1267edfc58",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock34.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock34.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:12.489037+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_34_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_34_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:32.967561+00:00",
+      "olean_sha256": "e064b6b0ab97a13ef43bb1a739d342366d1413874b46e05a7497dc4f8861b8ef",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock34_public_check.json",
+      "originating_audit_sha256": "db10e95037882711e04577d5373e823edc25c61385ebcedcac0978257cdbeaf8",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock35.lean",
+      "source_sha256": "64606576d43996ec59de9c30a35be31b6ec677a10314482f9dd4234fc4c654fb",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock35.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock35.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:20.557077+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_35_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_35_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:42.881918+00:00",
+      "olean_sha256": "e56e467e561dc0d5b8340521fef3ca763c653d51adbca7fd78a729e7321cec8f",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock35_public_check.json",
+      "originating_audit_sha256": "ab7505563d97c484a2bc52969cbdde25bd3dd759bf1c720b53200826a803e8ee",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock36.lean",
+      "source_sha256": "c0c6adae05fd0bcf9d04aced88165d144af502ca736597d546b59cfffc38f320",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock36.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock36.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:22.612966+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_36_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_36_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:43.003080+00:00",
+      "olean_sha256": "4fbdddcc2f2482bd05ca13fdb476f681352edd2a18bd6e1f2b06c3bf60f0a28e",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock36_public_check.json",
+      "originating_audit_sha256": "341e5ec937c490b0ca18637cf258ac6e551ca59edde1a51b95a7d3eafc22f8c2",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock37.lean",
+      "source_sha256": "989207a321f3250e6fa0219c4e4acf6fc9a3e5f51524a3c4a14ce971c6207e43",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock37.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock37.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:29.681550+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_37_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_37_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:49.376345+00:00",
+      "olean_sha256": "80eb5970516841e3699962f8c734f95f10250312be9a41dfee5c3b8e12739f91",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock37_public_check.json",
+      "originating_audit_sha256": "e2c9a0e7694f75818b58abe64c3f4c7c894eb38cbaef71447b8c346bd65834c5",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock38.lean",
+      "source_sha256": "1a111eaa130193fb150d25cddf863027703126cae3f30d8d4d0184d1b599b2de",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock38.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock38.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:33.739427+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_38_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_38_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:05:52.237287+00:00",
+      "olean_sha256": "b015c508a082127b4076eb69eac8a54bf30bc1dcfbc05c36676e62b373585da5",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock38_public_check.json",
+      "originating_audit_sha256": "dffe770a36fc016b64931e5ccd2d621078d99f6f543663850f3161c9a4d2dd6d",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock39.lean",
+      "source_sha256": "34a52b52359e9e35559b97d19b7e3e8a9851ff021a030a08f121dec50fa7fd14",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock39.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock39.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:43.805971+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_39_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_39_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:06:04.154294+00:00",
+      "olean_sha256": "bbd38c412c58c5ad2fd8410507100bd2e9245d3e784e812ff38b262f1cc05d35",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock39_public_check.json",
+      "originating_audit_sha256": "bb1bb8568afd652d97d68c884659eb1c6bfd837845f172a3a06da6265de1b981",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock40.lean",
+      "source_sha256": "398637f733d06b353ca434bb3906153218f8e3e5cb924a1627c97a61c3ef98e4",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock40.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock40.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:43.855959+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_40_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_40_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:06:05.692637+00:00",
+      "olean_sha256": "20626939da1607854d410887458ad371dd20832d302e34232bddcdbcfcebfe42",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock40_public_check.json",
+      "originating_audit_sha256": "b492260287f7164997bd3a746932dbd4ae66563dfc6a8b85e1697cdd26902040",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock41.lean",
+      "source_sha256": "dff2199ff6d93d500668c7ae291e7fe1a0b99ce0aa3e69f47a13e1efafa2facb",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock41.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock41.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:49.917628+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_41_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_41_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:06:10.621273+00:00",
+      "olean_sha256": "f1c863c9d304bcb181691c5c4b4b305e8f815300f6b42829c40d7d294b144898",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock41_public_check.json",
+      "originating_audit_sha256": "0b8cbf55236e64edc13ca80dcc32fcea89051a109fe62493aa34cd1219a2ce7d",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock42.lean",
+      "source_sha256": "0a8d2f81a02f17304b1950f681837dec9d540a57931474d7c243f6817aebeb37",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock42.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock42.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:05:52.978745+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_42_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_42_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:06:11.284380+00:00",
+      "olean_sha256": "b14327231c8e03a30dc115b57321d34119a6a67869d55cc2c83516cbd811ac4e",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock42_public_check.json",
+      "originating_audit_sha256": "02096551e381d5b0dbdeff91f8a258667d35fde234f745c2e93892cf8b1849c5",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock43.lean",
+      "source_sha256": "e4e26d0ce312b1dac91f2af45296691f7c090145d34bc2419af2f101d1055468",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock43.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock43.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:06:05.045750+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_43_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_43_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:06:25.493849+00:00",
+      "olean_sha256": "39c14958e5e527ffe74931a2261ccbd78f8042978211d4b49b29b409a2de2c2a",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock43_public_check.json",
+      "originating_audit_sha256": "b7090759e671494af7c9e77ec0dee9048e2016bdaf9ed1390d75db184c06f5fd",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock44.lean",
+      "source_sha256": "0c4ceb1f63c033cf270b84da48e68c0d89748e3112622986f165d6cc7a69faa3",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock44.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock44.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:06:06.103054+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_44_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_44_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:06:24.412514+00:00",
+      "olean_sha256": "8b192683c84617a1e7756db14c3b0d1f651ade8354f5ed9d12b13bb48f746123",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock44_public_check.json",
+      "originating_audit_sha256": "20fcbd864697d5012c20883d81194cfb170f4bc517cd3943cc9c4942901d1e02",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock45.lean",
+      "source_sha256": "88991242abf83c08fb76a21175e91622901f8b6bddb93d4fe4d5a7a82e1a8730",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock45.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock45.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:06:11.164367+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_45_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_45_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:06:28.312918+00:00",
+      "olean_sha256": "b762fc83829e774437af6104eaa1a7481980567895f8716e2aa3fdb3f4086d6c",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock45_public_check.json",
+      "originating_audit_sha256": "1f3840adfa4392259f98e7b1ea44cd485e4d65d77e8fb9b2ef5eca0aa2df91df",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock46.lean",
+      "source_sha256": "d007150e09cb82d2da8389f27df2b5a58b4a6a1d163557ec7aaeee1d48918ea0",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock46.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock46.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T06:06:12.218789+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_46_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_46_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T06:06:28.497056+00:00",
+      "olean_sha256": "3669899bf55f21ff162ea0b98102e8dde7a70b6e54bc44715b90ea437fea9af3",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock46_public_check.json",
+      "originating_audit_sha256": "d23587041a51d242afb20925c3e03467522ef09c6431526cbdd733819014b62e",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/CachedSourceBlock47.lean",
+      "source_sha256": "60fc1f3d8ae4d7fe3f27bf87e9bf7e05f9515a4a712e6273af010235b39db3f0",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/three_support_orbit_cover/CachedSourceBlock47.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/CachedSourceBlock47.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:56:28.624015+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.ThreeFinite.cached_source_block_47_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.ThreeFinite.original_source_block_47_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:56:41.512344+00:00",
+      "olean_sha256": "5e24407ae4afd95429973351dc8359ff19fd279b94584988102b61e0b757fc96",
+      "originating_audit": ".work/agent3/finite_closure/CachedSourceBlock47_public_check.json",
+      "originating_audit_sha256": "c09a63b14c971b9d90075f47a5f52ddd740fe7c62b724d22e2665c091b765e71",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    }
+  ],
+  "reused_compilations": []
+}

@@ -1,0 +1,35 @@
+{
+  "status": "SCRATCH_KERNEL_CHECKED_PUBLIC_RECHECK_PENDING",
+  "source": "lean/P_6_3/plane_support_orbit_cover/Interfaces.lean",
+  "source_sha256": "b7e907d9c960bd58bc6d43efcbfbd0f25c4a4a2d3203fafd95b9613b90ae4c6d",
+  "promotion_source": ".work/agent2_recovery/P_6_3/PlaneCoverInterfaces.lean",
+  "promotion_byte_identical": true,
+  "scratch_verification": {
+    "status": "CHECKED_GENERIC_ALL_TARGET_PLANE_COVER_SUPPORT",
+    "scope": "Explicit526 representative validity,48 transport validity and exact946/10706 cover records imply all original plane support bounds; allfinite numericalpremises remainopen",
+    "source": ".work/agent2_recovery/P_6_3/PlaneCoverInterfaces.lean",
+    "source_sha256": "b7e907d9c960bd58bc6d43efcbfbd0f25c4a4a2d3203fafd95b9613b90ae4c6d",
+    "object": ".work/agent2_recovery/P_6_3/PlaneCoverInterfaces.olean",
+    "object_sha256": "060afba104caabf2169fea13a100129dbba61850e7480af23a05bf3c35147bc6",
+    "command": [
+      "bash",
+      ".work/agent2_recovery/P_6_3/check_local.sh",
+      "-o",
+      ".work/agent2_recovery/P_6_3/PlaneCoverInterfaces.olean",
+      ".work/agent2_recovery/P_6_3/PlaneCoverInterfaces.lean"
+    ],
+    "exitcode": 0,
+    "tool_session": 96633,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "recorded_utc": "2026-10-11T05:17:18.638987+00:00"
+  },
+  "scope": "This concrete interface retains the exact original Fin946 and Fin10706 target domains. Natural representative-basis times P.transpose equals W times target-basis gives actual source-image inclusion. Validity of all526 actual representative input/output minors, all48 original ProductTransport and output left inverse records, every exact target cover equation and bound dominance imply each original target support bound. The targets retain their original basis and q; their unused original inverse fields are not premises. The generic interface does not check any numerical representative or cover record itself.",
+  "public_recheck": {
+    "status": "PENDING"
+  },
+  "search_packet_approval": false
+}

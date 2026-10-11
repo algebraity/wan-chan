@@ -1,0 +1,35 @@
+{
+  "status": "UNCONDITIONAL_ACTUAL_CLASS_CAPACITIES_SAME_OLD_SIX_LABEL_EXTENSION_AND_FULL_POLYNOMIAL_IFF_KERNEL_CHECKED_PENDING_ROOT_RELEASE",
+  "check": {
+    "source": "lean/P_6_3/factor_class_capacity/Complete.lean",
+    "source_sha256": "c6e0776e9130823a2c122df3684b3345fc0fcb220d0532ed4bab84db44ff000d",
+    "source_sha256_after": "c6e0776e9130823a2c122df3684b3345fc0fcb220d0532ed4bab84db44ff000d",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/factor_class_capacity/Complete.olean",
+      "/hdd/math/wan-chan-ranks/lean/P_6_3/factor_class_capacity/Complete.lean"
+    ],
+    "object": ".work/agent3/olean/P_6_3/factor_class_capacity/Complete.olean",
+    "object_sha256": "7c850eb7774254bb59665b5b430d23e8e04b095eb122efa88d83854c67d34a5d",
+    "exitcode": 0,
+    "started_utc": "2026-10-11T06:28:16.260100+00:00",
+    "finished_utc": "2026-10-11T06:28:19.332140+00:00",
+    "elapsed_seconds": 3.0720562441274524,
+    "max_rss_kb": 3408088,
+    "stdout": "'TanukiP63.FactorClassCapacity.Complete.actual_capacities' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.FactorClassCapacity.Complete.actual_classifier_agreement' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.FactorClassCapacity.Complete.actual_same_assignment_label_extension' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.FactorClassCapacity.Complete.actual_joint_six_exists_iff' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.FactorClassCapacity.Complete.actual_ordinary_polynomial_bound_iff_joint' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.FactorClassCapacity.Complete.no_actual_joint_label_model' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "stderr": "",
+    "kernel_decide_only": true
+  },
+  "joint_extension": "joint_verification.json",
+  "same_color_support": "../same_color_support_rank_15/complete_verification.json",
+  "compact_kernel_support": "../compact_support_averaging_lower_bound/hyperplane_verification.json",
+  "sorted_table": "../sorted_factor_classification/finite_verification.json",
+  "actual_digits_and_classes": "../sorted_factor_classification/Data.lean",
+  "fresh_labels": 112,
+  "clauses": 7322,
+  "literal_occurrences": 41664,
+  "independent_root_final_audit": "pending separate Root audit",
+  "executable_literal_audit_and_packet_approval": "Root separate gate"
+}

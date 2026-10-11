@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Unapproved eight-label abstraction of normalized nonzero first factors.
+"""Eight-label abstraction of normalized nonzero first factors.
 
 Finite support/capacity proofs and the exact Boolean extension must close
-before this generator can be approved or used in the continuous portfolio.
+before approval; the default remains unapproved. The concrete closure is in
+lean/P_6_3/factor_class_capacity/Complete.lean.
 """
 from itertools import combinations, product
 import json

@@ -52,6 +52,8 @@ def main():
          "code/P_6_3/constraints.py", "code/P_6_3/four_evaluations.py",
          "code/P_6_3/tail_sorting.py", "code/P_6_3/monomial_input_tail_support.py",
          "code/P_6_3/endpoint_plane_tail_support.py",
+         "code/P_6_3/adjacent_tail_distinctness.py",
+         "code/P_6_3/factor_class_capacity.py",
          "code/T_6_2/replay_cadical.cpp"]})
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)

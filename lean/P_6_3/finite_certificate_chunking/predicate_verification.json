@@ -1,0 +1,27 @@
+{
+  "status": "ALL_FIVE_CACHED_CHECK_PREDICATES_KERNEL_PROVEN_EQUAL_TO_UNCHANGED_ORIGINAL_CHECKS",
+  "check": {
+    "source": "lean/P_6_3/finite_certificate_chunking/CheckInterfaces.lean",
+    "source_sha256": "c10974f75f03612f35da9acbed4601254cddb614270a7035c337eac6ce35a616",
+    "source_sha256_after": "c10974f75f03612f35da9acbed4601254cddb614270a7035c337eac6ce35a616",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/CheckInterfaces.olean",
+      "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/CheckInterfaces.lean"
+    ],
+    "object": ".work/agent3/olean/P_6_3/finite_certificate_chunking/CheckInterfaces.olean",
+    "object_sha256": "b4ecc9abaef24b3289426cf67a051095d4705d761871dcaa324a16ddb1d52ae0",
+    "exitcode": 0,
+    "started_utc": "2026-10-11T05:55:43.488970+00:00",
+    "finished_utc": "2026-10-11T05:55:46.450518+00:00",
+    "elapsed_seconds": 2.96156707406044,
+    "max_rss_kb": 3403616,
+    "stdout": "'TanukiP63.Support.CachedFinite.cached_plane_cover_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.CachedFinite.cached_three_cover_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.CachedFinite.cached_selected_source_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.CachedFinite.cached_seed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.Support.CachedFinite.cached_pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "kernel_decide_only": true
+  },
+  "complete_record_scope": "scope_verification.json",
+  "no_proxy_field_equality_or_native_assumption": true
+}

@@ -67,13 +67,7 @@ Note: Unlike \(C_n(q)\) and \(T_n(q)\), \(P_n(q)\) is a bilinear map rather than
 - [Jean-Guillaume Dumas, Stefano Lia, and John Sheekey, *Computational Explorations on Semifields*, arXiv:2602.09577v1, §3.1, Table 1](https://arxiv.org/html/2602.09577).
 - [Sextonion structure tensor, Proposition 8.1, *On Linear Spaces of Matrices of Bounded Rank*](https://link.springer.com/article/10.1007/s00029-026-01137-x). This source identifies the sextonion tensor; it does **not** establish a specific rank interval over $\mathbb F_2$ or $\mathbb F_3$.
 - [Kashif Bari, *On the Structure Tensor of* $\mathfrak{sl}_n$ (2022)](https://doi.org/10.1016/j.laa.2022.08.012). Its published $\mathfrak{sl}_3$ bounds are over $\mathbb C$, not the $\mathbb F_2$ entry above.
-<<<<<<< HEAD
-=======
 
 **Avoid duplicate targets:** $C_8(2)\cong T_8(2)$, and $C_9(3)\cong T_9(3)$.
 
 **Definition of sextonions:** In Zorn coordinates $(a,u,v,b)$ for the split octonions, $S_6(q)$ consists of $u=(u_1,u_2,0)$, $v=(v_1,0,v_3)$ with $a,b,u_1,u_2,v_1,v_3\in\mathbb F_q$. This is closed under Zorn multiplication, giving a six-dimensional algebra.
-
-
-
->>>>>>> dd258b62e8bf8f6eda7e8f08b9830176f787d62b

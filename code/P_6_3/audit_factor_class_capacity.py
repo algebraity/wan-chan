@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Audit the candidate literal map; this does not approve its support premises."""
+"""Audit the literal map; mathematical support approval remains separate."""
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 sys.dont_write_bytecode = True
 from factor_class_capacity import factor_class_capacity_packet
@@ -25,6 +26,16 @@ def audit():
     classes = {word: (4 + evaluations.index(word) if word in evaluations
                       else color[str(word)]) for word in words}
     assert [sum(c == label for c in classes.values()) for label in range(8)] == [103, 91, 91, 75, 1, 1, 1, 1]
+    table_source = "lean/P_6_3/sorted_factor_classification/Data.lean"
+    table = (ROOT / table_source).read_text()
+    retained = {}
+    for name in ("codesArray", "classCodesArray"):
+        match = re.search(r"^def " + name + r" : Array Nat := #\[([^\]]*)\]$", table, re.M)
+        assert match is not None
+        retained[name] = json.loads("[" + match.group(1) + "]")
+    assert retained["codesArray"] == words
+    assert retained["classCodesArray"] == [classes[word] for word in words]
+    assert "⟨(codes i / 3^j.val) % 3, Nat.mod_lt _ (by decide)⟩" in table
 
     for starting in (35010, 35200):
         actual = factor_class_capacity_packet(starting)
@@ -87,15 +98,17 @@ def audit():
 
     sources = ["code/P_6_3/factor_class_capacity.py",
                "code/P_6_3/audit_factor_class_capacity.py", COLOR,
+               table_source,
                "proofs/P_6_3/factor_class_capacity/proof.md"]
-    return {"status": "LITERAL_MAPPING_PASS_PREMISES_PENDING",
+    return {"status": "LITERAL_MAPPING_PASS",
             "packet": "first_factor_four_colors_four_evaluations_capacity",
             "clauses": 7322, "literals": 41664, "fresh_boolean_variables": 112,
             "all_ordered_clause_literals_match": True,
             "normalized_nonzero_rows_exhausted": 364,
+            "actual_lean_digit_and_class_tables_match": True,
             "exactly_one_label_assignments_exhausted": 256,
             "position_activity_masks_exhausted": 16384,
-            "scope": "Exact proposed Boolean emitter only; finite support theorems and Lean joint extension must pass before approval or application",
+            "scope": "Exact Boolean emitter only; concrete support and joint-extension approval are recorded separately",
             "sources_sha256": {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in sources}}
 
 

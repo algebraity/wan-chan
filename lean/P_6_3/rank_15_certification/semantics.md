@@ -1,0 +1,5 @@
+# Conditional ordinary rank certification
+
+[Conditional.lean](Conditional.lean) explicitly takes the seven actual sorted table predicates, all original compact kernel support/annihilation and all distinct same-color pair support/annihilation. Checked normalization makes a hypothetical fourteen-term ordinary formula have nonzero normalized first rows; actual row classification gives four capacities one and four evaluation capacities two, contradicting fourteen positions. Independent second rows and arbitrary output rows remain unrestricted. Zero-padding then excludes every shorter ordinary formula and the genuine full polynomial semantic bridge retains all eleven output coefficients.
+
+The final exact-fifteen specifications combine any separately closed NoFourteen proof with the frozen genuine rank-fifteen upper witness. No global axiom or admission supplies NoFourteen. The [complete analytic proof](../../../proofs/P_6_3/rank_15_certification/proof.md) and [generic_verification.json](generic_verification.json) state this conditional scope; finite closure is pending. This module is not an unconditional rank claim.

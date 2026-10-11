@@ -1,0 +1,63 @@
+import P_6_3.plane_support_orbit_cover.SameColorCoverBlock0
+import P_6_3.plane_support_orbit_cover.SameColorCoverBlock1
+import P_6_3.plane_support_orbit_cover.SameColorCoverBlock2
+import P_6_3.plane_support_orbit_cover.SameColorCoverBlock3
+import P_6_3.plane_support_orbit_cover.SameColorCoverBlock4
+import P_6_3.plane_support_orbit_cover.SameColorCoverBlock5
+import P_6_3.plane_support_orbit_cover.SameColorCoverBlock6
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock7
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock8
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock9
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock10
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock11
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock12
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock13
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock14
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock15
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock16
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock17
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock18
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock19
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock20
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock21
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock22
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock23
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock24
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock25
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock26
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock27
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock28
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock29
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock30
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock31
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock32
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock33
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock34
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock35
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock36
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock37
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock38
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock39
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock40
+import P_6_3.plane_support_orbit_cover.CachedSameColorCoverBlock41
+namespace TanukiP63.Support.PlaneFinite
+noncomputable section
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+theorem all_original_same_color_cover_blocks : ∀ b : Fin 42, ∀ k : Fin 256,
+    PlaneCoverNatValid (sameColorCompactPlane (SameColorSupportData.planes (sameColorTargetIndex b k)))
+      (PlaneCoverData.sameColorCover (sameColorTargetIndex b k)) :=
+  (Fin.cases same_color_cover_block_0_valid (Fin.cases same_color_cover_block_1_valid (Fin.cases same_color_cover_block_2_valid (Fin.cases same_color_cover_block_3_valid (Fin.cases same_color_cover_block_4_valid (Fin.cases same_color_cover_block_5_valid (Fin.cases same_color_cover_block_6_valid (Fin.cases original_same_color_cover_block_7_valid (Fin.cases original_same_color_cover_block_8_valid (Fin.cases original_same_color_cover_block_9_valid (Fin.cases original_same_color_cover_block_10_valid (Fin.cases original_same_color_cover_block_11_valid (Fin.cases original_same_color_cover_block_12_valid (Fin.cases original_same_color_cover_block_13_valid (Fin.cases original_same_color_cover_block_14_valid (Fin.cases original_same_color_cover_block_15_valid (Fin.cases original_same_color_cover_block_16_valid (Fin.cases original_same_color_cover_block_17_valid (Fin.cases original_same_color_cover_block_18_valid (Fin.cases original_same_color_cover_block_19_valid (Fin.cases original_same_color_cover_block_20_valid (Fin.cases original_same_color_cover_block_21_valid (Fin.cases original_same_color_cover_block_22_valid (Fin.cases original_same_color_cover_block_23_valid (Fin.cases original_same_color_cover_block_24_valid (Fin.cases original_same_color_cover_block_25_valid (Fin.cases original_same_color_cover_block_26_valid (Fin.cases original_same_color_cover_block_27_valid (Fin.cases original_same_color_cover_block_28_valid (Fin.cases original_same_color_cover_block_29_valid (Fin.cases original_same_color_cover_block_30_valid (Fin.cases original_same_color_cover_block_31_valid (Fin.cases original_same_color_cover_block_32_valid (Fin.cases original_same_color_cover_block_33_valid (Fin.cases original_same_color_cover_block_34_valid (Fin.cases original_same_color_cover_block_35_valid (Fin.cases original_same_color_cover_block_36_valid (Fin.cases original_same_color_cover_block_37_valid (Fin.cases original_same_color_cover_block_38_valid (Fin.cases original_same_color_cover_block_39_valid (Fin.cases original_same_color_cover_block_40_valid (Fin.cases original_same_color_cover_block_41_valid (fun i : Fin 0 => Fin.elim0 i)))))))))))))))))))))))))))))))))))))))))))
+
+theorem all_original_same_color_cover_nat_valid : ∀ i : Fin 10706,
+    PlaneCoverNatValid (sameColorCompactPlane (SameColorSupportData.planes i))
+      (PlaneCoverData.sameColorCover i) := by
+  intro i
+  obtain ⟨b,k,h⟩ := same_color_block_complete i
+  rw [←h]
+  exact all_original_same_color_cover_blocks b k
+
+#print axioms all_original_same_color_cover_nat_valid
+end
+end TanukiP63.Support.PlaneFinite

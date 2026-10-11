@@ -1,0 +1,84 @@
+{
+  "started_utc": "2026-10-11T05:16:10.258603+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean",
+      "source_sha256": "172eb0811e6eb4d3cb5fd204d71eb7c5201bc26ba9fafb2d9014d8d58ca6c3bf",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/plane_support_orbit_cover/PlaneCoverData.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/plane_support_orbit_cover/PlaneCoverData.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:16:10.507918+00:00",
+      "checked_utc": "2026-10-11T05:16:52.276284+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "0157d9ef268d36cc60bb656c33f7b4279ccc0f46b067cb88857017205418ffcc",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_3/three_support_orbit_cover/ThreeCoverData.lean",
+      "source_sha256": "29cfa8b8f866440bc4be29a7864b9108557be9159792dca359380e69b5350ce3",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_3/olean/P_6_3/three_support_orbit_cover/ThreeCoverData.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/three_support_orbit_cover/ThreeCoverData.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:16:53.047383+00:00",
+      "checked_utc": "2026-10-11T05:17:50.319419+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "0632a7d595c161cf96151c82c0acc4bb0f9d9acb86f03b1e63d18957c1c87581",
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/P_6_3/encoding_semantics/Polynomial.lean",
+      "source_sha256": "ed36d15681c0b9c41e467a366e6158318fb0e7696658ed8ddf0d311da4558240",
+      "olean_sha256": "78d0c6e75d6a2a957ebab7767592588ebb9afd80b056f02c30c8820d69d04b0d",
+      "audit": "results/P_6_3/rank14/compact_seed_generic_formal_verification.json",
+      "audit_sha256": "1cb072ed863964912e120b69644595c80df3c6912bce9deb5dd993dd69c020ee"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/LinearForms.lean",
+      "source_sha256": "68e165abda90f561193d63fc166dbbf3e722af618edd21c4101334c0cb39c611",
+      "olean_sha256": "7eb8429fc8846b3f8f0b7effbe739e5858058094e00fa998377847324f082c6c",
+      "audit": "results/P_6_3/rank14/compact_seed_generic_formal_verification.json",
+      "audit_sha256": "1cb072ed863964912e120b69644595c80df3c6912bce9deb5dd993dd69c020ee"
+    },
+    {
+      "source": "lean/P_6_3/encoding_semantics/Gates.lean",
+      "source_sha256": "bbfc83df9f2bc40d529a9ddc36128057be5c42a98db36458dab265e4b574d740",
+      "olean_sha256": "e71a5916bbaddfb63e0c6cc6cb0f6e42df9c14519804d0430854b8456cfb6aa4",
+      "audit": "results/P_6_3/rank14/compact_seed_generic_formal_verification.json",
+      "audit_sha256": "1cb072ed863964912e120b69644595c80df3c6912bce9deb5dd993dd69c020ee"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/CompactSupportData.lean",
+      "source_sha256": "a379ec1f53690b91cf346d7e8440d71722f8e5e7167c6189999cf145fd8d12ef",
+      "olean_sha256": "1e58a683b827374d25b6ee06aee85377176a4a464f171618a336ff856a75a982",
+      "audit": "results/P_6_3/rank14/sparse_minor_generic_formal_verification.json",
+      "audit_sha256": "a174319e385ec77edaf4774f49a77353f0650461323947fab549f32223eb67c8"
+    },
+    {
+      "source": "lean/P_6_3/same_color_support_rank_15/SameColorSupportData.lean",
+      "source_sha256": "d31234678ee2c82a5f10567ca34c498f6599af5950dfe32474e00d7912bdf3b6",
+      "olean_sha256": "1e71d733678e3e6bece901bddbb19078609392ae307f755a51625e567fe6d127",
+      "audit": "results/P_6_3/rank14/plane_cover_generic_formal_verification.json",
+      "audit_sha256": "954c43b7f7151a71f83a96f07a0781e5786a9b142cc50e9234c956e2f3ac87c4"
+    }
+  ],
+  "scope": "Fresh typed certificate-data elaboration only; no concrete representative inverse, containment, numerical support bound or rank conclusion is proved by this audit.",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T05:17:50.436615+00:00",
+  "finite_mathematical_checks": "PENDING_SEPARATE_PROOFS"
+}

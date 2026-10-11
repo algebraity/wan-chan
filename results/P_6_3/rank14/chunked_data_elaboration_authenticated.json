@@ -1,0 +1,31 @@
+{
+  "status": "CHECKED",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "wrapper_sha256": "f0e12319e9e6899870987cc099028230b3ee9f9eccf8a6258608926ff1fd68bd",
+  "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "scope": "Authenticated Agent 3 elaboration of literal width-32 arrays. This check proves typed data only, not full-record preservation or any finite field validity; Agent 1 freshly checks all eight preservation scopes and unchanged predicate equalities separately.",
+  "checks": [
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/ChunkedSupportData.lean",
+      "source_sha256": "59732012afa87c3c6ca7a9b18edbac11e09bb6a2ef6c8a9974c83f3b0f3ee3eb",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/ChunkedSupportData.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/ChunkedSupportData.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:48:36.348392+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:12.008992+00:00",
+      "olean_sha256": "3d88c0712136fc18c9e662216889f121f87c01c118c186c2bc7e4cc7850d6c80",
+      "originating_audit": ".work/agent3/finite_closure/ChunkedSupportData_public_check.json",
+      "originating_audit_sha256": "44a54db47548ebcc0e0e8ca0d2c823e18bc843c09d31bd6023f2976159091bd5",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    }
+  ],
+  "reused_compilations": []
+}

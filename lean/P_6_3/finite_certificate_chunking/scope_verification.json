@@ -1,0 +1,185 @@
+{
+  "status": "ALL_EIGHT_COMPLETE_ACTUAL_ORIGINAL_RECORD_LIST_IDENTITIES_WIDTHS_COUNTS_AND_GUARDED_GETTER_EQUALITIES_KERNEL_CHECKED",
+  "checks": [
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/PlanesScope.lean",
+      "source_sha256": "b78db710dc124d8990c87a28eaf64eb619f454c93fd2e28a2f1ebec64f351c63",
+      "source_sha256_after": "b78db710dc124d8990c87a28eaf64eb619f454c93fd2e28a2f1ebec64f351c63",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/PlanesScope.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/PlanesScope.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/finite_certificate_chunking/PlanesScope.olean",
+      "object_sha256": "c8fa627f88ae8c22d20652d3ced880544a39e2f278f5eec0161f8a41690b405c",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:52:28.010152+00:00",
+      "finished_utc": "2026-10-11T05:52:35.685499+00:00",
+      "elapsed_seconds": 7.6753604910336435,
+      "max_rss_kb": 3534740,
+      "stdout": "'TanukiP63.ChunkedSupportData.planeChunks_flat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.planeChunks_width' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.planeChunks_enough' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.original_planeChunks_get_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/ThreesScope.lean",
+      "source_sha256": "783b21c4552d54c0e00980f0943548e4c90118c59769d38d721c1272804a33f1",
+      "source_sha256_after": "783b21c4552d54c0e00980f0943548e4c90118c59769d38d721c1272804a33f1",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/ThreesScope.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/ThreesScope.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/finite_certificate_chunking/ThreesScope.olean",
+      "object_sha256": "1919303e60f9d9b7e4974d53db3d0ba271c232e9ac325080e7da662474469078",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:53:15.084573+00:00",
+      "finished_utc": "2026-10-11T05:53:24.167464+00:00",
+      "elapsed_seconds": 9.08291072002612,
+      "max_rss_kb": 3458520,
+      "stdout": "'TanukiP63.ChunkedSupportData.threeChunks_flat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.threeChunks_width' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.threeChunks_enough' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.original_threeChunks_get_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/SeedsScope.lean",
+      "source_sha256": "737405031487bad1312307cb627399216592537c870d8f30bfc2410f325a653e",
+      "source_sha256_after": "737405031487bad1312307cb627399216592537c870d8f30bfc2410f325a653e",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/SeedsScope.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/SeedsScope.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/finite_certificate_chunking/SeedsScope.olean",
+      "object_sha256": "f1eb2b901ce6c1002aa03ad4412ce39776457c2f9e35710f699e54f9ae0bab12",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:53:15.084569+00:00",
+      "finished_utc": "2026-10-11T05:53:18.079441+00:00",
+      "elapsed_seconds": 2.9948978410102427,
+      "max_rss_kb": 3322324,
+      "stdout": "'TanukiP63.ChunkedSupportData.seedChunks_flat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.seedChunks_width' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.seedChunks_enough' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.original_seedChunks_get_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/PairsScope.lean",
+      "source_sha256": "946e69e634f497be08a7cab78fb3b75c12b8b697391d0041eda0dab925ddcea5",
+      "source_sha256_after": "946e69e634f497be08a7cab78fb3b75c12b8b697391d0041eda0dab925ddcea5",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/PairsScope.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/PairsScope.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/finite_certificate_chunking/PairsScope.olean",
+      "object_sha256": "6f725cf1442ac9435fe7583ae11d93aba84c211d40c71a7cedafcfc075ec523c",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:53:15.084576+00:00",
+      "finished_utc": "2026-10-11T05:53:25.990662+00:00",
+      "elapsed_seconds": 10.906107880175114,
+      "max_rss_kb": 3484528,
+      "stdout": "'TanukiP63.ChunkedSupportData.pairChunks_flat' depends on axioms: [propext]\n'TanukiP63.ChunkedSupportData.pairChunks_width' depends on axioms: [propext, Quot.sound]\n'TanukiP63.ChunkedSupportData.pairChunks_enough' does not depend on any axioms\n'TanukiP63.ChunkedSupportData.original_pairChunks_get_eq' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/PlaneCoversScope.lean",
+      "source_sha256": "596624458e41e9f3cb953c2bb8c4694b106d6b82cbdac7764728ea7d8e5f5491",
+      "source_sha256_after": "596624458e41e9f3cb953c2bb8c4694b106d6b82cbdac7764728ea7d8e5f5491",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/PlaneCoversScope.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/PlaneCoversScope.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/finite_certificate_chunking/PlaneCoversScope.olean",
+      "object_sha256": "6f24af722584332eaf3d908d7279c947281069c6a8a283433a2fd76c23e9d46a",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:53:18.171723+00:00",
+      "finished_utc": "2026-10-11T05:53:25.558426+00:00",
+      "elapsed_seconds": 7.386718383058906,
+      "max_rss_kb": 3524000,
+      "stdout": "'TanukiP63.ChunkedSupportData.sameColorCoverChunks_flat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.sameColorCoverChunks_width' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.sameColorCoverChunks_enough' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.original_sameColorCoverChunks_get_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/ThreeCoversScope.lean",
+      "source_sha256": "783c7a200df6cf5d4cf6e8b3ce9ec026275002dfd80934fa95b6d8400e732e8b",
+      "source_sha256_after": "783c7a200df6cf5d4cf6e8b3ce9ec026275002dfd80934fa95b6d8400e732e8b",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/ThreeCoversScope.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/ThreeCoversScope.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/finite_certificate_chunking/ThreeCoversScope.olean",
+      "object_sha256": "c7dc4bf404e6e51f04573bbaa580750fd2644eeaa2d53035fe3702aa16da3a8c",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:53:24.259091+00:00",
+      "finished_utc": "2026-10-11T05:53:32.776110+00:00",
+      "elapsed_seconds": 8.51703601400368,
+      "max_rss_kb": 3561104,
+      "stdout": "'TanukiP63.ChunkedSupportData.threeCoverChunks_flat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.threeCoverChunks_width' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.threeCoverChunks_enough' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.original_threeCoverChunks_get_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/PlaneRepresentativesScope.lean",
+      "source_sha256": "8aae384d38fa3398950d8acce07e737743d74bb9546a18448d76c80016d0fb6f",
+      "source_sha256_after": "8aae384d38fa3398950d8acce07e737743d74bb9546a18448d76c80016d0fb6f",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/PlaneRepresentativesScope.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/PlaneRepresentativesScope.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/finite_certificate_chunking/PlaneRepresentativesScope.olean",
+      "object_sha256": "fd8c9cbcb69b468d5042ed72f815e64e647f12ea5689be919a131500f7581a0f",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:53:25.650462+00:00",
+      "finished_utc": "2026-10-11T05:53:28.533745+00:00",
+      "elapsed_seconds": 2.883297299966216,
+      "max_rss_kb": 3415268,
+      "stdout": "'TanukiP63.ChunkedSupportData.planeRepresentativeChunks_flat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP63.ChunkedSupportData.planeRepresentativeChunks_width' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.ChunkedSupportData.planeRepresentativeChunks_enough' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP63.ChunkedSupportData.original_planeRepresentativeChunks_get_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    },
+    {
+      "source": "lean/P_6_3/finite_certificate_chunking/ThreeRepresentativesScope.lean",
+      "source_sha256": "86b17a2f2f57032f24af69e7cde19157b5c2b6464bf3362e4092149c84f850be",
+      "source_sha256_after": "86b17a2f2f57032f24af69e7cde19157b5c2b6464bf3362e4092149c84f850be",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/finite_certificate_chunking/ThreeRepresentativesScope.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/finite_certificate_chunking/ThreeRepresentativesScope.lean"
+      ],
+      "object": ".work/agent3/olean/P_6_3/finite_certificate_chunking/ThreeRepresentativesScope.olean",
+      "object_sha256": "f0c92218924e42d1bf37da38950c27bf6dcddd1da05e4c4f101d94f6e61cbe7e",
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:53:26.072467+00:00",
+      "finished_utc": "2026-10-11T05:53:29.295871+00:00",
+      "elapsed_seconds": 3.223421652801335,
+      "max_rss_kb": 3416316,
+      "stdout": "'TanukiP63.ChunkedSupportData.threeRepresentativeChunks_flat' does not depend on any axioms\n'TanukiP63.ChunkedSupportData.threeRepresentativeChunks_width' depends on axioms: [propext, Quot.sound]\n'TanukiP63.ChunkedSupportData.threeRepresentativeChunks_enough' does not depend on any axioms\n'TanukiP63.ChunkedSupportData.original_threeRepresentativeChunks_get_eq' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "kernel_decide_only": true
+    }
+  ],
+  "scope_original_positions": 67758,
+  "padding_excluded_from_all_original_Fin_domains": true,
+  "record_field_validity_not_claimed": true,
+  "independent_root_recheck": "pending separate Root audit"
+}

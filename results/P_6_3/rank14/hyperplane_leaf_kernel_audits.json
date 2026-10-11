@@ -1,0 +1,475 @@
+{
+  "status": "CHECKED",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "wrapper_sha256": "f0e12319e9e6899870987cc099028230b3ee9f9eccf8a6258608926ff1fd68bd",
+  "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "scope": "All 23 Agent 3 bounded numeric hyperplane blocks, covering the original 364 domain with four harmless repeated padded indices. Each predicate checks actual transported seed-to-kernel inclusion, both lower comparisons and every kernel-row annihilation. Agent 1 authenticated exact unchanged sources, objects, commands, originating audits and standard axioms; independent recomputation of the leaves is not claimed. Complete coverage and actual support/annihilation assembly are freshly checked separately.",
+  "original_domain": 364,
+  "leaf_domain": 368,
+  "derived_input_entries": 8736,
+  "annihilation_equations": 1820,
+  "checks": [
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock0.lean",
+      "source_sha256": "756f18920fa236cf8f11ede032d7e23d1ae97c3165c24cc50aeb1373d6fe6bdb",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock0.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock0.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:42.906203+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_0_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:50:46.691959+00:00",
+      "olean_sha256": "51b4974283d0fa5495b50ab8bdded0770d2d5bbdb9da739433630d59064bebc1",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock0_public_check.json",
+      "originating_audit_sha256": "02dcccde42c11e8ec3ce96fc184c40905e7b2acd1a53302bc3526be369475f16",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock1.lean",
+      "source_sha256": "080663597fccc578552c49ea41f20465ac6d2555bd01984503724ed5b5d84390",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock1.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock1.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:42.906203+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_1_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:50:46.789736+00:00",
+      "olean_sha256": "be7e162baab1d023ad7554e51538a1feacae52cf2e3ebb082c73ea8032560744",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock1_public_check.json",
+      "originating_audit_sha256": "92e457c9a5e8c83bb3d8d72412289f9b95e32d2d8f7efe9f434ecadb59df0a06",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock2.lean",
+      "source_sha256": "b6989fdf1fe2d1abb13e22154703ef92cf7a81468f4f06c767f8b4e684ec89ce",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock2.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock2.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:42.908136+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_2_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:50:46.956714+00:00",
+      "olean_sha256": "dcb8c328746e063a8a9f21513d5b36dda3d28e3e5f267972cb213642a92893a1",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock2_public_check.json",
+      "originating_audit_sha256": "1aba6d6d6746223a11804c4408d3507d1c8f6fd6b46575a7f9caa7face1454c7",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock3.lean",
+      "source_sha256": "0abe9af45a6304300e7cd619f2384c560549f1c1c8825ccb3f7133903b01b15e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock3.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock3.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:46.777386+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_3_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:50:50.783759+00:00",
+      "olean_sha256": "510e8ae9720a1f2190c46a4fb78dd67ade7ccd2f1f48e2fc15a5f13178d74219",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock3_public_check.json",
+      "originating_audit_sha256": "b2a25aa1f46d8950fed2d0b502b15ecade394fc5fa01e039a9c2d31e9a8cb1f8",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock4.lean",
+      "source_sha256": "7740989a0659fec74e2842c7e28f8916b4ac4ee02ff48e89c430bc015a0dc478",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock4.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock4.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:46.873154+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_4_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:50:51.049887+00:00",
+      "olean_sha256": "f2a985a4549314bbe72c9553d31b6766745be7ff4fbdebb97d4fbef7661c2be5",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock4_public_check.json",
+      "originating_audit_sha256": "f97183878e210325aac3ff7b4a5b605f39739aab871deb16fd827d04e3f083ba",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock5.lean",
+      "source_sha256": "52897285f7410ec4fedeb058c869ab12c8aeae72cbb86e34642ac45fe863b0af",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock5.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock5.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:47.040285+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_5_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:50:51.370685+00:00",
+      "olean_sha256": "f02a190830b0b4a5e0ca9bac18ff82e8d91ee56ac2212e26d15ea49db88a40af",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock5_public_check.json",
+      "originating_audit_sha256": "e6ec241676e614f500cab3f7ca3fd8a77b1d2a793cc1a20346f9813e78e1514b",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock6.lean",
+      "source_sha256": "4860ab7fe65fa0f6c274741cbefd1bbe4168d45a8c66d91bda277e778ee11b35",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock6.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock6.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:50.866028+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_6_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:50:55.384435+00:00",
+      "olean_sha256": "6caa69abb6d1c1e98d5c759177694909cda50aa5cd3a969a161a2cdfc8e6ee32",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock6_public_check.json",
+      "originating_audit_sha256": "e6f59a186d15fcf6f507051ff3b04a1898bf60101d0d483ac08686a429ef6561",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock7.lean",
+      "source_sha256": "ec826c5d4cdb8f7a552e685844b38b957c1803aa96ebfc0554ad326ffa84d11b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock7.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock7.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:51.142564+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_7_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:50:55.708086+00:00",
+      "olean_sha256": "00b9cebff11d7b0b8fa13f0ab2bc08e62ad83d380e95ab0331435052ae3e90ca",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock7_public_check.json",
+      "originating_audit_sha256": "248acc2b2c7cc6cd6ad193415c99d2573b5e4d8b19e8ce34f25260b8355c758d",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock8.lean",
+      "source_sha256": "af94afab35616a30564b8bd15c2b4591c7ceade6f83b3e74ae2357b36be1624c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock8.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock8.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:51.461552+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_8_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:50:56.192999+00:00",
+      "olean_sha256": "63bb9176c6010fd75ccdaa80744f835976d9b43ee5a9b32b06540787a16dee41",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock8_public_check.json",
+      "originating_audit_sha256": "43355f52a9f263879208f366ae1dd068d722036bc2cff5ff0e248e24bca9e275",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock9.lean",
+      "source_sha256": "9b5486ee8a63229c6726898cd3acab0957a5a9aa0c62d237ad98fcdb84ec6b75",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock9.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock9.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:55.477685+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_9_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:00.268906+00:00",
+      "olean_sha256": "fa60ec6d6116e9bf69ea107199727b75d16b44b3326794d65a69c469ed7ca487",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock9_public_check.json",
+      "originating_audit_sha256": "90fee9918af694086464ebd0cc4074a5e59c5aff3b6978c5f3c78d0cfd575ae2",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock10.lean",
+      "source_sha256": "8c762c1b36e7d084d14b466d4392958c62d469eff81b7240f0d57d6dc51dcd61",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock10.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock10.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:55.794005+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_10_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:00.672471+00:00",
+      "olean_sha256": "2800155fadc3cc663a3e7b9281caed61187569678ca6989e68dd363b0de77957",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock10_public_check.json",
+      "originating_audit_sha256": "7b7fd9500285e122aea42d0f82bc8db144755671cecbe73526de74348da19d32",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock11.lean",
+      "source_sha256": "7e97928901e3984c7f5b34a480b77f170e05ac09936999a1dc1552e347f355f8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock11.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock11.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:50:56.278353+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_11_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:01.520591+00:00",
+      "olean_sha256": "68cd0a9e6805d61e2e9910d861b35a39cb4c7d06e56a28a3fa6b58f1a2a82a50",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock11_public_check.json",
+      "originating_audit_sha256": "6d7b728c5d61aafe3357f1a78f0cdb2db52396fb2a945ea69ea218786599e8fe",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock12.lean",
+      "source_sha256": "b2504e7ab0edc4e53c696bf791c77f6e7f6fc81af5f368e9811ea39d48fd9935",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock12.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock12.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:00.363720+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_12_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:05.433783+00:00",
+      "olean_sha256": "40b9664d641a12b9e5f84d973f23dbadf9b17605f6631b8120f4783d62ca201d",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock12_public_check.json",
+      "originating_audit_sha256": "c07b317940b67fd3f7d28566a6e4e5e17d79be12b454d98984f941f5db22a31a",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock13.lean",
+      "source_sha256": "01d6e341cb50bde3db1a3e20566c5a988f4404f0547817d05e2e08eeb74ae8a0",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock13.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock13.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:00.770208+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_13_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:05.950376+00:00",
+      "olean_sha256": "5fd69e802f3ee1538f16c1d813ffbd8827a403662069d8bf46292c467e1f475a",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock13_public_check.json",
+      "originating_audit_sha256": "7feca32fc4d7122daaed696e0780182ff834c5e5510c97666deb3fc904f5477a",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock14.lean",
+      "source_sha256": "bcfb8859c572d94356ebba892dcd96a13c52c24daaa7ab9f8bfd797dd8eff817",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock14.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock14.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:01.604767+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_14_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:06.888712+00:00",
+      "olean_sha256": "322475814b09c21e34fb298a21b6d8dc3e1c2f6f7f92e22409ee684d8ba24014",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock14_public_check.json",
+      "originating_audit_sha256": "71cf89e173bb0728b2156a9b210dc230526c0c2dc222d195d194cde4984401bd",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock15.lean",
+      "source_sha256": "a93a62b9a8743a1dc57d435482fbed896f19d713b9790e9675c0b8968cd59ab1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock15.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock15.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:05.521192+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_15_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:10.955240+00:00",
+      "olean_sha256": "cf9c409e6ae4120feee2e79ebddcd5be464af6d8bd6a7782b59fa101d8e8e6a1",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock15_public_check.json",
+      "originating_audit_sha256": "1214f20df3dcc8f1628b9de7bbac48ba286676621e6801766bc7050f867c64f5",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock16.lean",
+      "source_sha256": "08ee23074882d33705ae61791e4e86f7573f805b6db300977178cb6fdb44fa54",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock16.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock16.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:06.039350+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_16_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:11.669599+00:00",
+      "olean_sha256": "8a2e47b3556e2b87fbc432ad3df64db83cc6849373986b6824002d77db72651b",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock16_public_check.json",
+      "originating_audit_sha256": "7a6690dda960ff51b1e78b6da71b05ec4c37eda9e0ee4f0177f7109ba9b89f6a",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock17.lean",
+      "source_sha256": "72d8b6b9c1a2b2d3a83dc641834694b0e7e1bcfe92c6e41d174b34edcfa1561b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock17.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock17.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:06.973815+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_17_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:12.606536+00:00",
+      "olean_sha256": "caede1d931d5c388a9e75f22c8584fa77427cc9f41ac0532f2ff7a7951c46460",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock17_public_check.json",
+      "originating_audit_sha256": "140936e2dbceee4486821a764df62bfb5be217b07fd68b36f00455ab00fc30cb",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock18.lean",
+      "source_sha256": "fa7b231066b5e11ce4444a4922ff143b36fa0023136aaf7b714c454c1ce643ba",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock18.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock18.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:11.040836+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_18_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:16.738361+00:00",
+      "olean_sha256": "a651f4a70adff20f57fb5a501ca60415434ca8163713d11bf011b2c1bfc655a7",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock18_public_check.json",
+      "originating_audit_sha256": "3ef1b6aab6aadee7194dfac8af22de3621374ab58aa99279c58cee416233593b",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock19.lean",
+      "source_sha256": "cd4d1a56971802709bc9ed2b4c0ca3c4ebb8a24c19f5599c80d6d1568ffdf8bd",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock19.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock19.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:11.762008+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_19_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:17.636384+00:00",
+      "olean_sha256": "a440081572ac7d89fab7078405d41f2e8d10a688330757fd4831814b3e7b5584",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock19_public_check.json",
+      "originating_audit_sha256": "83add59aab26452f659a6e8a6496d5f76e6364798b44cab6c1b4466050708a15",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock20.lean",
+      "source_sha256": "5f2f384cdaa085d923278fc4c888fde67db334354491d000d6695292ea05a280",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock20.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock20.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:12.697382+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_20_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:18.613846+00:00",
+      "olean_sha256": "54208cf79cacb49aa7e31929bdbdf396cd79453bfc9666da90b3e4555566ed69",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock20_public_check.json",
+      "originating_audit_sha256": "d83efa34ebf0609adcc14115aee618a27d2c3057e471bb72cc1a3a88414d5e3a",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock21.lean",
+      "source_sha256": "169ce29b3ee0b31c3bb4a24566a0201c2fd5bc05f05fe4feb093d99f32a68b3b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock21.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock21.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:16.830490+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_21_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:22.791601+00:00",
+      "olean_sha256": "02fc8ac03c1ce23921fd4a8afd214944c22419c5405ede59edca4dfff0d02b29",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock21_public_check.json",
+      "originating_audit_sha256": "2cf36302e7c6af979b062d12ce38d5b9e369b5f35a887feb119b8a2557f58b5d",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    },
+    {
+      "source": "lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock22.lean",
+      "source_sha256": "39f832fb9959f5e051eed67230ff246d1f98274c43b812be42872cb5df95ce08",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock22.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_3/compact_support_averaging_lower_bound/HyperplaneBlock22.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T05:51:17.726882+00:00",
+      "source_unchanged_during_check": true,
+      "stdout": "'TanukiP63.Support.CompactAssembly.hyperplane_block_22_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_utc": "2026-10-11T05:51:23.211157+00:00",
+      "olean_sha256": "3556e353ffab92fe84e76810eba03bd42fb90baf3f9b08955df337ba866e88ab",
+      "originating_audit": ".work/agent3/finite_closure/HyperplaneBlock22_public_check.json",
+      "originating_audit_sha256": "319488d3a182b5fa6279a757f529aff48de52ba723a484c0233aae115eedbb7d",
+      "check_owner": "Agent 3; authenticated by Agent 1"
+    }
+  ],
+  "reused_compilations": []
+}

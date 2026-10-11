@@ -1,0 +1,3 @@
+# Complete original pair-record coverage
+
+[Coverage.lean](Coverage.lean) derives a bounded original Fin16218 record from the exact structural key-list equality PairKeysComplete. Required keys use ordered distinct same-color nonevaluation pairs; both possible endpoint orders reduce to the same min/max key. List membership through the actual mapped pairArray yields an original bounded index. No runtime binary lookup or graph discovery theorem is assumed. [generic_verification.json](generic_verification.json) binds the checked generic source/object. The actual full key-list equality and all record field annihilations remain separate finite obligations.

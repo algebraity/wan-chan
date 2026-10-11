@@ -1,0 +1,27 @@
+{
+  "started_utc": "2026-10-11T12:55:43.225595+00:00",
+  "stopped_utc": "2026-10-11T12:55:55.927585+00:00",
+  "command": [
+    "/usr/bin/python3",
+    "proofs/P_6_3/rank_15_upper_bound/verify.py",
+    "--exhaustive"
+  ],
+  "exitcode": 0,
+  "stdout": "{\"coefficient_identities\": 396, \"field\": 3, \"format\": [6, 6, 11], \"input_pairs\": 531441, \"interpolation_matrix_identities\": 242, \"status\": \"VERIFIED\", \"terms\": 15}\n",
+  "stderr": "",
+  "artifact_sha256": {
+    "proofs/P_6_3/rank_15_upper_bound/verify.py": "da5016caab3390ec0e172cc4c899653aacdc470351d10996c410048a5ac0a602",
+    "proofs/P_6_3/rank_15_upper_bound/witness.json": "7b2bd2754f21960a80fe985cb41fd8662a738c3390702e2160c93f91a72728dd"
+  },
+  "coefficient_identities": 396,
+  "field": 3,
+  "format": [
+    6,
+    6,
+    11
+  ],
+  "input_pairs": 531441,
+  "interpolation_matrix_identities": 242,
+  "status": "VERIFIED",
+  "terms": 15
+}

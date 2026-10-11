@@ -1,0 +1,31 @@
+{
+  "status": "ALL_ORIGINAL_DISTINCT_SAME_COLOR_PAIR_SUPPORT_AND_ANNIHILATION_UNCONDITIONALLY_KERNEL_CHECKED",
+  "check": {
+    "source": "lean/P_6_3/same_color_support_rank_15/CompleteSupport.lean",
+    "source_sha256": "33cf76748dbe091a5cc24137a4d22c00cbe0458e92449728bdd4770843a34e69",
+    "source_sha256_after": "33cf76748dbe091a5cc24137a4d22c00cbe0458e92449728bdd4770843a34e69",
+    "source_unchanged_during_check": true,
+    "command": [
+      "/hdd/math/wan-chan-ranks/.work/agent3/check.sh",
+      "-o",
+      "/hdd/math/wan-chan-ranks/.work/agent3/olean/P_6_3/same_color_support_rank_15/CompleteSupport.olean",
+      "/hdd/math/wan-chan-ranks/lean/P_6_3/same_color_support_rank_15/CompleteSupport.lean"
+    ],
+    "object": ".work/agent3/olean/P_6_3/same_color_support_rank_15/CompleteSupport.olean",
+    "object_sha256": "a3c44a4f68a8ea3fe6a4ffe6d19f37e96f76b1493eaa09771f0ce5543ae05ca7",
+    "exitcode": 0,
+    "started_utc": "2026-10-11T06:28:10.118667+00:00",
+    "finished_utc": "2026-10-11T06:28:13.054648+00:00",
+    "elapsed_seconds": 2.9359979189466685,
+    "max_rss_kb": 3398636,
+    "stdout": "'TanukiP63.Support.SameColorComplete.all_original_same_color_pair_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "stderr": "",
+    "kernel_decide_only": true
+  },
+  "original_seed_support": "seed_verification.json",
+  "original_three_support": "../three_support_orbit_cover/target_support_verification.json",
+  "actual_original_pair_records": "../natural_pair_annihilation_check/finite_verification.json",
+  "full_required_pair_scope": "../pair_key_scope/finite_verification.json",
+  "all48_product_transforms": "../../../results/P_6_3/rank14/all_transports_formal_verification.json",
+  "independent_root_recheck": "pending separate Root audit"
+}
