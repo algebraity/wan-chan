@@ -58,8 +58,6 @@ Note: Unlike \\(C_n(q)\\) and \\(T_n(q)\\), \\(P_n(q)\\) is a bilinear map rathe
 
 **Avoid duplicate targets:** $C_8(2)\cong T_8(2)$, and $C_9(3)\cong T_9(3)$.
 
-**User-reported progress (not independently audited here):** WAN-CHAN has reported $R(C_6(2))=12$ and $R(T_6(2))=14$. Their older published gaps remain in this planning table for provenance.
-
 **Definition of sextonions:** In Zorn coordinates $(a,u,v,b)$ for the split octonions, $S_6(q)$ consists of $u=(u_1,u_2,0)$, $v=(v_1,0,v_3)$ with $a,b,u_1,u_2,v_1,v_3\in\mathbb F_q$. This is closed under Zorn multiplication, giving a six-dimensional algebra.
 
 
