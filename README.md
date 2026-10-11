@@ -31,11 +31,16 @@ considered pre-release material and are not yet guaranteed to be correct, comple
 
 ## Current progress
 
+2 / 30 tensor ranks determined (6.67%)
+
+```text
+██░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 6.67%
+```
+
 | Algebra | Exact rank | Proof files | Date completed |
 | ---------- | ---------- | ---------- | ---------- |
 | C_6(2) | 12 | [C_6_2](results/C_6_2) | 10/10/26 |
 | T_6(2) | 14 | [T_6_2](results/T_6_2) | 10/10/26 |
-
 
 ## License
 
