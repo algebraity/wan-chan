@@ -37,12 +37,12 @@ considered pre-release material and are not yet guaranteed to be correct, comple
 ████░░░░░░░░░░░░░░░░░░░░░░░░░░ 13.3%
 ```
 
-| Algebra | Exact rank | Proof files | Date completed |
-| ---------- | ---------- | ---------- | ---------- |
-| C_6(2) | 12 | [C_6_2](results/C_6_2) | 10/10/26 |
-| T_6(2) | 14 | [T_6_2](results/T_6_2) | 10/10/26 |
-| P_6(3) | 15 | [P_6_3](results/P_6_3/SUMMARY.md) | 10/11/26 |
-| P_6(2) | 17 | [P_6_2](results/P_6_2/SUMMARY.md) | 10/12/26 |
+| Algebra | Previous range | Exact rank | Proof files | Date completed |
+| ---------- | ---------- | ---------- | ---------- | ---------- |
+| C_6(2) | 11-12 | 12 | [C_6_2](results/C_6_2) | 10/10/26 |
+| T_6(2) | 13-14 | 14 | [T_6_2](results/T_6_2) | 10/10/26 |
+| P_6(3) | 14-15 | 15 | [P_6_3](results/P_6_3/SUMMARY.md) | 10/11/26 |
+| P_6(2) | 16-17 | 17 | [P_6_2](results/P_6_2/SUMMARY.md) | 10/12/26 |
 
 ## License
 
