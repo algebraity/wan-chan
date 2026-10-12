@@ -1,0 +1,130 @@
+{
+  "started_utc": "2026-10-11T17:24:16.795748+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/ColorTranslationLift.lean",
+      "source_sha256": "5608203636dd3dc630edb7071ace6af8b9950a0ac0046f81cb6b565c3570957c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/ColorTranslationLift.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/ColorTranslationLift.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:24:17.566347+00:00",
+      "checked_utc": "2026-10-11T17:24:30.557506+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "44804a33e6844ab9387d03b45e154119db68188e4724911dbf8bc0a3c61b4de8",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.checked_translations_valid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP62.OutputGraphBranchCover.CommonMasks.certified_translation_mem' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/P_6_2/encoding_semantics/Polynomial.lean",
+      "source_sha256": "366b0b4006f6a2e09d89e9ded864a29c8bc0a43fa33571aaaa2d9aff2e9d00d5",
+      "olean_sha256": "583ccce993d546ba855fce6f0a747ba99a5f5583819a9efd1170e6c41c857403",
+      "audit": "results/P_6_2/output_graph_six_symmetry_normalization/formal_verification.json",
+      "audit_sha256": "57c4c302f961995eb11d6fa90bbd0b98fb920fa4f52ac9a47d1e8812e9f64a30"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/BooleanField.lean",
+      "source_sha256": "4187025034cc4aef6c75304934cb2ca4f753528eab535df8934aec50191761a6",
+      "olean_sha256": "4334d9c7cb77da86d43e030bdd09a23424500bb000a789b0f0cf28bc3e8dab71",
+      "audit": "results/P_6_2/output_graph_six_symmetry_normalization/formal_verification.json",
+      "audit_sha256": "57c4c302f961995eb11d6fa90bbd0b98fb920fa4f52ac9a47d1e8812e9f64a30"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Gates.lean",
+      "source_sha256": "c0899bc9657cd0a4095c9dbf78c60d0b33f7025167735fd7212cf68ebe957a5e",
+      "olean_sha256": "b8b13f7e55d59df7cb9efd77d14b993da68c45d6ef249a66bebc231a13c69001",
+      "audit": "results/P_6_2/output_graph_six_symmetry_normalization/formal_verification.json",
+      "audit_sha256": "57c4c302f961995eb11d6fa90bbd0b98fb920fa4f52ac9a47d1e8812e9f64a30"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Parity.lean",
+      "source_sha256": "b1cd57248d716f21921497adaee6f84fc77620c304cea797162e637c63515626",
+      "olean_sha256": "40a794da7608250506a79c0634da7e97638ce269a3926cde4bcd031dd1f9b868",
+      "audit": "results/P_6_2/output_graph_six_symmetry_normalization/formal_verification.json",
+      "audit_sha256": "57c4c302f961995eb11d6fa90bbd0b98fb920fa4f52ac9a47d1e8812e9f64a30"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Circuit.lean",
+      "source_sha256": "65f53460399f625ab8223074c4c72daef32d51eaa1b04e8de45ee26cd53fa4b5",
+      "olean_sha256": "87be339cd2a7830dfe5325e30b389a024393673cea21e3ba01e68dab500a867d",
+      "audit": "results/P_6_2/output_graph_six_symmetry_normalization/formal_verification.json",
+      "audit_sha256": "57c4c302f961995eb11d6fa90bbd0b98fb920fa4f52ac9a47d1e8812e9f64a30"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/ZeroPadding.lean",
+      "source_sha256": "894b047b448334848c99a21a4dfd88e9da26cea4a3246c86edb5381ddd34137f",
+      "olean_sha256": "68228420bd33c5dab5c2d8b45f7a2a081a20e9cfdc56f87491fa534d02a2092b",
+      "audit": "results/P_6_2/output_graph_six_symmetry_normalization/formal_verification.json",
+      "audit_sha256": "57c4c302f961995eb11d6fa90bbd0b98fb920fa4f52ac9a47d1e8812e9f64a30"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/LinearForms.lean",
+      "source_sha256": "deebf2d6f1497a4caf0e418e7a15371dbf1cd5d3c16bf073558321f380d20a34",
+      "olean_sha256": "08c736470568d09c127c3b4c496834f3d25df000fb7698bd381532da02e3f29a",
+      "audit": "results/P_6_2/output_graph_six_symmetry_normalization/formal_verification.json",
+      "audit_sha256": "57c4c302f961995eb11d6fa90bbd0b98fb920fa4f52ac9a47d1e8812e9f64a30"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Complete.lean",
+      "source_sha256": "bd09cfdce5ec89f2e139563460b54cc8dce57d842a4d36ca4e5900a91eae95ca",
+      "olean_sha256": "e7e4c461cd06dc16fb8bfc767d88a9453339be58e04c8a2d3948f258086b1cd8",
+      "audit": "results/P_6_2/output_graph_six_symmetry_normalization/formal_verification.json",
+      "audit_sha256": "57c4c302f961995eb11d6fa90bbd0b98fb920fa4f52ac9a47d1e8812e9f64a30"
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonMaskData.lean",
+      "source_sha256": "cc1ddea2cec5976c841063c332cb1d94388ccc49a9f9f47967e5c4680d9a32ce",
+      "olean_sha256": "32c1aff76be880dd963c83f6470c5b6d977059b005f2416ee71af58683b4eb67",
+      "audit": "results/P_6_2/output_graph_branch_cover_verification/color_translation_formal_verification.json",
+      "audit_sha256": "55a3751d7479e7beff786f0415347703fddeb8cacac0e6140079c59f2fa7963f"
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/ColorTranslationChunks.lean",
+      "source_sha256": "87da07efecb41eb8f7e34d91cbb91f3f07f7c73c65b390b46aecbcc3deac2f9c",
+      "olean_sha256": "e2ceae3c06da334999ed23e798f7aa40275b294ac03888b4506bdba4966307a9",
+      "audit": "results/P_6_2/output_graph_branch_cover_verification/color_translation_formal_verification.json",
+      "audit_sha256": "55a3751d7479e7beff786f0415347703fddeb8cacac0e6140079c59f2fa7963f"
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/BitMaskData.lean",
+      "source_sha256": "831368faf8974cf1e55df97651a1a03f761ada98ef71529844df36d0d0e677cb",
+      "olean_sha256": "73e521e7a462d940677530124cb1ec9f426edb5473a1562d7755936cf33b2662",
+      "audit": "results/P_6_2/output_graph_branch_cover_verification/bit_masks_formal_verification.json",
+      "audit_sha256": "bda4dfdbe2e75780a6d70731516b0e4808e9e5df6d0b982265bdb4ac052efcc1"
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/BitMasks.lean",
+      "source_sha256": "ec018c9dc36afe8b72f0053fd00f53f8be7d36cac51c2c3d05cd9df382e39505",
+      "olean_sha256": "82e0116c230cb0fd210a59df80462b9660a04aec10c66f1b034508a3cded425c",
+      "audit": "results/P_6_2/output_graph_branch_cover_verification/bit_masks_formal_verification.json",
+      "audit_sha256": "bda4dfdbe2e75780a6d70731516b0e4808e9e5df6d0b982265bdb4ac052efcc1"
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/TranslationCache.lean",
+      "source_sha256": "25099d936f95f10b2e2fb8e0b0844fbb1b3205b41de69439a3abb418c9a60c78",
+      "olean_sha256": "917a12944622d7f9acdfbb68deaec5e856a2b2e62286239272fcdf07a021d973",
+      "audit": "results/P_6_2/output_graph_branch_cover_verification/translation_cache_formal_verification.json",
+      "audit_sha256": "41eea19fdeadd918fdf7ce24349f9bf368b442fd119b63ff769b754a847d60e5"
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/ColorTranslationChecks.lean",
+      "source_sha256": "597e630fdfe874446d8ef8b7aca6658532c5f16e6fe2717812701147db668127",
+      "olean_sha256": "be9cdbc542e0cf155c453b7e73d35254a49477993b1ef8fe5bf989b18e054066",
+      "audit": "results/P_6_2/output_graph_branch_cover_verification/color_translation_formal_verification.json",
+      "audit_sha256": "55a3751d7479e7beff786f0415347703fddeb8cacac0e6140079c59f2fa7963f"
+    }
+  ],
+  "scope": "Mathematical Lean sources and objects with explicit recursion/heartbeat resource settings; executable numbering remains a separately reviewed implementation",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T17:24:30.558291+00:00"
+}

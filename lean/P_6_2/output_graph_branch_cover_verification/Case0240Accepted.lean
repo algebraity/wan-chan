@@ -1,0 +1,17 @@
+import P_6_2.output_graph_branch_cover_verification.Case0240Rows000
+namespace TanukiP62.OutputGraphBranchCover.AcceptedCase0240
+open PayloadRows
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem blocks_checked (b : Nat) (hb : b<(caseLookup.nodeCount+63)/64) : blockCheck caseLookup (64*b) (Case0240.rowBlock b)=true := by
+  change b<1 at hb
+  have he : b=0 := by omega
+  subst b
+  change blockCheck caseLookup (64*0) Case0240.rowBlock00000=true
+  exact block_00000
+theorem rows_checked (i : Nat) (hi : i<caseLookup.nodeCount) : rowCheck caseLookup i=true := by
+  exact all_rows_of_blocks caseLookup Case0240.rowBlock blocks_checked
+    (checked_block_sizes _ _ block_sizes_check) parent_binding i hi
+#print axioms blocks_checked
+#print axioms rows_checked
+end TanukiP62.OutputGraphBranchCover.AcceptedCase0240

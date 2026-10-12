@@ -1,0 +1,98 @@
+{
+  "status": "INDEPENDENT_STANDALONE_ROW_SORTING_LITERAL_AND_FORMAL_AUDIT_PASSED",
+  "started_utc": "2026-10-11T14:13:38.216041+00:00",
+  "finished_utc": "2026-10-11T14:13:42.315486+00:00",
+  "elapsed_seconds": 4.099448623135686,
+  "reviewer_sha256": "2200c0fabd111271fd8a696c596478961f290c958e673db573bdff8d237efe27",
+  "sources_sha256": {
+    "code/P_6_2/profile_row_sorting.py": "dff259b4607518ab521dc5e9881ff5def4ff9a66d1d54b6757e9f4f3288c21c8",
+    "code/P_6_2/audit_profile_row_sorting.py": "6bc3e76721a5f446e6999dce8a7a66aa703e96b458c0e26d17502d027ad64650",
+    "code/P_6_2/verify_output_profile_binding.py": "8a1138b4e3d27292acb11b3fec35e5af64df7a58d29119b19b06d808e1bc0e36",
+    "proofs/P_6_2/output_profile_row_sorting/proof.md": "128f569241676207a075b90ed3f7a7eefba8f1c61f82f700bdc8d8b58cb6cc3d",
+    "lean/P_6_2/output_profile_row_sorting/Comparator.lean": "6ca750e0a67941710c4eed87f08048e2233e2bf8644d7ce1e2106605cfc0a7cb",
+    "lean/P_6_2/output_profile_row_sorting/Sorting.lean": "cb086f7bc97eba3da53fee672674beb6a67b0f85002f69ee285941d271ad9634",
+    "lean/P_6_2/output_profile_row_sorting/semantics.md": "cd8275bc91da6ee25d21f362118a75fd48a8439a66ea3b99359c71e1083eb1a9"
+  },
+  "calibrations": [
+    {
+      "starting_variables": 3315,
+      "ending_variables": 3471,
+      "all12_comparator_literal_blocks_match": true,
+      "named_auxiliary_relative_identifiers": {
+        "d7": 1,
+        "d6": 2,
+        "p5": 3,
+        "d5": 4,
+        "p4": 5,
+        "d4": 6,
+        "p3": 7,
+        "d3": 8,
+        "p2": 9,
+        "d2": 10,
+        "p1": 11,
+        "d1": 12,
+        "p0": 13
+      }
+    },
+    {
+      "starting_variables": 4000,
+      "ending_variables": 4156,
+      "all12_comparator_literal_blocks_match": true,
+      "named_auxiliary_relative_identifiers": {
+        "d7": 1,
+        "d6": 2,
+        "p5": 3,
+        "d5": 4,
+        "p4": 5,
+        "d4": 6,
+        "p3": 7,
+        "d3": 8,
+        "p2": 9,
+        "d2": 10,
+        "p1": 11,
+        "d1": 12,
+        "p0": 13
+      }
+    }
+  ],
+  "fresh_variables": 156,
+  "clauses": 648,
+  "signed_literals": 1788,
+  "per_comparator": {
+    "xor_states": 7,
+    "and_states": 6,
+    "ordering_clauses": 8,
+    "all_clauses": 54,
+    "signed_literals": 149
+  },
+  "exhaustive_unsigned_pairs": 131072,
+  "equal_word_pairs_accepted": 512,
+  "pairs_including_zero_checked": 1022,
+  "sorted_total_variables": 3471,
+  "sorted_total_clauses": 144688,
+  "sorted_total_literals": 1246317,
+  "formal_records": [
+    {
+      "audit": "lean/P_6_2/output_profile_row_sorting/verification.json",
+      "audit_sha256": "97f1c9ea53466e5ddff46ff01f4c170416f4dffdde57e639fd2f1a06ad1c701f",
+      "complete_dependency_modules": 77,
+      "all_source_and_object_hashes_matched": true
+    },
+    {
+      "audit": "results/P_6_2/output_profile_row_sorting/formal_verification.json",
+      "audit_sha256": "16b52235bb796b47fa7793e6e6e645a81bbdc03e7ab459db81385cc28a2c5eb8",
+      "complete_dependency_modules": 77,
+      "all_source_and_object_hashes_matched": true
+    }
+  ],
+  "reported_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "whole_rows_and_all247_states_are_permuted_together": true,
+  "all255_subset_families_preserved": true,
+  "repeated_and_zero_words_are_permitted": true,
+  "ordinary_bound_projection_remains_necessary_only": true,
+  "scope": "Exact named comparator fields and full ordered literals at two offsets, complete unsigned finite input scope, authenticated successful formal closures and manual whole-row permutation review. No profile refutation or tensor reconstruction assertion."
+}

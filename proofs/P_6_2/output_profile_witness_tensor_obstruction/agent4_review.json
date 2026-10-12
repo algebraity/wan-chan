@@ -1,0 +1,49 @@
+{
+  "status": "INDEPENDENT_ACTUAL_PREFIX_ADJUSTED_HANKEL_MINOR_REVIEW_PASSED",
+  "artifact_sha256": {
+    "proofs/P_6_2/output_profile_witness_tensor_obstruction/certificate.json": "5a561e0de25b9011cfda021ccee16a32f9c369d9933b47883dde993035626492",
+    "proofs/P_6_2/output_profile_witness/witness.json": "84cd0fbf6644325bb0cbbf8b5430b15656aabb7c2a84f40f77c407a61f005243",
+    "results/P_6_2/output_profile/profile_columns.json": "9cebaa30390b3d250a093e40e5a4b9595592c011887c522686c4173988e9827e",
+    "proofs/P_6_2/output_profile_witness_tensor_obstruction/proof.md": "33d96e517eb29a723f69a8d04a9f360aa72ee9e49f5cc046f9ceb77a28bb296f",
+    "proofs/P_6_2/output_profile_witness_tensor_obstruction/verify.py": "39b35ef11e319423715b3de64686b56071f6a988cd1adc25fe651bf38af8deaf",
+    "proofs/P_6_2/output_profile_witness_tensor_obstruction/independent_verify.py": "0752d47560439515015587e92de05ee2e6940f9117c0b6ae42abefc0534120fc"
+  },
+  "actual_profile_rows": [
+    2,
+    35,
+    53,
+    73,
+    107,
+    112,
+    131,
+    168,
+    184,
+    187,
+    205,
+    223,
+    247
+  ],
+  "covectors": [
+    48,
+    88,
+    104
+  ],
+  "actual_tail_supports": [
+    4,
+    3,
+    3
+  ],
+  "invertible_minor_sizes": [
+    5,
+    4,
+    4
+  ],
+  "distinct_actual_minors": 6,
+  "adjusted_covectors_checked": 12,
+  "inverse_identity_field_entries_checked": 228,
+  "degree_ten_independence_checked": true,
+  "actual_prefix_evaluation_linearity_argument_reviewed": true,
+  "generic_tensor_contraction_argument_manually_reviewed": true,
+  "ordinary_global_rank_bound_claimed": false,
+  "scope": "Actual saved minors and profile counts with mathematical review of the contradiction. Complete generic and finite Lean verification remains required for a checked tensor exclusion; no global rank conclusion."
+}

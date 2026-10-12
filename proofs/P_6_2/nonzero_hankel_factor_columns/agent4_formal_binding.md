@@ -1,0 +1,7 @@
+# Binding of nonzero old quotient and factor columns
+
+The [binding verifier](../../../code/P_6_2/verify_nonzero_hankel_columns_binding.py) authenticates two successful 99-module formal dependency closures and the exact [native clause record](agent4_review.json). Its [saved record](agent4_formal_binding.json) binds every current source and object and checks that reported axioms are limited to `propext`, `Classical.choice` and `Quot.sound`. The binding launches no compiler or solver.
+
+The actual independent factor rows are nonzero by the existing three-evaluation packet. Focused exclusions remove the three classified rank-one Hankel products. Consequently every actual quotient column is nonzero. The old exact first-XOR gates transfer this result to their existing Boolean states, and the old selector equalities transfer it to each selected factor column. The selectors may repeat; all primary and auxiliary values are fixed throughout this implication.
+
+The [complete theorem](../../../lean/P_6_2/nonzero_hankel_factor_columns/Complete.lean) composes that same-assignment implication with every prior joint packet, including focused avoidance, output parity and selected coordinates. Its two-way ordinary-formula theorem retains the full polynomial tensor interpretation. The addition has zero variables, eighteen clauses and 450 signed literals. No selected-column independence, rank-five equality or finite output-code result is a premise, and no tensor-rank conclusion is made here.

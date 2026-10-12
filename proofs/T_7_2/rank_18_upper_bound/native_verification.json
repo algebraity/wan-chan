@@ -1,0 +1,27 @@
+{
+  "status": "NATIVE_ACTUAL_T7_UPPER18_WITNESS_VERIFIED",
+  "field": "F2",
+  "algebra": "F2[x]/(x^7)",
+  "term_count": 18,
+  "actual_coefficient_checks": 343,
+  "all_ordered_input_pair_checks": 16384,
+  "command": [
+    "python3",
+    "-B",
+    "proofs/T_7_2/rank_18_upper_bound/verify.py"
+  ],
+  "exitcode": 0,
+  "stdout": "PASS343actualcoefficients and16384truncatedproducts;18ordinaryterms. Native verification only; Lean formalization is separate.\n",
+  "stderr": "",
+  "artifact_sha256": {
+    "proofs/T_7_2/rank_18_upper_bound/witness.json": "df143f519132a23df03b741fc43bec90260590745396726b4e8b70b4e8037c41",
+    "proofs/T_7_2/rank_18_upper_bound/verify.py": "d3be3d24ec030219628b067f2b6f981e186befe5bcb876c4297fcb75677a3e9d",
+    "proofs/T_7_2/rank_18_upper_bound/proof.md": "54460019b02e06be0abfbac0884c4a4a98371df8d9bd989e29016f956a7eae10",
+    "references/T_7_2/wang_2026/cert_truncated_q02_n07.pb.txt": "e779a38de0a36eeb847c7ae57e6ca62b75aeef395174f347656a799c0d85d91e"
+  },
+  "independent_input_covectors": true,
+  "actual_seven_output_coefficients": true,
+  "truncation_degrees_at_least_seven_verified": true,
+  "lean_kernel_acceptance_claimed": false,
+  "external_lower_bound_used_as_premise": false
+}

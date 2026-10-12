@@ -109,8 +109,8 @@ acknowledgments have completed and a solve interval has started. The original
 startup overlapped baseline acknowledgments with its first addition and queued
 duplicate solve commands. Agent1 cooperatively drained those commands while
 temporarily pausing the controller, then resumed all original solver processes.
-[The maintenance record](startup_protocol_maintenance.json) contains the exact
-PIDs, times and ordinary protocol acknowledgments; no solver was restarted.
+[The maintenance summary](startup_protocol_maintenance.json) records its
+timing and the absence of a solver restart or terminal result.
 
 Controls and ordinary worker logs remain private in `.work/agent1/P_6_3`.
 Do not start additional solver threads alongside a running twenty-worker

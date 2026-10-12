@@ -1,0 +1,86 @@
+{
+  "started_utc": "2026-10-11T13:32:52.838033+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_2/support_averaging_lower_bound/Averaging.lean",
+      "source_sha256": "a0807cf73407f0da7c663e6808a2d62f27c6d6ed2bcecc815d0f93fd4dbafeac",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/P_6_2/olean/P_6_2/support_averaging_lower_bound/Averaging.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/support_averaging_lower_bound/Averaging.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:32:56.509502+00:00",
+      "checked_utc": "2026-10-11T13:33:00.123805+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "5b06d4edc55c979c0bb9ea4319337b9820cd0dc4916510fd4a3d10ecee652e7b",
+      "stdout": "'TanukiP62.Support.averaging' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Support.averaged_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Support.combination_support_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Support.support_plus_inactive_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/P_6_2/encoding_semantics/Polynomial.lean",
+      "source_sha256": "366b0b4006f6a2e09d89e9ded864a29c8bc0a43fa33571aaaa2d9aff2e9d00d5",
+      "olean_sha256": "583ccce993d546ba855fce6f0a747ba99a5f5583819a9efd1170e6c41c857403",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/BooleanField.lean",
+      "source_sha256": "4187025034cc4aef6c75304934cb2ca4f753528eab535df8934aec50191761a6",
+      "olean_sha256": "4334d9c7cb77da86d43e030bdd09a23424500bb000a789b0f0cf28bc3e8dab71",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Gates.lean",
+      "source_sha256": "c0899bc9657cd0a4095c9dbf78c60d0b33f7025167735fd7212cf68ebe957a5e",
+      "olean_sha256": "b8b13f7e55d59df7cb9efd77d14b993da68c45d6ef249a66bebc231a13c69001",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Parity.lean",
+      "source_sha256": "b1cd57248d716f21921497adaee6f84fc77620c304cea797162e637c63515626",
+      "olean_sha256": "40a794da7608250506a79c0634da7e97638ce269a3926cde4bcd031dd1f9b868",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Circuit.lean",
+      "source_sha256": "65f53460399f625ab8223074c4c72daef32d51eaa1b04e8de45ee26cd53fa4b5",
+      "olean_sha256": "87be339cd2a7830dfe5325e30b389a024393673cea21e3ba01e68dab500a867d",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/ZeroPadding.lean",
+      "source_sha256": "894b047b448334848c99a21a4dfd88e9da26cea4a3246c86edb5381ddd34137f",
+      "olean_sha256": "68228420bd33c5dab5c2d8b45f7a2a081a20e9cfdc56f87491fa534d02a2092b",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/LinearForms.lean",
+      "source_sha256": "deebf2d6f1497a4caf0e418e7a15371dbf1cd5d3c16bf073558321f380d20a34",
+      "olean_sha256": "08c736470568d09c127c3b4c496834f3d25df000fb7698bd381532da02e3f29a",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Complete.lean",
+      "source_sha256": "bd09cfdce5ec89f2e139563460b54cc8dce57d842a4d36ca4e5900a91eae95ca",
+      "olean_sha256": "e7e4c461cd06dc16fb8bfc767d88a9453339be58e04c8a2d3948f258086b1cd8",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    }
+  ],
+  "scope": "Checked elementary full-product support infrastructure; finite saved certificate remains pending.",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T13:33:00.126091+00:00"
+}

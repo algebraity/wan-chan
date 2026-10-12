@@ -1,0 +1,38 @@
+{
+  "status": "EXACT_PROFILE_RECONSTRUCTION_CHECKED",
+  "source_algebra": "P_6_2",
+  "tensor": "output_weight_profile",
+  "field": 2,
+  "dimension": 8,
+  "column_count": 13,
+  "primary_variables": 104,
+  "variables": 3471,
+  "clauses": 144688,
+  "base_cnf_sha256": "184df732b4cac2fbdbdc08da1a30c086d4be79ff90a5fd7cddd9ae2b1296c735",
+  "cnf_sha256": "0bd8c935171ef8bd31284c232bc77d268a3a2c6de1a5769e12206f1976f460da",
+  "constraint_packets": [
+    {
+      "file": "0001_row_sorting.json",
+      "epoch": 1,
+      "sha256": "bd0d9c5452aea16a8c5a5ac8c3e6bb1a4016f740fec9371b4d9a93c5cda9f960",
+      "clauses": 648,
+      "lean_artifact_sha256": {
+        "lean/P_6_2/output_profile_row_sorting/Comparator.lean": "6ca750e0a67941710c4eed87f08048e2233e2bf8644d7ce1e2106605cfc0a7cb",
+        "lean/P_6_2/output_profile_row_sorting/Sorting.lean": "cb086f7bc97eba3da53fee672674beb6a67b0f85002f69ee285941d271ad9634",
+        "lean/P_6_2/output_profile_row_sorting/semantics.md": "cd8275bc91da6ee25d21f362118a75fd48a8439a66ea3b99359c71e1083eb1a9",
+        "lean/P_6_2/output_profile_row_sorting/verification.json": "97f1c9ea53466e5ddff46ff01f4c170416f4dffdde57e639fd2f1a06ad1c701f",
+        "results/P_6_2/output_profile_row_sorting/formal_verification.json": "16b52235bb796b47fa7793e6e6e645a81bbdc03e7ab459db81385cc28a2c5eb8",
+        "proofs/P_6_2/output_profile_row_sorting/proof.md": "128f569241676207a075b90ed3f7a7eefba8f1c61f82f700bdc8d8b58cb6cc3d",
+        "lean/P_6_2/output_profile_row_sorting/emitter_audit.json": "e4d860b3d8ce13bdd534ddcbf7b7ebf43d87c80b5b5689f9609a4e7b0c4964b6",
+        "code/P_6_2/profile_row_sorting.py": "dff259b4607518ab521dc5e9881ff5def4ff9a66d1d54b6757e9f4f3288c21c8",
+        "code/P_6_2/audit_profile_row_sorting.py": "6bc3e76721a5f446e6999dce8a7a66aa703e96b458c0e26d17502d027ad64650",
+        "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9"
+      }
+    }
+  ],
+  "scope": "Exact ordered necessary-profile originals; no SAT/UNSAT or rank conclusion",
+  "artifact_sha256": {
+    "code/P_6_2/profile_reconstruct.py": "691afd2daf07448d658cb5425c1bedb717d8aff9a874fea2e56f2db1c191bf76",
+    "code/P_6_2/reconstruct.py": "cf98e471ae067b20b89426af6f18f7e1c18a5b6d790e840addb528c0772e5512"
+  }
+}

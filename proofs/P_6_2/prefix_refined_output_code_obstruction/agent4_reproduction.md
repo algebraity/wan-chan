@@ -1,0 +1,7 @@
+# Reproducing the final cover publication
+
+Run [reproduce_final_classification.py](reproduce_final_classification.py) to freshly enumerate all fourteen normalized domains under the final proof binding. The [reproduction record](agent4_final_classification_reproduction.json) compares every one of the 71,524 canonical survivors and authenticates the unchanged historical forest, kernel and domain bindings. It preserves the earlier [cover review](agent4_classification_review.json) and its draft-proof commitment through the explicit [publication addendum](agent4_final_proof_binding.json).
+
+The original [independent cover verifier](independent_classification_verify.py) wrote that historical record before the proof's final prose edit and refuses to overwrite a different historical record. The versioned final reproduction uses its unchanged mathematical enumeration source while recording the final proof separately. Every classification, tree and verifier byte underlying the earlier mathematical checks remains authenticated.
+
+Run [independent_tree_binding.py](independent_tree_binding.py) for the complete saved-tree replay and [refresh_classification_proof_binding.py](refresh_classification_proof_binding.py) for the document-binding addendum. These native reproductions do not substitute for the outstanding complete generic and finite Lean verification, and supply no released rank result.

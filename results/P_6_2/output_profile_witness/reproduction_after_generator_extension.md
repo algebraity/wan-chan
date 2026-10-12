@@ -1,0 +1,7 @@
+# Reproduction after the shared main-generator extension
+
+The [original native verification](../output_profile/satisfying_witness_verification.json) and [original independent binding](agent4_binding.json) retain their exact historical bytes. Their recorded shared reconstruction source has SHA-256 `262a3f97705e81e1331dbdc364bb58b400735883cc0987e6db7e63122fc94d66`. That source version was preserved privately before adding a new main-search generator.
+
+The current shared source has SHA-256 `97c14df14289afa4540a1b38796e78a4f7fa4ec7fdc77af12e2d02c237d695d2`. The [current reproduction verifier](../../../code/P_6_2/verify_profile_witness_current_reproduction.py) distinguishes this current version from the historical native source commitments and checks the unchanged profile directly. The [new record](reproduction_97c14df1.json) confirms the same ordered profile CNF, all 3,471 signed model entries, all 183,584 clauses, the displayed thirteen rows and all 255 actual support weights. The native producer, profile reconstruction and profile emitter sources are unchanged.
+
+The two successful 84-module Lean witness closures still authenticate their unchanged sources and objects. The profile CNF remains SHA-256 `9ce3bccddf336ed70641a9b2d943ae855bf782bd35353669c6d5b9e5e5cb3be4`, and the complete assignment remains SHA-256 `dadef4c1eb25c6a9520f210a8bf12217e43425c316e496c04ebe5d5eb0371b70`. No historical hash is rewritten, no compiler or solver is launched, and this reproduction supplies no multiplication-tensor decomposition.

@@ -1,0 +1,28 @@
+{
+  "status": "CHECKED",
+  "scope": "Explicit ordinary coefficient and genuine full-polynomial rank specification, conditional on a complete FinalCodeCover.Certificate. No existence of that certificate or unconditional exact rank is asserted.",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_2/rank_17_certification/Conditional.lean",
+      "source_sha256": "d80a53973d79b29aa3728a454fbf04cea0e17f9c403206a2cc178077b122c297",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/rank_endpoint_olean/P_6_2/rank_17_certification/Conditional.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/rank_17_certification/Conditional.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 3.918964147567749,
+      "olean_sha256": "9f6655e30d0140188672e485305f3ee1637e3e66fd82e2b0b78601a2cadd25fb",
+      "stdout": "'TanukiP62.RankSeventeenCertification.no_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.RankSeventeenCertification.ordinary_coefficient_lower' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP62.RankSeventeenCertification.ordinary_full_polynomial_lower' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP62.RankSeventeenCertification.exact_ordinary_seventeen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP62.RankSeventeenCertification.exact_full_polynomial_seventeen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "released_ordinary_rank_conclusion": false
+}

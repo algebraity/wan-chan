@@ -1,0 +1,825 @@
+import P_6_2.output_graph_raw_syndrome_cover_verification.RawPart01020Lookup
+import P_6_2.output_graph_raw_syndrome_cover_verification.Frame01Part020Acceptance
+import P_6_2.output_graph_raw_syndrome_cover_verification.Frame01Part019Acceptance
+
+namespace TanukiP62.RawSyndromeCover.CertificateData
+open Hierarchical FiniteCertificateBlocks
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+theorem RawPart01020_checked (b : Nat) : blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) (rawPart01020Lookup b)=true := by
+  by_cases hc : b<32
+  ·
+    by_cases h16 : b<16
+    ·
+      by_cases h8 : b<8
+      ·
+        by_cases h4 : b<4
+        ·
+          by_cases h2 : b<2
+          ·
+            by_cases h1 : b<1
+            ·
+              have he : b=0 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0640=true
+              exact rawFrame01Block0640_checked
+            ·
+              have he : b=1 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0641=true
+              exact rawFrame01Block0641_checked
+          ·
+            by_cases h3 : b<3
+            ·
+              have he : b=2 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0642=true
+              exact rawFrame01Block0642_checked
+            ·
+              have he : b=3 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0643=true
+              exact rawFrame01Block0643_checked
+        ·
+          by_cases h6 : b<6
+          ·
+            by_cases h5 : b<5
+            ·
+              have he : b=4 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0644=true
+              exact rawFrame01Block0644_checked
+            ·
+              have he : b=5 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0645=true
+              exact rawFrame01Block0645_checked
+          ·
+            by_cases h7 : b<7
+            ·
+              have he : b=6 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0646=true
+              exact rawFrame01Block0646_checked
+            ·
+              have he : b=7 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0647=true
+              exact rawFrame01Block0647_checked
+      ·
+        by_cases h12 : b<12
+        ·
+          by_cases h10 : b<10
+          ·
+            by_cases h9 : b<9
+            ·
+              have he : b=8 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0648=true
+              exact rawFrame01Block0648_checked
+            ·
+              have he : b=9 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0649=true
+              exact rawFrame01Block0649_checked
+          ·
+            by_cases h11 : b<11
+            ·
+              have he : b=10 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0650=true
+              exact rawFrame01Block0650_checked
+            ·
+              have he : b=11 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0651=true
+              exact rawFrame01Block0651_checked
+        ·
+          by_cases h14 : b<14
+          ·
+            by_cases h13 : b<13
+            ·
+              have he : b=12 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0652=true
+              exact rawFrame01Block0652_checked
+            ·
+              have he : b=13 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0653=true
+              exact rawFrame01Block0653_checked
+          ·
+            by_cases h15 : b<15
+            ·
+              have he : b=14 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0654=true
+              exact rawFrame01Block0654_checked
+            ·
+              have he : b=15 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0655=true
+              exact rawFrame01Block0655_checked
+    ·
+      by_cases h24 : b<24
+      ·
+        by_cases h20 : b<20
+        ·
+          by_cases h18 : b<18
+          ·
+            by_cases h17 : b<17
+            ·
+              have he : b=16 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0656=true
+              exact rawFrame01Block0656_checked
+            ·
+              have he : b=17 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0657=true
+              exact rawFrame01Block0657_checked
+          ·
+            by_cases h19 : b<19
+            ·
+              have he : b=18 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0658=true
+              exact rawFrame01Block0658_checked
+            ·
+              have he : b=19 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0659=true
+              exact rawFrame01Block0659_checked
+        ·
+          by_cases h22 : b<22
+          ·
+            by_cases h21 : b<21
+            ·
+              have he : b=20 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0660=true
+              exact rawFrame01Block0660_checked
+            ·
+              have he : b=21 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0661=true
+              exact rawFrame01Block0661_checked
+          ·
+            by_cases h23 : b<23
+            ·
+              have he : b=22 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0662=true
+              exact rawFrame01Block0662_checked
+            ·
+              have he : b=23 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0663=true
+              exact rawFrame01Block0663_checked
+      ·
+        by_cases h28 : b<28
+        ·
+          by_cases h26 : b<26
+          ·
+            by_cases h25 : b<25
+            ·
+              have he : b=24 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0664=true
+              exact rawFrame01Block0664_checked
+            ·
+              have he : b=25 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0665=true
+              exact rawFrame01Block0665_checked
+          ·
+            by_cases h27 : b<27
+            ·
+              have he : b=26 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0666=true
+              exact rawFrame01Block0666_checked
+            ·
+              have he : b=27 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0667=true
+              exact rawFrame01Block0667_checked
+        ·
+          by_cases h30 : b<30
+          ·
+            by_cases h29 : b<29
+            ·
+              have he : b=28 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0668=true
+              exact rawFrame01Block0668_checked
+            ·
+              have he : b=29 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0669=true
+              exact rawFrame01Block0669_checked
+          ·
+            by_cases h31 : b<31
+            ·
+              have he : b=30 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0670=true
+              exact rawFrame01Block0670_checked
+            ·
+              have he : b=31 := by omega
+              subst b
+              change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) rawFrame01Block0671=true
+              exact rawFrame01Block0671_checked
+  ·
+    change blockCheck (getRawFrame 1) targetLengths[1]! (getNormalizedTarget 1) (rawPart01020Lookup b)=true
+    rw [show rawPart01020Lookup b=#[] by simp only [rawPart01020Lookup,if_neg hc]]
+    rfl
+
+theorem RawPart01020_size (b : Nat) (hb : b<32) : (rawPart01020Lookup b).size=min 256 (657800-256*(640+b)) := by
+  by_cases hc : b<32
+  ·
+    by_cases h16 : b<16
+    ·
+      by_cases h8 : b<8
+      ·
+        by_cases h4 : b<4
+        ·
+          by_cases h2 : b<2
+          ·
+            by_cases h1 : b<1
+            ·
+              have he : b=0 := by omega
+              subst b
+              change rawFrame01Block0640.size=min 256 (657800-256*(640+0))
+              have he : min 256 (657800-256*(640+0))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0640_size_checked
+            ·
+              have he : b=1 := by omega
+              subst b
+              change rawFrame01Block0641.size=min 256 (657800-256*(640+1))
+              have he : min 256 (657800-256*(640+1))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0641_size_checked
+          ·
+            by_cases h3 : b<3
+            ·
+              have he : b=2 := by omega
+              subst b
+              change rawFrame01Block0642.size=min 256 (657800-256*(640+2))
+              have he : min 256 (657800-256*(640+2))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0642_size_checked
+            ·
+              have he : b=3 := by omega
+              subst b
+              change rawFrame01Block0643.size=min 256 (657800-256*(640+3))
+              have he : min 256 (657800-256*(640+3))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0643_size_checked
+        ·
+          by_cases h6 : b<6
+          ·
+            by_cases h5 : b<5
+            ·
+              have he : b=4 := by omega
+              subst b
+              change rawFrame01Block0644.size=min 256 (657800-256*(640+4))
+              have he : min 256 (657800-256*(640+4))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0644_size_checked
+            ·
+              have he : b=5 := by omega
+              subst b
+              change rawFrame01Block0645.size=min 256 (657800-256*(640+5))
+              have he : min 256 (657800-256*(640+5))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0645_size_checked
+          ·
+            by_cases h7 : b<7
+            ·
+              have he : b=6 := by omega
+              subst b
+              change rawFrame01Block0646.size=min 256 (657800-256*(640+6))
+              have he : min 256 (657800-256*(640+6))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0646_size_checked
+            ·
+              have he : b=7 := by omega
+              subst b
+              change rawFrame01Block0647.size=min 256 (657800-256*(640+7))
+              have he : min 256 (657800-256*(640+7))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0647_size_checked
+      ·
+        by_cases h12 : b<12
+        ·
+          by_cases h10 : b<10
+          ·
+            by_cases h9 : b<9
+            ·
+              have he : b=8 := by omega
+              subst b
+              change rawFrame01Block0648.size=min 256 (657800-256*(640+8))
+              have he : min 256 (657800-256*(640+8))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0648_size_checked
+            ·
+              have he : b=9 := by omega
+              subst b
+              change rawFrame01Block0649.size=min 256 (657800-256*(640+9))
+              have he : min 256 (657800-256*(640+9))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0649_size_checked
+          ·
+            by_cases h11 : b<11
+            ·
+              have he : b=10 := by omega
+              subst b
+              change rawFrame01Block0650.size=min 256 (657800-256*(640+10))
+              have he : min 256 (657800-256*(640+10))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0650_size_checked
+            ·
+              have he : b=11 := by omega
+              subst b
+              change rawFrame01Block0651.size=min 256 (657800-256*(640+11))
+              have he : min 256 (657800-256*(640+11))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0651_size_checked
+        ·
+          by_cases h14 : b<14
+          ·
+            by_cases h13 : b<13
+            ·
+              have he : b=12 := by omega
+              subst b
+              change rawFrame01Block0652.size=min 256 (657800-256*(640+12))
+              have he : min 256 (657800-256*(640+12))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0652_size_checked
+            ·
+              have he : b=13 := by omega
+              subst b
+              change rawFrame01Block0653.size=min 256 (657800-256*(640+13))
+              have he : min 256 (657800-256*(640+13))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0653_size_checked
+          ·
+            by_cases h15 : b<15
+            ·
+              have he : b=14 := by omega
+              subst b
+              change rawFrame01Block0654.size=min 256 (657800-256*(640+14))
+              have he : min 256 (657800-256*(640+14))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0654_size_checked
+            ·
+              have he : b=15 := by omega
+              subst b
+              change rawFrame01Block0655.size=min 256 (657800-256*(640+15))
+              have he : min 256 (657800-256*(640+15))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0655_size_checked
+    ·
+      by_cases h24 : b<24
+      ·
+        by_cases h20 : b<20
+        ·
+          by_cases h18 : b<18
+          ·
+            by_cases h17 : b<17
+            ·
+              have he : b=16 := by omega
+              subst b
+              change rawFrame01Block0656.size=min 256 (657800-256*(640+16))
+              have he : min 256 (657800-256*(640+16))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0656_size_checked
+            ·
+              have he : b=17 := by omega
+              subst b
+              change rawFrame01Block0657.size=min 256 (657800-256*(640+17))
+              have he : min 256 (657800-256*(640+17))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0657_size_checked
+          ·
+            by_cases h19 : b<19
+            ·
+              have he : b=18 := by omega
+              subst b
+              change rawFrame01Block0658.size=min 256 (657800-256*(640+18))
+              have he : min 256 (657800-256*(640+18))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0658_size_checked
+            ·
+              have he : b=19 := by omega
+              subst b
+              change rawFrame01Block0659.size=min 256 (657800-256*(640+19))
+              have he : min 256 (657800-256*(640+19))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0659_size_checked
+        ·
+          by_cases h22 : b<22
+          ·
+            by_cases h21 : b<21
+            ·
+              have he : b=20 := by omega
+              subst b
+              change rawFrame01Block0660.size=min 256 (657800-256*(640+20))
+              have he : min 256 (657800-256*(640+20))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0660_size_checked
+            ·
+              have he : b=21 := by omega
+              subst b
+              change rawFrame01Block0661.size=min 256 (657800-256*(640+21))
+              have he : min 256 (657800-256*(640+21))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0661_size_checked
+          ·
+            by_cases h23 : b<23
+            ·
+              have he : b=22 := by omega
+              subst b
+              change rawFrame01Block0662.size=min 256 (657800-256*(640+22))
+              have he : min 256 (657800-256*(640+22))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0662_size_checked
+            ·
+              have he : b=23 := by omega
+              subst b
+              change rawFrame01Block0663.size=min 256 (657800-256*(640+23))
+              have he : min 256 (657800-256*(640+23))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0663_size_checked
+      ·
+        by_cases h28 : b<28
+        ·
+          by_cases h26 : b<26
+          ·
+            by_cases h25 : b<25
+            ·
+              have he : b=24 := by omega
+              subst b
+              change rawFrame01Block0664.size=min 256 (657800-256*(640+24))
+              have he : min 256 (657800-256*(640+24))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0664_size_checked
+            ·
+              have he : b=25 := by omega
+              subst b
+              change rawFrame01Block0665.size=min 256 (657800-256*(640+25))
+              have he : min 256 (657800-256*(640+25))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0665_size_checked
+          ·
+            by_cases h27 : b<27
+            ·
+              have he : b=26 := by omega
+              subst b
+              change rawFrame01Block0666.size=min 256 (657800-256*(640+26))
+              have he : min 256 (657800-256*(640+26))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0666_size_checked
+            ·
+              have he : b=27 := by omega
+              subst b
+              change rawFrame01Block0667.size=min 256 (657800-256*(640+27))
+              have he : min 256 (657800-256*(640+27))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0667_size_checked
+        ·
+          by_cases h30 : b<30
+          ·
+            by_cases h29 : b<29
+            ·
+              have he : b=28 := by omega
+              subst b
+              change rawFrame01Block0668.size=min 256 (657800-256*(640+28))
+              have he : min 256 (657800-256*(640+28))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0668_size_checked
+            ·
+              have he : b=29 := by omega
+              subst b
+              change rawFrame01Block0669.size=min 256 (657800-256*(640+29))
+              have he : min 256 (657800-256*(640+29))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0669_size_checked
+          ·
+            by_cases h31 : b<31
+            ·
+              have he : b=30 := by omega
+              subst b
+              change rawFrame01Block0670.size=min 256 (657800-256*(640+30))
+              have he : min 256 (657800-256*(640+30))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0670_size_checked
+            ·
+              have he : b=31 := by omega
+              subst b
+              change rawFrame01Block0671.size=min 256 (657800-256*(640+31))
+              have he : min 256 (657800-256*(640+31))=256 := by decide +kernel
+              rw [he]
+              exact beq_iff_eq.mp rawFrame01Block0671_size_checked
+  ·
+    have he : 657800≤256*(640+b) := by omega
+    rw [Nat.sub_eq_zero_of_le he]
+    simp only [rawPart01020Lookup,if_neg hc,Array.size_empty,Nat.min_zero]
+
+theorem RawPart01020_boundary (b : Nat) (hb : b<32) (hpos : 0<640+b) (hactive : 256*(640+b)<657800) :
+    ((if b=0 then rawPart01020Previous else rawPart01020Lookup (b-1))[255]!).singletonWord <
+      ((rawPart01020Lookup b)[0]!).singletonWord := by
+  have hc : b<32 := by omega
+  by_cases h16 : b<16
+  ·
+    by_cases h8 : b<8
+    ·
+      by_cases h4 : b<4
+      ·
+        by_cases h2 : b<2
+        ·
+          by_cases h1 : b<1
+          ·
+            have he : b=0 := by omega
+            subst b
+            change (rawFrame01Block0639[255]!).singletonWord<(rawFrame01Block0640[0]!).singletonWord
+            have hs : rawFrame01Block0639.size=256 := beq_iff_eq.mp rawFrame01Block0639_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0640_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=1 := by omega
+            subst b
+            change (rawFrame01Block0640[255]!).singletonWord<(rawFrame01Block0641[0]!).singletonWord
+            have hs : rawFrame01Block0640.size=256 := beq_iff_eq.mp rawFrame01Block0640_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0641_boundary_checked
+            simpa only [hs] using hh
+        ·
+          by_cases h3 : b<3
+          ·
+            have he : b=2 := by omega
+            subst b
+            change (rawFrame01Block0641[255]!).singletonWord<(rawFrame01Block0642[0]!).singletonWord
+            have hs : rawFrame01Block0641.size=256 := beq_iff_eq.mp rawFrame01Block0641_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0642_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=3 := by omega
+            subst b
+            change (rawFrame01Block0642[255]!).singletonWord<(rawFrame01Block0643[0]!).singletonWord
+            have hs : rawFrame01Block0642.size=256 := beq_iff_eq.mp rawFrame01Block0642_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0643_boundary_checked
+            simpa only [hs] using hh
+      ·
+        by_cases h6 : b<6
+        ·
+          by_cases h5 : b<5
+          ·
+            have he : b=4 := by omega
+            subst b
+            change (rawFrame01Block0643[255]!).singletonWord<(rawFrame01Block0644[0]!).singletonWord
+            have hs : rawFrame01Block0643.size=256 := beq_iff_eq.mp rawFrame01Block0643_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0644_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=5 := by omega
+            subst b
+            change (rawFrame01Block0644[255]!).singletonWord<(rawFrame01Block0645[0]!).singletonWord
+            have hs : rawFrame01Block0644.size=256 := beq_iff_eq.mp rawFrame01Block0644_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0645_boundary_checked
+            simpa only [hs] using hh
+        ·
+          by_cases h7 : b<7
+          ·
+            have he : b=6 := by omega
+            subst b
+            change (rawFrame01Block0645[255]!).singletonWord<(rawFrame01Block0646[0]!).singletonWord
+            have hs : rawFrame01Block0645.size=256 := beq_iff_eq.mp rawFrame01Block0645_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0646_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=7 := by omega
+            subst b
+            change (rawFrame01Block0646[255]!).singletonWord<(rawFrame01Block0647[0]!).singletonWord
+            have hs : rawFrame01Block0646.size=256 := beq_iff_eq.mp rawFrame01Block0646_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0647_boundary_checked
+            simpa only [hs] using hh
+    ·
+      by_cases h12 : b<12
+      ·
+        by_cases h10 : b<10
+        ·
+          by_cases h9 : b<9
+          ·
+            have he : b=8 := by omega
+            subst b
+            change (rawFrame01Block0647[255]!).singletonWord<(rawFrame01Block0648[0]!).singletonWord
+            have hs : rawFrame01Block0647.size=256 := beq_iff_eq.mp rawFrame01Block0647_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0648_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=9 := by omega
+            subst b
+            change (rawFrame01Block0648[255]!).singletonWord<(rawFrame01Block0649[0]!).singletonWord
+            have hs : rawFrame01Block0648.size=256 := beq_iff_eq.mp rawFrame01Block0648_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0649_boundary_checked
+            simpa only [hs] using hh
+        ·
+          by_cases h11 : b<11
+          ·
+            have he : b=10 := by omega
+            subst b
+            change (rawFrame01Block0649[255]!).singletonWord<(rawFrame01Block0650[0]!).singletonWord
+            have hs : rawFrame01Block0649.size=256 := beq_iff_eq.mp rawFrame01Block0649_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0650_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=11 := by omega
+            subst b
+            change (rawFrame01Block0650[255]!).singletonWord<(rawFrame01Block0651[0]!).singletonWord
+            have hs : rawFrame01Block0650.size=256 := beq_iff_eq.mp rawFrame01Block0650_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0651_boundary_checked
+            simpa only [hs] using hh
+      ·
+        by_cases h14 : b<14
+        ·
+          by_cases h13 : b<13
+          ·
+            have he : b=12 := by omega
+            subst b
+            change (rawFrame01Block0651[255]!).singletonWord<(rawFrame01Block0652[0]!).singletonWord
+            have hs : rawFrame01Block0651.size=256 := beq_iff_eq.mp rawFrame01Block0651_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0652_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=13 := by omega
+            subst b
+            change (rawFrame01Block0652[255]!).singletonWord<(rawFrame01Block0653[0]!).singletonWord
+            have hs : rawFrame01Block0652.size=256 := beq_iff_eq.mp rawFrame01Block0652_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0653_boundary_checked
+            simpa only [hs] using hh
+        ·
+          by_cases h15 : b<15
+          ·
+            have he : b=14 := by omega
+            subst b
+            change (rawFrame01Block0653[255]!).singletonWord<(rawFrame01Block0654[0]!).singletonWord
+            have hs : rawFrame01Block0653.size=256 := beq_iff_eq.mp rawFrame01Block0653_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0654_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=15 := by omega
+            subst b
+            change (rawFrame01Block0654[255]!).singletonWord<(rawFrame01Block0655[0]!).singletonWord
+            have hs : rawFrame01Block0654.size=256 := beq_iff_eq.mp rawFrame01Block0654_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0655_boundary_checked
+            simpa only [hs] using hh
+  ·
+    by_cases h24 : b<24
+    ·
+      by_cases h20 : b<20
+      ·
+        by_cases h18 : b<18
+        ·
+          by_cases h17 : b<17
+          ·
+            have he : b=16 := by omega
+            subst b
+            change (rawFrame01Block0655[255]!).singletonWord<(rawFrame01Block0656[0]!).singletonWord
+            have hs : rawFrame01Block0655.size=256 := beq_iff_eq.mp rawFrame01Block0655_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0656_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=17 := by omega
+            subst b
+            change (rawFrame01Block0656[255]!).singletonWord<(rawFrame01Block0657[0]!).singletonWord
+            have hs : rawFrame01Block0656.size=256 := beq_iff_eq.mp rawFrame01Block0656_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0657_boundary_checked
+            simpa only [hs] using hh
+        ·
+          by_cases h19 : b<19
+          ·
+            have he : b=18 := by omega
+            subst b
+            change (rawFrame01Block0657[255]!).singletonWord<(rawFrame01Block0658[0]!).singletonWord
+            have hs : rawFrame01Block0657.size=256 := beq_iff_eq.mp rawFrame01Block0657_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0658_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=19 := by omega
+            subst b
+            change (rawFrame01Block0658[255]!).singletonWord<(rawFrame01Block0659[0]!).singletonWord
+            have hs : rawFrame01Block0658.size=256 := beq_iff_eq.mp rawFrame01Block0658_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0659_boundary_checked
+            simpa only [hs] using hh
+      ·
+        by_cases h22 : b<22
+        ·
+          by_cases h21 : b<21
+          ·
+            have he : b=20 := by omega
+            subst b
+            change (rawFrame01Block0659[255]!).singletonWord<(rawFrame01Block0660[0]!).singletonWord
+            have hs : rawFrame01Block0659.size=256 := beq_iff_eq.mp rawFrame01Block0659_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0660_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=21 := by omega
+            subst b
+            change (rawFrame01Block0660[255]!).singletonWord<(rawFrame01Block0661[0]!).singletonWord
+            have hs : rawFrame01Block0660.size=256 := beq_iff_eq.mp rawFrame01Block0660_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0661_boundary_checked
+            simpa only [hs] using hh
+        ·
+          by_cases h23 : b<23
+          ·
+            have he : b=22 := by omega
+            subst b
+            change (rawFrame01Block0661[255]!).singletonWord<(rawFrame01Block0662[0]!).singletonWord
+            have hs : rawFrame01Block0661.size=256 := beq_iff_eq.mp rawFrame01Block0661_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0662_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=23 := by omega
+            subst b
+            change (rawFrame01Block0662[255]!).singletonWord<(rawFrame01Block0663[0]!).singletonWord
+            have hs : rawFrame01Block0662.size=256 := beq_iff_eq.mp rawFrame01Block0662_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0663_boundary_checked
+            simpa only [hs] using hh
+    ·
+      by_cases h28 : b<28
+      ·
+        by_cases h26 : b<26
+        ·
+          by_cases h25 : b<25
+          ·
+            have he : b=24 := by omega
+            subst b
+            change (rawFrame01Block0663[255]!).singletonWord<(rawFrame01Block0664[0]!).singletonWord
+            have hs : rawFrame01Block0663.size=256 := beq_iff_eq.mp rawFrame01Block0663_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0664_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=25 := by omega
+            subst b
+            change (rawFrame01Block0664[255]!).singletonWord<(rawFrame01Block0665[0]!).singletonWord
+            have hs : rawFrame01Block0664.size=256 := beq_iff_eq.mp rawFrame01Block0664_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0665_boundary_checked
+            simpa only [hs] using hh
+        ·
+          by_cases h27 : b<27
+          ·
+            have he : b=26 := by omega
+            subst b
+            change (rawFrame01Block0665[255]!).singletonWord<(rawFrame01Block0666[0]!).singletonWord
+            have hs : rawFrame01Block0665.size=256 := beq_iff_eq.mp rawFrame01Block0665_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0666_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=27 := by omega
+            subst b
+            change (rawFrame01Block0666[255]!).singletonWord<(rawFrame01Block0667[0]!).singletonWord
+            have hs : rawFrame01Block0666.size=256 := beq_iff_eq.mp rawFrame01Block0666_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0667_boundary_checked
+            simpa only [hs] using hh
+      ·
+        by_cases h30 : b<30
+        ·
+          by_cases h29 : b<29
+          ·
+            have he : b=28 := by omega
+            subst b
+            change (rawFrame01Block0667[255]!).singletonWord<(rawFrame01Block0668[0]!).singletonWord
+            have hs : rawFrame01Block0667.size=256 := beq_iff_eq.mp rawFrame01Block0667_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0668_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=29 := by omega
+            subst b
+            change (rawFrame01Block0668[255]!).singletonWord<(rawFrame01Block0669[0]!).singletonWord
+            have hs : rawFrame01Block0668.size=256 := beq_iff_eq.mp rawFrame01Block0668_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0669_boundary_checked
+            simpa only [hs] using hh
+        ·
+          by_cases h31 : b<31
+          ·
+            have he : b=30 := by omega
+            subst b
+            change (rawFrame01Block0669[255]!).singletonWord<(rawFrame01Block0670[0]!).singletonWord
+            have hs : rawFrame01Block0669.size=256 := beq_iff_eq.mp rawFrame01Block0669_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0670_boundary_checked
+            simpa only [hs] using hh
+          ·
+            have he : b=31 := by omega
+            subst b
+            change (rawFrame01Block0670[255]!).singletonWord<(rawFrame01Block0671[0]!).singletonWord
+            have hs : rawFrame01Block0670.size=256 := beq_iff_eq.mp rawFrame01Block0670_size_checked
+            have hh := of_decide_eq_true rawFrame01Block0671_boundary_checked
+            simpa only [hs] using hh
+#print axioms RawPart01020_checked
+#print axioms RawPart01020_size
+#print axioms RawPart01020_boundary
+
+end TanukiP62.RawSyndromeCover.CertificateData

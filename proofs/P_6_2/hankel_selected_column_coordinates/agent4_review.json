@@ -1,0 +1,39 @@
+{
+  "status": "INDEPENDENT_HANKEL_SELECTED_COORDINATES_LITERAL_REVIEW_PASSED",
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/hankel_rank_five_tail_factorization.py": "ce5dbf48606f7ae0bfe12824c15ab46d6025909949d45c45cb2e38dcbe4365aa",
+    "code/P_6_2/hankel_column_basis_selection.py": "2061642325ac207380fffb9e2017fa2cd59497ff96568513105abaf12d58e410",
+    "code/P_6_2/hankel_selected_column_coordinates.py": "92d3d713429cd3178d335c22316b9c0aa9e8b01f7b732ec9eb291503a6d4a14b",
+    "code/P_6_2/audit_hankel_selected_column_coordinates.py": "f85767749acea553b46a044e9a4ea848cbdc1a4512c36e4e168d0654b38a43a7",
+    "proofs/P_6_2/hankel_selected_column_coordinates/proof.md": "8e767eac652e97a57e86e87916837f2723ba452c03b190c2dc80e6661fb9d2fa",
+    "proofs/P_6_2/hankel_selected_column_coordinates/independent_verify.py": "6b06ab59768f5ab4c585b94283cd8f084173285437b7caa30d35520758eaae3a"
+  },
+  "fresh_variables": 0,
+  "clauses": 1001,
+  "signed_literals": 2938,
+  "old_selector_bits": 65,
+  "old_coordinate_bits": 65,
+  "existing_factor_AND_entry_scopes_checked": 1625,
+  "calibrations": [
+    {
+      "starting_variables": 21268,
+      "all1001_ordered_clauses_matched": true,
+      "no_fresh_variables": true
+    },
+    {
+      "starting_variables": 23000,
+      "all1001_ordered_clauses_matched": true,
+      "no_fresh_variables": true
+    }
+  ],
+  "all_nondecreasing_selector_patterns": 6188,
+  "synthetic_zero_and_dependent_factor_reselection_cases": 12376,
+  "guard_assignments_checked": 8,
+  "B_selectors_pre_Hankel_values_and_q1_retained": true,
+  "Z_and_dependent_factor_states_may_be_reselected": true,
+  "generic_analytic_argument_manually_reviewed": true,
+  "generic_Lean_reselection_or_tensor_rank_claimed": false,
+  "scope": "Native exact ID/clause and synthetic field-reselection corroboration. Generic Lean joint refinement remains separate; synthetic matrices are not tensor formulas."
+}

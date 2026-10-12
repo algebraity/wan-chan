@@ -1,0 +1,89 @@
+{
+  "status": "EXACT_RECONSTRUCTION_CHECKED",
+  "algebra": "P_6_2",
+  "tensor": "full_polynomial",
+  "field": 2,
+  "dimension": 6,
+  "output_dimension": 11,
+  "rank": 16,
+  "variables": 13044,
+  "clauses": 51604,
+  "base_cnf_sha256": "dcdaf1ee0de988b71f5edbf496f49ebbdc349d15cb8cd21276d3101c35dd1cd3",
+  "cnf_sha256": "96088a79af25d70d6c126b026b2b94075b83b78624454636ae87b7b35760f469",
+  "constraint_packets": [
+    {
+      "file": "0001_three_evaluation_shape.json",
+      "epoch": 1,
+      "sha256": "95170f119977b5d96001756ed34f72c04d433a233514a295c1953704a592517a",
+      "clauses": 580,
+      "lean_artifact_sha256": {
+        "lean/P_6_2/three_evaluation_product_normalization/Complete.lean": "c46ec76487d4f8515a32d49d18a8f67a3236ae0a27f8ed78db80e1c4e9c16945",
+        "lean/P_6_2/three_evaluation_product_normalization/Exchange.lean": "0a65327b71a5cdc278847056dd966dcfddeabacde338839c20393214297cbc62",
+        "lean/P_6_2/three_evaluation_product_normalization/Middle.lean": "172dffc4f1ee5fe08feb1500248cdcd5fa5b8e833e711c4f30a7afbee434d681",
+        "lean/P_6_2/three_evaluation_product_normalization/Packet.lean": "d41782749afe7dc14043233c5df439be65d181d0d44d15c9772edc35213f5b58",
+        "lean/P_6_2/three_evaluation_product_normalization/Prefix.lean": "a6765d4f82c8a2071f72c4bc3e2861420832016b1893622c39402ef4ee722445",
+        "lean/P_6_2/three_evaluation_product_normalization/Shape.lean": "6c50e4ab2a81a22059899a96c52297a67ecc1413a99d2f29ba1257337e30a5b1",
+        "lean/P_6_2/three_evaluation_product_normalization/semantics.md": "c4848ef0e74f57421f691840b2f8de80f58ade8432ae3db19181b8882a11afc3",
+        "lean/P_6_2/three_evaluation_product_normalization/verification.json": "b291108cb9065e73f7a1b73854831c8b7409fca2167bad5bb2fb5f18fbbebe83",
+        "lean/P_6_2/three_evaluation_product_normalization/emitter_audit.json": "d1d11844e3b580a5e3bd477558467d317d59aef976f03a13dd8dd3b6d933868d",
+        "results/P_6_2/rank16/three_evaluation_formal_verification.json": "8a06dc5063cd97d3357b321fe0415fa109ec48b6d127bd3eee68b2c93b39d5a3",
+        "proofs/P_6_2/three_evaluation_product_normalization/proof.md": "91cdfe2eebd32df0249fd32af69e6d73edb2c8b9f4e0993288763b2f875ccd9f",
+        "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+        "code/P_6_2/three_evaluations.py": "34a42d7c1cdcf6c91caa855b2c8f531eeec5ef2024d85daeba367b1965a553b1",
+        "code/P_6_2/audit_three_evaluations.py": "fc9d493feab0efd40371c58945cac48682f1facfd7a5bad6db7ccf5ef07dbfbb"
+      }
+    },
+    {
+      "file": "0002_tail_sorting.json",
+      "epoch": 2,
+      "sha256": "4597f70eedf3550d61c2a87d706fb38127204694a5a2499abf06f19f95848135",
+      "clauses": 456,
+      "lean_artifact_sha256": {
+        "lean/P_6_2/tail_sorting/Comparator.lean": "40450cd2d5f9c965fafb90e56e22da7bef94b5779b6710c432b407c465f5021a",
+        "lean/P_6_2/tail_sorting/Complete.lean": "6ffd2ab8d904042be164ec58aaadf5df5448e95e5b354adc17d37392fcef72b0",
+        "lean/P_6_2/tail_sorting/Packet.lean": "fd23e4c0e24829931f08e1a7710fda48be6b0fff11b2116e12fc8a0bb6eaef4b",
+        "lean/P_6_2/tail_sorting/Shape.lean": "b77cb0bd622e37bcc6052165dc8ae2036e4313f41373a291ed032610a177ccdc",
+        "lean/P_6_2/tail_sorting/Sorting.lean": "0dae463a8b9d8a6e9ed5b6df057a96a624d1e07520296a9a7d57bb93d5387f31",
+        "lean/P_6_2/tail_sorting/semantics.md": "e3a0364688f0353728e8344c27d04e6eb592d1cf7c4aafa02e150f75e4f963d4",
+        "lean/P_6_2/tail_sorting/verification.json": "21dc31eda8d41cbed246c27f616be72122f77ec9341d341e55776a8558d04c9a",
+        "results/P_6_2/rank16/tail_sorting_formal_verification.json": "98d286715c2dd166161e5f2850c595c920f21d0c6ca9fff525d6a97d9394bc59",
+        "proofs/P_6_2/tail_sorting/proof.md": "dc0d39e18a9ee8837fb84e50a9c62295be48a5fca89bd7a6e4e093e43a026e0f",
+        "lean/P_6_2/tail_sorting/emitter_audit.json": "e4c0112aa42e67321843042d9af58ae6be8a2be20246f3ce3b1c5c294783ea4a",
+        "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+        "code/P_6_2/tail_sorting.py": "474ad867598e9e6f7cce6d390e64e0ff3173301daf5068e1fda3ada4306aa400",
+        "code/P_6_2/audit_tail_sorting.py": "9fccd54b7a5004725269478c0bbd2374abb9edafea853ff481c99a8bf69cfd45"
+      }
+    },
+    {
+      "file": "0003_monomial_input_tail_support.json",
+      "epoch": 3,
+      "sha256": "8b97befff027da8ea86461112da08d4ab17ef61d2af8d68e6a8063fcf37eaa58",
+      "clauses": 6864,
+      "lean_artifact_sha256": {
+        "lean/P_6_2/nonzero_input_contraction_weights/Support.lean": "e46dc5599c357775c9a59add317fa82389ae249fdf74606734549d15a442d644",
+        "lean/P_6_2/support_averaging_lower_bound/Averaging.lean": "a0807cf73407f0da7c663e6808a2d62f27c6d6ed2bcecc815d0f93fd4dbafeac",
+        "lean/P_6_2/nonzero_input_contraction_weights/Tail.lean": "6b2d6d4b293bebe3d6f53b96fef87d19e0d42add8ed7fcae9a664da711ef9dac",
+        "lean/P_6_2/monomial_input_tail_support/Packet.lean": "cb1089197a1511d4102d51e8dd7d292a56b10cbe8853df5e39e4000ad843c41a",
+        "lean/P_6_2/monomial_input_tail_support/Complete.lean": "a0e2cc5f7dbc9905d853a3f782e41ab3ecf17dcea1c83f6c32e2495848022788",
+        "lean/P_6_2/nonzero_input_contraction_weights/verification.json": "09e107b106b2272756b816c940da567cbf27869fa83a2d2f0c70acfa3250db30",
+        "lean/P_6_2/nonzero_input_contraction_weights/semantics.md": "0ce056a2e99d0e52db05e8ab0ab67773906edcda0be62fcabc99c03c072e3b2a",
+        "lean/P_6_2/support_averaging_lower_bound/foundation_verification.json": "3ab407dda22e3aa89a7fb7f7af69ff40b70dca420245ccd0d1a78165873fc260",
+        "lean/P_6_2/support_averaging_lower_bound/foundation_semantics.md": "df5edf694d58ff279c930ab6e5be9e5057dd9a9ae75a0f182daecbfcc697c4fe",
+        "lean/P_6_2/monomial_input_tail_support/verification.json": "4ac01d96aad857aed8e5d03b4553a12b4431375820e86c740bbfe6178054f09f",
+        "lean/P_6_2/monomial_input_tail_support/semantics.md": "9d811b5c2d683a5e1fb82e39ee03376139e61d8042379812ec1c80cec5a85e19",
+        "results/P_6_2/rank16/monomial_tail_formal_verification.json": "62679599d565d383a65a4ff63165839afeb88c1d495a06ba8493c8a1543670ff",
+        "proofs/P_6_2/nonzero_input_contraction_weights/proof.md": "326b05da103e6806705dda8620a775fafba32e3fc39e2be75efb6b1bd75ad3ee",
+        "proofs/P_6_2/all_nonzero_input_tail_support/proof.md": "8b1388c3d52826d4e3d90a080d10d6ea42a8f82ed1b350e785ad2897547cc42f",
+        "proofs/P_6_2/monomial_input_tail_support/proof.md": "92ccd6e323468f550fcc1ddd8cb3fbe1c57afbd897ecc2c3f3bcd6b40cc143ac",
+        "lean/P_6_2/monomial_input_tail_support/emitter_audit.json": "019d09abdac64279f7f76d91b5aeb5d7d7271459fcf6607befec9b4bbf0d9ed7",
+        "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+        "code/P_6_2/monomial_input_tail_support.py": "a32fbbc3d66f516a23aec3fa8e56953a358d0ac11033ce21b0ecae9703e1942a",
+        "code/P_6_2/audit_monomial_input_tail_support.py": "4432e7bb48fa1adc46f6983c83b634f6f796b4b4ea82b7bca2207f9f03163787"
+      }
+    }
+  ],
+  "scope": "Exact ordered original clauses and current artifact hashes; no SAT/UNSAT conclusion",
+  "artifact_sha256": {
+    "code/P_6_2/reconstruct.py": "1f01aded1e710e921dcd6c4109aa85b44b88f9baefb283003b0f35b1f60ed42e"
+  }
+}

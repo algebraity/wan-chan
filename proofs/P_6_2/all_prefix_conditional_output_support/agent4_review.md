@@ -1,0 +1,7 @@
+# Independent saved-data and literal review
+
+The [review record](agent4_review.json), reproduced by [independent_verify.py](independent_verify.py), checks all 342 saved conditional records and their 1,368 actual Hankel minors. Each matrix is reconstructed from actual output degree `i+j`; row XOR multiplication verifies both inverse orders, covering 33,804 matrix entries and 67,608 inverse-product entries. The source unconditional table remains unchanged.
+
+The restricted literal parser compares every constructor field in the [typed data](../../../lean/P_6_2/all_prefix_conditional_output_support/Data.lean) to the certificate: 31,374 integer fields, with the constructor return-field orders checked. The emitter matches independently derived closed-form old atom and new state identifiers at three allocation offsets, including every ordered guard and tail subset. The exact allocation is 741 variables, 247,377 clauses and 2,397,447 signed literals. Exhaustive parity and guarded-cardinality checks cover 65,280 and 131,072 cases respectively.
+
+The analytic implication follows by killing the three actual prefix evaluations and comparing the actual contraction rank with its active tail support. Guard polarity implements the stated prefix-bit condition, and the extension retains all previous assignment values. These unary-conditioned inequalities need not capture every fully selected contraction rank. Formal generic closure and any standalone projection require their own checks; this review establishes no global rank bound.

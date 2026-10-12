@@ -1,0 +1,66 @@
+{
+  "status": "EXACT_PROFILE_RECONSTRUCTION_CHECKED",
+  "source_algebra": "P_6_2",
+  "tensor": "output_weight_profile",
+  "field": 2,
+  "dimension": 8,
+  "column_count": 13,
+  "primary_variables": 104,
+  "variables": 3471,
+  "clauses": 183584,
+  "base_cnf_sha256": "184df732b4cac2fbdbdc08da1a30c086d4be79ff90a5fd7cddd9ae2b1296c735",
+  "cnf_sha256": "9ce3bccddf336ed70641a9b2d943ae855bf782bd35353669c6d5b9e5e5cb3be4",
+  "constraint_packets": [
+    {
+      "file": "0001_row_sorting.json",
+      "epoch": 1,
+      "sha256": "bd0d9c5452aea16a8c5a5ac8c3e6bb1a4016f740fec9371b4d9a93c5cda9f960",
+      "clauses": 648,
+      "lean_artifact_sha256": {
+        "lean/P_6_2/output_profile_row_sorting/Comparator.lean": "6ca750e0a67941710c4eed87f08048e2233e2bf8644d7ce1e2106605cfc0a7cb",
+        "lean/P_6_2/output_profile_row_sorting/Sorting.lean": "cb086f7bc97eba3da53fee672674beb6a67b0f85002f69ee285941d271ad9634",
+        "lean/P_6_2/output_profile_row_sorting/semantics.md": "cd8275bc91da6ee25d21f362118a75fd48a8439a66ea3b99359c71e1083eb1a9",
+        "lean/P_6_2/output_profile_row_sorting/verification.json": "97f1c9ea53466e5ddff46ff01f4c170416f4dffdde57e639fd2f1a06ad1c701f",
+        "results/P_6_2/output_profile_row_sorting/formal_verification.json": "16b52235bb796b47fa7793e6e6e645a81bbdc03e7ab459db81385cc28a2c5eb8",
+        "proofs/P_6_2/output_profile_row_sorting/proof.md": "128f569241676207a075b90ed3f7a7eefba8f1c61f82f700bdc8d8b58cb6cc3d",
+        "lean/P_6_2/output_profile_row_sorting/emitter_audit.json": "e4d860b3d8ce13bdd534ddcbf7b7ebf43d87c80b5b5689f9609a4e7b0c4964b6",
+        "code/P_6_2/profile_row_sorting.py": "dff259b4607518ab521dc5e9881ff5def4ff9a66d1d54b6757e9f4f3288c21c8",
+        "code/P_6_2/audit_profile_row_sorting.py": "6bc3e76721a5f446e6999dce8a7a66aa703e96b458c0e26d17502d027ad64650",
+        "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9"
+      }
+    },
+    {
+      "file": "0002_parity_lines.json",
+      "epoch": 2,
+      "sha256": "6cb588abeec737ded550fc1ab3768dea5679bc1b0ba851ec52d4be67cdc9bd77",
+      "clauses": 38896,
+      "lean_artifact_sha256": {
+        "lean/P_6_2/output_profile_distinct_rows/Words.lean": "eabe1585e38f1e7055de1598631c20d9e8e0e55d566b65a4ad9612c425ca6acc",
+        "lean/P_6_2/output_profile_parity_lines/Lines.lean": "0fccd67f0a8019af845f4859c7e78928f1c5896a8f7d1b9108f954b6fb9cc957",
+        "lean/P_6_2/output_profile_parity_lines/Complete.lean": "7db9bf142eeec92f465ee7c36d237b5afbf7f4bc66ba25a352ec374c8e0e0cac",
+        "lean/P_6_2/output_profile_parity_lines/semantics.md": "8b57f4287254c62a83f5109dea103385ceb5d8d07368c43d897405f21de92ca3",
+        "lean/P_6_2/output_profile_parity_lines/verification.json": "5f07c610aa9ed5dcc7c3fea2c0e697620e100d1b3eddb41117d88064226f7d96",
+        "lean/P_6_2/output_profile_parity_lines/emitter_audit.json": "42f04b2ba67977a99dfa87c126c49b02cdc232284f9b27d452bae29321a6d556",
+        "results/P_6_2/output_profile_parity_lines/formal_verification.json": "c0948c9284cfff2e7fbb47f198696fb82c8924a0d940f5291af7050256efd55a",
+        "proofs/P_6_2/output_profile_parity_lines/proof.md": "fa16c023a541fa589b1b5b8ee2e324f2e37e1b284be6fbfbfe039e6857c81dfe",
+        "proofs/P_6_2/output_profile_parity_lines/independent_verify.py": "4966ed0c202d1eefd333046272bb48e9be108278f0b8f8a8e774d9e1dfabe7c5",
+        "proofs/P_6_2/output_profile_parity_lines/agent4_review.json": "3acd5ffb147f5137dce762845ca8d6c410de4777944fe7412a3f896d886b2d32",
+        "proofs/P_6_2/output_profile_parity_lines/agent4_review.md": "c10d5f611f9304337e51779568806ab13212632a5f7cd07e3ecb8f265801c594",
+        "proofs/P_6_2/output_profile_parity_lines/agent4_formal_binding.json": "2caa041cf56a2894f0c87a11122a320d59bfccd5ac1e0e99a04f639eb2c745a9",
+        "proofs/P_6_2/output_profile_parity_lines/agent4_formal_binding.md": "e7a2da393cebe0ce344581727f879d12c3e7af2d7a21fa50a95b8a26df4eb5b7",
+        "code/P_6_2/verify_output_parity_line_binding.py": "edcdce46cae9251ab294a3272a259fa1a92887d51d595e7d4d908442a6627d66",
+        "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+        "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+        "code/P_6_2/output_profile.py": "3f5e6c1b9c6f4dee12e5cc440ee311044fdb49c07b60068b0ce3589110038f0e",
+        "code/P_6_2/output_quotient_tail_support.py": "bc91f85be69b0800e63ecbc3d1caae62d027fc527e78faac5372d4807660d53c",
+        "code/P_6_2/output_profile_parity_lines.py": "eba7873e29324e21f521375129a3af98e46940aa0f020bd81de35ec588d32f69",
+        "code/P_6_2/audit_output_profile_parity_lines.py": "33c2c71209011b7d15024c38ebebf04a26210655df278202b38f5253db48265a"
+      }
+    }
+  ],
+  "scope": "Exact ordered necessary-profile originals; no SAT/UNSAT or rank conclusion",
+  "artifact_sha256": {
+    "code/P_6_2/profile_reconstruct.py": "6ba5637ea21838cfcb4f43cc3442669d6923f865eb8849f9a56bf44c52a12b6a",
+    "code/P_6_2/reconstruct.py": "2c0d7f90f90d4dbe23d18258e2d3cc16b45aa0ea7edc2ce7de0a76a7c5c99f25"
+  }
+}

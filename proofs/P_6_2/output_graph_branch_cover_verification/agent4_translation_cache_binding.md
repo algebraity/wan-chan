@@ -1,0 +1,9 @@
+# Independent binding of the cached translation recurrence
+
+[bind_translation_cache.py](bind_translation_cache.py) reproduces [agent4_translation_cache_binding.json](agent4_translation_cache_binding.json). It authenticates the public [compiler audit](../../../results/P_6_2/output_graph_branch_cover_verification/translation_cache_formal_verification.json), including the fresh [TranslationCache.lean](../../../lean/P_6_2/output_graph_branch_cover_verification/TranslationCache.lean) source/object pair and all ten reused dependencies. The reported theorem axioms are standard. All 2,048 highest-bit bounds and 2,047 nonzero parent identities are independently recalculated.
+
+The [written recurrence proof](translation_cache.md) and typed theorem agree. For a nonzero word `a`, removing its highest set bit gives a strictly smaller parent. Its checked cache equality applies one already proved toggle to that parent's entry. Strong induction then reads the original mask at `(v XOR 2^k) XOR parent = v XOR a`. The zero entry supplies the base case. At each induction step the translated finite index remains below 2,048; the theorem holds for an arbitrary natural base mask.
+
+The parent definition at zero is unused because the zero case uses the separate base-entry equality. Neither a source digest nor agreement of sampled entries replaces `TranslationValid`: a concrete table must authenticate its zero entry and every nonzero recurrence. Once those checks are accepted, the generic theorem supplies every translated-mask membership without rechecking all source-word pairs separately.
+
+The binding launches no compiler. It authenticates existing successful evidence and the finite parent meanings. Concrete color-table acceptance, descriptor/node bindings and the full ordinary-rank argument remain separate obligations.

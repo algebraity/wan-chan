@@ -150,3 +150,7 @@ certifications remain separate. The four agent roles reviewed the current
 proofs, formal semantics, solver evidence and literature against those
 standards. Only this target was completed. README progress is now 3/30.
 No commit or push was made.
+
+[The publication bridge](publication_projection/bridge.md) separates historical
+whole-file commitments from the current mathematical manifests. Search timing,
+clause streams, decisive seeds and verified rank evidence are preserved.

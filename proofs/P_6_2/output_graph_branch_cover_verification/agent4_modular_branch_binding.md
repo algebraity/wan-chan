@@ -1,0 +1,7 @@
+# Independent abstract branch proof binding
+
+The [binding script](bind_modular_branch_proofs.py) authenticates all 268 successful source/object records in the [public modular audit](../../../results/P_6_2/output_graph_branch_cover_verification/formal_verification.json), including every project-local import. Its [record](agent4_modular_branch_binding.json) binds the actual graph, saved-color and global six-symmetry interfaces, the typed branch induction, and the raw packed-prefix extension theorem. Reported axioms are standard; this binding performs no new compilation.
+
+The branch conclusion requires a `ConditionalLocalCover`, a carried validity predicate true at the explicit root, and root depth zero. Strong induction decreases the actual child index. It does not require every certificate row to be reachable, and it does not assume that cached meanings are valid at unreachable rows. Each permitted child must instead preserve the carried validity predicate.
+
+The accepted `no_actual_rank_graph` theorem applies this conditional obstruction to the necessary graph supplied by the tensor argument, after simultaneous global orbit normalization. It is an abstract interface. The concrete census cover, literal mask acceptance, all node/descriptor/child correspondences and root validity must still be instantiated before it can establish the desired ordinary lower bound. This record supplies none of those pending concrete premises.

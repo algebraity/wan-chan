@@ -1,0 +1,8 @@
+import P_6_2.output_graph_branch_cover_verification.ConcreteFiber
+namespace TanukiP62.OutputGraphBranchCover.ConcreteNumeric
+open Chunked
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem fiber_check_0008 : fiberBlockCheck projectedSpanBlock0008 dependencyMaskBlock0008=true := by decide +kernel
+#print axioms fiber_check_0008
+end TanukiP62.OutputGraphBranchCover.ConcreteNumeric

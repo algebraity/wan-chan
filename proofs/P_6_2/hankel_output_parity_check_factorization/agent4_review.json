@@ -1,0 +1,37 @@
+{
+  "status": "INDEPENDENT_OUTPUT_KERNEL_FACTOR_LITERAL_REVIEW_PASSED",
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/hankel_output_parity_check_factorization.py": "118c87dca7b5882b06bf9db7e17218f2f2c5ce009e2a1739cf69f67e27cee04c",
+    "code/P_6_2/audit_hankel_output_parity_check_factorization.py": "007579289290290f6bcebdc3c55a70ab6995870a00b3974d808f675900f3f5df",
+    "proofs/P_6_2/hankel_output_parity_check_factorization/proof.md": "b8877ea1d8bf7c7707c9678e734d84830160fdabb7f294185512edd7bd8e5466",
+    "proofs/P_6_2/hankel_output_parity_check_factorization/independent_verify.py": "29d286e77f00160c421bf20f543eb54e89617dbc004b22f19c8ceb423f37f452"
+  },
+  "fresh_variables": 960,
+  "clauses": 3452,
+  "signed_literals": 9184,
+  "actual_output_kernel_entries": 40,
+  "exact_AND_gates": 520,
+  "exact_XOR_gates": 440,
+  "binary_final_equalities": 80,
+  "strict_selector_binary_guards": 52,
+  "actual_output_product_words_checked": 8192,
+  "AND_and_XOR_truth_assignments_checked": 8,
+  "nonstrict_selector_patterns_checked": 6188,
+  "strict_patterns": 1287,
+  "old_output_coordinates_are_actual_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "all_old_Z_and_selector_identifiers_bound": true,
+  "generic_analytic_factor_normalization_manually_reviewed": true,
+  "D_or_B_rank_five_assumed": false,
+  "scope": "Native exact literal and actual field-coordinate corroboration. Full joint factor reselection requires separate complete Lean verification; no tensor-rank consequence."
+}

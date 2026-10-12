@@ -1,0 +1,247 @@
+{
+  "status": "CHECKED",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "scope": "All necessary linear saved-weight graphs excluded for the actual global representative getter at indices0..319,576..703 and768..831, with all coefficient labels fixed. Remaining representatives and full raw coverage are separate.",
+  "accepted_case_count": 512,
+  "groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    12
+  ],
+  "case_ranges": [
+    {
+      "start": 0,
+      "stop": 320
+    },
+    {
+      "start": 576,
+      "stop": 704
+    },
+    {
+      "start": 768,
+      "stop": 832
+    }
+  ],
+  "checks": [
+    {
+      "source": "lean/P_6_2/saved_graph_case_dispatch/Base.lean",
+      "source_sha256": "179373d10e90f1e2bf5132690a45e54d92ee146f94c7a9ea6a3f418a3803e645",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/olean/P_6_2/saved_graph_case_dispatch/Base.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Base.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 10.18443444580771,
+      "olean_sha256": "889d2105b7cc716f15db0613abe05be37f6610a32a55ec01831ae6f0a9da4aaa",
+      "stdout": "'TanukiP62.SavedGraphCaseDispatch.representative_graph_transport' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Base.lean",
+      "public_source_byte_identical_to_checked_source": true
+    },
+    {
+      "source": "lean/P_6_2/saved_graph_case_dispatch/Group000.lean",
+      "source_sha256": "71f40c07c6d4d4e74851cdb3316358c1b4ef18a934ccbc686767a20f2818bd8a",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/olean/P_6_2/saved_graph_case_dispatch/Group000.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group000.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 52.48733860300854,
+      "olean_sha256": "378cd16d6d7c440c15fa568a7dacad5ae1a73f5ec5dea2dec872a3c2eb00213d",
+      "stdout": "'TanukiP62.SavedGraphCaseDispatch.no_saved_graphs_group000' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group000.lean",
+      "public_source_byte_identical_to_checked_source": true
+    },
+    {
+      "source": "lean/P_6_2/saved_graph_case_dispatch/Group001.lean",
+      "source_sha256": "7ecee9e29db3bde9ab5b8396f693d9de3509dff8f559c02068d075111a4de7ce",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/olean/P_6_2/saved_graph_case_dispatch/Group001.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group001.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 51.34374556085095,
+      "olean_sha256": "f71c0257ee506553462243c6693245cd41e6ed5061467149bedfe64e209e6b2e",
+      "stdout": "'TanukiP62.SavedGraphCaseDispatch.no_saved_graphs_group001' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group001.lean",
+      "public_source_byte_identical_to_checked_source": true
+    },
+    {
+      "source": "lean/P_6_2/saved_graph_case_dispatch/Group002.lean",
+      "source_sha256": "99a780638e68926c0872d7f88ede1aa4a7cf21ddaab5940fee3cb46dee60c229",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/olean/P_6_2/saved_graph_case_dispatch/Group002.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group002.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 10.610285449074581,
+      "olean_sha256": "273d2cfb7336ac3bbd6fd5cb835283ea11329efb63b93646b7da3f87e21f054d",
+      "stdout": "'TanukiP62.SavedGraphCaseDispatch.no_saved_graphs_group002' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group002.lean",
+      "public_source_byte_identical_to_checked_source": true
+    },
+    {
+      "source": "lean/P_6_2/saved_graph_case_dispatch/Group003.lean",
+      "source_sha256": "f3f32e2c8c585b2dc389af3b867f12dbfcdd3140c2be730dc01b21916ab5f799",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/olean/P_6_2/saved_graph_case_dispatch/Group003.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group003.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 10.141582619864494,
+      "olean_sha256": "1129b961612ab647bcb9de14e431a2468420be4846d80618f76dcf71ff86c5fa",
+      "stdout": "'TanukiP62.SavedGraphCaseDispatch.no_saved_graphs_group003' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group003.lean",
+      "public_source_byte_identical_to_checked_source": true
+    },
+    {
+      "source": "lean/P_6_2/saved_graph_case_dispatch/Group010.lean",
+      "source_sha256": "5cb262f0c1193f1a25a78c8e8bc2da1bd61ea62bbd7c855fb03dabdabdcd7c89",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/olean/P_6_2/saved_graph_case_dispatch/Group010.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group010.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 10.158946205861866,
+      "olean_sha256": "ed169a7d3e21c5a4a071040846616536cd873e3b2b4c61c54a24cb3a13a8ae17",
+      "stdout": "'TanukiP62.SavedGraphCaseDispatch.no_saved_graphs_group010' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/saved_graph_dispatch/src/P_6_2/saved_graph_case_dispatch/Group010.lean",
+      "public_source_byte_identical_to_checked_source": true
+    },
+    {
+      "source": "lean/P_6_2/saved_graph_case_dispatch/Group004.lean",
+      "source_sha256": "a5c0a2f193b1f13ee0f81f67adc8df0741650c31c12a074972d1bf1071be7708",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch_000448/src",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch_000448/olean/P_6_2/saved_graph_case_dispatch/Group004.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch_000448/src/P_6_2/saved_graph_case_dispatch/Group004.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 73.37164974701591,
+      "olean_sha256": "b113636cc1dbaf94b3c513604e8680796539fe8ede6da2ea11ce96fb340654ce",
+      "stdout": "'TanukiP62.SavedGraphCaseDispatch.no_saved_graphs_group004' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/saved_graph_dispatch_000448/src/P_6_2/saved_graph_case_dispatch/Group004.lean",
+      "public_source_byte_identical_to_checked_source": true,
+      "pre_compilation_input_manifest_sha256": "488ad930f2d0c76bc18ec446f415ebba08122fc5f02e6f209e84d69894b6064d"
+    },
+    {
+      "source": "lean/P_6_2/saved_graph_case_dispatch/Group012.lean",
+      "source_sha256": "db256a4139020cb2cda0ba33589c4ac05799a7c0f4b3ddf069e5a090ac5492d0",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch_000448/src",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch_000448/olean/P_6_2/saved_graph_case_dispatch/Group012.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch_000448/src/P_6_2/saved_graph_case_dispatch/Group012.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 29.01045647310093,
+      "olean_sha256": "cfab16646e81a506eaf2fd63acb9bf49bdeaef3fa110c9e6707236d951077b17",
+      "stdout": "'TanukiP62.SavedGraphCaseDispatch.no_saved_graphs_group012' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/saved_graph_dispatch_000448/src/P_6_2/saved_graph_case_dispatch/Group012.lean",
+      "public_source_byte_identical_to_checked_source": true,
+      "pre_compilation_input_manifest_sha256": "c1edf14e2fad1ac7734bced3b49e6fdb00cb8b640d393965c9927292c3847790"
+    },
+    {
+      "source": "lean/P_6_2/saved_graph_case_dispatch/Group009.lean",
+      "source_sha256": "2124803e0008801b55807ad10cf4088e3901c0cfd9785b156ed18eda072559e1",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch_000512/src",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch_000512/olean/P_6_2/saved_graph_case_dispatch/Group009.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/saved_graph_dispatch_000512/src/P_6_2/saved_graph_case_dispatch/Group009.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 10.459982130909339,
+      "olean_sha256": "6ebd1eec1caf46a3cb70d08a5d4e131a2e5e632779b6ef38b549c3e0f4d2b81b",
+      "stdout": "'TanukiP62.SavedGraphCaseDispatch.no_saved_graphs_group009' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/saved_graph_dispatch_000512/src/P_6_2/saved_graph_case_dispatch/Group009.lean",
+      "public_source_byte_identical_to_checked_source": true,
+      "pre_compilation_input_manifest_sha256": "052a69ccf4d52e31c80e0248bc6997bc10010bdf14e4dc13b54c886e364617aa"
+    }
+  ],
+  "previous_scope": "results/P_6_2/saved_graph_case_dispatch/scoped_verification_000448.json",
+  "previous_scope_sha256": "de105206176dba35c34f2c9ffb1acaaa8cd225b20d9e36ad68c1d758240989c8",
+  "full_import_closure_claimed": false,
+  "released_ordinary_rank_conclusion": false
+}

@@ -1,0 +1,13 @@
+# Checked foundations for the pending distinct-row theorem
+
+This is a partial formalization. The generic coding, syndrome and multiplicity-counting argument establishing at least eleven distinct nonzero rows is not yet closed in Lean. The final 304-clause distinctness packet has no formal approval from this audit.
+
+`Data.lean` preserves the literal 255 lower values, six allowed weight-two masks, twenty-six allowed masks of weight at most three, unique binary line, isolated masks, and three four-dimensional span lists from the saved certificate. `Finite.lean` kernel-checks the binding to the unchanged original lower table, both low-weight classes, uniqueness of the line among all distinct triples of the six labels, all sixteen distinct basis combinations in each span, and the bound of five allowed low-weight labels for every one of the 256 actual translates of each span. No rank-search algorithm supplies a premise.
+
+`Equality.lean` proves that every satisfying old eight-bit comparator assignment forces its existing `p0` value to the canonical high-bit equality test. An exhaustive kernel check of all 65,536 primary word pairs proves that conjoining this test with equality of the low bits gives exact eight-bit row equality. The soundness and extension theorems add only the requested low-bit XOR and equality AND values, keeping every old comparator value fixed. These gate results do not by themselves prove that at most two equalities hold.
+
+`ProfileBounds.lean` derives the actual parity support inequalities from every model of the standalone profile. If too few flags were true, a subset of the required size could be chosen from the zero flags, contradicting its positive cardinality clause. This closes the direction from the encoded profile to its saved support premises, without tensor, rank-minimality or nonzero-row assumptions.
+
+`Words.lean` proves a bijection between actual eight-bit mask words and eight-coordinate vectors over `ZMod 2`. Bitwise XOR corresponds to field-vector addition; every nonzero coefficient vector has one of the 255 positive word representatives. A finite check binds each representative's actual output coefficients one through eight to this decoder. This supplies the coordinate bridge needed by the pending generic coding proof.
+
+`foundation_verification.json` consolidates successful source/object-authenticated checks of all eighty-two dependency modules under Lean 4.34.1 and the pinned mathlib revision. Printed theorem dependencies are standard axioms only. The audit's scope explicitly excludes approval of the pending complete distinct-row theorem and solver packet. See the [analytic proof](../../../proofs/P_6_2/output_profile_distinct_rows/proof.md) for that remaining argument.

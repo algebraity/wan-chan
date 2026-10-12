@@ -1,0 +1,10 @@
+import P_6_2.output_graph_raw_syndrome_cover_verification.Agent4TargetScalarFamily01
+import P_6_2.output_graph_raw_syndrome_cover_verification.Agent4TargetEquality
+namespace TanukiP62.RawSyndromeCover.TargetLookup
+open CertificateData
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem target_bind01_0072 : blockEqualityCheck fastFamily01 18432 targetFrame01Block0072=true := by decide +kernel
+#print axioms target_bind01_0072
+
+end TanukiP62.RawSyndromeCover.TargetLookup

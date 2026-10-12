@@ -1,0 +1,9 @@
+# Formal binding of simultaneous prefix avoidance
+
+The [binding verifier](../../../code/P_6_2/verify_tail_prefix_avoidance_binding.py) authenticates the complete 97-module dependency closure of the [joint theorem](../../../lean/P_6_2/tail_prefix_product_avoidance/Complete.lean). The [record](agent4_formal_binding.json) binds every current source and object to successful compilation provenance, including repeated identical provenance rows, and binds the unchanged [native literal review](agent4_review.json). The reported dependencies use only `propext`, `Classical.choice` and `Quot.sound`. No new compiler or solver was launched by this binding check.
+
+The actual rank-one classification uses both independent six-coordinate input forms and the complete twenty-five-row Hankel quotient. The normalization preserves every tensor coefficient and all three evaluation identities while absorbing a matching tail output into its prefix. The subsequent permutation moves complete tail triples and preserves nonzero rows and product avoidance.
+
+The joint theorem reconstructs the exact baseline, evaluation and input-sorting circuits, both input support families, the two output support families, Hankel factors, actual-column selectors, refined coordinates and output parity lines for the normalized formula. Its final coordinate clauses follow from the nonzero actual quotient columns and the exact factorization. Both directions of `ordinary_polynomial_bound_iff_joint` connect this complete assignment with an ordinary full polynomial multiplication formula of length at most sixteen.
+
+This is an existential normalization over the whole formula. Primary values and previous gates may change. No lower-sixteen minimality, independent-product premise, positive factor rank or exact rank-five premise is assumed. The packet contains zero fresh variables, 52 clauses and 533 signed literals; this review makes no satisfiability or tensor-rank conclusion.

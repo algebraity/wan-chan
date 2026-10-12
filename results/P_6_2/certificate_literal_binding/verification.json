@@ -1,0 +1,98 @@
+{
+  "status": "INDEPENDENT_LITERAL_EXPORT_BINDINGS_PASSED",
+  "started_utc": "2026-10-11T13:46:28.979835+00:00",
+  "finished_utc": "2026-10-11T13:46:29.618680+00:00",
+  "elapsed_seconds": 0.6388545490335673,
+  "reviewer_sha256": "3546481ab77df971bbe2651a99b54cfb10a275b85c49f5ea3d7a62e417dafa87",
+  "reports": [
+    {
+      "literal_export": "lean/P_6_2/support_averaging_lower_bound/Data.lean",
+      "literal_export_sha256": "b42c9d15609bac431e947616bafedab13c7f23f102d56f7b3d20c7e8a0f596a5",
+      "certificate": "proofs/P_6_2/support_averaging_lower_bound/certificate.json",
+      "certificate_sha256": "5ea47bb02400e63c423392133ba63a2a220ad246e583ba4dfc51c68b3db85e49",
+      "arrays": {
+        "planeArray": {
+          "records": 651,
+          "integer_fields": 24531,
+          "literal_values_sha256": "f27e0fa2aacda81f69ecc2d106e275af74ab07bfe7326600d07af9ab790ab565"
+        },
+        "threeArray": {
+          "records": 1395,
+          "integer_fields": 46035,
+          "literal_values_sha256": "21adf07ff2f03e5458b8c5649726ad505d014fc8748a1a0be8ce7c6458f2dbe3"
+        },
+        "fourArray": {
+          "records": 651,
+          "integer_fields": 52731,
+          "literal_values_sha256": "d6437791594f14205af2528c9849edff2bd668b7f7769116d1f79c3b5b5ef1e6"
+        },
+        "fiveArray": {
+          "records": 63,
+          "integer_fields": 12159,
+          "literal_values_sha256": "a5f265460c48e2608db73b1a518f0b7a7bf09541cb05278bd4e49058711f47e8"
+        },
+        "hyperplaneArray": {
+          "records": 63,
+          "integer_fields": 504,
+          "literal_values_sha256": "a9872ab062684721b3889c8fac5c526f0ec960e62a11ce7b55f5dfb5ed0b33bf"
+        }
+      },
+      "all_integer_fields": 135960,
+      "constructor_field_orders_checked": true,
+      "exact_positional_equality": true
+    },
+    {
+      "literal_export": "lean/P_6_2/three_space_point_count_strengthening/Data.lean",
+      "literal_export_sha256": "d5ec165adc3828aa3451da9a58e60918360047b4a43ed23c5842762a6bb1148c",
+      "certificate": "proofs/P_6_2/three_space_point_count_strengthening/certificate.json",
+      "certificate_sha256": "8becdf93a940000f9b6c53f9a438b576c9dccc673ce6bffe7f35137b5145e1f9",
+      "arrays": {
+        "threeStrengtheningArray": {
+          "records": 258,
+          "integer_fields": 11202,
+          "literal_values_sha256": "8bb221c0e9a265999b2de78893f3883c49b99812f694304031f23022e3b7ab60"
+        },
+        "strengthenedThreeLowerArray": {
+          "records": 1395,
+          "integer_fields": 1395,
+          "literal_values_sha256": "95cc3ba9799b1f2ee5717c17055c98c48a44b382e9281f98f483075a5fefd0cb"
+        },
+        "refinedFourArray": {
+          "records": 651,
+          "integer_fields": 1953,
+          "literal_values_sha256": "0f7274fc0563c4938f9f18feb18ab60c51042a241fc5310e74436fc21cea9179"
+        },
+        "refinedFiveArray": {
+          "records": 63,
+          "integer_fields": 189,
+          "literal_values_sha256": "aa2a57b9a882ce8bf1e5da86f33dadda75abe053a80ea6d9c9ddd64cce1ee94e"
+        },
+        "refinedHyperplaneArray": {
+          "records": 63,
+          "integer_fields": 189,
+          "literal_values_sha256": "93e0ab54abc3742503480f7162beaafa6025a08804fa27555baea1b6a6a46833"
+        }
+      },
+      "all_integer_fields": 14928,
+      "constructor_field_orders_checked": true,
+      "exact_positional_equality": true
+    },
+    {
+      "literal_export": "lean/P_6_2/output_quotient_tail_support/Data.lean",
+      "literal_export_sha256": "5a4e44c90ac07d8d567241fb2ac596eeff67ae99ebf9398fd76d0146ae064cd9",
+      "certificate": "proofs/P_6_2/output_quotient_tail_support/certificate.json",
+      "certificate_sha256": "1e7f097c375243b20d5f00ad139437b59fbaa99962e23953bec73ae145ba1eaa",
+      "arrays": {
+        "boundArray": {
+          "records": 255,
+          "integer_fields": 41229,
+          "literal_values_sha256": "f6b1823e631439c635ceec10788b6a99a8440e002a67a0debafd649403090e6d"
+        }
+      },
+      "all_integer_fields": 41229,
+      "constructor_field_orders_checked": true,
+      "exact_positional_equality": true
+    }
+  ],
+  "scope": "Restricted exact literal constructor parser, every positional field compared to saved JSON and constructor return-field order checked. No Lean compilation or theorem claim."
+}

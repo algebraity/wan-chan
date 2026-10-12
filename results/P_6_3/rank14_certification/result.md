@@ -20,11 +20,9 @@ Zero-padding makes this an ordinary rank-at-most-fourteen decision problem.
 - Last recorded cumulative conflicts: 49,165.
 - Verification state: CaDiCaL inline LRAT checker accepted global empty clause in RAM.
 
-The [controller](../../../code/P_6_3/search.py) retains each portfolio's same
-workers across packets. Controls, original input clauses and ordinary
-worker statistics remain in `.work/agent1/P_6_3`. Derived clausal proof bytes
-and raw failed-checker diagnostics are consumed in RAM and never stored.
-Only the recorded portfolio PIDs are owned by this research run.
+The [search implementation](../../../code/P_6_3/search.py) adds constraint
+packets while retaining learned clauses. Derived clausal proof bytes and raw
+failed-checker diagnostics are consumed in RAM and never stored.
 
 ## Formal baseline and applied constraints
 

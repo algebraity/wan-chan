@@ -1,0 +1,5 @@
+# Literal finite-stream assembly
+
+`FiniteBlocks.lean` proves the generic assembly used by the saved heavy and raw singleton streams. A stream has256-record blocks and a total count N. For each nonempty block the accepted size is min(256,N−256b). Each accepted record satisfies its actual Boolean predicate. Adjacent records within each block have strictly increasing mathematical keys, and the last record of each complete block is strictly below the first record of the next block.
+
+Every i<N has quotient b=i/256 and remainder r=i%256 below the accepted block size. Thus its actual record check follows from that block. For adjacent global indices, either r<255 and the same block proves the inequality, or r=255 and the certified cross-block inequality proves it. The generic finite successor characterization gives strict monotonicity of the complete indexed stream. This is the missing logical connection between literal block acceptance and the exact-cardinality exhaustive-domain theorem; it assumes no native enumeration result.

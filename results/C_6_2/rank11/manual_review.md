@@ -61,8 +61,7 @@ contain only normal statistics/result tags; no proof-check failure occurred.
 Reviewed exact reconstruction of all four used packet hashes,
 and exact regeneration of the recorded base CNF hash,
 and hardened-controller SAT/UNSAT calibrations in isolated scratch directories.
-The twenty main solver PIDs and learned clauses were preserved until the
-decisive answer. The unlimited run continued past its original one-hour
+The twenty-search portfolio retained learned clauses until the decisive answer. The unlimited run continued past its original one-hour
 command-line duration.
 
 Reviewed the primary published11–12 interval, ordinary versus symmetric rank,
@@ -73,8 +72,7 @@ independent summary audit checked the dependencies, literature wording,
 numerical CNF totals, link destinations and actual CLI interfaces; all six
 reported documentation corrections were applied to the private draft.
 
-The final production result is UNSAT_VERIFIED. Worker 3, PID 704349,
-returned UNSAT at epoch 4, with 5,015 variables and 19,346 clauses.
+The final production result is UNSAT_VERIFIED. Seed 3 returned UNSAT at epoch 4, with 5,015 variables and 19,346 clauses.
 The portfolio ran from 2026-10-10T23:22:45.708170+00:00 to
 2026-10-11T01:35:53.051970+00:00. Its inline RAM checker accepted the
 empty clause. The independent replay returned

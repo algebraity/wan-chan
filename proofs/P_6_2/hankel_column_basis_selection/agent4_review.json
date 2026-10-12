@@ -1,0 +1,42 @@
+{
+  "status": "INDEPENDENT_HANKEL_BASIS_SELECTOR_LITERAL_REVIEW_PASSED",
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/hankel_rank_five_tail_factorization.py": "ce5dbf48606f7ae0bfe12824c15ab46d6025909949d45c45cb2e38dcbe4365aa",
+    "code/P_6_2/hankel_column_basis_selection.py": "2061642325ac207380fffb9e2017fa2cd59497ff96568513105abaf12d58e410",
+    "code/P_6_2/audit_hankel_column_basis_selection.py": "f3772a0fcbb0384526a3d6cfef9e3ac0a55a678146679b88009aac8ffc6c560e",
+    "proofs/P_6_2/hankel_column_basis_selection/proof.md": "cac1af1a310a8e2ff4dc04362ae8874ec0ccb6c66408780fbf17e29a1e2e3c3f",
+    "proofs/P_6_2/hankel_column_basis_selection/independent_verify.py": "19c3149b30c439f6857cc82d7c0314afba51c21f361487f54f7645bb70bc7ffe"
+  },
+  "fresh_variables": 65,
+  "clauses": 3957,
+  "signed_literals": 11219,
+  "actual_old_quotient_XOR_entries": 325,
+  "actual_old_factor_bits": 125,
+  "calibrations": [
+    {
+      "starting_variables": 21203,
+      "ending_variables": 21268,
+      "all3957_ordered_clauses_matched": true,
+      "exact_old_factor_and_quotient_atom_set": true
+    },
+    {
+      "starting_variables": 22000,
+      "ending_variables": 22065,
+      "all3957_ordered_clauses_matched": true,
+      "exact_old_factor_and_quotient_atom_set": true
+    }
+  ],
+  "onehot_assignments": 8192,
+  "old_quotient_XOR_assignments": 8,
+  "guarded_equality_assignments": 8,
+  "adjacent_selector_index_pairs": 169,
+  "equal_index_pairs_permitted": 13,
+  "padded_actual_basis_index_scopes": 2380,
+  "rank_zero_actual_index_zero_choice_included": true,
+  "generic_proof_manually_reviewed": true,
+  "arbitrary_old_factor_values_need_not_be_preserved": true,
+  "formal_joint_factor_reselection_claimed": false,
+  "scope": "Native literal and analytic-scope corroboration only. Complete Lean column-basis existence and joint reselection remain separate."
+}

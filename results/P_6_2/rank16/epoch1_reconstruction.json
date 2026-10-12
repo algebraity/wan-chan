@@ -1,0 +1,41 @@
+{
+  "status": "EXACT_RECONSTRUCTION_CHECKED",
+  "algebra": "P_6_2",
+  "tensor": "full_polynomial",
+  "field": 2,
+  "dimension": 6,
+  "output_dimension": 11,
+  "rank": 16,
+  "variables": 12936,
+  "clauses": 44284,
+  "base_cnf_sha256": "dcdaf1ee0de988b71f5edbf496f49ebbdc349d15cb8cd21276d3101c35dd1cd3",
+  "cnf_sha256": "799b05ce0425b06ce4e6ac143d58a91e9e0534701a656b6f5de527a5d7a296e7",
+  "constraint_packets": [
+    {
+      "file": "0001_three_evaluation_shape.json",
+      "epoch": 1,
+      "sha256": "95170f119977b5d96001756ed34f72c04d433a233514a295c1953704a592517a",
+      "clauses": 580,
+      "lean_artifact_sha256": {
+        "lean/P_6_2/three_evaluation_product_normalization/Complete.lean": "c46ec76487d4f8515a32d49d18a8f67a3236ae0a27f8ed78db80e1c4e9c16945",
+        "lean/P_6_2/three_evaluation_product_normalization/Exchange.lean": "0a65327b71a5cdc278847056dd966dcfddeabacde338839c20393214297cbc62",
+        "lean/P_6_2/three_evaluation_product_normalization/Middle.lean": "172dffc4f1ee5fe08feb1500248cdcd5fa5b8e833e711c4f30a7afbee434d681",
+        "lean/P_6_2/three_evaluation_product_normalization/Packet.lean": "d41782749afe7dc14043233c5df439be65d181d0d44d15c9772edc35213f5b58",
+        "lean/P_6_2/three_evaluation_product_normalization/Prefix.lean": "a6765d4f82c8a2071f72c4bc3e2861420832016b1893622c39402ef4ee722445",
+        "lean/P_6_2/three_evaluation_product_normalization/Shape.lean": "6c50e4ab2a81a22059899a96c52297a67ecc1413a99d2f29ba1257337e30a5b1",
+        "lean/P_6_2/three_evaluation_product_normalization/semantics.md": "c4848ef0e74f57421f691840b2f8de80f58ade8432ae3db19181b8882a11afc3",
+        "lean/P_6_2/three_evaluation_product_normalization/verification.json": "b291108cb9065e73f7a1b73854831c8b7409fca2167bad5bb2fb5f18fbbebe83",
+        "lean/P_6_2/three_evaluation_product_normalization/emitter_audit.json": "d1d11844e3b580a5e3bd477558467d317d59aef976f03a13dd8dd3b6d933868d",
+        "results/P_6_2/rank16/three_evaluation_formal_verification.json": "8a06dc5063cd97d3357b321fe0415fa109ec48b6d127bd3eee68b2c93b39d5a3",
+        "proofs/P_6_2/three_evaluation_product_normalization/proof.md": "91cdfe2eebd32df0249fd32af69e6d73edb2c8b9f4e0993288763b2f875ccd9f",
+        "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+        "code/P_6_2/three_evaluations.py": "34a42d7c1cdcf6c91caa855b2c8f531eeec5ef2024d85daeba367b1965a553b1",
+        "code/P_6_2/audit_three_evaluations.py": "fc9d493feab0efd40371c58945cac48682f1facfd7a5bad6db7ccf5ef07dbfbb"
+      }
+    }
+  ],
+  "scope": "Exact ordered original clauses and current artifact hashes; no SAT/UNSAT conclusion",
+  "artifact_sha256": {
+    "code/P_6_2/reconstruct.py": "1f01aded1e710e921dcd6c4109aa85b44b88f9baefb283003b0f35b1f60ed42e"
+  }
+}

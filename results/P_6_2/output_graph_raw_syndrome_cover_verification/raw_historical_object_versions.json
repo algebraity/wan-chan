@@ -1,0 +1,467 @@
+{
+  "status": "CHECKED_HISTORICAL_OBJECT_VERSION_BINDINGS_ONLY",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "scope": "Additive exact binding of three original successful compiler/object versions used by later accepted raw commands. Original commands lack before-import manifests; this limitation is retained explicitly. This is no new compilation and no replacement for the selected complete public dependency audit.",
+  "normalized_consumer_scope": "results/P_6_2/output_graph_raw_syndrome_cover_verification/raw_stream_join_normalized_010.json",
+  "normalized_consumer_scope_sha256": "11c3cf981372234656316f30fcc95ab7fb69fadd0e1f6d0ca29f558924fb4cb8",
+  "checks": [
+    {
+      "module": "P_6_2.output_graph_raw_syndrome_cover_verification.HierarchicalStreams",
+      "public_source": "lean/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.lean",
+      "source_sha256": "c80389cbdbec0ace87beaee815315f0f349944cae0c7a07ed242900ec25aeb6d",
+      "original_producer_record": ".work/agent2/P_6_2/raw_global_assembly/HierarchicalStreams.audit.json",
+      "original_producer_record_sha256": "28fae7c717e223c90adcb94b5dd283abdcd9fa9551794a2f49d0ab6c8150f880",
+      "original_successful_compiler_record": {
+        "module": "HierarchicalStreams",
+        "source": ".work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.lean",
+        "source_sha256": "c80389cbdbec0ace87beaee815315f0f349944cae0c7a07ed242900ec25aeb6d",
+        "source_unchanged": true,
+        "command": [
+          "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+          "-j1",
+          "-R",
+          "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/src",
+          "-DmaxRecDepth=100000",
+          "-DmaxHeartbeats=0",
+          "-o",
+          "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/olean/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.olean",
+          "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.lean"
+        ],
+        "lean_path": "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/olean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+        "elapsed_seconds": 10.716069943038747,
+        "exitcode": 0,
+        "stdout": "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.lean:57:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.lean:63:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n'TanukiP62.RawSyndromeCover.Hierarchical.joined_index' depends on axioms: [propext, Quot.sound]\n'TanukiP62.RawSyndromeCover.Hierarchical.checked_stream_of_parts' depends on axioms: [propext, Quot.sound]\n",
+        "stderr": "",
+        "olean_sha256": "66a62dc0bdab96b30abe055a43a089717ff206f733445583c956b69880798c80"
+      },
+      "retained_original_object": ".work/agent2/P_6_2/raw_global_assembly/olean/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.olean",
+      "retained_original_object_sha256": "66a62dc0bdab96b30abe055a43a089717ff206f733445583c956b69880798c80",
+      "original_before_import_manifest_available": false,
+      "later_authenticated_consumer_version": {
+        "module": "P_6_2.output_graph_raw_syndrome_cover_verification.HierarchicalStreams",
+        "source_sha256": "c80389cbdbec0ace87beaee815315f0f349944cae0c7a07ed242900ec25aeb6d",
+        "object_sha256": "66a62dc0bdab96b30abe055a43a089717ff206f733445583c956b69880798c80",
+        "actual_immutable_source": ".work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.lean",
+        "actual_immutable_object": ".work/agent2/P_6_2/raw_global_assembly/olean/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.olean",
+        "consumers": [
+          {
+            "module": "RawPart00172Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00172Accepted.inputs.json",
+            "input_manifest_sha256": "6bfc5d5c51ac4c1046e90675a1960cc43a19f7ed5304600c00b2770711940d94"
+          },
+          {
+            "module": "RawPart00173Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00173Lookup.inputs.json",
+            "input_manifest_sha256": "3db833f06d696f0145a2b2596bf5cb1ac432b7a33ef884ef7a6a7b98e0d9e966"
+          },
+          {
+            "module": "RawPart00174Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00174Lookup.inputs.json",
+            "input_manifest_sha256": "a8441369dfa8959bee5b9e53a7be8dd49a66974116368c211de3689283740e09"
+          },
+          {
+            "module": "RawPart00175Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00175Lookup.inputs.json",
+            "input_manifest_sha256": "cb7bca9645447e3c1414c44f036d3ba6a7510a01251c54f50fabea62709ce1b1"
+          },
+          {
+            "module": "RawPart00176Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00176Lookup.inputs.json",
+            "input_manifest_sha256": "f3e912d93df35358db5b594889f41b2c535595631c2326b63ace34a8ad8a14b0"
+          },
+          {
+            "module": "RawPart00177Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00177Lookup.inputs.json",
+            "input_manifest_sha256": "ec8d3a88aa80d04d67e6c26cecef57a3b06ca1783561522427e254dba070e1a8"
+          },
+          {
+            "module": "RawPart00178Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00178Lookup.inputs.json",
+            "input_manifest_sha256": "febc6fa58358808daff15e1157473a8467cdfbed16f38594cb3b96cfea940ec5"
+          },
+          {
+            "module": "RawPart00179Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00179Lookup.inputs.json",
+            "input_manifest_sha256": "2e4aef985ac56c1f067b0a9dc12fe4119cc70727491b39bb812d0d08d0041b57"
+          },
+          {
+            "module": "RawPart00180Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00180Lookup.inputs.json",
+            "input_manifest_sha256": "ffe228bd06b9ab95e3cec62e2188c4a0b85408e620f089c8765db7573aae5703"
+          },
+          {
+            "module": "RawPart00181Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00181Lookup.inputs.json",
+            "input_manifest_sha256": "385def0fd3dbb96ff9bb4326a6e0887e8d06884704c8d1cf4fe99754a3dddfb0"
+          },
+          {
+            "module": "RawPart00182Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00182Lookup.inputs.json",
+            "input_manifest_sha256": "c51478130b0dc3aabd8bbcf6b94df75676ddac0009138ab242d4d96103d2a0a8"
+          },
+          {
+            "module": "RawPart00183Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00183Lookup.inputs.json",
+            "input_manifest_sha256": "d1cdcd044c923f02e4d7c5d003294b24e5e320c12ac857a3a8647f0264311916"
+          },
+          {
+            "module": "RawPart00184Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00184Lookup.inputs.json",
+            "input_manifest_sha256": "ca132f37eae0fd19785cd68c5eed20727726b78e042637eb23d95a09b75607e3"
+          },
+          {
+            "module": "RawPart00185Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00185Lookup.inputs.json",
+            "input_manifest_sha256": "430a2e269af17fbd6d2c9073c8ac88256815373e55f81cde3345c859accb55f6"
+          },
+          {
+            "module": "RawPart00186Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00186Lookup.inputs.json",
+            "input_manifest_sha256": "5cce3736f592d24ce070c53531390d2838911d9696a328e943b54540f3149836"
+          },
+          {
+            "module": "RawPart00187Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00187Lookup.inputs.json",
+            "input_manifest_sha256": "95ff9d05b4a6c51668a20b162f5a6b5c2207182fd21712da07a497f5160351aa"
+          },
+          {
+            "module": "RawPart00188Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00188Lookup.inputs.json",
+            "input_manifest_sha256": "f600868ece67ef2aa9b76cd4c116ba02a4cc9e163ae2f9abca14adc9dded07d0"
+          },
+          {
+            "module": "RawPart00189Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00189Lookup.inputs.json",
+            "input_manifest_sha256": "9fa87d00b5a0fa6028cb70926e0764a2fae44b641a38ec16f501014c0695ee41"
+          },
+          {
+            "module": "RawPart00190Lookup",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00190Lookup.inputs.json",
+            "input_manifest_sha256": "085ef6c29c95dbb47666496dae70095fae0a88e3535713210765a24cd0a73f40"
+          },
+          {
+            "module": "RawFamily00Parts",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawFamily00Parts.inputs.json",
+            "input_manifest_sha256": "2ac3f5cbc88020965ff58f29d3bdbb98ee410a4fd8ed940fd22d106c474ae82a"
+          },
+          {
+            "module": "RawPart00173Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00173Accepted.inputs.json",
+            "input_manifest_sha256": "388628e54d4deebccd7acda91118659061015c5b1a71127398c2e132f1bb9436"
+          },
+          {
+            "module": "RawPart00174Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00174Accepted.inputs.json",
+            "input_manifest_sha256": "4835374beaae167b86a1fe3944e1205f40b065b3a6130e496b0cf0436f9411a3"
+          },
+          {
+            "module": "RawPart00175Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00175Accepted.inputs.json",
+            "input_manifest_sha256": "0681386b1aa1ed2ad230944f0fca94af4f28a7f3c4c3ff3fa562bdd96bf49d9c"
+          },
+          {
+            "module": "RawPart00176Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00176Accepted.inputs.json",
+            "input_manifest_sha256": "0ae3ac875905730ec2d50cbeb2b46c62f77216b5f9e5180769b9979bb3b013c7"
+          },
+          {
+            "module": "RawPart00177Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00177Accepted.inputs.json",
+            "input_manifest_sha256": "ff9c18ff49cd4a7a1a272405b05a517783edddf6874a8ffe68604131e358bfaf"
+          },
+          {
+            "module": "RawPart00178Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00178Accepted.inputs.json",
+            "input_manifest_sha256": "b2c524e3b2fec1b5e1a71ba1eb8a533ff581c6c615fb56cf2bb4cae8158d9c2e"
+          },
+          {
+            "module": "RawPart00179Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00179Accepted.inputs.json",
+            "input_manifest_sha256": "b06f75290c2e98d62c02acc7424c9bc05e49616a15883e4ce9210eca89055a04"
+          },
+          {
+            "module": "RawPart00180Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00180Accepted.inputs.json",
+            "input_manifest_sha256": "fe79d4804b9a9346d53a640bfa6c9d66667fb0fa15c989df8eb248caacc76908"
+          },
+          {
+            "module": "RawPart00181Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00181Accepted.inputs.json",
+            "input_manifest_sha256": "3e4c314d0b74635c2c921c2693cbab74750d0ed5580995743741ed19890e76e2"
+          },
+          {
+            "module": "RawPart00182Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00182Accepted.inputs.json",
+            "input_manifest_sha256": "a8ef54e0f9e1233c970db3014b02c72a345c1d6e275a9f62d211579b4f0acb3e"
+          },
+          {
+            "module": "RawPart00183Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00183Accepted.inputs.json",
+            "input_manifest_sha256": "01c59df2e1eaaba01c4ed7f6153b3859825ab647ef425a497ad012cff660cbd2"
+          },
+          {
+            "module": "RawPart00184Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00184Accepted.inputs.json",
+            "input_manifest_sha256": "5f6200457da4609131c735199002df7dc6308a1818b74806bb70c4789f619880"
+          },
+          {
+            "module": "RawPart00185Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00185Accepted.inputs.json",
+            "input_manifest_sha256": "63845d455f11b1216bc04d9543c08862b93962dd27846b83c67e7ff9aff20b7c"
+          },
+          {
+            "module": "RawPart00186Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00186Accepted.inputs.json",
+            "input_manifest_sha256": "2ed6c9fa13f91907076b894515aa63ad0240ab2151d382f21dfa17de79b8aa4d"
+          },
+          {
+            "module": "RawPart00187Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00187Accepted.inputs.json",
+            "input_manifest_sha256": "7fa6a9b9fcb796d0d14b1403cc73d99c280f56da88f0315b2ccd8ac5e12783be"
+          },
+          {
+            "module": "RawPart00188Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00188Accepted.inputs.json",
+            "input_manifest_sha256": "cf8bb147b151a7374b668959b82e6f6a57eb0ad0df949a744b4855dcd4f441b6"
+          },
+          {
+            "module": "RawPart00189Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00189Accepted.inputs.json",
+            "input_manifest_sha256": "689c3659c9cfa952b48897c32937fda82c3a1071f58136586419acffdad9940c"
+          },
+          {
+            "module": "RawPart00190Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00190Accepted.inputs.json",
+            "input_manifest_sha256": "5e3ebbe93a7c453da07859d9fef5e6a363d4ced75b21514d31bce4ee589bcd23"
+          },
+          {
+            "module": "RawFamily00AcceptedV2",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawFamily00AcceptedV2.inputs.json",
+            "input_manifest_sha256": "ca8ecd10c66e1abdc87e1a41bb6138e59434e23dddf6c1267c01ca93a3a9abc0"
+          },
+          {
+            "module": "RawAcceptedFramesV2",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawAcceptedFramesV2.inputs.json",
+            "input_manifest_sha256": "46db916b5f9aa66e4bb4e9df48ce0ca81c7d97f57f6ad5c87a3aa3e78b93d949"
+          },
+          {
+            "module": "RawExpectedFrameGetterV2",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawExpectedFrameGetterV2.inputs.json",
+            "input_manifest_sha256": "7dd00edad58fd796ad8ae68979f97769d44144a734082fea71373efdcb120ea7"
+          }
+        ]
+      },
+      "note": "The original successful compilation did not record a before-command import manifest. Later accepted consumer manifests authenticate this exact retained object. Later manifested compilations of the same source remain distinct object versions. No import manifest is retrospectively attributed to the original command."
+    },
+    {
+      "module": "P_6_2.output_graph_raw_syndrome_cover_verification.AdjacentListEvaluation",
+      "public_source": "lean/P_6_2/output_graph_raw_syndrome_cover_verification/AdjacentListEvaluation.lean",
+      "source_sha256": "3c94f1a41e5b3fdec161bae0e1fecb1977c259a416220ee14e704f243bee027c",
+      "original_producer_record": ".work/agent3/P_6_2/six_symmetry/adjacent_list_generic_retry_audit.json",
+      "original_producer_record_sha256": "0c4c01e9f0b1637cd653eec9aa53de8d7c2550ede9fa8d107a54e198dc42eb70",
+      "original_successful_compiler_record": {
+        "source": "lean/P_6_2/output_graph_raw_syndrome_cover_verification/AdjacentListEvaluation.lean",
+        "source_sha256": "3c94f1a41e5b3fdec161bae0e1fecb1977c259a416220ee14e704f243bee027c",
+        "source_unchanged_during_check": true,
+        "command": [
+          "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+          "-j1",
+          "-R",
+          "/hdd/math/wan-chan-ranks/lean",
+          "-o",
+          "/hdd/math/wan-chan-ranks/.work/agent3/P_6_2/word_swap_olean/P_6_2/output_graph_raw_syndrome_cover_verification/AdjacentListEvaluation.olean",
+          "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_raw_syndrome_cover_verification/AdjacentListEvaluation.lean"
+        ],
+        "exitcode": 0,
+        "started_utc": "2026-10-11T19:56:38.528446+00:00",
+        "checked_utc": "2026-10-11T19:56:42.984770+00:00",
+        "elapsed_seconds": 4.456242322921753,
+        "stdout": "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_raw_syndrome_cover_verification/AdjacentListEvaluation.lean:42:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_raw_syndrome_cover_verification/AdjacentListEvaluation.lean:43:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n'TanukiP62.RawSyndromeCover.CoordinateSwapEvaluation.adjacent_list_at' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP62.RawSyndromeCover.CoordinateSwapEvaluation.adjacent_array_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP62.RawSyndromeCover.CoordinateSwapEvaluation.adjacent_block_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+        "stderr": "",
+        "olean_sha256": "7d28c52410edf70d79aa05bb5fbce6f5950540266a0c7e205d1674377b7c8d30"
+      },
+      "retained_original_object": ".work/agent3/P_6_2/word_swap_olean/P_6_2/output_graph_raw_syndrome_cover_verification/AdjacentListEvaluation.olean",
+      "retained_original_object_sha256": "7d28c52410edf70d79aa05bb5fbce6f5950540266a0c7e205d1674377b7c8d30",
+      "original_before_import_manifest_available": false,
+      "later_authenticated_consumer_version": {
+        "module": "P_6_2.output_graph_raw_syndrome_cover_verification.AdjacentListEvaluation",
+        "source_sha256": "3c94f1a41e5b3fdec161bae0e1fecb1977c259a416220ee14e704f243bee027c",
+        "object_sha256": "7d28c52410edf70d79aa05bb5fbce6f5950540266a0c7e205d1674377b7c8d30",
+        "actual_immutable_source": ".work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/AdjacentListEvaluation.lean",
+        "actual_immutable_object": ".work/agent2/P_6_2/raw_global_assembly/olean/P_6_2/output_graph_raw_syndrome_cover_verification/AdjacentListEvaluation.olean",
+        "consumers": [
+          {
+            "module": "RawPart00172Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00172Accepted.inputs.json",
+            "input_manifest_sha256": "6bfc5d5c51ac4c1046e90675a1960cc43a19f7ed5304600c00b2770711940d94"
+          },
+          {
+            "module": "RawPart00173Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00173Accepted.inputs.json",
+            "input_manifest_sha256": "388628e54d4deebccd7acda91118659061015c5b1a71127398c2e132f1bb9436"
+          },
+          {
+            "module": "RawPart00174Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00174Accepted.inputs.json",
+            "input_manifest_sha256": "4835374beaae167b86a1fe3944e1205f40b065b3a6130e496b0cf0436f9411a3"
+          },
+          {
+            "module": "RawPart00175Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00175Accepted.inputs.json",
+            "input_manifest_sha256": "0681386b1aa1ed2ad230944f0fca94af4f28a7f3c4c3ff3fa562bdd96bf49d9c"
+          },
+          {
+            "module": "RawPart00176Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00176Accepted.inputs.json",
+            "input_manifest_sha256": "0ae3ac875905730ec2d50cbeb2b46c62f77216b5f9e5180769b9979bb3b013c7"
+          },
+          {
+            "module": "RawPart00177Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00177Accepted.inputs.json",
+            "input_manifest_sha256": "ff9c18ff49cd4a7a1a272405b05a517783edddf6874a8ffe68604131e358bfaf"
+          },
+          {
+            "module": "RawPart00178Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00178Accepted.inputs.json",
+            "input_manifest_sha256": "b2c524e3b2fec1b5e1a71ba1eb8a533ff581c6c615fb56cf2bb4cae8158d9c2e"
+          },
+          {
+            "module": "RawPart00179Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00179Accepted.inputs.json",
+            "input_manifest_sha256": "b06f75290c2e98d62c02acc7424c9bc05e49616a15883e4ce9210eca89055a04"
+          },
+          {
+            "module": "RawPart00180Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00180Accepted.inputs.json",
+            "input_manifest_sha256": "fe79d4804b9a9346d53a640bfa6c9d66667fb0fa15c989df8eb248caacc76908"
+          },
+          {
+            "module": "RawPart00181Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00181Accepted.inputs.json",
+            "input_manifest_sha256": "3e4c314d0b74635c2c921c2693cbab74750d0ed5580995743741ed19890e76e2"
+          },
+          {
+            "module": "RawPart00182Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00182Accepted.inputs.json",
+            "input_manifest_sha256": "a8ef54e0f9e1233c970db3014b02c72a345c1d6e275a9f62d211579b4f0acb3e"
+          },
+          {
+            "module": "RawPart00183Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00183Accepted.inputs.json",
+            "input_manifest_sha256": "01c59df2e1eaaba01c4ed7f6153b3859825ab647ef425a497ad012cff660cbd2"
+          },
+          {
+            "module": "RawPart00184Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00184Accepted.inputs.json",
+            "input_manifest_sha256": "5f6200457da4609131c735199002df7dc6308a1818b74806bb70c4789f619880"
+          },
+          {
+            "module": "RawPart00185Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00185Accepted.inputs.json",
+            "input_manifest_sha256": "63845d455f11b1216bc04d9543c08862b93962dd27846b83c67e7ff9aff20b7c"
+          },
+          {
+            "module": "RawPart00186Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00186Accepted.inputs.json",
+            "input_manifest_sha256": "2ed6c9fa13f91907076b894515aa63ad0240ab2151d382f21dfa17de79b8aa4d"
+          },
+          {
+            "module": "RawPart00187Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00187Accepted.inputs.json",
+            "input_manifest_sha256": "7fa6a9b9fcb796d0d14b1403cc73d99c280f56da88f0315b2ccd8ac5e12783be"
+          },
+          {
+            "module": "RawPart00188Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00188Accepted.inputs.json",
+            "input_manifest_sha256": "cf8bb147b151a7374b668959b82e6f6a57eb0ad0df949a744b4855dcd4f441b6"
+          },
+          {
+            "module": "RawPart00189Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00189Accepted.inputs.json",
+            "input_manifest_sha256": "689c3659c9cfa952b48897c32937fda82c3a1071f58136586419acffdad9940c"
+          },
+          {
+            "module": "RawPart00190Accepted",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawPart00190Accepted.inputs.json",
+            "input_manifest_sha256": "5e3ebbe93a7c453da07859d9fef5e6a363d4ced75b21514d31bce4ee589bcd23"
+          },
+          {
+            "module": "RawFamily00AcceptedV2",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawFamily00AcceptedV2.inputs.json",
+            "input_manifest_sha256": "ca8ecd10c66e1abdc87e1a41bb6138e59434e23dddf6c1267c01ca93a3a9abc0"
+          },
+          {
+            "module": "RawAcceptedFramesV2",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawAcceptedFramesV2.inputs.json",
+            "input_manifest_sha256": "46db916b5f9aa66e4bb4e9df48ce0ca81c7d97f57f6ad5c87a3aa3e78b93d949"
+          },
+          {
+            "module": "RawExpectedFrameGetterV2",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawExpectedFrameGetterV2.inputs.json",
+            "input_manifest_sha256": "7dd00edad58fd796ad8ae68979f97769d44144a734082fea71373efdcb120ea7"
+          }
+        ]
+      },
+      "note": "The original successful compilation did not record a before-command import manifest. Later accepted consumer manifests authenticate this exact retained object. Later manifested compilations of the same source remain distinct object versions. No import manifest is retrospectively attributed to the original command."
+    },
+    {
+      "module": "P_6_2.output_graph_raw_syndrome_cover_verification.RawPart00000Accepted",
+      "public_source": "lean/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.lean",
+      "source_sha256": "4bbdbfdfbb0e04e6db1bc5472198232a415d917295a80406457fe5cc01f6e182",
+      "original_producer_record": ".work/agent2/P_6_2/raw_global_assembly/RawPart00000Accepted.audit.json",
+      "original_producer_record_sha256": "b8c2be94e5ec6fc305d1115d5e98295cb5724feedd1520ebbafcae1900d752cc",
+      "original_successful_compiler_record": {
+        "module": "RawPart00000Accepted",
+        "source": ".work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.lean",
+        "source_sha256": "4bbdbfdfbb0e04e6db1bc5472198232a415d917295a80406457fe5cc01f6e182",
+        "source_unchanged": true,
+        "command": [
+          "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+          "-j1",
+          "-R",
+          "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/src",
+          "-DmaxRecDepth=100000",
+          "-DmaxHeartbeats=0",
+          "-o",
+          "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/olean/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.olean",
+          "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.lean"
+        ],
+        "lean_path": "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/olean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/hdd/math/wan-chan-ranks/.work/agent3/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+        "elapsed_seconds": 131.1124926090706,
+        "exitcode": 0,
+        "stdout": "/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.lean:235:71: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.lean:234:4: warning: Unused tactic linter: `change\n  blockCheck (getRawFrame 0) targetLengths[0]! (getNormalizedTarget 0) (rawPart00000Lookup b) = true` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/hdd/math/wan-chan-ranks/.work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.lean:529:34: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n'TanukiP62.RawSyndromeCover.CertificateData.RawPart00000_checked' depends on axioms: [propext, Quot.sound]\n'TanukiP62.RawSyndromeCover.CertificateData.RawPart00000_size' depends on axioms: [propext, Quot.sound]\n'TanukiP62.RawSyndromeCover.CertificateData.RawPart00000_boundary' depends on axioms: [propext, Quot.sound]\n",
+        "stderr": "",
+        "olean_sha256": "ad90a2c865678dcba3569ecc806e4dd21781143847b26a15c5e854e5abff5564"
+      },
+      "retained_original_object": ".work/agent2/P_6_2/raw_global_assembly/olean/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.olean",
+      "retained_original_object_sha256": "ad90a2c865678dcba3569ecc806e4dd21781143847b26a15c5e854e5abff5564",
+      "original_before_import_manifest_available": false,
+      "later_authenticated_consumer_version": {
+        "module": "P_6_2.output_graph_raw_syndrome_cover_verification.RawPart00000Accepted",
+        "source_sha256": "4bbdbfdfbb0e04e6db1bc5472198232a415d917295a80406457fe5cc01f6e182",
+        "object_sha256": "ad90a2c865678dcba3569ecc806e4dd21781143847b26a15c5e854e5abff5564",
+        "actual_immutable_source": ".work/agent2/P_6_2/raw_global_assembly/src/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.lean",
+        "actual_immutable_object": ".work/agent2/P_6_2/raw_global_assembly/olean/P_6_2/output_graph_raw_syndrome_cover_verification/RawPart00000Accepted.olean",
+        "consumers": [
+          {
+            "module": "RawFamily00AcceptedV2",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawFamily00AcceptedV2.inputs.json",
+            "input_manifest_sha256": "ca8ecd10c66e1abdc87e1a41bb6138e59434e23dddf6c1267c01ca93a3a9abc0"
+          },
+          {
+            "module": "RawAcceptedFramesV2",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawAcceptedFramesV2.inputs.json",
+            "input_manifest_sha256": "46db916b5f9aa66e4bb4e9df48ce0ca81c7d97f57f6ad5c87a3aa3e78b93d949"
+          },
+          {
+            "module": "RawExpectedFrameGetterV2",
+            "input_manifest": ".work/agent2/P_6_2/raw_global_assembly/RawExpectedFrameGetterV2.inputs.json",
+            "input_manifest_sha256": "7dd00edad58fd796ad8ae68979f97769d44144a734082fea71373efdcb120ea7"
+          }
+        ]
+      },
+      "note": "The original successful compilation did not record a before-command import manifest. Later accepted consumer manifests authenticate this exact retained object. Later manifested compilations of the same source remain distinct object versions. No import manifest is retrospectively attributed to the original command."
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "status": "HANKEL_FACTOR_LITERAL_MAPPING_PASS",
+  "field": 2,
+  "tensor": "full_polynomial",
+  "dimension": 6,
+  "output_dimension": 11,
+  "rank": 16,
+  "quotient_rows": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      0
+    ]
+  ],
+  "degree_bases": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "tail_slots": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "old_pair_atoms_checked": 576,
+  "factor_bits": 190,
+  "factor_product_states": 1625,
+  "xor_states": 1625,
+  "fresh_variables": 3440,
+  "clauses": 12025,
+  "literals": 32175,
+  "all_ordered_literals_match": true,
+  "factor_entry_cases_checked": 12288,
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/hankel_rank_five_tail_factorization.py": "ce5dbf48606f7ae0bfe12824c15ab46d6025909949d45c45cb2e38dcbe4365aa",
+    "code/P_6_2/audit_hankel_rank_five_tail_factorization.py": "8b759b8aca08249492673cbae5a012609c201b21c6b66bbfc630ef7459ff9733"
+  },
+  "scope": "Exact25row quotient, original pair atoms, factor layout and signed clauses, with authenticated full joint Lean extension retaining all six prior packets; no terminal rank conclusion.",
+  "formal_artifact_sha256": {
+    "lean/P_6_2/hankel_rank_five_tail_factorization/Matrices.lean": "0b621004a6d9fd765ef192575523bb3335c56be53ac63975f012e526e90d890f",
+    "lean/P_6_2/hankel_rank_five_tail_factorization/TailSpan.lean": "e7dc3160215166e7b21f99a5312d18daac01766f1be4055968233afd1a2c4af6",
+    "lean/P_6_2/hankel_rank_five_tail_factorization/Factorization.lean": "4e5aebc85c213203f412ac4c6ee7fa5dee8e16f90718e57da52047e73f69f8cf",
+    "lean/P_6_2/hankel_rank_five_tail_factorization/Packet.lean": "857f0d5c5ef996f8727334963679e4fed4d67bc77b3683c984055cecc71dbd10",
+    "lean/P_6_2/hankel_rank_five_tail_factorization/Complete.lean": "9056d80aa0f84a6ec4466f100e49561384c1a26324ed5e24fb2390ddd85885f9",
+    "lean/P_6_2/hankel_rank_five_tail_factorization/semantics.md": "6349cdb36e9461204da3143422e0b1ada2f041f143fbed65a8801f5fbf50a7b2",
+    "lean/P_6_2/hankel_rank_five_tail_factorization/verification.json": "37886773bcba0a560eb908830ee132310b24fd3470b86bf2f9198810091b483c",
+    "results/P_6_2/rank16/hankel_factor_formal_verification.json": "03b748bf9d6e0c5e3325b8e2200ff07ca9dbee5dd5e8e82c4191a89895181d66",
+    "proofs/P_6_2/hankel_rank_five_tail_factorization/proof.md": "c59407ca4aea6299c346e24154fb6fee9d71ced6b959cddfeb648d26d15b420c",
+    "proofs/P_6_2/hankel_rank_five_tail_factorization/independent_emitter_verify.py": "de72be0abfab67d7cba8404275c5de5d74ab0a4ba0e03bcf0431fa5c3e91aee5",
+    "proofs/P_6_2/hankel_rank_five_tail_factorization/agent4_emitter_review.json": "8c5253d9caf2fe766046eb957042faa3f9857d4ee6b9700ee9f2d8421ce28103",
+    "proofs/P_6_2/hankel_rank_five_tail_factorization/agent4_emitter_review.md": "9753288196624e8b24def456e8bbe250b9fd2c476228224828c61d6c7bfdc3c8"
+  }
+}

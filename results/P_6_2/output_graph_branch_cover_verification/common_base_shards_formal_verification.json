@@ -1,0 +1,1311 @@
+{
+  "started_utc": "2026-10-11T17:28:06.910739+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "scope": "Kernel acceptance of all 64 disjoint actual-word base-mask blocks and all 64 normalization-mask identities. Imported concrete predicates are authenticated separately.",
+  "checks": [
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite00.lean",
+      "source_sha256": "7df090b2d7c6914a24f7c61b83bac2a1c53dc8fc20c4d62d720464be504947a8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite00.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite00.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:06.985561+00:00",
+      "checked_utc": "2026-10-11T17:28:11.366383+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "7003df5e63eb3dda862c657b99519800b96a312f361cea445f7deed7cd945c4f",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_00' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite02.lean",
+      "source_sha256": "f9aae5f37334f6b440088554a691b85328ce8391d21e6ad15377f18095b15d18",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite02.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite02.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:06.984759+00:00",
+      "checked_utc": "2026-10-11T17:28:11.403593+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "2631c2f5d9f886b487cf181020be979441802b85954bb14b5708b71be7cc6793",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_02' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite01.lean",
+      "source_sha256": "47adb14d9d027e31d0cc12d7e7cfada73fa4da01cc28e12fe4e435a44254b314",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite01.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite01.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:06.984367+00:00",
+      "checked_utc": "2026-10-11T17:28:11.574074+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "8e41e468346b9826dee5287985ccc388dd87d5456507ab51b35dd1c33dfffb99",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_01' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite03.lean",
+      "source_sha256": "ca7953745f85113c26dafedfe3764a0548ae3a7bd006abcfab231e0f2712cfbc",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite03.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite03.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:06.989407+00:00",
+      "checked_utc": "2026-10-11T17:28:12.103391+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "ef5d5ab83a18eadc2fe3448f969a87656c2be916ca6e8e28cc0fe3703c7f3724",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_03' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite05.lean",
+      "source_sha256": "bb061dd1c301d046afda16fe48f2651e372cb5ddcf809903d584ae2f911a6394",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite05.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite05.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:06.992211+00:00",
+      "checked_utc": "2026-10-11T17:28:12.104223+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "a326d4d6d93a0a64fec5ff98fb98d0fba23c59f64e91da27f33552be3375ef61",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_05' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite04.lean",
+      "source_sha256": "e6e81990f8c45ecbc9ca58c873da5380a4376012066e0fe96fc526fb5c507521",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite04.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite04.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:06.991355+00:00",
+      "checked_utc": "2026-10-11T17:28:12.173893+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "a10905cd92cf36bcacb17797a761773eff0207cb2cad0796e07fc2efbb72fae8",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_04' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite06.lean",
+      "source_sha256": "ea81efbabf187720201b8c19d9f42d86f0ccc0423dbd1c0f3516a03f4e665c43",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite06.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite06.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:06.993708+00:00",
+      "checked_utc": "2026-10-11T17:28:12.391266+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "8cab111972b3e6edb13a25f3221921c20516dfe42b264e5cd02f2785f1ebcf68",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_06' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite07.lean",
+      "source_sha256": "cf2c4469d1611827c4bbfbb598d204c7014eafd0d537ad3cb06d3f8dc1f89070",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite07.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite07.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:06.998224+00:00",
+      "checked_utc": "2026-10-11T17:28:13.024752+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "33d8b757df6ca2e7ec51233ec6c9186a3f3d054886ea9393950b3ede9b8def27",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_07' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite09.lean",
+      "source_sha256": "8f9820a41e0d4e087aacefdf2a978bc775d791a5e5256c384bf03790c1c9a445",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite09.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite09.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:11.404312+00:00",
+      "checked_utc": "2026-10-11T17:28:17.453626+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "0e66d2092397852c664d8fe80a3985c1c6d8d17b4d46f3758f4a7698237ad39c",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_09' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite08.lean",
+      "source_sha256": "6b12deacc8186ba37f09736d6d421d9f870e746abc4c4869b636f6ccd4d7a8e1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite08.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite08.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:11.367318+00:00",
+      "checked_utc": "2026-10-11T17:28:17.603625+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "af49dcaa2068da0ba7d200dde2210e27eec583fc03a1367cba7195ff8203ef04",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_08' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite10.lean",
+      "source_sha256": "f4f6b48087c8597375baa72fd4b24dbc7568b32c669c1932fe94c9454956ada9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite10.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite10.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:11.574777+00:00",
+      "checked_utc": "2026-10-11T17:28:18.377986+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "d9636d0b436e55a47f51c28aefdbcec39db541da12018a02428ee85035cfb616",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_10' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite11.lean",
+      "source_sha256": "0ad27d65fadbf16a8b470d69fcde711457083bb92d28cf3e9bbb9bf07e7bedfe",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite11.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite11.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:12.104317+00:00",
+      "checked_utc": "2026-10-11T17:28:18.514897+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "40b34dc5e51e5416a14e7d4c8d0af447329cc8caef7e8ce3ebfd8c29069aad10",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_11' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite12.lean",
+      "source_sha256": "8c371ab3a39e721c2796af437a0255f9123476c95a13e82d0746b342425ba8a8",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite12.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite12.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:12.105979+00:00",
+      "checked_utc": "2026-10-11T17:28:19.307434+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "6cf3a1057143e40dfd674388016db827edfc848017c58bf6ccb861079170786c",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_12' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite13.lean",
+      "source_sha256": "1fa38601c0de6ffd13b9539f4b4277c5d2c4c1fd5f1c23902fe441768b13eeb6",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite13.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite13.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:12.174553+00:00",
+      "checked_utc": "2026-10-11T17:28:19.580633+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "bde9e312c80c57d3380a05a580c3a482bd35b3522eead9dce6b840bc1e006616",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_13' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite14.lean",
+      "source_sha256": "81cf49756094dfb62b43b91d66eaaf03a19b0c2ffa77a3be9100c58b938841cb",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite14.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite14.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:12.392074+00:00",
+      "checked_utc": "2026-10-11T17:28:19.989816+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "4837d951829a90a73311b0b1799b0b15619a2a97c5790f22a966a459f14fd83a",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_14' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite15.lean",
+      "source_sha256": "32db3484e54ec159b780e8d3a052fb5e400b4d16d8d03b4ef6669b4dda5c2e2d",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite15.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite15.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:13.025750+00:00",
+      "checked_utc": "2026-10-11T17:28:20.384489+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "865ad2367d0f1ef714327d2aab60e26e25f54e2b7d882ba7d3c31636b5e7ed95",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_15' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite16.lean",
+      "source_sha256": "2d4615d8f47935a4cdcf416d049f1450df6b4adf9870fff5490ffbb260b6a3cf",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite16.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite16.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:17.454652+00:00",
+      "checked_utc": "2026-10-11T17:28:25.275408+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "39acc66c3678d36cd8159f81957b516fe00f76051e0279b231027dd9a2793fd9",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_16' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite17.lean",
+      "source_sha256": "ad6389f325ece37ada016e648bfdaaeea7a229cf4d7dc07384b4ecee79ed4736",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite17.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite17.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:17.604693+00:00",
+      "checked_utc": "2026-10-11T17:28:25.280265+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "18f7cc6934c6c5eb28b0d5aa86a94546cd343c111ca2207e60761934895df079",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_17' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite19.lean",
+      "source_sha256": "f5ed91b76f72c987da36d8a82ccf6f0f428f32b112b1ad8df97317f6b8564495",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite19.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite19.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:18.515700+00:00",
+      "checked_utc": "2026-10-11T17:28:27.061516+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e8e0945e7ee20326922360e010113a67a5fc8ca2a75bc2cd83cbf844f0a35250",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_19' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite20.lean",
+      "source_sha256": "978adf0d6df2c085ea671c7d53524b27527d587e2f8acbb7f98600c988b68cb5",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite20.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite20.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:19.308373+00:00",
+      "checked_utc": "2026-10-11T17:28:28.408234+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "7a24ea12cb02b91dcf4555860326446fcb5a41c6120d1ad8694a915d1e10380f",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_20' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite18.lean",
+      "source_sha256": "dac5f3c0337be6f62fab354b490014ecebb2bfb75d9e132d7b2b37cd6548fabc",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite18.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite18.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:18.378909+00:00",
+      "checked_utc": "2026-10-11T17:28:28.553364+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e5c1eca76116087854a156db9514a913fc4bf56b5abb8ee0b2dbe64292335bde",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_18' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite21.lean",
+      "source_sha256": "734c7627928602d6e1e03c7b6a743f87577431a52bc06c9cc76a865a99dd9a99",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite21.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite21.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:19.581687+00:00",
+      "checked_utc": "2026-10-11T17:28:28.604302+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "9a7aa19f0505da5bc3d205686ed4973ad9efead243c7ab7a1f9f02abb665d29b",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_21' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite23.lean",
+      "source_sha256": "fa71ebb7de12001c0663ecf90202c9b54efed59cf1de1fc8a913011f55c6c179",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite23.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite23.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:20.385524+00:00",
+      "checked_utc": "2026-10-11T17:28:29.644197+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "daefc1ab94c9c84ac0098f51f9d545a3636512b83409f347d96dc2600d2ba497",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_23' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite22.lean",
+      "source_sha256": "7ab9fa8bfbc46200acdc0f0cc799331070bf84c4f6480097064d7667bd07d02f",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite22.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite22.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:19.991115+00:00",
+      "checked_utc": "2026-10-11T17:28:32.032034+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "8e92c1f25e9ef2c55b6196c9665d071a988bc687f90aaeac3a3cfb3c0e8ee8dc",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_22' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite25.lean",
+      "source_sha256": "dc0681d2ba832c9fd5df7edfc20c9475ac59a61883b1868cc6565553752b4157",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite25.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite25.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:25.281334+00:00",
+      "checked_utc": "2026-10-11T17:28:34.996787+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "0bf4686b0ebc539d83eaf00ea357b0d0cbcdf70412212fe50d4d6aead522d8f2",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_25' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite24.lean",
+      "source_sha256": "b43ae4b1e508359e602cd83fefa5eb0676db8abb7b4ad5c845d879c5da545f2f",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite24.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite24.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:25.276871+00:00",
+      "checked_utc": "2026-10-11T17:28:35.255675+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "5df66abcc45647d25a4a44508a51f4f97f87eba7a7c05a42bf471b14cb1239ba",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_24' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite26.lean",
+      "source_sha256": "f3a3d8a42a87020626b6d658eec21957184c1b0b2c41b43b21bdb9ab4e22c20f",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite26.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite26.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:27.062480+00:00",
+      "checked_utc": "2026-10-11T17:28:37.269146+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "6de2a6b9db344347e230403a31a8dbbaada47315afaf2fe094df3ffb810f9cc9",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_26' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite27.lean",
+      "source_sha256": "86ee7e6755e8463a9fd90695f3bea6aea0846f2a7200511606f38a5ebe3c14dc",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite27.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite27.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:28.409419+00:00",
+      "checked_utc": "2026-10-11T17:28:38.714182+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "ac1172b7d955d75661ff564dc4b9d2b31a2bd51dc6535958f2500a40ea00a083",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_27' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite28.lean",
+      "source_sha256": "d0b373ea78f2b0f1ea57aaec42f637005690b897a42d162e7892f17082da2a35",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite28.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite28.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:28.554591+00:00",
+      "checked_utc": "2026-10-11T17:28:39.521636+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "76cad95bea872198c1770363312df5170b211f8d77610d3a58417c7a4a5fbb94",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_28' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite29.lean",
+      "source_sha256": "5ada99f88e4680fa26a6f078a0763bd9f0d7438cef695a3ba1a03a6c0f766210",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite29.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite29.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:28.605086+00:00",
+      "checked_utc": "2026-10-11T17:28:39.900905+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "c4607130cc85c14661e91c9aca84ddca0efb986561624c86b266deb75489d546",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_29' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite30.lean",
+      "source_sha256": "e89cde283cc368360f2fc248640040f43e71fb44f7dd69225cc1f2b9a6b75051",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite30.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite30.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:29.645367+00:00",
+      "checked_utc": "2026-10-11T17:28:40.891618+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "b29c6c99cbe3df7f1012b2605175bd943774b774cd49a46430c359e142046697",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_30' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite31.lean",
+      "source_sha256": "1c07f5d4ff974689a9dc0e392fd98d2e5e7be9463ebfefa8ef00895c5439c914",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite31.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite31.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:32.033188+00:00",
+      "checked_utc": "2026-10-11T17:28:46.361435+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "f5243ebbaf41d7a560b14e40f4c3e846f27c64e866c9faa5d64b3d4b7419c6e5",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_31' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite32.lean",
+      "source_sha256": "a3ae300899be14e0ae942fa5ae58bfdeda56759356e09ea1f18d88e1c083b0db",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite32.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite32.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:34.997912+00:00",
+      "checked_utc": "2026-10-11T17:28:46.986151+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "6b8c2e48f8a0e3c5e59370990b01882922076245fe40b40c2d204951ec589b23",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_32' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite33.lean",
+      "source_sha256": "843d7f9697c272b2be63c5f8c20e8c37f9340856ecbc04d76d53ef0f53f55481",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite33.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite33.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:35.256864+00:00",
+      "checked_utc": "2026-10-11T17:28:47.121988+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "ef8dda6020d88dc337864a72c6578d2452cb2e3023ad6952792edc7cdd04c1de",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_33' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite34.lean",
+      "source_sha256": "748d6bd533136ff29bac01a89fd065514af7a1882b1f2206fd0692dde6dc6178",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite34.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite34.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:37.270427+00:00",
+      "checked_utc": "2026-10-11T17:28:50.039569+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "755a5dbbd5cc53ca8749e7b85af555697491999d83629493c0400970da155254",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_34' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite36.lean",
+      "source_sha256": "1267bb57fceecddae71e200668c07087021771d2656cf194c65b01e85d42d7dc",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite36.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite36.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:39.522987+00:00",
+      "checked_utc": "2026-10-11T17:28:51.889331+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "1b0d1ba56378cadcc070858fd0e75c6be208ded45bcf898048775444683d0e11",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_36' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite35.lean",
+      "source_sha256": "d9cbe973bc0c1d57bdaf55cb129e7d38667ab2bbcd7d5d2704b98cadfab28574",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite35.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite35.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:38.715456+00:00",
+      "checked_utc": "2026-10-11T17:28:51.970244+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "98b61f2cc9ba24938b7776a80450d6e8c33ba09409805880b92729c8848cbc45",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_35' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite37.lean",
+      "source_sha256": "82765fc4059be1ec5a6f248d4a1c62cf89e3162047463f9b3bbf6541e35eabb3",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite37.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite37.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:39.901843+00:00",
+      "checked_utc": "2026-10-11T17:28:52.891991+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "d91fa8e0330c9409a6b7b8540f181f7ff09fb2aab66a1b0415a0eccf8a5261e6",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_37' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite38.lean",
+      "source_sha256": "bfa8bcdf514aa902697b725e08da7dbdd83dd93368716f77acca9b2986728291",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite38.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite38.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:40.892739+00:00",
+      "checked_utc": "2026-10-11T17:28:53.780647+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "0c23af0ccfd4aefe9b9203205d2b339651fe57acd93d228ff1da991b5876114a",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_38' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite39.lean",
+      "source_sha256": "829075a281507ef41dc8edaade7691b046d69e1d845dd3fc405df05c5e1f3ebd",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite39.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite39.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:46.362324+00:00",
+      "checked_utc": "2026-10-11T17:28:59.693713+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "dbe5745efbaa5e247e1d250cdb4e6d0be2bb339cc6a5ecaa1296762446f7e7ca",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_39' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite40.lean",
+      "source_sha256": "83b7f7e2ce4c5445cc8cfd3e6f487396656691e11958655291bddca411bb8fc0",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite40.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite40.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:46.987260+00:00",
+      "checked_utc": "2026-10-11T17:29:00.427022+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "7612001abf925cfa183c8d1b13105fabd4662572de2640a132061eaee8029db3",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_40' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite41.lean",
+      "source_sha256": "2f1e8b313390ba040a3e11b7310b06bdea30d582d9766574d0142051634c6f22",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite41.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite41.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:47.122993+00:00",
+      "checked_utc": "2026-10-11T17:29:00.814645+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "c9e2a31660773f67cd0e1eade03c5e9e421cea7718637f83b2e54945b2914466",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_41' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite42.lean",
+      "source_sha256": "88e985ee580751fa2b4274324eb6c348377754934fa8b5d5749a3a27b0a056fd",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite42.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite42.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:50.041265+00:00",
+      "checked_utc": "2026-10-11T17:29:04.951147+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "294944e129150c56c3b7346d1fa84bd72912ca72b17164a402f556dcad6ac9d1",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_42' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite43.lean",
+      "source_sha256": "01d554cc63947616e78d266b3f668f26e2ab3f0a65d9731e8fdde4f60f861c07",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite43.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite43.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:51.889691+00:00",
+      "checked_utc": "2026-10-11T17:29:07.814400+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e2742ae5fc1dc740383d831db9f7004a2c43c480a76af040bd66f42b7c13b949",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_43' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite44.lean",
+      "source_sha256": "2b7d4fa0f66d63df98c1b77c8ff5daac0207a79dc0a4365742ddc45b42745cd1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite44.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite44.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:51.970496+00:00",
+      "checked_utc": "2026-10-11T17:29:08.540062+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "904cb235c522e53145ec703393af31e1ce36fbd1a38e58232c676eed11363190",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_44' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite46.lean",
+      "source_sha256": "265af20bf5a1fa00a3d6a84f6e87f1f2cdb160bb549094ce1d99917c4f840a4f",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite46.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite46.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:53.782315+00:00",
+      "checked_utc": "2026-10-11T17:29:08.872607+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "02ff21734db1e4bb89a04db227daded162e07ef62d10749f5376cd55c81f2360",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_46' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite45.lean",
+      "source_sha256": "09b84b4e2012016c05083e37241cf45b63926f9d7a74153c0f7a2be9cd050faa",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite45.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite45.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:52.892915+00:00",
+      "checked_utc": "2026-10-11T17:29:09.901552+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "c917ad24a618c349778f5e059e5721478d1f763b1917bc10eed202526e9c755f",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_45' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite47.lean",
+      "source_sha256": "3ec972e8aeefd01f805f40c906ee8c137d5bba2bcaa8531503e54d9b2132f46b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite47.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite47.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:28:59.695284+00:00",
+      "checked_utc": "2026-10-11T17:29:15.092343+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "96130a407306f31bfcaa5125735d21d3ccc70d5f70105b0ef10d37831f7e5010",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_47' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite48.lean",
+      "source_sha256": "4e73fad130b059228e1f7ebfa3867c4b4efe2f7850d3c52db8a77edc3e9287cc",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite48.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite48.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:00.427994+00:00",
+      "checked_utc": "2026-10-11T17:29:16.301226+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "45b0c108a4304402e73833c9d0730d397ef90a64fc1639debcd24143490cdc87",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_48' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite49.lean",
+      "source_sha256": "31056fee8780b67dcff203f4a2eac70ed9f248b00eae1705dc786be4509ee7a7",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite49.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite49.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:00.816182+00:00",
+      "checked_utc": "2026-10-11T17:29:18.098150+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "64937def895b71c40420db82e5428e668d13c9295c33112d95e3b76fde099d45",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_49' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite50.lean",
+      "source_sha256": "c23a05fbfe794c25130c1ba3970c86fe42889e2d649f4dc2fc3f7493fbe06630",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite50.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite50.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:04.952691+00:00",
+      "checked_utc": "2026-10-11T17:29:21.705764+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "fd1c3d9c3e84f4417e57c770ad74607f65f0abf71ef22495fba2110918cfcbac",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_50' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite51.lean",
+      "source_sha256": "6f53a2e74fa5ec2687ce31d4d8827163caba0cfbc96d7b14dcdc94b67a58a403",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite51.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite51.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:07.815602+00:00",
+      "checked_utc": "2026-10-11T17:29:25.352434+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "eaf76adbc2f3645a8eeaebcf3bbc3e78e4ada9b4bd84688dde7608a4a4c66e46",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_51' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite52.lean",
+      "source_sha256": "5e59c6016442e0d1a08e4ab942d8adb73fe55f3560ec432d95a60257446e92e0",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite52.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite52.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:08.541093+00:00",
+      "checked_utc": "2026-10-11T17:29:26.024410+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "a7f963e475de4a1d8dd30a63033e98c5404d31b81ea9a91fe933bec23e234168",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_52' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite53.lean",
+      "source_sha256": "99e1242445399cf91c24e8e426daa4e27d43fca05561cf3ea69b63947c126135",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite53.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite53.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:08.874080+00:00",
+      "checked_utc": "2026-10-11T17:29:26.309883+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "362ce559b29dd82dc3a240d4165311c956b7ca1d86314ae135475bdb5e66a95f",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_53' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite54.lean",
+      "source_sha256": "6ae4e2a87d1c825337d90cfb7021baa4325a925088679cf052715fabfab4143b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite54.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite54.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:09.903028+00:00",
+      "checked_utc": "2026-10-11T17:29:27.787675+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "25bb3c0d86d8b302dd424b53eff7c78deb223394f42141a58f1f8b43ada96e65",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_54' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite55.lean",
+      "source_sha256": "ca07ec20ef3ffcfeaf58b858d1467b9c29f858833017cffefc0bd063d3fc4259",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite55.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite55.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:15.093570+00:00",
+      "checked_utc": "2026-10-11T17:29:32.586296+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e53eb364d246bae123a85958139c014df7d87c705401fcaf630fc1eff40833da",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_55' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite56.lean",
+      "source_sha256": "275840d274360f5d538daf18516fabd68680ca43cb12d6f334736afc7d7505cf",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite56.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite56.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:16.302650+00:00",
+      "checked_utc": "2026-10-11T17:29:34.065913+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "01dfe19c9db7ca62ef31bf0b48e09a08f7379907d0961fcfeb4d16eb41f73d15",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_56' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite57.lean",
+      "source_sha256": "2cd180f5f9d116374fa1e2202121fe146ae65c1877ba26072a99a85647d44ae2",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite57.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite57.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:18.099519+00:00",
+      "checked_utc": "2026-10-11T17:29:35.942250+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "9d9fc395bf6cd9997291665444bb0b16a3a4624a912b35cb76a20af592f7f88c",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_57' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonNormalizationCheck.lean",
+      "source_sha256": "20ae34de4fa9203438246b0e1cb122b8f0a85ff887b3a2dbe8dba0a6906e6d6b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonNormalizationCheck.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonNormalizationCheck.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:34.067487+00:00",
+      "checked_utc": "2026-10-11T17:29:37.730793+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "5d536d700d501722aba1a76e9a2eaa5aaf76b977a6105b69820887c15b2490d4",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.normalization_check' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite58.lean",
+      "source_sha256": "d9b3e45d7a608ae906d2c6e762d4013ad3be0d95534443111fdf13cbe2b5f6c1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite58.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite58.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:22.276176+00:00",
+      "checked_utc": "2026-10-11T17:29:39.791573+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "f0b2deb66180c0ea37030c9148f27703d2b41a1e6a7dc730c0f24feaf8ed9f1b",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_58' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite59.lean",
+      "source_sha256": "2f8bd68b2bfb4d90343fdcf9f4bfcece0c4d2da1b7c2018036af43c94fd0da6a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite59.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite59.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:25.366047+00:00",
+      "checked_utc": "2026-10-11T17:29:43.339269+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "47f6298702c0609fbd8b75fd0f52f0b6cbd97ee3d4543aacbb3f9759da539286",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_59' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite60.lean",
+      "source_sha256": "b706cdb61af5dea2aa0f91c1763ca9167fe0c599af6eeaf3ccba6a224a81bf90",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite60.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite60.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:26.026107+00:00",
+      "checked_utc": "2026-10-11T17:29:44.116061+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "0738c88d86d10ac1810902f9daca0b1ae0205ccc0c5c08f7af8d986825e2f658",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_60' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite61.lean",
+      "source_sha256": "24d5e8c54cbf8f27520f1788acf5a93c937f744497c43249a12bf26a08f780dc",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite61.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite61.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:26.310969+00:00",
+      "checked_utc": "2026-10-11T17:29:45.169618+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "ad2555e96a5d6125f1c4c736677223a700722657bba8e10f9b10e68cf399a933",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_61' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite62.lean",
+      "source_sha256": "98788ee61d2c3f24baab80b88374d3527b15296662d18698aa4ebb22ec7f622e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite62.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite62.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:27.789128+00:00",
+      "checked_utc": "2026-10-11T17:29:46.215257+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "f094ec41871b93c0c1b612637cbb16c640c9efda0701dfbd6c1552ff56e9f20d",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_62' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite63.lean",
+      "source_sha256": "78693bc06cb81ead57ec9db005ed648b0f6fedc4808e9e559c1d6cc55a5fd0d4",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/branch_olean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite63.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CommonBaseFinite63.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:32.611910+00:00",
+      "checked_utc": "2026-10-11T17:29:52.806897+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "917efea9d1bcceb3ebae5e8c737cabe5c96bede19b9f7c19ad5d455a75852c8b",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.CommonMasks.base_block_63' depends on axioms: [propext]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [],
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T17:29:52.811029+00:00"
+}

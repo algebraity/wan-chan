@@ -1,0 +1,67 @@
+{
+  "status": "INDEPENDENT_OUTPUT_PARITY_LINES_LITERAL_REVIEW_PASSED",
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/output_profile.py": "3f5e6c1b9c6f4dee12e5cc440ee311044fdb49c07b60068b0ce3589110038f0e",
+    "code/P_6_2/output_quotient_tail_support.py": "bc91f85be69b0800e63ecbc3d1caae62d027fc527e78faac5372d4807660d53c",
+    "code/P_6_2/output_profile_parity_lines.py": "eba7873e29324e21f521375129a3af98e46940aa0f020bd81de35ec588d32f69",
+    "code/P_6_2/audit_output_profile_parity_lines.py": "33c2c71209011b7d15024c38ebebf04a26210655df278202b38f5253db48265a",
+    "proofs/P_6_2/output_profile_parity_lines/proof.md": "fa16c023a541fa589b1b5b8ee2e324f2e37e1b284be6fbfbfe039e6857c81dfe",
+    "proofs/P_6_2/output_profile_parity_lines/independent_verify.py": "4966ed0c202d1eefd333046272bb48e9be108278f0b8f8a8e774d9e1dfabe7c5"
+  },
+  "anchors": [
+    1,
+    73,
+    146,
+    170,
+    219,
+    255
+  ],
+  "canonical_lines": 748,
+  "anchor_incidence_profile": [
+    735,
+    12,
+    1
+  ],
+  "typed_Lean_pair_count": 748,
+  "typed_Lean_index_fields": 1496,
+  "typed_Lean_pair_array_canonical_sha256": "4fe515e590b17f86725f11dd36b58f19f009c56823e87b4f56d751b525419b2f",
+  "typed_pair_scope_matches_native_word_minus_one": true,
+  "all_full_and_profile_3315_atom_allocations_matched": true,
+  "existing_DAG_XOR_clauses_checked_each_target": 12844,
+  "fresh_variables": 0,
+  "clauses": 38896,
+  "signed_literals": 116688,
+  "calibrations": [
+    {
+      "target": "standalone_profile",
+      "starting_variables": 3471,
+      "unchanged_variables": true,
+      "all38896_ordered_clauses_matched": true
+    },
+    {
+      "target": "standalone_profile",
+      "starting_variables": 4000,
+      "unchanged_variables": true,
+      "all38896_ordered_clauses_matched": true
+    },
+    {
+      "target": "full_formula",
+      "starting_variables": 21203,
+      "unchanged_variables": true,
+      "all38896_ordered_clauses_matched": true
+    },
+    {
+      "target": "full_formula",
+      "starting_variables": 22000,
+      "unchanged_variables": true,
+      "all38896_ordered_clauses_matched": true
+    }
+  ],
+  "all_actual_row_word_line_cases": 191488,
+  "local_XOR_assignments": 8,
+  "generic_analytic_same_assignment_argument_manually_reviewed": true,
+  "new_Lean_closure_or_profile_unsat_claimed": false,
+  "scope": "Native existing-atom/literal and final pair-array binding; enclosing Lean source may still receive proof-format changes before separate formal closure."
+}

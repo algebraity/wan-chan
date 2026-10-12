@@ -1,0 +1,13 @@
+# Independent standalone output-row sorting review
+
+[The independent checker](independent_verify.py) binds the concrete comparator states to the named formal fields, with fresh relative identifiers `d7=1`, `d6=2`, `p5=3`, `d5=4`, `p4=5`, `d4=6`, `p3=7`, `d3=8`, `p2=9`, `d2=10`, `p1=11`, `d1=12`, `p0=13`. It checks all twelve ordered literal blocks at two fresh-variable offsets against the exact XOR, signed AND and ordering clauses. Direct higher-bit equality supplies the independent canonical prefix values. Exhaustive unsigned word pairs confirm comparison by `<=`, including every equality and every pair containing zero.
+
+The addition has 156 variables, 648 clauses and 1,788 signed literals: each adjacent comparator uses seven XOR states, six AND states and eight ordering clauses. The standalone rows address primary variables one through 104, in thirteen little-endian eight-bit blocks. With the necessary output profile, the sorted instance has 3,471 variables, 144,688 clauses and 1,246,317 signed literals.
+
+The formal permutation argument transports each entire primary row and its complete 247-state parity block together. Every mask's activity is unchanged, and every requested subset maps bijectively to a subset of the same size. Sorting the thirteen distinct position indices therefore preserves all 255 complete cardinality families even when row values repeat. New comparator states are reconstructed from the sorted rows. There is no nonzero or distinct-value assumption.
+
+The independent check authenticates both [the formal release](../../../lean/P_6_2/output_profile_row_sorting/verification.json) and [the separate complete compilation audit](../../../results/P_6_2/output_profile_row_sorting/formal_verification.json), each covering all 77 transitive repository modules with matching current source and object hashes. Reported theorem dependencies contain only the three standard axioms. Exact hashes, scopes and native timestamps appear in [the review record](agent4_review.json).
+
+`sorted_exists_iff` preserves standalone profile existence. Composing it with ordinary-formula projection proves that every ordinary full-polynomial formula of length at most sixteen supplies a sorted profile. This concerns the standalone output condition; it introduces no additional ordering of full-formula input factors and provides no tensor reconstruction from a profile model. A checked profile refutation remains necessary for a resulting rank lower bound.
+
+Reproduce with `python3 proofs/P_6_2/output_profile_row_sorting/independent_verify.py` from the repository root. Only the numeric review record is written.

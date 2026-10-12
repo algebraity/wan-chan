@@ -1,0 +1,33 @@
+{
+  "started_utc": "2026-10-11T13:15:35.288317+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_2/rank_17_upper_bound/Witness.lean",
+      "source_sha256": "e628016af9f56bc002a872fde852226410cfe4d1ccb5d9b742f5f8fcfade4fd1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/P_6_2/olean/P_6_2/rank_17_upper_bound/Witness.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/rank_17_upper_bound/Witness.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:15:53.476920+00:00",
+      "checked_utc": "2026-10-11T13:15:58.070047+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "5b848a133586d74bb4973c479ffb8b059ef711edeb66ae3a98912e4d755f82f5",
+      "stdout": "'TanukiP62.Upper17.coefficients_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Upper17.all_products' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Upper17.genuine_products' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Upper17.ordinary_rank_at_most_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [],
+  "scope": "Literal ordinary seventeen-term coefficient and genuine full polynomial upper bound only; all396 actual ZMod2 identities kernel checked.",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T13:15:58.072568+00:00",
+  "dependency_audit": "../encoding_semantics/verification.json",
+  "dependency_audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd",
+  "literal_witness": "proofs/P_6_2/rank_17_upper_bound/witness.json",
+  "literal_witness_sha256": "54e4974c724891d737bacda724e5997b6f5d2af67c9133ce3f167b31a2789f25"
+}

@@ -1,0 +1,40 @@
+{
+  "status": "CURRENT_CONDITIONAL_FIXED_PROFILE_CNF_REPRODUCTION_PASSED",
+  "historical_reconstruction": "results/P_6_2/fixed_output_profile/reconstruction.json",
+  "historical_RAM_verification": "results/P_6_2/fixed_output_profile/independent_ram_verification.json",
+  "historical_public_source_sha256": {
+    "code/C_6_2/rup_check.cpp": "a03b389a57b486bb5d03ed810d12195b9dc23e14ba0081d153a9d4e70e7b35e1",
+    "code/C_6_2/stream_verify.py": "197f1977f2d10de74b0c5f0f343d6e766855208b84de0f44f6893dc24d8ae663",
+    "code/P_6_2/verify_fixed_profile_ram.py": "f05f894cbefacaaa131c8d773b2ae6586c76ae9cc7c8136b661b128511b4222a",
+    "code/P_6_2/fixed_output_profile.py": "090dc8f5cf0d801b4b5d010c22a8720387ddf4550b0e84f6b2cfbc671481a19a",
+    "code/T_6_2/replay_cadical.cpp": "c3fc64fbb39bdb5c2cb46db35cd87a2d61c5b1c4934193359c7ff884a7679c98",
+    "code/P_6_2/reconstruct.py": "262a3f97705e81e1331dbdc364bb58b400735883cc0987e6db7e63122fc94d66"
+  },
+  "current_public_source_sha256": {
+    "code/C_6_2/rup_check.cpp": "a03b389a57b486bb5d03ed810d12195b9dc23e14ba0081d153a9d4e70e7b35e1",
+    "code/C_6_2/stream_verify.py": "197f1977f2d10de74b0c5f0f343d6e766855208b84de0f44f6893dc24d8ae663",
+    "code/P_6_2/verify_fixed_profile_ram.py": "f05f894cbefacaaa131c8d773b2ae6586c76ae9cc7c8136b661b128511b4222a",
+    "code/P_6_2/fixed_output_profile.py": "090dc8f5cf0d801b4b5d010c22a8720387ddf4550b0e84f6b2cfbc671481a19a",
+    "code/T_6_2/replay_cadical.cpp": "c3fc64fbb39bdb5c2cb46db35cd87a2d61c5b1c4934193359c7ff884a7679c98",
+    "code/P_6_2/reconstruct.py": "97c14df14289afa4540a1b38796e78a4f7fa4ec7fdc77af12e2d02c237d695d2"
+  },
+  "changed_shared_generator_sources": [
+    "code/P_6_2/reconstruct.py"
+  ],
+  "original_epoch": 11,
+  "variables": 21268,
+  "clauses": 326025,
+  "conditional_cnf_sha256": "5a1b5e04b612ee4926d4702318f76624265b0f1ef3b850b26f82c7296655364e",
+  "profile_columns_kernel_selected_indices_and_fixed_units_unchanged": true,
+  "historical_records_rewritten": false,
+  "artifact_sha256": {
+    "results/P_6_2/fixed_output_profile/parent_manifest.json": "665dc5bc46a5d9893339007e11c802fbc875eb5dc9bfca201ecd194e2eb5998f",
+    "results/P_6_2/fixed_output_profile/reconstruction.json": "7a406f1fe9aa4d0632a5366ddcef50af7756eebb5087a99ec4b9f6111c9a98f2",
+    "results/P_6_2/fixed_output_profile/independent_ram_verification.json": "8dd69cad8c258fc6735d5abcded73baecf4b3e77e9f4d687552900479d983520",
+    "results/P_6_2/output_profile/profile_columns.json": "9cebaa30390b3d250a093e40e5a4b9595592c011887c522686c4173988e9827e",
+    "code/P_6_2/fixed_output_profile.py": "090dc8f5cf0d801b4b5d010c22a8720387ddf4550b0e84f6b2cfbc671481a19a",
+    "code/P_6_2/verify_fixed_profile_current_reproduction.py": "e49b672f6e17dd87a09d4959e128d24f4729e35c59bdf9b4d0597d5792046651"
+  },
+  "new_compiler_solver_or_proof_replay_launched": false,
+  "scope": "Reproduce the same explicitly restricted conditional CNF after a shared generator extension. Historical RAM proof acceptance remains its unchanged record. This does not exclude every formula with the profile and gives no ordinary rank lower bound."
+}

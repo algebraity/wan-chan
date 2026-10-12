@@ -1,0 +1,65 @@
+{
+  "status": "MATHEMATICAL_PUBLICATION_BRIDGE_CHECKED",
+  "algebra": "T_6_2",
+  "ordinary_rank": 14,
+  "scope": "Publication projection; mathematical proof and external refutation evidence unchanged",
+  "historical_hash_meaning": "Old raw commitments authenticate privately archived original bytes, not current public files at the same paths.",
+  "current_hash_meaning": "New publication digests authenticate the public projections; canonical mathematical digests agree between original and public JSON values.",
+  "canonical_serialization": "UTF8 JSON of mathematical projection, sorted keys, compact separators, no final newline",
+  "legacy_decisive_worker_meaning": "Reproducible CaDiCaL seed index; retained alongside decisive_seed for existing replay readers, never a process identifier.",
+  "all_original_bytes_archived_privately": true,
+  "historical_audit_bytes_unchanged": true,
+  "compiler_or_solver_replayed_for_projection": false,
+  "new_rank_claim": false,
+  "records": [
+    {
+      "path": "results/T_6_2/rank13/status.json",
+      "historical_raw_sha256": "b6f2007c4b44a32745eb38747923414b0c94ec0100286095cdc6aef4be7191fc",
+      "publication_sha256": "5259c77b6078e4044305c26acef5be42abc0a5b7c175da7eef1774ad42778a79",
+      "canonical_mathematical_sha256": "4bec28dffafd630df386e2d6215f34ef52c936efac9bd0634ef90e57516e0ee0",
+      "equality_check": "EXACT_JSON_MATHEMATICAL_PROJECTION",
+      "historical_bindings": [
+        {
+          "audit": "results/T_6_2/rank13/independent_verification.json",
+          "audit_sha256": "f864425b574feb4b8d31ba086c5ea9e07d81b5369480fc046a31ab86a85da5cb",
+          "historical_hash_locations": [
+            "$.search_manifest_sha256"
+          ]
+        },
+        {
+          "audit": "results/T_6_2/rank13/independent_ram_verification.json",
+          "audit_sha256": "6468f8677bba783cba267b3311df1b729115e83b61b766c6d02aa7159e9c66c4",
+          "historical_hash_locations": [
+            "$.search_manifest_sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "results/T_6_2/SUMMARY.md",
+      "historical_raw_sha256": "5b55cb4bdd2b896668256c3ed24a06b151c6a523e1110b8cb42a1749b078c8fd",
+      "publication_sha256": "2ee6388378e182811668950b2ddee7ef123785f9b18d08d6700dcdb1ecda00a2",
+      "canonical_mathematical_sha256": null,
+      "equality_check": "EXACT_APPEND_ONLY_PUBLICATION_BRIDGE_LINK",
+      "historical_bindings": []
+    }
+  ],
+  "cnf_reconstruction_checks": [
+    {
+      "status": "EXACT_RECONSTRUCTION_CHECKED",
+      "variables": 11028,
+      "clauses": 207651,
+      "base_cnf_sha256": "26b384997fb39f3b68971238fa7b98fc1e7f7bd28615f7b95204e214219d46d8",
+      "cnf_sha256": "7e4a01ea368fbbe65117afb512ee105d3046b3529cb2ce73966c7b53f754946e"
+    }
+  ],
+  "verifier_artifact_sha256": {
+    "code/C_6_2/publication_projection.py": "9b3cf5284d289fbf1a1663a39ea05c4e6c8378006847f50098fb20e44cd8908c",
+    "code/T_6_2/verify_publication_projection.py": "2b1d2c83c8c873463fbe83c0e3f20752089008fcec272756cb98ea2e653dffec"
+  },
+  "unchanged_mathematical_artifact_sha256": {
+    "results/T_6_2/rank13/independent_verification.json": "f864425b574feb4b8d31ba086c5ea9e07d81b5369480fc046a31ab86a85da5cb",
+    "results/T_6_2/rank13/independent_ram_verification.json": "6468f8677bba783cba267b3311df1b729115e83b61b766c6d02aa7159e9c66c4",
+    "results/T_6_2/rank13/final_manual_audit.json": "4521d515d0777d21a25584df8738fed5e276ed3adf77969155cf6338ff59adf5"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PREFIX_REFINED_PROFILE_LITERAL_MAPPING_PASS",
+  "primary_variables": 128,
+  "variables": 4236,
+  "clauses": 430961,
+  "signed_literals": 3760452,
+  "sign_preserving_shift": 24,
+  "old_clauses_checked": 183584,
+  "shifted_literal_occurrences_checked": 1363005,
+  "old_actual_tail_flags_checked": 3315,
+  "old_shifted_XOR_clauses_checked": 12844,
+  "fresh_prefix_DAG_variables": 741,
+  "new_clauses_checked": 247377,
+  "conditional_scopes_checked": 342,
+  "all_ordered_literals_match": true,
+  "cnf_sha256": "71a7492fdfa847adc1adb694c78c0b9b24c0cd0fd120905fa31593c8ed7ea419",
+  "sources_sha256": {
+    "code/P_6_2/audit_prefix_refined_output_profile.py": "c0123cb151ada74f0524192e62fa74fc9b7d49fc76442f08bdea67d3fe9efcd4",
+    "code/P_6_2/prefix_refined_output_profile.py": "04bd7a99ccbecad479f6f0e07d9290b619a50fba5f5cd23e64e19d73a947ed87",
+    "code/P_6_2/all_prefix_conditional_output_support.py": "c26ee534ba0902c74177bf6ba90554258137e36d84ff905e9fb98d1bbd055914",
+    "code/P_6_2/output_profile.py": "3f5e6c1b9c6f4dee12e5cc440ee311044fdb49c07b60068b0ce3589110038f0e",
+    "code/P_6_2/output_quotient_tail_support.py": "bc91f85be69b0800e63ecbc3d1caae62d027fc527e78faac5372d4807660d53c",
+    "code/P_6_2/profile_row_sorting.py": "dff259b4607518ab521dc5e9881ff5def4ff9a66d1d54b6757e9f4f3288c21c8",
+    "code/P_6_2/output_profile_parity_lines.py": "eba7873e29324e21f521375129a3af98e46940aa0f020bd81de35ec588d32f69",
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "proofs/P_6_2/all_prefix_conditional_output_support/certificate.json": "b92a47f27ab2ea7e996c334157d5dd020032e7dde13ff9d30f3434ecb8a774a6"
+  },
+  "scope": "Exact necessary prefix-profile allocation; full ordinary-formula projection and finite minor Lean verification are separate requirements"
+}

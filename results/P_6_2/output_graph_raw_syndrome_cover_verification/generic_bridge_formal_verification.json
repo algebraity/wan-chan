@@ -1,0 +1,41 @@
+{
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lean_resource_options": {
+    "maxRecDepth": 100000,
+    "maxHeartbeats": 0
+  },
+  "audit_kind": "Authenticated collection of accepted kernel compilation transcripts",
+  "started_utc": "2026-10-11T17:29:57.459218+00:00",
+  "stopped_utc": "2026-10-11T17:29:59.074320+00:00",
+  "published_utc": "2026-10-11T17:31:22.854396+00:00",
+  "scope": "The listed mathematical Lean source closure and exact compiled objects. These modular theorems do not certify finite census or full failed-tree acceptance and do not alone establish a tensor-rank bound.",
+  "root_sources": [
+    "lean/P_6_2/output_graph_raw_syndrome_cover_verification/Cover.lean"
+  ],
+  "checks": [
+    {
+      "source": "lean/P_6_2/output_graph_raw_syndrome_cover_verification/Cover.lean",
+      "source_sha256": "cc3e2ac74f9ef7c3540dc5c52272b09c79af536afba66d16dcaa0e4a415e1284",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/P_6_2/olean/P_6_2/output_graph_raw_syndrome_cover_verification/Cover.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_raw_syndrome_cover_verification/Cover.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T17:29:57.459218+00:00",
+      "checked_utc": "2026-10-11T17:29:59.074320+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "7ccb3f293e5430aed8f4277b0b5f7d12bf97d09927a5be87697e06ad65e28afc",
+      "stdout": "'TanukiP62.RawSyndromeCover.exhaustive_list' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.RawSyndromeCover.exhaustive_function' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.RawSyndromeCover.choice_domain_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.RawSyndromeCover.choice_domain_member' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.RawSyndromeCover.exhaustive_choices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.RawSyndromeCover.transport_of_exhaustive_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "compilation_provenance": "Kernel compilation transcript retained in this collection"
+    }
+  ],
+  "reused_compilations": [],
+  "status": "CHECKED"
+}

@@ -1,0 +1,9 @@
+# Formal binding of actual output-kernel factor normalization
+
+The [binding verifier](../../../code/P_6_2/verify_output_kernel_factor_binding.py) authenticates two successful 116-module dependency closures and the exact [native literal evidence](agent4_review.json). The [record](agent4_formal_binding.json) binds every current source and object. Reported axioms are only `propext`, `Classical.choice` and `Quot.sound`; no compiler or solver was launched by this binding check.
+
+The actual output matrix uses precisely degrees one through eight at the thirteen tails. Its rank eight and the actual identity `D * X = 0` follow from the existing circuit and three-evaluation packet. The quotient construction supplies a full-rank five-dimensional output syndrome map and factors the unchanged actual quotient through it. A strictly increasing actual syndrome-column basis makes the selected coordinate minor the identity and the selected factor columns equal the corresponding actual quotient columns. The actual quotient and left factor may have smaller rank, including zero; no independence of selected quotient columns is assumed.
+
+The forty gate chains express exactly `Z * X = 0`, using 520 products, 440 XOR states and forty final equalities. The strict guards exclude adjacent equal selector indices. The complete reselection retains all formula primaries, pre-Hankel states and old first quotient XOR entries, while allowing the factor bits, selectors and dependent factor states to change. It restores all older selected-coordinate, avoidance and nonzero quotient/factor clauses simultaneously. The full joint theorem is equivalent to the ordinary polynomial-product bound at most sixteen.
+
+The new addition has 960 variables, 3,452 clauses and 9,184 signed literals. The earlier eighteen nonzero-column clauses remain a separate packet. No pending finite code classification, rank-minimality premise or new tensor-rank conclusion is used.

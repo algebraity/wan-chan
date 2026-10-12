@@ -1,0 +1,202 @@
+{
+  "started_utc": "2026-10-11T13:34:54.148688+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_2/monomial_input_tail_support/Packet.lean",
+      "source_sha256": "cb1089197a1511d4102d51e8dd7d292a56b10cbe8853df5e39e4000ad843c41a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/P_6_2/olean/P_6_2/monomial_input_tail_support/Packet.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/monomial_input_tail_support/Packet.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:34:54.188969+00:00",
+      "checked_utc": "2026-10-11T13:34:57.538053+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "c6b840efa2cccc2ca3ed32a42bfc6887768f186b372973a21bdc0da5f9adeb09",
+      "stdout": "'TanukiP62.MonomialTail.monomial_prefix_activity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.MonomialTail.same_assignment_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/monomial_input_tail_support/Complete.lean",
+      "source_sha256": "a0e2cc5f7dbc9905d853a3f782e41ab3ecf17dcea1c83f6c32e2495848022788",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/P_6_2/olean/P_6_2/monomial_input_tail_support/Complete.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/monomial_input_tail_support/Complete.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:34:57.539465+00:00",
+      "checked_utc": "2026-10-11T13:35:00.500787+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "0c50ac43627bc6ddd872a5306ca624a063aef92403dc74299321066551cf778c",
+      "stdout": "'TanukiP62.MonomialTail.joint_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.MonomialTail.ordinary_polynomial_bound_iff_joint' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/P_6_2/encoding_semantics/Polynomial.lean",
+      "source_sha256": "366b0b4006f6a2e09d89e9ded864a29c8bc0a43fa33571aaaa2d9aff2e9d00d5",
+      "olean_sha256": "583ccce993d546ba855fce6f0a747ba99a5f5583819a9efd1170e6c41c857403",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/BooleanField.lean",
+      "source_sha256": "4187025034cc4aef6c75304934cb2ca4f753528eab535df8934aec50191761a6",
+      "olean_sha256": "4334d9c7cb77da86d43e030bdd09a23424500bb000a789b0f0cf28bc3e8dab71",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Gates.lean",
+      "source_sha256": "c0899bc9657cd0a4095c9dbf78c60d0b33f7025167735fd7212cf68ebe957a5e",
+      "olean_sha256": "b8b13f7e55d59df7cb9efd77d14b993da68c45d6ef249a66bebc231a13c69001",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Parity.lean",
+      "source_sha256": "b1cd57248d716f21921497adaee6f84fc77620c304cea797162e637c63515626",
+      "olean_sha256": "40a794da7608250506a79c0634da7e97638ce269a3926cde4bcd031dd1f9b868",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Circuit.lean",
+      "source_sha256": "65f53460399f625ab8223074c4c72daef32d51eaa1b04e8de45ee26cd53fa4b5",
+      "olean_sha256": "87be339cd2a7830dfe5325e30b389a024393673cea21e3ba01e68dab500a867d",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/ZeroPadding.lean",
+      "source_sha256": "894b047b448334848c99a21a4dfd88e9da26cea4a3246c86edb5381ddd34137f",
+      "olean_sha256": "68228420bd33c5dab5c2d8b45f7a2a081a20e9cfdc56f87491fa534d02a2092b",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/LinearForms.lean",
+      "source_sha256": "deebf2d6f1497a4caf0e418e7a15371dbf1cd5d3c16bf073558321f380d20a34",
+      "olean_sha256": "08c736470568d09c127c3b4c496834f3d25df000fb7698bd381532da02e3f29a",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Complete.lean",
+      "source_sha256": "bd09cfdce5ec89f2e139563460b54cc8dce57d842a4d36ca4e5900a91eae95ca",
+      "olean_sha256": "e7e4c461cd06dc16fb8bfc767d88a9453339be58e04c8a2d3948f258086b1cd8",
+      "audit": "lean/P_6_2/encoding_semantics/verification.json",
+      "audit_sha256": "cb3cd08b422aaed541b1ccf01a3b0aadc4d53b18cc433386555b443e62e8f3bd"
+    },
+    {
+      "source": "lean/P_6_2/nonzero_input_contraction_weights/Support.lean",
+      "source_sha256": "e46dc5599c357775c9a59add317fa82389ae249fdf74606734549d15a442d644",
+      "olean_sha256": "f4cfd807ec6523619634f907e5c2ee786ed6d9fbc5a6fe44efb559fb48d3ce00",
+      "audit": ".work/agent3/P_6_2/support_foundation_check.json",
+      "audit_sha256": "c19ccbed0284ffb43014347eb017bd3efd7b512c0d58e673d9d1a0fadff40d2d"
+    },
+    {
+      "source": "lean/P_6_2/support_averaging_lower_bound/Averaging.lean",
+      "source_sha256": "a0807cf73407f0da7c663e6808a2d62f27c6d6ed2bcecc815d0f93fd4dbafeac",
+      "olean_sha256": "5b06d4edc55c979c0bb9ea4319337b9820cd0dc4916510fd4a3d10ecee652e7b",
+      "audit": ".work/agent3/P_6_2/support_foundation_check.json",
+      "audit_sha256": "c19ccbed0284ffb43014347eb017bd3efd7b512c0d58e673d9d1a0fadff40d2d"
+    },
+    {
+      "source": "lean/P_6_2/three_evaluation_product_normalization/Exchange.lean",
+      "source_sha256": "0a65327b71a5cdc278847056dd966dcfddeabacde338839c20393214297cbc62",
+      "olean_sha256": "76e3b9605ef48188a99cbf9573068798698a6bb766cdcae256cd8d4577bebc92",
+      "audit": "lean/P_6_2/three_evaluation_product_normalization/verification.json",
+      "audit_sha256": "b291108cb9065e73f7a1b73854831c8b7409fca2167bad5bb2fb5f18fbbebe83"
+    },
+    {
+      "source": "lean/P_6_2/three_evaluation_product_normalization/Prefix.lean",
+      "source_sha256": "a6765d4f82c8a2071f72c4bc3e2861420832016b1893622c39402ef4ee722445",
+      "olean_sha256": "6f9a6f5c0e93fa00b103025c217132fb248110465a605b5cb1dd92a7e0dcde37",
+      "audit": "lean/P_6_2/three_evaluation_product_normalization/verification.json",
+      "audit_sha256": "b291108cb9065e73f7a1b73854831c8b7409fca2167bad5bb2fb5f18fbbebe83"
+    },
+    {
+      "source": "lean/P_6_2/three_evaluation_product_normalization/Shape.lean",
+      "source_sha256": "6c50e4ab2a81a22059899a96c52297a67ecc1413a99d2f29ba1257337e30a5b1",
+      "olean_sha256": "d98602b1ec24a12a9417d3779d487c0d7b93aa659c563afe5e8f064af577af61",
+      "audit": "lean/P_6_2/three_evaluation_product_normalization/verification.json",
+      "audit_sha256": "b291108cb9065e73f7a1b73854831c8b7409fca2167bad5bb2fb5f18fbbebe83"
+    },
+    {
+      "source": "lean/P_6_2/three_evaluation_product_normalization/Middle.lean",
+      "source_sha256": "172dffc4f1ee5fe08feb1500248cdcd5fa5b8e833e711c4f30a7afbee434d681",
+      "olean_sha256": "e94ac00feae8fa71f0908d7b46ef6e4da4fef5b2c0232c5bfce1ae10a32fada4",
+      "audit": "lean/P_6_2/three_evaluation_product_normalization/verification.json",
+      "audit_sha256": "b291108cb9065e73f7a1b73854831c8b7409fca2167bad5bb2fb5f18fbbebe83"
+    },
+    {
+      "source": "lean/P_6_2/three_evaluation_product_normalization/Packet.lean",
+      "source_sha256": "d41782749afe7dc14043233c5df439be65d181d0d44d15c9772edc35213f5b58",
+      "olean_sha256": "903475ebd3b5b357104e83314abcd8d3d14324927a0299ab5f13a5cc29523560",
+      "audit": "lean/P_6_2/three_evaluation_product_normalization/verification.json",
+      "audit_sha256": "b291108cb9065e73f7a1b73854831c8b7409fca2167bad5bb2fb5f18fbbebe83"
+    },
+    {
+      "source": "lean/P_6_2/nonzero_input_contraction_weights/Tail.lean",
+      "source_sha256": "6b2d6d4b293bebe3d6f53b96fef87d19e0d42add8ed7fcae9a664da711ef9dac",
+      "olean_sha256": "108c9e4f68f528fc014eb8400ec3236a30907b21ec09cc3f3c2305c9394a3874",
+      "audit": ".work/agent3/P_6_2/point_tail_checked.json",
+      "audit_sha256": "ee86142e00d798a3de2dbf615a0f4081611ec7da092e22b30dab0d475d45d7e1"
+    },
+    {
+      "source": "lean/P_6_2/tail_sorting/Sorting.lean",
+      "source_sha256": "0dae463a8b9d8a6e9ed5b6df057a96a624d1e07520296a9a7d57bb93d5387f31",
+      "olean_sha256": "0cc59e40e47fd829729aa7bc4052009fe8673c54ea2c7c4a32c935ead2d90e2b",
+      "audit": "lean/P_6_2/tail_sorting/verification.json",
+      "audit_sha256": "21dc31eda8d41cbed246c27f616be72122f77ec9341d341e55776a8558d04c9a"
+    },
+    {
+      "source": "lean/P_6_2/tail_sorting/Shape.lean",
+      "source_sha256": "b77cb0bd622e37bcc6052165dc8ae2036e4313f41373a291ed032610a177ccdc",
+      "olean_sha256": "7a749871233a3f4b5520c7c4c02ab37acd9401b049e8f6c67d8bc487e74d37fd",
+      "audit": "lean/P_6_2/tail_sorting/verification.json",
+      "audit_sha256": "21dc31eda8d41cbed246c27f616be72122f77ec9341d341e55776a8558d04c9a"
+    },
+    {
+      "source": "lean/P_6_2/tail_sorting/Comparator.lean",
+      "source_sha256": "40450cd2d5f9c965fafb90e56e22da7bef94b5779b6710c432b407c465f5021a",
+      "olean_sha256": "9d99442d78398fb20ba559e91961540d65157b6c58d44175b6de4ef7d447303d",
+      "audit": "lean/P_6_2/tail_sorting/verification.json",
+      "audit_sha256": "21dc31eda8d41cbed246c27f616be72122f77ec9341d341e55776a8558d04c9a"
+    },
+    {
+      "source": "lean/P_6_2/three_evaluation_product_normalization/Complete.lean",
+      "source_sha256": "c46ec76487d4f8515a32d49d18a8f67a3236ae0a27f8ed78db80e1c4e9c16945",
+      "olean_sha256": "373cc2341dc1ae1d424f8acd8a8edd392ac4ac0c4cecf34ead73db39e77bea94",
+      "audit": "lean/P_6_2/three_evaluation_product_normalization/verification.json",
+      "audit_sha256": "b291108cb9065e73f7a1b73854831c8b7409fca2167bad5bb2fb5f18fbbebe83"
+    },
+    {
+      "source": "lean/P_6_2/tail_sorting/Packet.lean",
+      "source_sha256": "fd23e4c0e24829931f08e1a7710fda48be6b0fff11b2116e12fc8a0bb6eaef4b",
+      "olean_sha256": "8d55fe04732cec0bc4ebf2d876a802ac736b07c739660d2147f2e0c8f666d257",
+      "audit": "lean/P_6_2/tail_sorting/verification.json",
+      "audit_sha256": "21dc31eda8d41cbed246c27f616be72122f77ec9341d341e55776a8558d04c9a"
+    },
+    {
+      "source": "lean/P_6_2/tail_sorting/Complete.lean",
+      "source_sha256": "6ffd2ab8d904042be164ec58aaadf5df5448e95e5b354adc17d37392fcef72b0",
+      "olean_sha256": "9d361665b9cb40a20c61f9b5437b8de2d209776643d602463bd467a1a45a2d0a",
+      "audit": "lean/P_6_2/tail_sorting/verification.json",
+      "audit_sha256": "21dc31eda8d41cbed246c27f616be72122f77ec9341d341e55776a8558d04c9a"
+    }
+  ],
+  "scope": "Mathematical Lean sources and objects; executable numbering remains a separately reviewed implementation",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T13:35:00.501602+00:00"
+}

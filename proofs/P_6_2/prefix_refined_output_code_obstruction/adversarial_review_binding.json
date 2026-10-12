@@ -1,0 +1,66 @@
+{
+  "status": "ADVERSARIAL_MANUAL_MATHEMATICAL_REVIEW_NO_GAP_IDENTIFIED",
+  "artifact_sha256": {
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/adversarial_mathematical_review.md": "4dcb521c58845a67230fb673397dad4a15091810857ea0f27a17e30630c6d905",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/proof.md": "10e5f71fb54914d237793dc4d114976579251f99d4513a8a956bb5d6bf3a9788",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/classification.json": "47cb3defc92c56dc5d4b37b2dc8a3f49b0119d028d865b370776c8aa0d26250a",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/embedding_trees.txt": "f608c1ade15355f23c00a077101e2b02deab31070a1bd258dd67c914a16a0456",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/check_embedding_trees.cpp": "27376b6b9687a4e7910b9c2b790d1503c6186e9562694a20dcdca024df72facc",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/verify.py": "cc9b9548614cdcd8a3a2a777471e4ef8a1ceacb9613e101857069c8cd506a698",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/independent_census.cpp": "0894a97d266d188e7789ca9c8e5bb232c812029e1224109a780144566430c679",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/independent_classification_verify.py": "cd3a2945a6898b80e0d79bfda57dbc4640438adc839249d92a6b834ddfb9778b",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/independent_tree_binding.py": "3c9b8020ff01d3dd1fa1832ddc2fc620d18009221a33950810f05ff99d6d0934",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/reproduce_final_classification.py": "9c5b705c813f13eb80811aa683c252cd67f5d547668af772579f4572f0f320bc",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/agent4_classification_review.json": "2cb4602a7c35e63f5638f2b0d672a132ef610d6da512df15854e9e1a76555c81",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/agent4_final_classification_reproduction.json": "964c8ffaccff302bba3bc31a325ac99b39596e3a11356a387c8a1208ee49a7bb",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/agent4_final_proof_binding.json": "bfd334b7a6d9c013fcba3c3f542c6b6a7f9e67977ca18ea0c4f9d3e3e73c5a7e",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/agent4_tree_review.json": "5e90c9590babb4e9f483d62654e7e0b5a39333325655040da3e2dab36c9dcc32",
+    "proofs/P_6_2/thirteen_syndrome_normalization/proof.md": "7e5e2218c5414b8aaa4d7affd93a821ca660ca390e87d4119e316cb1d3f3fcf7",
+    "proofs/P_6_2/prefix_refined_output_code_bridge/proof.md": "4ce1c81bf83009228f29a2e87da8aecd54b405b705d423b2ea40013722341643",
+    "proofs/P_6_2/output_graph_six_symmetry_normalization/proof.md": "51a228e2ddd5298add763adf4c1ae639c451532f053c6b01f2718925c6e39235",
+    "proofs/P_6_2/output_graph_six_symmetry_normalization/certificate.json": "19172696b1c71e60f0dea9b54bbe6c9b2e38c03a114961ca9f54b67d555bb329",
+    "proofs/P_6_2/output_graph_six_symmetry_normalization/agent4_review.json": "909aa2975d84bdc54c7a4be487088af8598e175c84d56f936bfe644b84defe45",
+    "proofs/P_6_2/complete_prefix_conditional_output_support/certificate.json": "531710b1614b88fd49826fc062cf9f1f70186950d1c12bd37499eb78ae9b6f67",
+    "proofs/P_6_2/complete_prefix_conditional_output_support/agent4_review.json": "30353c54659dba22480d0021dbbbfa74c35fa07500455266580f5c6e914e99ec",
+    "proofs/P_6_2/output_quotient_tail_support/certificate.json": "1e7f097c375243b20d5f00ad139437b59fbaa99962e23953bec73ae145ba1eaa"
+  },
+  "reviewed_final_argument_sha256": "10e5f71fb54914d237793dc4d114976579251f99d4513a8a956bb5d6bf3a9788",
+  "generic_implications_reviewed": [
+    "original thirteen-coordinate code; minimum two; nonzero spanning syndrome columns; zero/repeated generator rows and coloops retained",
+    "all small-codeword label, multiplicity, occupied-sum and odd-weight restrictions",
+    "all fourteen heavy shapes, spanning basis extension and complement-unit-preserving canonicalization",
+    "every covered vertex reaches an actual invertibly transported representative without an exact-orbit premise",
+    "actual code kernel equality, common position permutation and simultaneous weight/graph label transport",
+    "actual eleven-coordinate graph and 2040 saved inverse-minor lower colors",
+    "six-map saved-color group invariance and simultaneous global lexicographic orbit normalization",
+    "complete admissible child coverage and postorder soundness without a reachability or indegree premise"
+  ],
+  "concrete_native_evidence_bound": {
+    "normalized_families": 14,
+    "normalized_vertices": 71524,
+    "invertible_forest_transports": 69093,
+    "representative_codes": 2431,
+    "tree_nodes": 4435396,
+    "tree_edges": 4432965,
+    "candidate_checks": 548734312,
+    "zero_generator_row_representatives": 38,
+    "repeated_generator_row_representatives": 483
+  },
+  "checker_scope_qualifications": [
+    "frozen C++ checker relies on authenticated wrapper data for nonempty exact case list, complete parsed group table and verified invertible group action",
+    "generic soundness alone does not establish concrete cover or concrete failed-tree acceptance"
+  ],
+  "formal_release_obligations": [
+    "retain all labelled L inequalities and establish finite B2/B3 properties",
+    "formalize complete fourteen-family and basis/canonicalization reduction",
+    "authenticate complete normalized-domain coverage and all forest/code/kernel/domain bindings",
+    "formalize actual saved-color group action and global orbit minimum",
+    "prove the fixed full failed-tree certificate accepted by a sound kernel checker",
+    "assemble ordinary length-at-most-sixteen exclusion with independently verified upper seventeen"
+  ],
+  "new_compilations_performed": false,
+  "new_tree_replay_performed": false,
+  "released_ordinary_rank_conclusion": false,
+  "mathematical_review_scope": "Manual adversarial review of the final analytic finite-certificate argument and authenticated existing native evidence. No new solver, replay, compiler or final rank claim.",
+  "local_document_links_checked": 9
+}

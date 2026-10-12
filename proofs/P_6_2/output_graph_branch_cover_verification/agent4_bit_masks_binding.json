@@ -1,0 +1,34 @@
+{
+  "status": "INDEPENDENT_BITMASK_KERNEL_AUDIT_AND_MEMBERSHIP_BINDING_PASSED",
+  "artifact_sha256": {
+    "proofs/P_6_2/output_graph_branch_cover_verification/bind_bit_masks.py": "d0c850ec90f763d309f425a3ae9d801e462c6d1295d420bfefc9a24f9a770d37",
+    "lean/P_6_2/output_graph_branch_cover_verification/BitMaskData.lean": "831368faf8974cf1e55df97651a1a03f761ada98ef71529844df36d0d0e677cb",
+    "lean/P_6_2/output_graph_branch_cover_verification/BitMasks.lean": "ec018c9dc36afe8b72f0053fd00f53f8be7d36cac51c2c3d05cd9df382e39505",
+    "results/P_6_2/output_graph_branch_cover_verification/bit_masks_formal_verification.json": "bda4dfdbe2e75780a6d70731516b0e4808e9e5df6d0b982265bdb4ac052efcc1",
+    "proofs/P_6_2/output_graph_branch_cover_verification/bit_masks.md": "31c067c39532e9f4275199901f25b44e85c11c5ca42e0b651718951fe1e345af",
+    "proofs/P_6_2/output_graph_branch_cover_verification/cached_masks.md": "3bc61f9cf875c394bf4e57e4706f6f98edb14d08a6cc0a5ce3e3bf006ba633d9"
+  },
+  "authenticated_fresh_compilations": 10,
+  "mask_source_object_bindings": {
+    "lean/P_6_2/output_graph_branch_cover_verification/BitMaskData.lean": {
+      "source_sha256": "831368faf8974cf1e55df97651a1a03f761ada98ef71529844df36d0d0e677cb",
+      "olean_sha256": "73e521e7a462d940677530124cb1ec9f426edb5473a1562d7755936cf33b2662"
+    },
+    "lean/P_6_2/output_graph_branch_cover_verification/BitMasks.lean": {
+      "source_sha256": "ec018c9dc36afe8b72f0053fd00f53f8be7d36cac51c2c3d05cd9df382e39505",
+      "olean_sha256": "82e0116c230cb0fd210a59df80462b9660a04aec10c66f1b034508a3cded425c"
+    }
+  },
+  "low_mask_literals_checked": 11,
+  "bounded_index_facts_checked": 22528,
+  "arbitrary_natural_mask_toggle_and_translation_semantics_reviewed": true,
+  "survivor_inclusion_semantics_reviewed": true,
+  "reported_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_compilations_performed_by_binding": false,
+  "released_ordinary_rank_conclusion": false,
+  "scope": "Authenticate successful existing public compiler evidence and exact finite mask meanings. Concrete colored masks, cached-state acceptance, complete syndrome coverage and the final ordinary-rank consequence are separate obligations."
+}

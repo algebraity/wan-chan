@@ -1,0 +1,98 @@
+{
+  "status": "INDEPENDENT_ALL_HEAVY_SHAPE_DOMAINS_AND_ACTUAL_WITNESSES_PASSED",
+  "artifact_sha256": {
+    "proofs/P_6_2/heavy_syndrome_shape_cover/independent_verify.py": "decc4794b571217ca99e1b62a7fd3da2e1e59a4c0d51118f1c860f230f7a12d8",
+    "proofs/P_6_2/heavy_syndrome_shape_cover/certificate.json": "8d0d4e56a73c9133c0529e3682670e5fa6ef98ad94db94948416359eefb5c281",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/classification.json": "47cb3defc92c56dc5d4b37b2dc8a3f49b0119d028d865b370776c8aa0d26250a",
+    "proofs/P_6_2/heavy_syndrome_shape_cover/proof.md": "1d49d93dc2a26e52aa04d5666ac9656a7a2094e57cd4cb5d6071bbfd874e245e",
+    "proofs/P_6_2/heavy_syndrome_shape_cover/certificate_schema.md": "a40f2e091f0572b1ade3e97080f7b23369ff041623ad7b12b52289a0700afc5e",
+    "proofs/P_6_2/heavy_syndrome_shape_cover/heavy_cover.bin": "dc8fcd6aab88a466d1afa1d36f329beb5ba4bf1412865d95a3e13c8f020f61de",
+    "proofs/P_6_2/heavy_syndrome_shape_cover/check_heavy_cover.cpp": "e0406041ff6ab473b76514e3a7901a0a6e50b8164ae5058ce5316bf360aba99d",
+    "proofs/P_6_2/thirteen_syndrome_normalization/proof.md": "7e5e2218c5414b8aaa4d7affd93a821ca660ca390e87d4119e316cb1d3f3fcf7",
+    "proofs/P_6_2/thirteen_syndrome_normalization/code_lemmas.md": "2282fc12f75e7f4f3271fdedbe44c16ae162950adf97b562d0ccbd19bdf67568"
+  },
+  "frames": [
+    {
+      "marked": false,
+      "heavy_points": 0,
+      "exact_domain_size": 1,
+      "occupied_sum_violations": 0,
+      "invertible_transports": 1
+    },
+    {
+      "marked": false,
+      "heavy_points": 1,
+      "exact_domain_size": 31,
+      "occupied_sum_violations": 0,
+      "invertible_transports": 31
+    },
+    {
+      "marked": false,
+      "heavy_points": 2,
+      "exact_domain_size": 465,
+      "occupied_sum_violations": 0,
+      "invertible_transports": 465
+    },
+    {
+      "marked": false,
+      "heavy_points": 3,
+      "exact_domain_size": 4495,
+      "occupied_sum_violations": 155,
+      "invertible_transports": 4340
+    },
+    {
+      "marked": false,
+      "heavy_points": 4,
+      "exact_domain_size": 31465,
+      "occupied_sum_violations": 4340,
+      "invertible_transports": 27125
+    },
+    {
+      "marked": false,
+      "heavy_points": 5,
+      "exact_domain_size": 169911,
+      "occupied_sum_violations": 55335,
+      "invertible_transports": 114576
+    },
+    {
+      "marked": true,
+      "heavy_points": 1,
+      "exact_domain_size": 31,
+      "occupied_sum_violations": 0,
+      "invertible_transports": 31
+    },
+    {
+      "marked": true,
+      "heavy_points": 2,
+      "exact_domain_size": 930,
+      "occupied_sum_violations": 0,
+      "invertible_transports": 930
+    },
+    {
+      "marked": true,
+      "heavy_points": 3,
+      "exact_domain_size": 13485,
+      "occupied_sum_violations": 465,
+      "invertible_transports": 13020
+    },
+    {
+      "marked": true,
+      "heavy_points": 4,
+      "exact_domain_size": 125860,
+      "occupied_sum_violations": 17360,
+      "invertible_transports": 108500
+    }
+  ],
+  "strictly_ordered_domain_members": 346674,
+  "invertible_transports": 269019,
+  "actual_occupied_sum_violations": 77655,
+  "two_sided_inverse_point_equalities_checked": 17217216,
+  "exact_binomial_domain_cardinalities_checked": true,
+  "equal_cardinality_injective_cover_argument_reviewed": true,
+  "marked_triple_and_all_heavy_multiplicities_preserved": true,
+  "singleton_basis_extension_argument_reviewed": true,
+  "author_generator_or_checker_imported": false,
+  "solver_or_Lean_compiler_launched": false,
+  "released_ordinary_rank_conclusion": false,
+  "scope": "Independent exact binary witness and finite-domain verification. The generic code restrictions, corresponding kernel acceptance and complete tensor-rank assembly remain separate obligations."
+}

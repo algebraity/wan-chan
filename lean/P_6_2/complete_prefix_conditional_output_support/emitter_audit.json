@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE_PREFIX_CONDITIONAL_LITERAL_MAPPING_PASS",
+  "fresh_variables": 0,
+  "clauses": 1925703,
+  "signed_literals": 21853143,
+  "actual_covector_scopes": 2040,
+  "allocations_checked": [
+    "ordinary_tensor",
+    "shifted_prefix_profile"
+  ],
+  "old_tail_atoms_checked_per_allocation": 3315,
+  "old_prefix_atoms_checked_per_allocation": 765,
+  "three_guard_truth_cases": 64,
+  "tail_cardinality_cases": 40960,
+  "all_ordered_literals_match": true,
+  "all_old_states_retained": true,
+  "sources_sha256": {
+    "code/P_6_2/audit_complete_prefix_conditional_output_support.py": "37490a5cbd2fda355bd197fa66a4b5f8606cfc6bc97504214273979a1f0b013d",
+    "code/P_6_2/complete_prefix_conditional_output_support.py": "e7fc2a59b2d72a04b4d3708141c3c1b9cbd7557046a0bd816435f8555dceefca",
+    "code/P_6_2/all_prefix_conditional_output_support.py": "c26ee534ba0902c74177bf6ba90554258137e36d84ff905e9fb98d1bbd055914",
+    "code/P_6_2/prefix_refined_output_profile.py": "04bd7a99ccbecad479f6f0e07d9290b619a50fba5f5cd23e64e19d73a947ed87",
+    "code/P_6_2/output_quotient_tail_support.py": "bc91f85be69b0800e63ecbc3d1caae62d027fc527e78faac5372d4807660d53c",
+    "code/P_6_2/output_profile_parity_lines.py": "eba7873e29324e21f521375129a3af98e46940aa0f020bd81de35ec588d32f69",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "proofs/P_6_2/complete_prefix_conditional_output_support/certificate.json": "531710b1614b88fd49826fc062cf9f1f70186950d1c12bd37499eb78ae9b6f67"
+  },
+  "scope": "Exact unapproved full conditional cardinality allocation; complete actual-minor Lean and joint/projection endpoints remain required"
+}

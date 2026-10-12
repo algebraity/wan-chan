@@ -1,0 +1,9 @@
+# Accepted raw stream join provenance
+
+[The normalized audit](raw_stream_join_normalized_002.json) authenticates 307 accepted Lean source/object records from the unchanged [one-source scope](../../../lean/P_6_2/output_graph_raw_syndrome_cover_verification/raw_stream_join_verification_001.json) and [306-source scope](../../../lean/P_6_2/output_graph_raw_syndrome_cover_verification/raw_stream_join_verification_002.json). They provide 151 actual part joins and the complete family-13 stream and expected-length adapter. [The assembly semantics](../../../lean/P_6_2/output_graph_raw_syndrome_cover_verification/raw_stream_join_semantics_002.md) describes their exact predicates and scope.
+
+The normalized records retain each successful producer command and its accepted object digest, verify the published source bytes, and bind the actual project import manifest fixed before compilation and checked afterward. They include the pinned Lean version, mathlib revision and standard logical axiom output, allowing authenticated reuse by the public import-closure checker. This normalization performs no new Lean compilation.
+
+The first lookup and accepted-part sources were freshly checked against imports pinned before compilation because their initial producer records lacked that manifest. Both original and fresh object commitments are preserved. The lookup object is identical; the accepted-part source is identical while its fresh object has a distinct digest. The normalized reusable record selects the fresh object, and subsequent recorded import manifests explicitly retain the original object where it was consumed.
+
+This is accepted-source provenance for the stated partial scope, not a fresh complete public import-closure audit, acceptance of all fourteen raw frames or an unconditional rank result. The remaining finite streams and all 2,431 saved graph exclusions must be joined separately.

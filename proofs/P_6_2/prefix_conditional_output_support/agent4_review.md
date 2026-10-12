@@ -1,0 +1,7 @@
+# Independent prefix-dependent support review
+
+The [independent verifier](independent_verify.py) and [record](agent4_review.json) bind all 3,315 old tail atoms and 12,844 old XOR clauses to the actual degree-one-through-eight output coordinates. The four fresh guards use actual first-prefix output degrees four through seven, with their shared XOR reconstructed exactly. Every ordered clause matches at three starting variable counts; all 256 primary/state truth assignments and 16,384 cardinality words pass.
+
+The three guarded families contain precisely 715, 286 and 286 actual tail subsets. The addition has four variables, 1,303 clauses and 13,490 signed literals. Its minor premises bind to the [independent actual-minor review](../output_profile_witness_tensor_obstruction/agent4_review.md): for every other prefix evaluation choice, a zero first-prefix evaluation forces ranks at least five, four and four for masks 48, 88 and 104.
+
+The [analytic proof](proof.md) cancels the prefix terms in the actual tensor contraction and bounds its remaining rank by the active tail count. This implication holds for arbitrary output profiles on the same shaped formula. Only the four new states are assigned; all old primaries and states remain fixed. No fixed-profile assumption, rank minimality or factor reselection is used. Complete joint Lean verification remains required before certified use, and no global tensor-rank conclusion is made here.

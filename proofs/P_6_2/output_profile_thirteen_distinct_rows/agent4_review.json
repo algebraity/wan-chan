@@ -1,0 +1,60 @@
+{
+  "status": "INDEPENDENT_THIRTEEN_DISTINCT_PROFILE_FINITE_REVIEW_PASSED",
+  "artifact_sha256": {
+    "proofs/P_6_2/output_quotient_tail_support/certificate.json": "1e7f097c375243b20d5f00ad139437b59fbaa99962e23953bec73ae145ba1eaa",
+    "proofs/P_6_2/output_profile_thirteen_distinct_rows/classification.json": "4ad2315d8621646212447eb732851e51e31388a04922adcd3c574debdd2138b3",
+    "proofs/P_6_2/output_profile_thirteen_distinct_rows/embedding_trees.txt": "ae7eec917e7b106790524d9233905c262f83a6255c739e7b5c6e2ee19592df11",
+    "proofs/P_6_2/output_profile_thirteen_distinct_rows/check_embedding_trees.cpp": "0fb43b9d5458837fcf1aaf476053d88ce2af3616083db5a5495fb00465cccaa3",
+    "proofs/P_6_2/output_profile_thirteen_distinct_rows/proof.md": "2194653c77676a9a2518261d52d0909bf4e293719c505355ad08f201f0ebd3e5",
+    "proofs/P_6_2/output_profile_code_bridge/proof.md": "3bef31e46318a61a9e15b6e285de7782a84ffcbb3c9b9f49a966e0a1e0b6bb8c",
+    "proofs/P_6_2/output_profile_thirteen_distinct_rows/independent_verify.py": "80f1922e8510e34806fd3185fa54cf335904d125cf72791428937ac4e56f2a48"
+  },
+  "cases_with_exact_H_kernel_minor_and_domain_bindings": 547,
+  "conservative_extra_cases_with_repeated_compressed_rows": [
+    40,
+    41,
+    99,
+    100,
+    111,
+    116,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126
+  ],
+  "parity_slices_checked": 256,
+  "cover_transport_entries_checked": 9406,
+  "normalized_family_regeneration": [
+    {
+      "kind": "unweighted",
+      "independently_generated_normalized_keys": 898,
+      "normalized_mass_candidates_tested": 46228
+    },
+    {
+      "kind": "weighted_zero",
+      "independently_generated_normalized_keys": 1024,
+      "normalized_mass_candidates_tested": 35212
+    },
+    {
+      "kind": "weighted_nonzero",
+      "independently_generated_normalized_keys": 7484,
+      "normalized_mass_candidates_tested": 78395
+    }
+  ],
+  "tree_header_profile_domain_and_weight_bindings_checked": 547,
+  "tree_nodes_structurally_read": 599683,
+  "elapsed_seconds": 9.504140313947573,
+  "saved_edge_checker": {
+    "status": "PASSED_NATIVE_SAVED_TREE_CHECK",
+    "cases": 547,
+    "nodes": 599683,
+    "edges": 599136,
+    "candidate_checks": 152919165,
+    "scope": "Saved-tree verification only; generic profile bridge, finite cover and kernel verification are separate."
+  },
+  "postorder_tree_closure_and_generic_analytic_bridge_manually_reviewed": true,
+  "generic_profile_bridge_or_Lean_claimed": false,
+  "scope": "Native exact saved-matrix, necessary-family and complete rejection-tree corroboration. Generic proof reviewed analytically; complete Lean verification remains required before certified use. No remaining thirteen-row profile or tensor-rank claim."
+}

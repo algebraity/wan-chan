@@ -1,0 +1,7 @@
+# Complete raw-stream assembly
+
+For each family the raw singleton records are arranged in blocks of 256 records, with a possibly shorter final block. The original block predicate checks every record and strict adjacent singleton-word order inside the block. Separate numerical checks establish each exact block size and strict order across every neighboring block boundary.
+
+The generic `FiniteCertificateBlocks.CheckedStream` theorem combines these facts. For any raw index below the family length, division by 256 identifies a block and remainder below its checked size. The associated record check therefore holds. At two adjacent global indices, either the checked within-block inequality applies or the checked boundary inequality applies. Strict adjacent order gives a strictly increasing word function on all family indices.
+
+The family length is the literal frame's expected length. The exact fourteen-family table proves that this equals the binomial cardinality of the optional choices and proves the required/available split is disjoint. Thus the assembled stream meets all fields of `AcceptedFrame`: actual record validity, strict order, and the complete choice-domain cardinality. The resulting exhaustive cover theorem supplies an actual saved raw record for every admissible finite singleton set. This argument uses every sorted record; it does not assume an external enumeration or canonical-minimum computation is complete.

@@ -1,0 +1,7 @@
+# Semantic scope of the Lean verification
+
+`Cover` formalizes the cardinality principle in the [raw singleton cover proof](../../../proofs/P_6_2/output_graph_raw_syndrome_cover_verification/proof.md). A duplicate-free list of members of a finite domain with exactly the domain cardinality contains every domain member. For required and available disjoint point sets, the domain formed by adjoining the required points to a `k`-element available subset has cardinality `Nat.choose available.card k`; union with the required points is injective.
+
+The resulting exhaustive-choice theorem uses checked row membership, distinctness and length, and `transport_of_exhaustive_cover` lifts row-level genuine witnesses to every necessary domain member. It does not trust an enumeration or canonical-minimum algorithm. Literal row acceptance, actual five-bit coordinate maps, violated occupied-sum witnesses and seventeen distinct actual triangle witnesses must still be checked before this generic theorem can establish complete syndrome coverage.
+
+`exhaustive_function` supplies the same complete-cover conclusion directly for an injective finite dispatcher, allowing small literal blocks without flattening the data during kernel evaluation. Its accepted source and object are recorded in [the generic bridge audit](../../../results/P_6_2/output_graph_raw_syndrome_cover_verification/generic_bridge_formal_verification.json).

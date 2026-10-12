@@ -1,0 +1,173 @@
+{
+  "started_utc": "2026-10-11T13:17:27.608370+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_2/encoding_semantics/Polynomial.lean",
+      "source_sha256": "366b0b4006f6a2e09d89e9ded864a29c8bc0a43fa33571aaaa2d9aff2e9d00d5",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/olean/P_6_2/encoding_semantics/Polynomial.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/encoding_semantics/Polynomial.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:17:27.611307+00:00",
+      "checked_utc": "2026-10-11T13:17:31.229225+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "583ccce993d546ba855fce6f0a747ba99a5f5583819a9efd1170e6c41c857403",
+      "stdout": "'TanukiP62.product_mem_output' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.polynomial_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.fullProduct_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.coefficient_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.coefficient_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.genuine_polynomial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/BooleanField.lean",
+      "source_sha256": "4187025034cc4aef6c75304934cb2ca4f753528eab535df8934aec50191761a6",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/olean/P_6_2/encoding_semantics/BooleanField.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/encoding_semantics/BooleanField.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:17:31.233030+00:00",
+      "checked_utc": "2026-10-11T13:17:33.793560+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "4334d9c7cb77da86d43e030bdd09a23424500bb000a789b0f0cf28bc3e8dab71",
+      "stdout": "'TanukiP62.BooleanField.value_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.BooleanField.encode_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.BooleanField.xor_is_addition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.BooleanField.and_is_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.BooleanField.fold_is_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Gates.lean",
+      "source_sha256": "c0899bc9657cd0a4095c9dbf78c60d0b33f7025167735fd7212cf68ebe957a5e",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/olean/P_6_2/encoding_semantics/Gates.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/encoding_semantics/Gates.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:17:33.794902+00:00",
+      "checked_utc": "2026-10-11T13:17:34.382437+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "b8b13f7e55d59df7cb9efd77d14b993da68c45d6ef249a66bebc231a13c69001",
+      "stdout": "'TanukiP62.and_cnf_exact' does not depend on any axioms\n'TanukiP62.xor_cnf_exact' does not depend on any axioms\n'TanukiP62.triple_product_exact' does not depend on any axioms\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Parity.lean",
+      "source_sha256": "b1cd57248d716f21921497adaee6f84fc77620c304cea797162e637c63515626",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/olean/P_6_2/encoding_semantics/Parity.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/encoding_semantics/Parity.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:17:34.383464+00:00",
+      "checked_utc": "2026-10-11T13:17:35.027259+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "40a794da7608250506a79c0634da7e97638ce269a3926cde4bcd031dd1f9b868",
+      "stdout": "'TanukiP62.Parity.final_exact' does not depend on any axioms\n'TanukiP62.Parity.chain_length' depends on axioms: [propext]\n'TanukiP62.Parity.parity_chain_exact' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Circuit.lean",
+      "source_sha256": "65f53460399f625ab8223074c4c72daef32d51eaa1b04e8de45ee26cd53fa4b5",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/olean/P_6_2/encoding_semantics/Circuit.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/encoding_semantics/Circuit.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:17:35.028716+00:00",
+      "checked_utc": "2026-10-11T13:17:37.861450+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "87be339cd2a7830dfe5325e30b389a024393673cea21e3ba01e68dab500a867d",
+      "stdout": "'TanukiP62.Binary.sixteen_chain_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Binary.circuit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Binary.circuit_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Binary.circuit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Binary.field_formula_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/ZeroPadding.lean",
+      "source_sha256": "894b047b448334848c99a21a4dfd88e9da26cea4a3246c86edb5381ddd34137f",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/olean/P_6_2/encoding_semantics/ZeroPadding.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/encoding_semantics/ZeroPadding.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:17:37.863411+00:00",
+      "checked_utc": "2026-10-11T13:17:40.669759+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "68228420bd33c5dab5c2d8b45f7a2a081a20e9cfdc56f87491fa534d02a2092b",
+      "stdout": "'TanukiP62.ZeroPadding.append_zero_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.ZeroPadding.extend_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.ZeroPadding.extend_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/LinearForms.lean",
+      "source_sha256": "deebf2d6f1497a4caf0e418e7a15371dbf1cd5d3c16bf073558321f380d20a34",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/olean/P_6_2/encoding_semantics/LinearForms.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/encoding_semantics/LinearForms.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:17:40.671322+00:00",
+      "checked_utc": "2026-10-11T13:17:43.412352+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "08c736470568d09c127c3b4c496834f3d25df000fb7698bd381532da02e3f29a",
+      "stdout": "'TanukiP62.LinearForms.functional_as_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.LinearForms.output_functional_as_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.LinearForms.scalar_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.LinearForms.scalar_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/encoding_semantics/Complete.lean",
+      "source_sha256": "bd09cfdce5ec89f2e139563460b54cc8dce57d842a4d36ca4e5900a91eae95ca",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/olean/P_6_2/encoding_semantics/Complete.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/encoding_semantics/Complete.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:17:43.413720+00:00",
+      "checked_utc": "2026-10-11T13:17:46.090211+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e7e4c461cd06dc16fb8bfc767d88a9453339be58e04c8a2d3948f258086b1cd8",
+      "stdout": "'TanukiP62.Binary.ordinary_bound_iff_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Binary.ordinary_polynomial_bound_iff_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/rank_17_upper_bound/Witness.lean",
+      "source_sha256": "e628016af9f56bc002a872fde852226410cfe4d1ccb5d9b742f5f8fcfade4fd1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/olean/P_6_2/rank_17_upper_bound/Witness.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/rank_17_upper_bound/Witness.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-11T13:17:46.091440+00:00",
+      "checked_utc": "2026-10-11T13:17:50.765968+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "5b848a133586d74bb4973c479ffb8b059ef711edeb66ae3a98912e4d755f82f5",
+      "stdout": "'TanukiP62.Upper17.coefficients_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Upper17.all_products' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Upper17.genuine_products' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiP62.Upper17.ordinary_rank_at_most_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "reused_compilations": [],
+  "scope": "Mathematical Lean sources and objects; executable numbering remains a separately reviewed implementation",
+  "status": "CHECKED",
+  "stopped_utc": "2026-10-11T13:17:50.768484+00:00"
+}

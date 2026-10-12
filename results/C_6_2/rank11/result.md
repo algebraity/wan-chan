@@ -14,14 +14,13 @@ WAN-CHAN is supported by the larger TANUKI-CD research program.
 - CaDiCaL 3.0.1, local source commit `c60730422e758ef1cebe7aeddf2dda31c996bf04`.
 - Machine: Dell PowerEdge T440, Intel Xeon Gold 6148, two sockets; this project uses at most 20 solver threads.
 - Current input variables: 5015; current input clauses: 19346.
-- Decisive worker: 3; PID 704349; epoch 4; solver exit code 20.
+- Decisive seed: 3; epoch 4; solver exit code 20.
 - Base CNF: 4,914 variables, 16,524 clauses; SHA-256 `eb83ae225f74dd3d67ce90ba948cfbe5a4a9a2736542aec7e58d78406bbc25ad`.
 - Last recorded cumulative conflicts across workers: 329,218,816; decisions: 714,933,563.
 
-The complete changing worker statistics, PIDs, epochs and verification status
-are in [status.json](status.json). Counts include each worker's entire persistent
-search, not an independent partition of the problem. Logs and generated CNF
-are scratch artifacts in `.work/agent1`; they contain no clausal proof data.
+The mathematical search record, decisive seed and epoch, aggregate statistics
+and verification status are in [status.json](status.json). Aggregate counts
+include the entire portfolio search and do not represent disjoint cases.
 
 ## Problem and verification
 
@@ -80,8 +79,7 @@ and [its Lean formalization](../../../lean/C_6_2/rank_12_upper_bound/Witness.lea
 - Epoch 3: 0003_pure_outputs.json, 506 additional clauses, added 2026-10-10T23:48:44.901738+00:00. Packet SHA-256 `5514c15d1a31557184e3b44a128cb667fbebe1d8f83091c8ee390b8bc313546b`. [Formalization](../../../lean/C_6_2/pure_crt_output_constraints/Output.lean) [Formalization](../../../lean/C_6_2/pure_crt_output_constraints/semantics.md) [Formalization](../../../lean/C_6_2/pure_crt_factor_constraints/Blocking.lean)
 - Epoch 4: 0004_cardinality.json, 924 additional clauses, added 2026-10-11T01:35:50.765088+00:00. Packet SHA-256 `f2c350cb4dc87f83e19683774d76c370b503e00ebcf25adc0891236a41009ca0`. [Formalization](../../../lean/C_6_2/local_hyperplane_profiles/Profiles.lean) [Formalization](../../../lean/C_6_2/local_hyperplane_profiles/Reordering.lean) [Formalization](../../../lean/C_6_2/local_hyperplane_profiles/semantics.md) [Formalization](../../../lean/C_6_2/local_hyperplane_rank_8_direct/LowerBound.lean) [Formalization](../../../lean/C_6_2/local_hyperplane_rank_8_direct/semantics.md) [Formalization](../../../lean/C_6_2/rank_12_lower_bound/Final.lean) [Formalization](../../../lean/C_6_2/rank_12_lower_bound/LocalUpper.lean) [Formalization](../../../lean/C_6_2/rank_12_lower_bound/semantics.md) [Formalization](../../../lean/C_6_2/crt_support_cardinality_packet/Clauses.lean) [Formalization](../../../lean/C_6_2/crt_support_cardinality_packet/CountBridge.lean) [Formalization](../../../lean/C_6_2/crt_support_cardinality_packet/Link.lean) [Formalization](../../../lean/C_6_2/crt_support_cardinality_packet/semantics.md)
 
-Each packet is added to the existing instances, retaining solver PIDs
-and learned clauses. Its generator is retained in
+Each packet is added to the existing instances, retaining learned clauses. Its generator is retained in
 [constraints.py](../../../code/C_6_2/constraints.py), and its mathematical
 use is allowed only after Agent 3 checks the corresponding Lean files
 and writes their semantic explanation. A packet's approval metadata alone

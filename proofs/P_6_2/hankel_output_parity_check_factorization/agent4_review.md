@@ -1,0 +1,7 @@
+# Independent output-kernel normalization review
+
+The [independent verifier](independent_verify.py) and [record](agent4_review.json) reconstruct all forty output-kernel chains from the old five-by-thirteen coordinate bits and actual output degrees one through eight. Every ordered literal matches at two starting variable counts. The addition has 520 exact AND gates, 440 exact XOR gates, eighty binary final equalities and 52 strict-selector guards: 960 variables, 3,452 clauses and 9,184 signed literals.
+
+All 8,192 product words pass the even-parity truth check, and every local AND and XOR truth assignment is checked. Under the existing nondecreasing selector order, the new guards retain exactly the 1,287 strict selections among all 6,188 prior permitted index patterns.
+
+The [analytic construction](proof.md) retains every formula primary and pre-Hankel state. Rank eight of the actual output matrix supplies a surjective five-dimensional syndrome map. The actual quotient factors through that map because it annihilates the output image. Selecting five independent actual syndrome columns and making their minor the identity gives the required full-rank coordinate matrix, selected factor columns and output-kernel equations. The actual quotient and left factor may have rank zero through five; their independence is never assumed. These claims concern simultaneous existential factor reselection, and complete joint Lean verification remains required before certified use.

@@ -1,0 +1,44 @@
+{
+  "status": "TAIL_PREFIX_AVOIDANCE_LITERAL_MAPPING_PASS",
+  "field": 2,
+  "tensor": "full_polynomial",
+  "dimension": 6,
+  "output_dimension": 11,
+  "rank": 16,
+  "fresh_variables": 0,
+  "clauses": 52,
+  "literals": 533,
+  "direct_primary_clauses": 39,
+  "nonzero_coordinate_clauses": 13,
+  "tail_slots": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "excluded_pair_masks": [
+    1,
+    32,
+    63
+  ],
+  "all_ordered_literals_match": true,
+  "primary_pattern_cases_checked": 36864,
+  "coordinate_nonzero_cases_checked": 32,
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/hankel_rank_five_tail_factorization.py": "ce5dbf48606f7ae0bfe12824c15ab46d6025909949d45c45cb2e38dcbe4365aa",
+    "code/P_6_2/tail_prefix_product_avoidance.py": "c53e1fa3ae626ccf5d5ab7d423b0af68df84d46340926f8949d217577a0fb162",
+    "code/P_6_2/audit_tail_prefix_product_avoidance.py": "13ff3c5b202ea7ea9bc1b06567d3ebeeb6da7021c72a9eaf2152ca4794577128"
+  },
+  "scope": "Exact primary exclusions and old Z-coordinate clauses; joint normalization and classification require complete Lean approval"
+}

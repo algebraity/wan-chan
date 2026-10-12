@@ -1,0 +1,59 @@
+{
+  "started_utc": "2026-10-11T13:29:15.304371+00:00",
+  "scope": "Independent checker implementation calibrations, not a P6 rank result",
+  "malformed_stream_calibrations": {
+    "valid": {
+      "exitcode": 0,
+      "statistics": "UNSAT_RUP_RAM_CHECKED originals=2 derived=1 deletions=0 live=3\n",
+      "diagnostic": ""
+    },
+    "unauthorized_original": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: unauthorized original\n"
+    },
+    "unknown_hint": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: unknown or nonpositive antecedent\n"
+    },
+    "unproved_empty": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: RUP check failed\n"
+    },
+    "omitted_original": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: omitted original clauses\n"
+    }
+  },
+  "tiny_unsat_replay": {
+    "started_utc": "2026-10-11T13:29:15.328235+00:00",
+    "stopped_utc": "2026-10-11T13:29:15.337659+00:00",
+    "variables": 46,
+    "clauses": 120,
+    "cnf_sha256": "ed91ff89f69d3aeaa65b03f91596ea5abd6553893eedb281d9e29055072cb8c7",
+    "solver_exitcode": 20,
+    "checker_exitcode": 0,
+    "solver_statistics": "result 20 conflicts 0\n",
+    "solver_stderr_summary": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "checker_statistics": "UNSAT_RUP_RAM_CHECKED originals=120 derived=27 deletions=0 live=147\n",
+    "checker_stderr": "",
+    "proof_transport": "anonymous pipe; authenticated axioms in sealed memfd; no proof bytes stored",
+    "artifact_sha256": {
+      ".work/agent1/P_6_2/verification-bin/replay_cadical": "21eccedc715d93c720cdf4775a69ff8da91c44c75e79ff629c59759c3ef0885d",
+      ".work/agent1/P_6_2/verification-bin/rup_check": "65f11a908551e981abcbbf38fed627eb30d85019bf929c612ad89754144d351d",
+      "code/C_6_2/replay_cadical.cpp": "c79ce136030fa1ab0918367273d58e27a0f15b4bdf43857bd318dc080581fe6e",
+      "code/C_6_2/rup_check.cpp": "a03b389a57b486bb5d03ed810d12195b9dc23e14ba0081d153a9d4e70e7b35e1",
+      "code/C_6_2/stream_verify.py": "197f1977f2d10de74b0c5f0f343d6e766855208b84de0f44f6893dc24d8ae663"
+    },
+    "status": "UNSAT_INDEPENDENT_RUP_RAM_CHECKED"
+  },
+  "status": "CHECKER_CALIBRATION_PASS",
+  "stopped_utc": "2026-10-11T13:29:15.353195+00:00",
+  "p62_build_script_sha256": "36b5f319eabf6a363b58372bfcc89c56a61525ad81d54e0abac1b6b38701a7be"
+}

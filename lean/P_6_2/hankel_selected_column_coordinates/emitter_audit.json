@@ -1,0 +1,28 @@
+{
+  "status": "HANKEL_SELECTED_COORDINATES_LITERAL_MAPPING_PASS",
+  "field": 2,
+  "tensor": "full_polynomial",
+  "dimension": 6,
+  "output_dimension": 11,
+  "rank": 16,
+  "fresh_variables": 0,
+  "clauses": 1001,
+  "literals": 2938,
+  "first_selected_clauses": 65,
+  "later_first_selected_clauses": 260,
+  "duplicate_row_zero_clauses": 676,
+  "old_selectors_checked": 65,
+  "old_coordinate_bits_checked": 65,
+  "all_ordered_literals_match": true,
+  "nondecreasing_index_patterns_checked": 6188,
+  "guard_truth_cases_checked": 8,
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/hankel_rank_five_tail_factorization.py": "ce5dbf48606f7ae0bfe12824c15ab46d6025909949d45c45cb2e38dcbe4365aa",
+    "code/P_6_2/hankel_column_basis_selection.py": "2061642325ac207380fffb9e2017fa2cd59497ff96568513105abaf12d58e410",
+    "code/P_6_2/hankel_selected_column_coordinates.py": "92d3d713429cd3178d335c22316b9c0aa9e8b01f7b732ec9eb291503a6d4a14b",
+    "code/P_6_2/audit_hankel_selected_column_coordinates.py": "f85767749acea553b46a044e9a4ea848cbdc1a4512c36e4e168d0654b38a43a7"
+  },
+  "scope": "Exact existing-selector and coordinate mapping; B-fixed coordinate reselection requires complete Lean approval"
+}

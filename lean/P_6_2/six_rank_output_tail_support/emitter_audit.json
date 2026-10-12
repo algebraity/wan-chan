@@ -1,0 +1,38 @@
+{
+  "status": "LITERAL_MAPPING_PASS",
+  "field": 2,
+  "tensor": "full_polynomial",
+  "dimension": 6,
+  "output_dimension": 11,
+  "rank": 16,
+  "clauses": 1391,
+  "fresh_variables": 26,
+  "output_covector_mask": 168,
+  "quotient_word": 84,
+  "tail_minimum": 6,
+  "xor_clauses": 104,
+  "positive_cardinality_clauses": 1287,
+  "literals": 10608,
+  "all_ordered_literals_match": true,
+  "parity_evaluations_checked": 53248,
+  "subset_equivalence_assignments_checked": 8192,
+  "sources_sha256": {
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/six_rank_output_tail_support.py": "72117d9cef5a2a985ad84e2e742efd792450f102bad18c1d0af4854cbe16b8de",
+    "code/P_6_2/audit_six_rank_output_tail_support.py": "a2bceb3cf7f6e5e589e3ef74ce8683891bc93574642326d3d9e2251a3325f4d4"
+  },
+  "scope": "Every ordered gate/cardinality literal bound to independent Lean checks of all eight actual matrix inverses, corrected contraction, tail support and complete joint polynomial existence; no terminal rank conclusion.",
+  "formal_artifact_sha256": {
+    "lean/P_6_2/six_rank_output_tail_support/Data.lean": "32b0a3e00ffa893d2f3061a24e60587df865d4ea22e63f9294be19a481537bb5",
+    "lean/P_6_2/six_rank_output_tail_support/Functional.lean": "7601cc01d017452c958eb8c7a7b1fa7bff112a0b16a5b8ad0d39c3934d22efcf",
+    "lean/P_6_2/six_rank_output_tail_support/Support.lean": "1791a6d2275896d27d036b0da04ed50785ae8d3bb64b014b6a52f5cda323a2a2",
+    "lean/P_6_2/six_rank_output_tail_support/Packet.lean": "dd84de24db7a099e259ea8a09742fbc387c8626521979394029f0bc21e8a7cb0",
+    "lean/P_6_2/six_rank_output_tail_support/Complete.lean": "db35772bcc7511afa3973778349bbafc1755fdbff502f9ba3f1437365fc85bf4",
+    "lean/P_6_2/six_rank_output_tail_support/semantics.md": "b889f2ac78cdee5b528687899fbab592c44a667f080c2c0754a63ce555220713",
+    "lean/P_6_2/six_rank_output_tail_support/verification.json": "27aeb2f6e050caa238138ab1fa4cb138428f7c98b3d7fd71d4d18191b8668aae",
+    "results/P_6_2/rank16/six_rank_output_tail_formal_verification.json": "6f7a734ae147b3eda93c6381e5d80413e8da5baee5266925905bae5a283b21d7",
+    "proofs/P_6_2/six_rank_output_tail_support/proof.md": "f8ac2787f5ae0dfd080f2020ae071ab19446958aebdf48d4685d877e98e45341",
+    "proofs/P_6_2/six_rank_output_tail_support/certificate.json": "e5ed1130a99b999c6f85529541014c50e98b949eaa94427168679fbd78166897",
+    "proofs/P_6_2/six_rank_output_tail_support/verify.py": "803714f3892913148d96e6035592d41124aba80329014014640b925644ba69d3"
+  }
+}

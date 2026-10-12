@@ -1,0 +1,64 @@
+{
+  "status": "CHECKED",
+  "scope": "Generic accepted-tree exclusion, exact labelled weight-array transfer, and unconditional exclusion for case zero only. Full imported closure and complete remaining census are separate.",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "checks": [
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CaseExclusion.lean",
+      "source_sha256": "7a21f9230166e0c420ace4439448123f67c74e133dcc85216eb13bcaa5616a9c",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/lookup_benchmark/olean/P_6_2/output_graph_branch_cover_verification/CaseExclusion.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CaseExclusion.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 45.25993251800537,
+      "olean_sha256": "cb249b2f4b47734fddd1ef1c893db021ef1e89445a70e4cf7d9ce5cc89839c96",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.ConcreteNumeric.accepted_case_no_embedding' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CaseWeightBindings.lean",
+      "source_sha256": "1718280b1f5bbfec7d9a31482c479d2828f501fd1ab755c703f60501f301a75b",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/weight_binding_kernel/olean/P_6_2/output_graph_branch_cover_verification/CaseWeightBindings.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CaseWeightBindings.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 0.745619545923546,
+      "olean_sha256": "ce35844e1b14918a5ab6c853d9b63fcc1c1eb799a89357985fe197182859b5aa",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.WeightBindings.weight_table_binding' does not depend on any axioms\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/Case0000Exclusion.lean",
+      "source_sha256": "aa515b7b7935611eda8e2466c47803164fc990e6fd04e5bf4900c9f02c66dab9",
+      "source_unchanged_during_check": true,
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/full_row_acceptance/src",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/full_row_acceptance/olean/P_6_2/output_graph_branch_cover_verification/Case0000Exclusion.olean",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/full_row_acceptance/src/P_6_2/output_graph_branch_cover_verification/Case0000Exclusion.lean"
+      ],
+      "exitcode": 0,
+      "elapsed_seconds": 119.79342293739319,
+      "olean_sha256": "6f181bf57b5b1f6a64efde850006a8048300bf509e1907a012f64d47c4aef295",
+      "stdout": "'TanukiP62.OutputGraphBranchCover.AcceptedCase0000.no_embedding' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "checked_source": ".work/agent1/P_6_2/full_row_acceptance/src/P_6_2/output_graph_branch_cover_verification/Case0000Exclusion.lean",
+      "public_source_byte_identical_to_checked_source": true
+    }
+  ],
+  "released_ordinary_rank_conclusion": false
+}

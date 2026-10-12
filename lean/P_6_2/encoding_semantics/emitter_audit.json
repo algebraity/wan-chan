@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "field": 2,
+  "tensor": "full_polynomial",
+  "dimension": 6,
+  "output_dimension": 11,
+  "rank": 16,
+  "primary_variables": 368,
+  "variables": 12824,
+  "clauses": 43704,
+  "counts": {
+    "pair_and": 576,
+    "term_and": 6336,
+    "xor_auxiliary": 5544,
+    "final_parity_clauses": 792,
+    "coefficient_equations": 396
+  },
+  "all_ordered_clauses_and_gates_match": true,
+  "every_gate_truth_table_checked": true,
+  "fresh_disjoint_auxiliaries_in_topological_order": true,
+  "cnf_sha256": "dcdaf1ee0de988b71f5edbf496f49ebbdc349d15cb8cd21276d3101c35dd1cd3",
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/audit_encoding.py": "41cc82b08985a958cc40cdc4b13b617b956c4944e35159cfe359caf4c6eba7a9",
+    "lean/P_6_2/encoding_semantics/Polynomial.lean": "366b0b4006f6a2e09d89e9ded864a29c8bc0a43fa33571aaaa2d9aff2e9d00d5",
+    "lean/P_6_2/encoding_semantics/LinearForms.lean": "deebf2d6f1497a4caf0e418e7a15371dbf1cd5d3c16bf073558321f380d20a34",
+    "lean/P_6_2/encoding_semantics/BooleanField.lean": "4187025034cc4aef6c75304934cb2ca4f753528eab535df8934aec50191761a6",
+    "lean/P_6_2/encoding_semantics/Gates.lean": "c0899bc9657cd0a4095c9dbf78c60d0b33f7025167735fd7212cf68ebe957a5e",
+    "lean/P_6_2/encoding_semantics/Parity.lean": "b1cd57248d716f21921497adaee6f84fc77620c304cea797162e637c63515626",
+    "lean/P_6_2/encoding_semantics/Circuit.lean": "65f53460399f625ab8223074c4c72daef32d51eaa1b04e8de45ee26cd53fa4b5",
+    "lean/P_6_2/encoding_semantics/ZeroPadding.lean": "894b047b448334848c99a21a4dfd88e9da26cea4a3246c86edb5381ddd34137f",
+    "lean/P_6_2/encoding_semantics/Complete.lean": "bd09cfdce5ec89f2e139563460b54cc8dce57d842a4d36ca4e5900a91eae95ca"
+  },
+  "scope": "Exact executable layout and truth tables; Lean circuit and actual-polynomial completeness are checked separately"
+}

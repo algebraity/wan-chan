@@ -1,0 +1,13 @@
+# Independent review of the original-coordinate reduction
+
+The [normalization proof](proof.md) and [graph-code bridge](../prefix_refined_output_code_bridge/proof.md) retain the original thirteen code coordinates. Positivity of every support lower bound makes the evaluation map injective; the minimum lower bound two excludes zero syndrome columns. Rank-nullity then gives a surjective five-dimensional syndrome map. Zero or repeated generator rows and syndrome coloops remain within this domain.
+
+The multiplicity argument correctly uses the injective inverse code labeling. A group of four would produce four different lines of weight-two labels, while the saved low-bound labels have only one line. Two triple groups would produce two different lines. Disjoint doubled groups give independent weight-two words, bounding their number by the five-dimensional span of those labels. A triple consumes three distinct low-bound labels, leaving room for at most three doubled groups.
+
+The occupied-sum exclusions use actual codeword affine cosets. Two heavy points and their occupied sum produce four distinct weight-three words in a coset whose finite allowed-label bound is three. A triple point with another occupied pair summing to it produces three weight-three labels outside the unique weight-two line span, whose coset bound is one. The odd-weight parity functional bounds the total number of weight-three words by sixteen, including the zero-functional case.
+
+These restrictions give precisely the stated heavy shapes: independent points, a four-point circuit, a five-point circuit, or a four-point circuit with an independent extra point. Extending a heavy-span basis with occupied singleton points is valid because every occupied point outside that span is a singleton. The fixed complement units therefore impose an existential coordinate normalization without deleting a possible original multiset.
+
+For the finite cover, every surviving normalized singleton set must appear explicitly. Each invertible forest edge preserves the literal heavy multiplicities and transports its complete singleton set. Forest paths to checked representatives suffice; exact identification of linear-equivalence orbits is unnecessary. The graph embedding keeps the actual quotient projection invertible and tests actual Hankel contraction ranks, with no implication that a satisfying embedding realizes the full tensor.
+
+This mathematical review identifies no missing case in the reduction. Exhaustive finite coverage, literal transports, actual rank-minor exclusions and failed-tree closure still require their own formal checks before a global rank consequence.

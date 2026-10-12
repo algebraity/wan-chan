@@ -1,0 +1,171 @@
+{
+  "status": "INDEPENDENT_ALL_RAW_SYNDROME_WORDS_AND_WITNESS_PAYLOADS_PASSED",
+  "artifact_sha256": {
+    "proofs/P_6_2/output_graph_raw_syndrome_cover_verification/independent_verify.py": "c81fed8efdab559189b0738d6a7f928f33b31fa8ad54e9a369a0b5a11d4db640",
+    "proofs/P_6_2/output_graph_raw_syndrome_cover_verification/certificate.json": "1cbf90451174eb910a6428ab95cab9a898ce56933dcbe7370e22c797a2b13537",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/classification.json": "47cb3defc92c56dc5d4b37b2dc8a3f49b0119d028d865b370776c8aa0d26250a",
+    "proofs/P_6_2/output_quotient_tail_support/certificate.json": "1e7f097c375243b20d5f00ad139437b59fbaa99962e23953bec73ae145ba1eaa",
+    "proofs/P_6_2/output_graph_raw_syndrome_cover_verification/proof.md": "351039f0ce532adad1be4796e60e4e3b61ee73e1b35557b75e02c433554f91dc",
+    "proofs/P_6_2/output_graph_raw_syndrome_cover_verification/certificate_schema.md": "20648794fc3cb5f91700ebcadaffad137adb5d37f3ce905fc6ec3fcec76e3325",
+    "proofs/P_6_2/output_graph_raw_syndrome_cover_verification/raw_cover.bin": "1dec9ec467f4d7cf5076374b6a212efa5d832787afe412c135d4dd33e4f6731e",
+    "proofs/P_6_2/output_graph_raw_syndrome_cover_verification/check_raw_cover.cpp": "5b76f4a4af66414c2e60bd9a4103ed9cf7c3b161515eef233262f416122f3010",
+    "proofs/P_6_2/thirteen_syndrome_normalization/proof.md": "7e5e2218c5414b8aaa4d7affd93a821ca660ca390e87d4119e316cb1d3f3fcf7",
+    "proofs/P_6_2/thirteen_syndrome_normalization/code_lemmas.md": "2282fc12f75e7f4f3271fdedbe44c16ae162950adf97b562d0ccbd19bdf67568",
+    "proofs/P_6_2/prefix_refined_output_code_obstruction/agent4_final_classification_reproduction.json": "964c8ffaccff302bba3bc31a325ac99b39596e3a11356a387c8a1208ee49a7bb"
+  },
+  "families": 14,
+  "strictly_ordered_domain_members": 2731613,
+  "transport_witnesses": 2486508,
+  "triple_exclusion_witnesses": 243901,
+  "seventeen_triangle_witnesses": 1204,
+  "actual_coordinate_triangles_checked": 20468,
+  "exact_binomial_domain_cardinalities_checked": true,
+  "family_checks": [
+    {
+      "name": "projective",
+      "optional_points": 26,
+      "chosen_points": 8,
+      "raw_choices": 1562275,
+      "coordinate_maps": 120,
+      "transports": 1561515,
+      "triple_exclusions": 0,
+      "seventeen_triangle_exclusions": 760
+    },
+    {
+      "name": "double1",
+      "optional_points": 26,
+      "chosen_points": 7,
+      "raw_choices": 657800,
+      "coordinate_maps": 24,
+      "transports": 657356,
+      "triple_exclusions": 0,
+      "seventeen_triangle_exclusions": 444
+    },
+    {
+      "name": "double2",
+      "optional_points": 25,
+      "chosen_points": 6,
+      "raw_choices": 177100,
+      "coordinate_maps": 12,
+      "transports": 177100,
+      "triple_exclusions": 0,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "double3",
+      "optional_points": 23,
+      "chosen_points": 5,
+      "raw_choices": 33649,
+      "coordinate_maps": 12,
+      "transports": 33649,
+      "triple_exclusions": 0,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "double4_independent",
+      "optional_points": 20,
+      "chosen_points": 4,
+      "raw_choices": 4845,
+      "coordinate_maps": 24,
+      "transports": 4845,
+      "triple_exclusions": 0,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "double4_circuit",
+      "optional_points": 22,
+      "chosen_points": 3,
+      "raw_choices": 1540,
+      "coordinate_maps": 12,
+      "transports": 1540,
+      "triple_exclusions": 0,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "double5_independent",
+      "optional_points": 16,
+      "chosen_points": 3,
+      "raw_choices": 560,
+      "coordinate_maps": 120,
+      "transports": 560,
+      "triple_exclusions": 0,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "double5_circuit5",
+      "optional_points": 15,
+      "chosen_points": 2,
+      "raw_choices": 105,
+      "coordinate_maps": 24,
+      "transports": 105,
+      "triple_exclusions": 0,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "double5_circuit4",
+      "optional_points": 18,
+      "chosen_points": 2,
+      "raw_choices": 153,
+      "coordinate_maps": 6,
+      "transports": 153,
+      "triple_exclusions": 0,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "triple0",
+      "optional_points": 26,
+      "chosen_points": 6,
+      "raw_choices": 230230,
+      "coordinate_maps": 24,
+      "transports": 29568,
+      "triple_exclusions": 200662,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "triple1",
+      "optional_points": 25,
+      "chosen_points": 5,
+      "raw_choices": 53130,
+      "coordinate_maps": 6,
+      "transports": 14784,
+      "triple_exclusions": 38346,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "triple2",
+      "optional_points": 23,
+      "chosen_points": 4,
+      "raw_choices": 8855,
+      "coordinate_maps": 4,
+      "transports": 4320,
+      "triple_exclusions": 4535,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "triple3_independent",
+      "optional_points": 20,
+      "chosen_points": 3,
+      "raw_choices": 1140,
+      "coordinate_maps": 6,
+      "transports": 833,
+      "triple_exclusions": 307,
+      "seventeen_triangle_exclusions": 0
+    },
+    {
+      "name": "triple3_circuit",
+      "optional_points": 22,
+      "chosen_points": 2,
+      "raw_choices": 231,
+      "coordinate_maps": 4,
+      "transports": 180,
+      "triple_exclusions": 51,
+      "seventeen_triangle_exclusions": 0
+    }
+  ],
+  "equal_cardinality_injective_cover_argument_reviewed": true,
+  "common_coordinate_transport_and_invalidity_consequences_reviewed": true,
+  "author_checker_or_generator_imported": false,
+  "solver_or_Lean_compiler_launched": false,
+  "released_ordinary_rank_conclusion": false,
+  "scope": "Independent Python reconstruction of every raw domain and binary witness, without importing or running the author checker. Generic family reduction, kernel acceptance and complete rank assembly remain separate obligations."
+}

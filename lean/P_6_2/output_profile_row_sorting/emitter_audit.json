@@ -1,0 +1,26 @@
+{
+  "status": "PROFILE_SORTING_LITERAL_MAPPING_PASS",
+  "field": 2,
+  "dimension": 8,
+  "column_count": 13,
+  "tensor": "output_weight_profile",
+  "fresh_variables": 156,
+  "clauses": 648,
+  "literals": 1788,
+  "all_ordered_literals_match": true,
+  "exhaustive_comparisons_checked": 131072,
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/profile_row_sorting.py": "dff259b4607518ab521dc5e9881ff5def4ff9a66d1d54b6757e9f4f3288c21c8",
+    "code/P_6_2/audit_profile_row_sorting.py": "6bc3e76721a5f446e6999dce8a7a66aa703e96b458c0e26d17502d027ad64650"
+  },
+  "scope": "Exact comparator allocation and authenticated complete Lean row-permutation and ordinary-bound projection; no refutation is asserted.",
+  "formal_artifact_sha256": {
+    "lean/P_6_2/output_profile_row_sorting/Comparator.lean": "6ca750e0a67941710c4eed87f08048e2233e2bf8644d7ce1e2106605cfc0a7cb",
+    "lean/P_6_2/output_profile_row_sorting/Sorting.lean": "cb086f7bc97eba3da53fee672674beb6a67b0f85002f69ee285941d271ad9634",
+    "lean/P_6_2/output_profile_row_sorting/semantics.md": "cd8275bc91da6ee25d21f362118a75fd48a8439a66ea3b99359c71e1083eb1a9",
+    "lean/P_6_2/output_profile_row_sorting/verification.json": "97f1c9ea53466e5ddff46ff01f4c170416f4dffdde57e639fd2f1a06ad1c701f",
+    "results/P_6_2/output_profile_row_sorting/formal_verification.json": "16b52235bb796b47fa7793e6e6e645a81bbdc03e7ab459db81385cc28a2c5eb8",
+    "proofs/P_6_2/output_profile_row_sorting/proof.md": "128f569241676207a075b90ed3f7a7eefba8f1c61f82f700bdc8d8b58cb6cc3d"
+  }
+}

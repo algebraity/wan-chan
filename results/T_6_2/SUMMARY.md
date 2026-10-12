@@ -164,3 +164,7 @@ constraints, sampled T5 matrix-space catalogs, and pending research notes
 are not premises. The independently certified cyclic
 [C_6(2) result](../C_6_2/SUMMARY.md) remains separate. README.md was not edited,
 and agents made no commit or push.
+
+[The publication bridge](publication_projection/bridge.md) separates historical
+whole-file commitments from the current mathematical manifests. Search timing,
+clause streams, decisive seeds and verified rank evidence are preserved.

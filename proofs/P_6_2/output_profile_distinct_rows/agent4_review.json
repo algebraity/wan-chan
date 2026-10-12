@@ -1,0 +1,43 @@
+{
+  "status": "INDEPENDENT_NATIVE_MASK_AND_COMBINATORIAL_CHECKS_PASSED",
+  "certificate_sha256": "6f09269cd558f7861ae9c28eecfd756c50b84f3859c266b3be45697e643eda64",
+  "source_certificate_sha256": "1e7f097c375243b20d5f00ad139437b59fbaa99962e23953bec73ae145ba1eaa",
+  "reviewed_artifact_sha256": {
+    "proofs/P_6_2/output_profile_distinct_rows/proof.md": "ad709f723869bad03257b5532eba51a4517da295898bada380b26e513ec2efe5",
+    "proofs/P_6_2/output_profile_distinct_rows/verify.py": "50e88e92cffb8b40897675f41886584f359bab2064bf73521004b18aca454536",
+    "proofs/P_6_2/output_profile_distinct_rows/independent_verify.py": "38fe2c95822aa37773444c0b26456b1d7a118ad9111dd34e06860f32b270c108"
+  },
+  "source_lower_values": 255,
+  "weight_two_labels": 6,
+  "weight_two_lines": 1,
+  "weight_at_most_three_labels": 26,
+  "four_spaces": 3,
+  "distinct_cosets": 48,
+  "all_representative_coset_checks": 768,
+  "saved_coset_membership_checks": 768,
+  "admissible_singleton_group_patterns": [
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      2
+    ]
+  ],
+  "actual_triple_coordinate_vectors": 12,
+  "specified_packet_variables": 24,
+  "specified_packet_clauses": 304,
+  "specified_packet_signed_literals": 888,
+  "generic_argument_manually_reviewed": true,
+  "formal_or_literal_packet_certification_claimed": false,
+  "profile_unsat_or_exact_tensor_rank_claimed": false,
+  "scope": "Finite saved-data and analytic-scope corroboration; generic Lean closure and concrete emitter binding are separate."
+}

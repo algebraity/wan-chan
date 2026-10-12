@@ -1,0 +1,11 @@
+# Independent full-Hankel factor emitter review
+
+[The independent checker](independent_emitter_verify.py) binds the twenty-five quotient rows, eleven degree bases, all thirteen tail slots and every factor coordinate directly to the emitted clauses. The rows are all pairs with first coordinate one through four, followed by `(5,0)`. Their degree bases are `(0,k)` for degrees zero through five and `(5,k-5)` thereafter. These lists partition all thirty-six input-coordinate pairs. All 576 existing ordered pair-AND atoms match the baseline encoder, with identifiers `369 + 36*s + 6*i + j`.
+
+At a given starting variable S, the 125 left factor coordinates are `S+1+5*q+d`; the 65 right coordinates are `S+126+13*d+s`. Each quotient entry then has five factor-product AND states and five seven-term parity-prefix states. Its constant-zero equation is exactly the XOR of the two old pair atoms and five factor products. The final two clauses equate the last prefix with the fifth product. All 325 entry blocks and all ordered signed literals match at three fresh-variable offsets, including the baseline boundary. The fresh interval contains exactly 3,440 distinct variables and never replaces an old atom.
+
+Every local assignment of the two old atoms and ten factor coordinates is checked at each offset, totaling 12,288 twelve-bit cases. The literal equation agrees with the binary field factorization entry. The addition contains 12,025 clauses and 32,175 signed literals: each entry contributes 37 clauses and 99 literals. Neither factor matrix has a nonzero, rank or canonicality restriction.
+
+[The review record](agent4_emitter_review.json) binds the exact encoder, packet helper, factor emitter, original literal audit and independent checker, with check timestamps and full finite scopes. The [earlier quotient review](agent4_review.md) separately examines the analytic rank-five argument. This concrete audit does not establish its generic rank-nullity theorem or a complete joint Lean extension; those formal verification obligations are separate. No solver approval or rank lower bound is asserted by this review.
+
+Reproduce with `python3 proofs/P_6_2/hankel_rank_five_tail_factorization/independent_emitter_verify.py` from the repository root. Only the numeric review record is written.

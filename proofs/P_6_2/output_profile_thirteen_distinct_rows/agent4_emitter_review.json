@@ -1,0 +1,51 @@
+{
+  "status": "INDEPENDENT_THIRTEEN_DISTINCT_PROFILE_LITERAL_REVIEW_PASSED",
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/output_profile.py": "3f5e6c1b9c6f4dee12e5cc440ee311044fdb49c07b60068b0ce3589110038f0e",
+    "code/P_6_2/profile_row_sorting.py": "dff259b4607518ab521dc5e9881ff5def4ff9a66d1d54b6757e9f4f3288c21c8",
+    "code/P_6_2/output_profile_thirteen_distinct_rows.py": "af06c151ae2dc802cb6b21c8afcb07627a164809ebfae39851accd028859ba9a",
+    "code/P_6_2/audit_output_profile_thirteen_distinct_rows.py": "e126a2fd8c7aaae12292925f8060c821686bcb73f7342604853ffab1ed982b3e",
+    "proofs/P_6_2/output_profile_thirteen_distinct_rows/proof.md": "2194653c77676a9a2518261d52d0909bf4e293719c505355ad08f201f0ebd3e5",
+    "proofs/P_6_2/output_profile_thirteen_distinct_rows/independent_emitter_verify.py": "531ce4c4d3393bc224fde0fe1c5376adf312ddd3c566781c8cea49ead491b670"
+  },
+  "old_exact_high_bit_equality_flags": [
+    3328,
+    3341,
+    3354,
+    3367,
+    3380,
+    3393,
+    3406,
+    3419,
+    3432,
+    3445,
+    3458,
+    3471
+  ],
+  "sorted_profile": {
+    "fresh_variables": 0,
+    "clauses": 37,
+    "signed_literals": 152
+  },
+  "full_profile_nonzero": {
+    "fresh_variables": 0,
+    "clauses": 13,
+    "signed_literals": 104
+  },
+  "comparison_word_pairs_checked": 65536,
+  "nonzero_words_checked": 256,
+  "full_bits_are_actual_output_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "full_tensor_output_sorting_or_distinctness_encoding_claimed": false,
+  "scope": "Native existing-variable clause correspondence only. Full generic thirteen-distinct-profile and joint Lean verification remain required before certified use."
+}

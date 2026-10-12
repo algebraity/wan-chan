@@ -14,7 +14,6 @@
   ],
   "rank": 14,
   "workers": 1,
-  "controller_pid": 3701602,
   "seconds_limit": 0,
   "variables": 35122,
   "clauses": 162485,
@@ -694,22 +693,6 @@
       "added_utc": "2026-10-11T12:57:10.993844+00:00"
     }
   ],
-  "worker_states": {
-    "0": {
-      "pid": 3701606,
-      "cpu": 0,
-      "status": "UNSAT",
-      "epoch": 7,
-      "conflicts": 49165,
-      "decisions": 248359,
-      "redundant": 3776,
-      "updated_utc": "2026-10-11T12:59:25.525987+00:00",
-      "result": 20,
-      "exitcode": 20,
-      "stderr_bytes": 0,
-      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    }
-  },
   "primary_variables": 966,
   "solver_binary_sha256": "eb4ab501a58ac57451c34b96ff4b32a1f18c6d4a603b184a8d2709420c8c165b",
   "baseline_artifact_sha256": {
@@ -733,8 +716,25 @@
   },
   "elapsed_seconds": 137.167,
   "updated_utc": "2026-10-11T12:59:11.393769+00:00",
-  "decisive_worker": 0,
   "decisive_epoch": 7,
   "decisive_variables": 35122,
-  "decisive_clauses": 162485
+  "decisive_clauses": 162485,
+  "decisive_seed": 0,
+  "decisive_run_statistics": {
+    "status": "UNSAT",
+    "epoch": 7,
+    "conflicts": 49165,
+    "decisions": 248359,
+    "redundant": 3776,
+    "result": 20,
+    "exitcode": 20,
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "aggregate_search_statistics": {
+    "conflicts": 49165,
+    "decisions": 248359,
+    "redundant": 3776
+  },
+  "decisive_worker": 0
 }

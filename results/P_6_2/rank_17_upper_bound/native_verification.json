@@ -1,0 +1,26 @@
+{
+  "status": "VERIFIED",
+  "started_utc": "2026-10-11T13:22:55.992858+00:00",
+  "stopped_utc": "2026-10-11T13:22:56.058378+00:00",
+  "command": [
+    "/usr/bin/python3",
+    "proofs/P_6_2/rank_17_upper_bound/verify.py"
+  ],
+  "exitcode": 0,
+  "stdout": "PASS actual396coefficients and4096fullproducts;17ordinaryterms. Native corroboration only; public Lean proof provides formal correctness.\n",
+  "stderr": "",
+  "field": 2,
+  "tensor": "full_polynomial",
+  "dimensions": [
+    6,
+    6,
+    11
+  ],
+  "upper_bound": 17,
+  "coefficient_checks": 396,
+  "ordered_input_pairs": 4096,
+  "artifact_sha256": {
+    "proofs/P_6_2/rank_17_upper_bound/verify.py": "569970e23368cc13b231e8ed1292bfc9008637ce1529c1061d005550c5f84bb8",
+    "proofs/P_6_2/rank_17_upper_bound/witness.json": "54e4974c724891d737bacda724e5997b6f5d2af67c9133ce3f167b31a2789f25"
+  }
+}

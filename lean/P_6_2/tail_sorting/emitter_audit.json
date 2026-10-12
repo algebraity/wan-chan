@@ -1,0 +1,55 @@
+{
+  "status": "LITERAL_MAPPING_PASS",
+  "field": 2,
+  "tensor": "full_polynomial",
+  "dimension": 6,
+  "output_dimension": 11,
+  "rank": 16,
+  "clauses": 456,
+  "fresh_variables": 108,
+  "tail_positions": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "auxiliary_allocation_per_comparator": [
+    "d5",
+    "d4",
+    "p3",
+    "d3",
+    "p2",
+    "d2",
+    "p1",
+    "d1",
+    "p0"
+  ],
+  "all_ordered_literals_match": true,
+  "exhaustive_comparisons_checked": 98304,
+  "sources_sha256": {
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/tail_sorting.py": "474ad867598e9e6f7cce6d390e64e0ff3173301daf5068e1fda3ada4306aa400",
+    "code/P_6_2/audit_tail_sorting.py": "9fccd54b7a5004725269478c0bbd2374abb9edafea853ff481c99a8bf69cfd45"
+  },
+  "scope": "Exact ordered comparator literals, every unsigned input pair and authenticated complete joint Lean extension; no terminal CDCL conclusion.",
+  "formal_artifact_sha256": {
+    "lean/P_6_2/tail_sorting/Comparator.lean": "40450cd2d5f9c965fafb90e56e22da7bef94b5779b6710c432b407c465f5021a",
+    "lean/P_6_2/tail_sorting/Complete.lean": "6ffd2ab8d904042be164ec58aaadf5df5448e95e5b354adc17d37392fcef72b0",
+    "lean/P_6_2/tail_sorting/Packet.lean": "fd23e4c0e24829931f08e1a7710fda48be6b0fff11b2116e12fc8a0bb6eaef4b",
+    "lean/P_6_2/tail_sorting/Shape.lean": "b77cb0bd622e37bcc6052165dc8ae2036e4313f41373a291ed032610a177ccdc",
+    "lean/P_6_2/tail_sorting/Sorting.lean": "0dae463a8b9d8a6e9ed5b6df057a96a624d1e07520296a9a7d57bb93d5387f31",
+    "lean/P_6_2/tail_sorting/semantics.md": "e3a0364688f0353728e8344c27d04e6eb592d1cf7c4aafa02e150f75e4f963d4",
+    "lean/P_6_2/tail_sorting/verification.json": "21dc31eda8d41cbed246c27f616be72122f77ec9341d341e55776a8558d04c9a",
+    "results/P_6_2/rank16/tail_sorting_formal_verification.json": "98d286715c2dd166161e5f2850c595c920f21d0c6ca9fff525d6a97d9394bc59",
+    "proofs/P_6_2/tail_sorting/proof.md": "dc0d39e18a9ee8837fb84e50a9c62295be48a5fca89bd7a6e4e093e43a026e0f"
+  }
+}

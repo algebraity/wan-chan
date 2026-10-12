@@ -1,0 +1,31 @@
+import P_6_2.output_graph_branch_cover_verification.Case0058Part000
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+namespace TanukiP62.OutputGraphBranchCover.Case0058
+
+def nodeCount : Nat := 677
+def rootIndex : Nat := 676
+def caseKey : Nat := 1555734
+
+def weights : Array Nat := #[0,3,3,4,3,4,6,5,3,6,4,5,4,5,5,4,3,6,4,5,4,5,5,4,6,9,5,6,5,6,4,3,3,6,4,5,6,7,7,6,4,7,7,8,5,6,8,7,6,9,5,6,7,8,6,5,7,10,8,9,6,7,7,6,3,4,6,5,6,5,9,6,6,7,7,6,7,6,8,5,6,7,7,6,7,6,8,5,9,10,8,7,8,7,7,4,4,5,5,4,7,6,8,5,5,6,8,7,6,5,9,6,7,8,6,5,8,7,7,4,8,9,9,8,7,6,8,5,3,6,6,7,4,5,7,6,6,9,7,8,5,6,6,5,4,7,5,6,7,8,8,7,7,10,6,7,8,9,7,6,4,7,5,6,5,6,6,5,5,8,8,9,4,5,7,6,5,8,4,5,8,9,7,6,6,9,7,8,7,8,8,7,4,5,7,6,5,4,8,5,7,8,8,7,6,5,7,4,5,6,6,5,8,7,9,6,8,9,7,6,9,8,8,5,7,8,8,7,8,7,9,6,8,9,11,10,7,6,10,7,8,9,7,6,11,10,10,7,9,10,10,9,10,9,11,8]
+def originalPoints : Array Nat := #[0,1,3,2,4,5,7,6,12,13,15,14,8,9,11,10,18,19,17,16,22,23,21,20,30,31,29,28,26,27,25,24,32,33,35,34,36,37,39,38,44,45,47,46,40,41,43,42,50,51,49,48,54,55,53,52,62,63,61,60,58,59,57,56,64,65,67,66,68,69,71,70,76,77,79,78,72,73,75,74,82,83,81,80,86,87,85,84,94,95,93,92,90,91,89,88,96,97,99,98,100,101,103,102,108,109,111,110,104,105,107,106,114,115,113,112,118,119,117,116,126,127,125,124,122,123,121,120,128,129,131,130,132,133,135,134,140,141,143,142,136,137,139,138,146,147,145,144,150,151,149,148,158,159,157,156,154,155,153,152,160,161,163,162,164,165,167,166,172,173,175,174,168,169,171,170,178,179,177,176,182,183,181,180,190,191,189,188,186,187,185,184,192,193,195,194,196,197,199,198,204,205,207,206,200,201,203,202,210,211,209,208,214,215,213,212,222,223,221,220,218,219,217,216,224,225,227,226,228,229,231,230,236,237,239,238,232,233,235,234,242,243,241,240,246,247,245,244,254,255,253,252,250,251,249,248]
+def profileRows : Array Nat := #[58,83,156,31,1,2,4,8,16,224,32,64,128]
+
+def rowBlock (b : Nat) : Array RawCachedBranchRow :=
+  if b < 11 then (if b < 5 then (if b < 2 then (if b < 1 then rowBlock00000 else rowBlock00001) else (if b < 3 then rowBlock00002 else (if b < 4 then rowBlock00003 else rowBlock00004))) else (if b < 8 then (if b < 6 then rowBlock00005 else (if b < 7 then rowBlock00006 else rowBlock00007)) else (if b < 9 then rowBlock00008 else (if b < 10 then rowBlock00009 else rowBlock00010)))) else #[]
+
+def getRow (i : Nat) : RawCachedBranchRow :=
+  (rowBlock (i / 64)).getD (i % 64) default
+
+def getNode (i : Nat) : RawBranchNode := (getRow i).node
+def getSpanIndex (i : Nat) : Nat := (getRow i).spanIndex
+def getStabilizerMask (i : Nat) : Nat := (getRow i).stabilizerMask
+def getTransitionRefs (i : Nat) : Array Nat := (getRow i).transitionRefs
+def getDescriptorRef (i : Nat) : Nat := (getRow i).descriptorRef
+def getWeight (i : Nat) : Nat := weights.getD i 0
+def getOriginalPoint (i : Nat) : Nat := originalPoints.getD i 0
+def getProfileRow (i : Nat) : Nat := profileRows.getD i 0
+
+end TanukiP62.OutputGraphBranchCover.Case0058

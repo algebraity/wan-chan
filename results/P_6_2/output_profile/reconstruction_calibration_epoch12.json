@@ -1,0 +1,95 @@
+{
+  "status": "PROFILE_RECONSTRUCTION_AND_RAM_CHECKER_CALIBRATION_PASS",
+  "checked_utc": "2026-10-11T15:27:25.060401+00:00",
+  "valid_profile_epochs": [
+    {
+      "epoch": 0,
+      "variables": 3315,
+      "clauses": 144040,
+      "cnf_sha256": "184df732b4cac2fbdbdc08da1a30c086d4be79ff90a5fd7cddd9ae2b1296c735"
+    },
+    {
+      "epoch": 1,
+      "variables": 3471,
+      "clauses": 144688,
+      "cnf_sha256": "0bd8c935171ef8bd31284c232bc77d268a3a2c6de1a5769e12206f1976f460da"
+    },
+    {
+      "epoch": 2,
+      "variables": 3471,
+      "clauses": 183584,
+      "cnf_sha256": "9ce3bccddf336ed70641a9b2d943ae855bf782bd35353669c6d5b9e5e5cb3be4"
+    }
+  ],
+  "invalid_manifest_rejections": {
+    "wrong_target": {
+      "rejected": true,
+      "reason": "manifest is not the necessary P6 output profile"
+    },
+    "changed_baseline_hash": {
+      "rejected": true,
+      "reason": "recorded profile baseline differs"
+    },
+    "wrong_primary_count": {
+      "rejected": true,
+      "reason": "recorded profile baseline differs"
+    },
+    "changed_clause_count": {
+      "rejected": true,
+      "reason": "reconstructed profile counts differ"
+    },
+    "changed_packet_digest": {
+      "rejected": true,
+      "reason": "profile packet differs"
+    },
+    "changed_packet_order": {
+      "rejected": true,
+      "reason": "no reviewed generator for this profile epoch"
+    },
+    "missing_artifact_authentication": {
+      "rejected": true,
+      "reason": "missing recorded artifact hashes"
+    },
+    "changed_implementation_hash": {
+      "rejected": true,
+      "reason": "recorded artifact differs: code/P_6_2/profile_search.py"
+    }
+  },
+  "independent_checker_calibration": {
+    "valid": {
+      "exitcode": 0,
+      "statistics": "UNSAT_RUP_RAM_CHECKED originals=2 derived=1 deletions=0 live=3\n",
+      "diagnostic": ""
+    },
+    "unauthorized_original": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: unauthorized original\n"
+    },
+    "unknown_hint": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: unknown or nonpositive antecedent\n"
+    },
+    "unproved_empty": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: RUP check failed\n"
+    },
+    "omitted_original": {
+      "exitcode": 1,
+      "statistics": "",
+      "diagnostic": "REJECTED: omitted original clauses\n"
+    }
+  },
+  "artifact_sha256": {
+    "code/P_6_2/calibrate_profile_verification.py": "eb96d3bd4027d090963e53b0434741d82275fe554a5c08e9000df656936323c3",
+    "code/P_6_2/profile_reconstruct.py": "6ba5637ea21838cfcb4f43cc3442669d6923f865eb8849f9a56bf44c52a12b6a",
+    "code/P_6_2/profile_stream_verify.py": "a2efb4c9b665e4cf1ebe701e104bc3b50fe6d824d896cccec8fcb01eab4bb5f1",
+    "code/P_6_2/reconstruct.py": "97c14df14289afa4540a1b38796e78a4f7fa4ec7fdc77af12e2d02c237d695d2",
+    "code/C_6_2/rup_check.cpp": "a03b389a57b486bb5d03ed810d12195b9dc23e14ba0081d153a9d4e70e7b35e1",
+    "code/C_6_2/stream_verify.py": "197f1977f2d10de74b0c5f0f343d6e766855208b84de0f44f6893dc24d8ae663",
+    "code/T_6_2/replay_cadical.cpp": "c3fc64fbb39bdb5c2cb46db35cd87a2d61c5b1c4934193359c7ff884a7679c98"
+  },
+  "scope": "Reconstruction and checker implementation checks only; no profile refutation or rank conclusion"
+}

@@ -1,0 +1,63 @@
+{
+  "status": "CHECKED",
+  "scope": "Exact payload equality, block/getter/size coverage and shared-table case semantics conditional on complete descriptor acceptance. Finite case checks and complete imported closure are separate.",
+  "verification": "Ordinary Lean compilation of these public sources, with printed axioms limited to propext, Classical.choice and Quot.sound.",
+  "proof_before_formalization": [
+    "proofs/P_6_2/output_graph_branch_cover_verification/row_payload_verification.md",
+    "proofs/P_6_2/output_graph_branch_cover_verification/concrete_common_lookup_join.md"
+  ],
+  "checks": [
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/PayloadRows.lean",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/lookup_benchmark/olean/P_6_2/output_graph_branch_cover_verification/PayloadRows.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/PayloadRows.lean"
+      ],
+      "exitcode": 0,
+      "source_sha256": "69285ed1f74177b3400fdddb6c20f6ca414b97f1d0a0bb4f2addd6fa6272c769",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "0536c5c169360e578956eff4659723cb2582b35493e88fd7d933fda9eb2da98e",
+      "elapsed_seconds": 5.347683836938813,
+      "stdout": "'TanukiP62.OutputGraphBranchCover.PayloadRows.payload_edge_eq' depends on axioms: [propext]\n'TanukiP62.OutputGraphBranchCover.PayloadRows.payload_row_eq' depends on axioms: [propext, Quot.sound]\n'TanukiP62.OutputGraphBranchCover.PayloadRows.checked_block_payload' depends on axioms: [propext, Quot.sound]\n'TanukiP62.OutputGraphBranchCover.PayloadRows.checked_block_rows' depends on axioms: [propext, Quot.sound]\n'TanukiP62.OutputGraphBranchCover.PayloadRows.get_row_block' depends on axioms: [propext, Quot.sound]\n'TanukiP62.OutputGraphBranchCover.PayloadRows.all_rows_of_blocks' depends on axioms: [propext, Quot.sound]\n'TanukiP62.OutputGraphBranchCover.PayloadRows.checked_block_sizes' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CaseLookup.lean",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/lookup_benchmark/olean/P_6_2/output_graph_branch_cover_verification/CaseLookup.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CaseLookup.lean"
+      ],
+      "exitcode": 0,
+      "source_sha256": "78fef8e73f1dc07aeeb057b7c5833451abf63c007ef216d5744477e7e755bc87",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "919067de43a089244a3c4bf34d715bba07bca89369971b88189d5c75ff770a96",
+      "elapsed_seconds": 3.7173947871197015,
+      "stdout": "'TanukiP62.OutputGraphBranchCover.ConcreteNumeric.make_case_parent_binding' does not depend on any axioms\n",
+      "stderr": ""
+    },
+    {
+      "source": "lean/P_6_2/output_graph_branch_cover_verification/CaseSemantics.lean",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/P_6_2/lookup_benchmark/olean/P_6_2/output_graph_branch_cover_verification/CaseSemantics.olean",
+        "/hdd/math/wan-chan-ranks/lean/P_6_2/output_graph_branch_cover_verification/CaseSemantics.lean"
+      ],
+      "exitcode": 0,
+      "source_sha256": "f71dd1c81c49fac147255783c7684589ac2f8a03671d945cb557ae94653e3852",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "7cdcc0a9316f3549464d266ef1a688fa26e76c30bcee556ddde763b5327ea498",
+      "elapsed_seconds": 8.497872840147465,
+      "stdout": "'TanukiP62.OutputGraphBranchCover.ConcreteNumeric.descriptor_formal_numeric' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiP62.OutputGraphBranchCover.ConcreteNumeric.make_case_branch_semantics' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "released_ordinary_rank_conclusion": false
+}

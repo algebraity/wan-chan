@@ -6,35 +6,35 @@
     "dimension": 2,
     "rank": 2,
     "workers": 1,
-    "controller_pid": 904507,
     "seconds_limit": 30,
     "variables": 36,
     "clauses": 88,
     "cnf_sha256": "829c89ec3151bc517e823d73cae5619b410ae2104e6006641c2ef8bbeb38c132",
     "verification": "CaDiCaL inline LRAT checker accepted global empty clause in RAM",
     "constraint_packets": [],
-    "worker_states": {
-      "0": {
-        "pid": 904513,
-        "cpu": 0,
-        "status": "UNSAT",
-        "epoch": 0,
-        "conflicts": 0,
-        "decisions": 0,
-        "redundant": 0,
-        "updated_utc": "2026-10-11T00:11:52.030849+00:00",
-        "result": 20,
-        "exitcode": 20,
-        "stderr_bytes": 0,
-        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      }
-    },
     "elapsed_seconds": 0.021,
     "updated_utc": "2026-10-11T00:11:52.030073+00:00",
-    "decisive_worker": 0,
     "decisive_epoch": 0,
     "decisive_variables": 36,
-    "decisive_clauses": 88
+    "decisive_clauses": 88,
+    "decisive_seed": 0,
+    "decisive_run_statistics": {
+      "status": "UNSAT",
+      "epoch": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "redundant": 0,
+      "result": 20,
+      "exitcode": 20,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "aggregate_search_statistics": {
+      "conflicts": 0,
+      "decisions": 0,
+      "redundant": 0
+    },
+    "decisive_worker": 0
   },
   {
     "started_utc": "2026-10-11T00:11:52.150894+00:00",
@@ -43,38 +43,38 @@
     "dimension": 2,
     "rank": 3,
     "workers": 1,
-    "controller_pid": 904516,
     "seconds_limit": 30,
     "variables": 62,
     "clauses": 156,
     "cnf_sha256": "b6e8c8c4c2c6b6858a1414d5c212215d21e88b79da45f9befd540b94b006f404",
     "verification": "All CNF clauses, tensor coefficients, and input pairs independently checked",
     "constraint_packets": [],
-    "worker_states": {
-      "0": {
-        "pid": 904517,
-        "cpu": 0,
-        "status": "SAT",
-        "epoch": 0,
-        "conflicts": 0,
-        "decisions": 0,
-        "redundant": 0,
-        "updated_utc": "2026-10-11T00:11:52.166439+00:00",
-        "result": 10,
-        "independent_sat_verification": {
-          "coefficient_checks": 8,
-          "input_pair_checks": 16
-        },
-        "exitcode": 10,
-        "stderr_bytes": 0,
-        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      }
-    },
     "elapsed_seconds": 0.017,
     "updated_utc": "2026-10-11T00:11:52.161563+00:00",
-    "decisive_worker": 0,
     "decisive_epoch": 0,
     "decisive_variables": 62,
-    "decisive_clauses": 156
+    "decisive_clauses": 156,
+    "decisive_seed": 0,
+    "decisive_run_statistics": {
+      "status": "SAT",
+      "epoch": 0,
+      "conflicts": 0,
+      "decisions": 0,
+      "redundant": 0,
+      "result": 10,
+      "exitcode": 10,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "independent_sat_verification": {
+        "coefficient_checks": 8,
+        "input_pair_checks": 16
+      }
+    },
+    "aggregate_search_statistics": {
+      "conflicts": 0,
+      "decisions": 0,
+      "redundant": 0
+    },
+    "decisive_worker": 0
   }
 ]

@@ -1,0 +1,36 @@
+{
+  "status": "PREFIX_CONDITIONAL_OUTPUT_SUPPORT_LITERAL_MAPPING_PASS",
+  "fresh_variables": 4,
+  "clauses": 1303,
+  "literals": 13490,
+  "guard_masks": [
+    48,
+    88,
+    104
+  ],
+  "stronger_bounds_if_guard_false": [
+    5,
+    4,
+    4
+  ],
+  "old_dag_atoms_checked": 3315,
+  "prefix_primary_degrees": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "prefix_truth_cases": 16,
+  "tail_cardinality_cases": 16384,
+  "all_ordered_literals_match": true,
+  "ordered_allocations_checked": 2,
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/output_quotient_tail_support.py": "bc91f85be69b0800e63ecbc3d1caae62d027fc527e78faac5372d4807660d53c",
+    "code/P_6_2/output_profile_parity_lines.py": "eba7873e29324e21f521375129a3af98e46940aa0f020bd81de35ec588d32f69",
+    "code/P_6_2/prefix_conditional_output_support.py": "182fce2ae51baa42ea10e5027b1350417e32dbd9b6c54dbfa4dea8e7ad3cad1a",
+    "code/P_6_2/audit_prefix_conditional_output_support.py": "e4394d12a601494717276d8d6a14a79872bdd21fea47dc2c6bb1ec263476883e"
+  },
+  "scope": "Exact unapproved literal mapping; actual contraction minors and complete joint Lean necessity remain required"
+}

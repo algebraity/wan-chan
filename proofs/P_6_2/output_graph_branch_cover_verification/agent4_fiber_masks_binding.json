@@ -1,0 +1,29 @@
+{
+  "status": "INDEPENDENT_FIBER_DILATION_KERNEL_AUDIT_AND_MEMBERSHIP_BINDING_PASSED",
+  "artifact_sha256": {
+    "proofs/P_6_2/output_graph_branch_cover_verification/bind_fiber_masks.py": "41fdeaaf63d22bc058433535603cd9b01122570d889d61383825a2241d477209",
+    "lean/P_6_2/output_graph_branch_cover_verification/FiberMaskData.lean": "dd0069edf380d6e2817c6e131bd526781c9c5a166e1cb5598def89b9f74b9cf9",
+    "lean/P_6_2/output_graph_branch_cover_verification/FiberMasks.lean": "5542ff7d71a84f929467c46ca94f9be92422efdeff677f92c2c93349f9d7dc02",
+    "results/P_6_2/output_graph_branch_cover_verification/fiber_masks_formal_verification.json": "755a7a14ecd03873356514296a2f42517e7d4c7bec8201bd9cc52f3045af83d3",
+    "results/P_6_2/output_graph_branch_cover_verification/bit_masks_formal_verification.json": "bda4dfdbe2e75780a6d70731516b0e4808e9e5df6d0b982265bdb4ac052efcc1",
+    "proofs/P_6_2/output_graph_branch_cover_verification/agent4_bit_masks_binding.json": "fc8b475e4a4eed84dedf165406988b8ac32298fd5895e682954eeb337017f6d5",
+    "proofs/P_6_2/output_graph_branch_cover_verification/cached_masks.md": "3bc61f9cf875c394bf4e57e4706f6f98edb14d08a6cc0a5ce3e3bf006ba633d9"
+  },
+  "authenticated_dependency_records": 12,
+  "authenticated_fresh_fiber_compilations": 2,
+  "authenticated_reused_records": 10,
+  "historical_reuse_audit_resolved_by_identical_public_digest": true,
+  "dilation_block_mask_literals_checked": 9,
+  "bounded_stage_index_facts_checked": 16384,
+  "bounded_final_index_facts_checked": 2048,
+  "generic_arbitrary_mask_dilation_semantics_reviewed": true,
+  "generic_fiber_bit_v_equals_source_bit_floor_v_over_eight_reviewed": true,
+  "reported_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_compilations_performed_by_binding": false,
+  "released_ordinary_rank_conclusion": false,
+  "scope": "Authenticate existing successful generic fiber proof and its finite literal index meanings. Concrete projected-span pool identities and all cached branch covers remain separate acceptance obligations."
+}

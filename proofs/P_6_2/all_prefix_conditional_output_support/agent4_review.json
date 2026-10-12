@@ -1,0 +1,39 @@
+{
+  "status": "INDEPENDENT_ALL_PREFIX_CONDITIONAL_SAVED_DATA_LITERAL_REVIEW_PASSED",
+  "artifact_sha256": {
+    "proofs/P_6_2/all_prefix_conditional_output_support/certificate.json": "b92a47f27ab2ea7e996c334157d5dd020032e7dde13ff9d30f3434ecb8a774a6",
+    "proofs/P_6_2/all_prefix_conditional_output_support/proof.md": "83a234f8b820bfcc4355f60703e155fc090a1e3f5671441094b263ccbd0ee76b",
+    "proofs/P_6_2/all_prefix_conditional_output_support/verify.py": "e265a1600c54b9065c43aa25729619f63393ae177a5801f8f28a7804ef78d67f",
+    "proofs/P_6_2/all_prefix_conditional_output_support/independent_verify.py": "a32a671cf1ef51a7be1ae3163235de4d7632cd2bfc77cb4689c214b8e8581b90",
+    "lean/P_6_2/all_prefix_conditional_output_support/Data.lean": "afe081b66139fd55f582ed41d73f5280513a2bd761e1c9bb5242e68c108c506a",
+    "proofs/P_6_2/output_quotient_tail_support/certificate.json": "1e7f097c375243b20d5f00ad139437b59fbaa99962e23953bec73ae145ba1eaa",
+    "code/P_6_2/verify_certificate_literals.py": "3546481ab77df971bbe2651a99b54cfb10a275b85c49f5ea3d7a62e417dafa87",
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/output_quotient_tail_support.py": "bc91f85be69b0800e63ecbc3d1caae62d027fc527e78faac5372d4807660d53c",
+    "code/P_6_2/output_profile_parity_lines.py": "eba7873e29324e21f521375129a3af98e46940aa0f020bd81de35ec588d32f69",
+    "code/P_6_2/all_prefix_conditional_output_support.py": "c26ee534ba0902c74177bf6ba90554258137e36d84ff905e9fb98d1bbd055914",
+    "code/P_6_2/audit_all_prefix_conditional_output_support.py": "56b7ffccb1f72c5752c81ba33af862424f21f7a90cd0b2941509750feaa65b94"
+  },
+  "conditional_bounds": 342,
+  "actual_minors": 1368,
+  "actual_minor_entries": 33804,
+  "two_order_inverse_entries": 67608,
+  "exact_typed_literal_integer_fields": 31374,
+  "old_tail_atoms": 3315,
+  "old_XOR_clauses": 12844,
+  "allocation_offsets": [
+    22232,
+    24000,
+    30000
+  ],
+  "prefix_dot_product_cases": 65280,
+  "guarded_cardinality_truth_cases": 131072,
+  "fresh_variables": 741,
+  "clauses": 247377,
+  "signed_literals": 2397447,
+  "generic_actual_contraction_necessity_reviewed": true,
+  "same_assignment_extension_preserves_all_old_values": true,
+  "unary_conditions_equivalent_to_all_selected_contraction_ranks": false,
+  "scope": "Saved actual inverse minors, complete typed literal field binding, and every ordered emitter literal. Generic Lean closure and formal standalone projection are separate obligations. These unary-conditioned bounds are necessary but need not capture every selected actual contraction rank; no global rank claim."
+}

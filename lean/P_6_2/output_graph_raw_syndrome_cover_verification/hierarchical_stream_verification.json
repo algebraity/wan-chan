@@ -1,0 +1,25 @@
+{
+  "status": "CHECKED_GENERIC_ONLY",
+  "scope": "Exact CheckedParts to CheckedStream theorem; no concrete fourteen-frame numeric acceptance is asserted.",
+  "source": "lean/P_6_2/output_graph_raw_syndrome_cover_verification/HierarchicalStreams.lean",
+  "source_sha256": "c80389cbdbec0ace87beaee815315f0f349944cae0c7a07ed242900ec25aeb6d",
+  "object_sha256": "66a62dc0bdab96b30abe055a43a089717ff206f733445583c956b69880798c80",
+  "elapsed_seconds": 10.716069943038747,
+  "exitcode": 0,
+  "source_unchanged_during_check": true,
+  "axiom_diagnostics": [
+    "'TanukiP62.RawSyndromeCover.Hierarchical.joined_index' depends on axioms: [propext, Quot.sound]",
+    "'TanukiP62.RawSyndromeCover.Hierarchical.checked_stream_of_parts' depends on axioms: [propext, Quot.sound]"
+  ],
+  "proof": {
+    "source": "proofs/P_6_2/output_graph_raw_syndrome_cover_verification/hierarchical_stream_assembly.md",
+    "sha256": "0330af37a8982279e2d46b8eb867e00f0e97cca947f6ae93ceaeae647891b633"
+  },
+  "import_authentication": {
+    "source_audit": "results/P_6_2/final_code_cover_composition/finite_components_formal_verification.json",
+    "audit_sha256": "1cae2e47d4e1c7663497222eafa6b38160e4bbc1e3f6f91af97845410eb5da81",
+    "authenticated_regular_copy_modules": 158,
+    "copy_binding_sha256": "3434159ac1aff31ebb13dd768921dc69541b72ba12d4a2ac471afe10d07b13e8"
+  },
+  "provenance": "Promoted source is byte-identical to its successful isolated kernel compilation; dependencies are regular immutable copies authenticated from the checked finite-component source/object collection. Full final closure authentication remains separate."
+}

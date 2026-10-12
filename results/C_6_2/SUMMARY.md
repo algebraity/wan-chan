@@ -135,7 +135,7 @@ and [semantic explanation](../../lean/C_6_2/rank_12_upper_bound/semantics.md).
 The twenty-worker continuous portfolio started at
 2026-10-10 23:22:45.708170 UTC and stopped at
 2026-10-11 01:35:53.051970 UTC (7,987.344 seconds).
-Worker 3, PID 704349, returned UNSAT at epoch 4 with solver exit code 20,
+Seed 3 returned UNSAT at epoch 4 with solver exit code 20,
 after the final packet was added at 01:35:50.765088 UTC. CaDiCaL's inline
 LRAT checker accepted the global empty clause. The final input had 5,015
 variables and 19,346 clauses.

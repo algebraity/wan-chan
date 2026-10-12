@@ -1,0 +1,38 @@
+{
+  "status": "INDEPENDENT_COMPLETE_ACTUAL_CONTRACTION_MINORS_AND_TYPED_DATA_PASSED",
+  "artifact_sha256": {
+    "proofs/P_6_2/complete_prefix_conditional_output_support/independent_verify.py": "f11e6883c2ef86d9193f9c9b36f11288163c862c3a7a79f9b7f16fb21890ca7d",
+    "proofs/P_6_2/complete_prefix_conditional_output_support/certificate.json": "531710b1614b88fd49826fc062cf9f1f70186950d1c12bd37499eb78ae9b6f67",
+    "proofs/P_6_2/complete_prefix_conditional_output_support/proof.md": "aaf539505f1eed23179b005bc2530bc0fa475c350e590987994c0306825d6c80",
+    "proofs/P_6_2/complete_prefix_conditional_output_support/verify.py": "84c707cb054c07abc1a5c67b9f2c66fd3f8e8f2d18cf3c501ec11e6582097075",
+    "lean/P_6_2/complete_prefix_conditional_output_support/Data.lean": "1633a8099b8e83079a8d70eeea0f84ffd45eb7d0792c37998c2c00990989f9fc",
+    "code/P_6_2/verify_certificate_literals.py": "3546481ab77df971bbe2651a99b54cfb10a275b85c49f5ea3d7a62e417dafa87",
+    "proofs/P_6_2/output_quotient_tail_support/certificate.json": "1e7f097c375243b20d5f00ad139437b59fbaa99962e23953bec73ae145ba1eaa",
+    "proofs/P_6_2/all_prefix_conditional_output_support/certificate.json": "b92a47f27ab2ea7e996c334157d5dd020032e7dde13ff9d30f3434ecb8a774a6"
+  },
+  "actual_adjusted_covectors": 2040,
+  "actual_minor_entries": 59595,
+  "two_order_inverse_entries": 119190,
+  "typed_literal_integer_fields": 51804,
+  "complete_domain_is_complement_of_evaluation_span": true,
+  "lower_distribution": {
+    "2": 9,
+    "3": 47,
+    "4": 192,
+    "5": 768,
+    "6": 1024
+  },
+  "guarded_cardinality_clauses": 1925703,
+  "guarded_cardinality_signed_literals": 21853143,
+  "fresh_prefix_DAG_variables": 741,
+  "total_new_clauses": 1928667,
+  "total_new_signed_literals": 21862035,
+  "strict_gaps_above_unary_envelope": {
+    "1": 843,
+    "2": 17
+  },
+  "generic_actual_selected_contraction_necessity_reviewed": true,
+  "same_assignment_extension_retains_every_old_value": true,
+  "native_rank_upper_bounds_required": false,
+  "scope": "Saved actual inverse minors and every typed literal field. The complete selected lower table covers all2040actual covectors outside the evaluation span and dominates the older unconditional/unary bounds. Generic Lean closure, emitted literal scopes, standalone projection and any refutation require separate checks; no global rank claim."
+}

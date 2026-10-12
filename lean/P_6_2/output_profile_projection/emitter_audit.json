@@ -1,0 +1,27 @@
+{
+  "status": "PROFILE_LITERAL_MAPPING_PASS",
+  "coordinate_dimension": 8,
+  "column_count": 13,
+  "primary_variables": 104,
+  "evaluation_variables": 3211,
+  "variables": 3315,
+  "clauses": 144040,
+  "literals": 1244529,
+  "cnf_sha256": "184df732b4cac2fbdbdc08da1a30c086d4be79ff90a5fd7cddd9ae2b1296c735",
+  "all_ordered_literals_match": true,
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/output_profile.py": "3f5e6c1b9c6f4dee12e5cc440ee311044fdb49c07b60068b0ce3589110038f0e",
+    "code/P_6_2/output_quotient_tail_support.py": "bc91f85be69b0800e63ecbc3d1caae62d027fc527e78faac5372d4807660d53c",
+    "code/P_6_2/audit_output_profile.py": "15fcf541e7c94ce1dab069082ce102f49f93991fc27085b127a18e2a36e63be1",
+    "proofs/P_6_2/output_quotient_tail_support/certificate.json": "1e7f097c375243b20d5f00ad139437b59fbaa99962e23953bec73ae145ba1eaa"
+  },
+  "scope": "Standalone104primary profile model and every emitted literal bound to freshly checked true row-only semantics and ordinary\u226416 necessary projection; no converse formula or current rank conclusion.",
+  "formal_artifact_sha256": {
+    "lean/P_6_2/output_profile_projection/Projection.lean": "7962bbe73227a0b26ec3c6801e683c7baf8ca6b19ae710cacc7b7a631290ea4b",
+    "lean/P_6_2/output_profile_projection/verification.json": "614214793d8aa7868499c0b0f72c89c854bbf69a9710eab11876938d97aedf15",
+    "lean/P_6_2/output_profile_projection/semantics.md": "3b7b539feb7a94595e3fb09e3f91646defb8dce15b64270cab495515e6d1034d",
+    "results/P_6_2/rank16/output_quotient_tail_formal_verification.json": "0e80f7d868573bbef707a368cd8a2ecf40eb48ce70ca078efe7c0aa0fa8c19b2",
+    "proofs/P_6_2/output_profile_projection/proof.md": "6e8000a313ee8f6ee03a79352e4ee2c0e917569a3a6e37fd94f397b1dbcae5ce"
+  }
+}

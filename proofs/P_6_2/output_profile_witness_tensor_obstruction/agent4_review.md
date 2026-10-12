@@ -1,0 +1,7 @@
+# Independent actual-minor and tensor-contraction review
+
+The [independent verifier](independent_verify.py) and [record](agent4_review.json) bind the certificate rows to both saved profile manifests and verify all six explicit minors in both inverse orders. They reconstruct all twelve actual adjusted covectors directly from masks 48, 88 and 104 and the two remaining prefix evaluation bits. Every minor entry has degree below ten, so the degree-ten adjustment leaves it unchanged. All 228 inverse-product field entries agree with the identity.
+
+The exact tensor contraction in the [proof](proof.md) cancels the three prefix products using their actual output evaluations. Its remaining matrix is a sum of only the active tail dyads. Consequently its rank is at most the actual tail support. The saved minors have sizes five, four and four, while this profile has supports four, three and three. A zero first-prefix evaluation therefore contradicts rank for each covector. All three first-prefix evaluations would have to be one, contradicting the actual identity `48 xor 88 = 104` and linearity.
+
+This argument uses the multiset of tail outputs and preserves the actual prefix evaluations. It needs no tail input order, focused avoidance, factor-coordinate convention or code-classification theorem. Complete finite and generic Lean verification remains required before treating the tensor exclusion as checked. Other output profiles are outside this result, and no global tensor-rank bound is established.

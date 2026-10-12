@@ -1,0 +1,44 @@
+{
+  "status": "INDEPENDENT_TAIL_PREFIX_AVOIDANCE_LITERAL_REVIEW_PASSED",
+  "sources_sha256": {
+    "code/P_6_2/encode.py": "29f273217894e8f4e2bcbd522aee6fa779fa6d6c20668b653076cf798351dbc9",
+    "code/P_6_2/constraints.py": "f5076fa2ff9bba138734e343a8d803ff4066457a5493073713d802e3ef53c6b7",
+    "code/P_6_2/hankel_rank_five_tail_factorization.py": "ce5dbf48606f7ae0bfe12824c15ab46d6025909949d45c45cb2e38dcbe4365aa",
+    "code/P_6_2/tail_prefix_product_avoidance.py": "c53e1fa3ae626ccf5d5ab7d423b0af68df84d46340926f8949d217577a0fb162",
+    "code/P_6_2/audit_tail_prefix_product_avoidance.py": "13ff3c5b202ea7ea9bc1b06567d3ebeeb6da7021c72a9eaf2152ca4794577128",
+    "proofs/P_6_2/tail_prefix_product_avoidance/proof.md": "f5f0cb4eb8c940a40b2415255f49ca5e61c7eeacf5a194dd207bd1e87bd9f8d6",
+    "proofs/P_6_2/tail_prefix_product_avoidance/independent_verify.py": "7a0424913a1169273859f97927cf8f71b59ded987cf77498412bfced8c9275d6"
+  },
+  "fresh_variables": 0,
+  "clauses": 52,
+  "signed_literals": 533,
+  "direct_primary_exclusions": 39,
+  "nonzero_coordinate_clauses": 13,
+  "calibrated_starting_variables": [
+    21203,
+    21268,
+    23000
+  ],
+  "primary_pattern_truth_cases": 12288,
+  "nonzero_independent_input_pairs_classified": 3969,
+  "zero_quotient_pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      63,
+      63
+    ]
+  ],
+  "existing_AND_coordinate_scopes_checked": 1625,
+  "five_bit_nonzero_cases": 32,
+  "synthetic_shaped_absorption_cases": 128,
+  "generic_analytic_normalization_manually_reviewed": true,
+  "generic_Lean_or_rank_consequence_claimed": false,
+  "scope": "Native exact literal/coordinate and finite dyad checks. Synthetic shaped coefficient arrays corroborate absorption but are not multiplication formulas. Joint existential normalization is a separate formal binding."
+}
