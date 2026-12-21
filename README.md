@@ -5,6 +5,10 @@ bilinear maps over finite fields. It uses a Boolean satisfiability (SAT)
 solver to search for short formulas and the Lean proof assistant to check
 mathematical arguments about them.
 
+The name comes from the Japanese work わんちゃん (wan-chan), which is an
+affectionate term for a puppy. The idea is that WAN-CHAN fetches exact
+tensor ranks upon request like a puppy fetches a stick.
+
 ## What tensor rank measures
 
 The ordinary tensor rank of a bilinear map `μ` is the smallest number `r`
@@ -25,8 +29,8 @@ reduces it modulo `x^n`, and `P_n(q)` retains the full product.
 
 ## Released results
 
-A SAT refutation proves that the Boolean clauses for a proposed formula
-length cannot all be satisfied.
+Here are the results that have been produced by WAN-CHAN so far and are
+recorded in this repository.
 
 | Target | Ordinary rank | Verification |
 | --- | ---: | --- |
@@ -89,8 +93,7 @@ verification and literature review to separate roles.
 | `results/` | Per-algebra results, verification records and reproduction guides |
 | `references/` | Literature used in the research |
 
-WAN-CHAN is pre-release research software developed by TANUKI-CD. The
-name comes from `わんちゃん`, a familiar Japanese term for a dog or puppy.
+WAN-CHAN is pre-release research software developed by TANUKI-CD.
 [TANUKI-CD](https://tanuki-cd.com).
 
 ## License
