@@ -1,0 +1,11 @@
+# Final root mathematical and finite review
+
+The [full specification](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H10_J3_SEM_point5_obstruction18/README.md), complete primary source and helpers, [separate review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H10_J3_SEM_point5_obstruction18/INDEPENDENT_REVIEW.md), separate source and helpers were read in full before these fresh replays. The original-factor mathematical scope was reviewed separately from its finite counts.
+
+Both complete implementations passed in 311.681184 seconds total, with complete semantic receipts matching the historical receipts except timing. Every frozen pin and historical receipt was restored and authenticated. The [root receipt](parent_audit.json) records exact pins and individual runtimes.
+
+Scope: Precise binary mu1 H10/G3 with full AH rank6, BH_Wx rank4, J3 and low SEM y having source A(y)=5; the regular z=x+y has rank6. Original reorientation gives exactly the same H10 and a single impossible centralizer graph map. Excludes only this source-five SEM subcase, not source-four/FLAG/J2/wholeH10/wholemu1 or global rank.
+
+Agent2 authored the coupled original-factor reorientation, tight-slice/circuit argument and primary finite implementation. Root supplied the final centralizer-map idea/local proof, fully reviewed the entire frozen mathematical specification and all primary source/helper additions/binding, and read both mathematical reports. Agent4 supplied a separate complete mathematical review and independent quotient-first physical geometry, full original-support/circuit/point-word reconstruction and literal positive map checks, with separate provenance walker. Root fully read the complete301-line independent source/helpers, its provenance helper and full report before final replay. The initial unaccepted incorrect independent helper path was preserved/disclosed and corrected before its successful gate. No original factor was independently resampled, and no arbitrary GL4 was treated as tensor conjugation. All zero/repeated projections and both P_Iy types remain until derived exclusions; actual Lean and production admission remain pending.
+
+Actual Lean assembly and production admission remain pending. No global or extension-field rank result follows. The certified ordinary binary interval remains18–19.

@@ -1,0 +1,80 @@
+{
+  "started_utc": "2026-10-14T20:47:53.355080+00:00",
+  "status": "LIVE_AUTHENTICATED_FORMULA_AND_ORIGINAL_PROCESS_CONTINUITY_PASS",
+  "global_rank_claim": null,
+  "stage": "minimal_pair_products_capacity18",
+  "expected_epoch": 11,
+  "source_sha256": "7a908576d1d57a7a713776b943739e5a52757b39150f1af60740385d2811d1a3",
+  "manifest_sha256": "7b645905d55dee9caa759d473c606b26516c3be1de23ad025b2b2faf614062a1",
+  "searches": [
+    {
+      "seed": 7,
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed7_20261014/status.json",
+      "status_observed_utc": "2026-10-14T20:47:38.648698+00:00",
+      "original_process_identities": {
+        "controller": {
+          "pid": 714619,
+          "state": "S",
+          "start_ticks": 178968064
+        },
+        "solver": {
+          "pid": 714712,
+          "state": "R",
+          "start_ticks": 178968163
+        },
+        "checker": {
+          "pid": 714711,
+          "state": "S",
+          "start_ticks": 178968163
+        }
+      },
+      "same_process_ids_as_search_start": true,
+      "variables": 997141,
+      "clauses": 2837326,
+      "authenticated_full_cnf_sha256": "a8ce66a63657fda43e5d07a2fa789f379584decfbb2173c687f0d6ce1410f451",
+      "authenticated_body_bytes": 61037906,
+      "checker_reader_position": 61037906,
+      "checker_reader_fetched_complete_body": true,
+      "checker_log_bytes": 0,
+      "checker_active_without_observed_rejection": true,
+      "latest_solver_statistics": "stats 11 17069111 103271213 674629",
+      "solver_has_resumed_at_expected_epoch": true
+    },
+    {
+      "seed": 8,
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed8_20261014/status.json",
+      "status_observed_utc": "2026-10-14T20:47:39.869953+00:00",
+      "original_process_identities": {
+        "controller": {
+          "pid": 714710,
+          "state": "S",
+          "start_ticks": 178968139
+        },
+        "solver": {
+          "pid": 714721,
+          "state": "R",
+          "start_ticks": 178968237
+        },
+        "checker": {
+          "pid": 714720,
+          "state": "S",
+          "start_ticks": 178968237
+        }
+      },
+      "same_process_ids_as_search_start": true,
+      "variables": 997141,
+      "clauses": 2837326,
+      "authenticated_full_cnf_sha256": "a8ce66a63657fda43e5d07a2fa789f379584decfbb2173c687f0d6ce1410f451",
+      "authenticated_body_bytes": 61037906,
+      "checker_reader_position": 61037906,
+      "checker_reader_fetched_complete_body": true,
+      "checker_log_bytes": 0,
+      "checker_active_without_observed_rejection": true,
+      "latest_solver_statistics": "stats 11 29151631 164810778 600258",
+      "solver_has_resumed_at_expected_epoch": true
+    }
+  ],
+  "stopped_utc": "2026-10-14T20:47:53.788351+00:00",
+  "completed_unsat_certificate": false,
+  "checker_observation_scope": "Reader fetched authenticated bytes; checker is alive without rejection. Its terminal verification message is still pending."
+}

@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The full original-factor argument, primary source, independent source and independent semantic review were read and reviewed. Fresh primary and independent replays pass with every frozen data/source/receipt byte preserved. The certified global ordinary tensor-rank interval remains **18–19**.
+
+Complete active-first-line exclusion in precise mu1 sourceA5/selectedB13/otherC8, covering all(1,1),(1,2),(1,3), all P/H support sizes including P5H3 full-defect cut, with complete P3H5 and P4H4 original-factor masters. Active A radical rank>=2, remaining ordered pairs(2,1),(2,2),(3,1); selected own B point unrestricted. Complete declared provenance213 JSON payloads1127full/681direct edges396pins. All original lifts, zero products, repeats retained; no marginal lower8 guard or whole point8/global exclusion claimed.
+
+The gate ran from 2026-10-16T07:03:38.294242+00:00 to 2026-10-16T07:03:57.815580+00:00 in 19.521359 seconds. No solver was called; variable and clause counts do not apply. Full actual Lean composition and production admission remain separate. This scoped result does not establish exact global rank or an algebraic-closure bound.
+
+See the [full proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_active_first_rank2_18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_active_first_rank2_18/INDEPENDENT_REVIEW.md), [primary source](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_active_first_rank2_18/verify.py), [independent source](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_active_first_rank2_18/independent_audit.py), [root machine receipt](parent_audit.json), and [fresh replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py).

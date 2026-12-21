@@ -1,0 +1,21 @@
+# The complete original G opposite-pair form in point-eight P3/H5 active-(2,2)
+
+This composes the [full original G-middle rank-seven necessity](../semisimple_near5_thirteen_mu1_point8_P3H5_two_two_G_rank7_form18/README.md) with the [generic binary alternating two-by-three extension lemma](../alternating_2x3x3_rankone_extensions_F2/README.md). It gives a complete projected necessary form, retaining every original full factor, zero product and repeated product. It does not exclude the remaining P3/H5 active-(2,2) branch.
+
+Use the exact original beta=A_H|W line from the predecessor. Put U=W cap ker(beta). The eight original G terms alone supply the actual tensor on U by V by W. Choose physical u,v whose classes form a basis of U/span(x), and physical w completing them to a basis of W/span(x). These are bases of actual quotient inputs, not independent changes to any full factors.
+
+The three full middle covectors
+
+`h0=tau(v,-,w), h1=tau(w,-,u), h2=tau(u,-,v)`
+
+are independent. In the effective first basis u,v and third basis u,v,w, the literal full-middle tensor has matrix coefficients h0 at (1,2), h1 at (0,2), and h2 at (0,1),(1,0). All coefficients involving x vanish. Packing the first row in the low three bits therefore identifies its opposite pair image with exactly `K=span(32,4,10)`. The checker verifies all 96 literal full-middle coefficients for each of the 196 actual centered beta hyperplanes, with simultaneous actual tensor transports already authenticated by the predecessor.
+
+For each original G slot j, let a_j=(A_j(u),A_j(v)), c_j=(C_j(u),C_j(v),C_j(w)), and p_j=a_j tensor c_j. Full span(B_G) has dimension seven by the predecessor, so the pair-product span is exactly four. The generic classification applies to this actual identity. It is precisely one of the three four-spaces containing K represented by extra matrices 2,3,18. Each has seven nonzero rank-one points. Every one of the eight original p_j lies in that space; zero and repetitions are retained. For a zero p_j either a_j=0 or c_j=0 is permitted, and both orientations are explicitly included in the factor domain. No statement is made that an original full factor vanishes.
+
+If f is the recorded functional on the four-space with kernel K, the original eight-slot word kappa_j=f(p_j) is nonzero. Applying f to the actual full-middle tensor gives `sum_j kappa_j B_j=0`. The full B_G map has rank seven on eight original slots; thus this is exactly its unique nonzero full relation. In this application every original full B_j is nonzero directly because every G slot belongs to selected J and has nonzero restriction to W. Thus kappa has weight at least two; this step does not require global optimality. This is the full relation among the original B factors, not merely a relation among restrictions.
+
+The self-evaluation functionals at u,v,u+v are the packed masks 1,16,27. In each of the three admissible four-spaces, exactly two of these functionals vanish identically and generate its annihilator. Thus at two independent directions y,z of U/span(x), every original G slot has A_j(y)C_j(y)=A_j(z)C_j(z)=0 separately. At the remaining direction the original self-evaluation word is exactly kappa. The same statements hold after adding x to any of these physical inputs, since all original A_G(x)=C_G(x)=0. This is a direct original-slot consequence of the complete pair classification, including zero products.
+
+The G first restrictions at x are zero. Their remaining evaluation at w is arbitrary and is not determined by a_j. All full N lifts in A and C are free; the original middle B factors are kept full and unchanged. In each of the three spaces the effective factor domain contains all eleven zero-product factor pairs and all seven positive-product pairs, for eighteen pairs total before that free first coordinate and full lifts. The original eight slots are ordered throughout the implication; no multiplicity assumption or deletion is introduced.
+
+The complete physical coordinate replay, generic seven-space classification, original full-middle-rank bridge and full transitive provenance are all explicit. Independent review and Lean composition remain separate. No solver, production admission, extension-field theorem or global rank change is asserted. The certified ordinary rank interval remains18–19.

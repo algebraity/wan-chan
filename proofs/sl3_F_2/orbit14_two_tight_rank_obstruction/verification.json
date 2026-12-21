@@ -1,0 +1,56 @@
+{
+  "status": "COMPLETE_FINITE_MATRIX_OBSTRUCTION_VERIFIED",
+  "data_sha256": "98bf41447490619a645f0c9c7d2c9c1ecc64272814aab3c1c9265edb69946f1a",
+  "ordered_shared_frames_rebuilt": 384,
+  "shared_matrices_per_case": 32,
+  "residual_factorizations_checked": 128,
+  "projection_matrices": 560,
+  "pairs_checked_per_case": 10035200,
+  "total_exact_rank_tests": 20070400,
+  "minimum_rank": 4,
+  "results": [
+    {
+      "case": 4,
+      "minimum_residual_rank": 4,
+      "shared_matrices": 32,
+      "rank_histogram": [
+        0,
+        0,
+        0,
+        0,
+        5376,
+        273664,
+        2622464,
+        5471744,
+        1661952
+      ],
+      "minimum_example": {
+        "shared": 144117387099284738,
+        "left": 529173130,
+        "right": 20910641491353118
+      }
+    },
+    {
+      "case": 5,
+      "minimum_residual_rank": 4,
+      "shared_matrices": 32,
+      "rank_histogram": [
+        0,
+        0,
+        0,
+        0,
+        5376,
+        273664,
+        2622464,
+        5471744,
+        1661952
+      ],
+      "minimum_example": {
+        "shared": 864704325407673356,
+        "left": 94414312300171,
+        "right": 931051601920
+      }
+    }
+  ],
+  "scope": "Finite exact audit; generic rank-factor/actual decomposition semantic Lean coverage pending; no global rank bound"
+}

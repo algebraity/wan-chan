@@ -1,0 +1,153 @@
+{
+  "status": "COMPLETE_TRIANGLE_FREE_MIN6_TWO_CODE_CLASSIFICATION_AND_INTRINSIC_EXCLUSION_LEAN_VERIFIED_ACTUAL_PREMISES_PENDING",
+  "started_utc": "2026-10-14T19:48:50.514239+00:00",
+  "actual_rank4_low_direction_complete": false,
+  "production_admitted": false,
+  "exit_code": 0,
+  "lean_output": "'Sl3Rank.RamTriangleFreeEquivalence18.normalize' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1,\n Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1,\n Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1]\n'Sl3Rank.RamTriangleFreeEquivalence18.impossible' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1,\n Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1,\n Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1]\n",
+  "ram_source_sha256": "c9e58a3f0da553d028bc48ebfaa9ad52bc52d08d18b34ea06abeee9e6a767b78",
+  "ram_artifact": "/dev/shm/sl3rank18-unconditional-iu39_n4t/TriangleFreeEquivalenceFinal.olean",
+  "qualified_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1",
+    "Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1",
+    "Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1"
+  ],
+  "classification_complete": true,
+  "normalized_336_lift_cover_complete": true,
+  "coordinate_equivalence_classes": 2,
+  "additional_native_premises": 0,
+  "total_classification_native_premises": 3,
+  "chunk_verification": [
+    {
+      "chunk": 0,
+      "exit_code": 0,
+      "elapsed_s": 24.167,
+      "clean": true
+    },
+    {
+      "chunk": 1,
+      "exit_code": 0,
+      "elapsed_s": 22.873,
+      "clean": true
+    },
+    {
+      "chunk": 2,
+      "exit_code": 0,
+      "elapsed_s": 24.082,
+      "clean": true
+    },
+    {
+      "chunk": 3,
+      "exit_code": 0,
+      "elapsed_s": 22.92,
+      "clean": true
+    },
+    {
+      "chunk": 4,
+      "exit_code": 0,
+      "elapsed_s": 22.011,
+      "clean": true
+    },
+    {
+      "chunk": 5,
+      "exit_code": 0,
+      "elapsed_s": 23.57,
+      "clean": true
+    },
+    {
+      "chunk": 6,
+      "exit_code": 0,
+      "elapsed_s": 22.198,
+      "clean": true
+    },
+    {
+      "chunk": 7,
+      "exit_code": 0,
+      "elapsed_s": 21.286,
+      "clean": true
+    },
+    {
+      "chunk": 8,
+      "exit_code": 0,
+      "elapsed_s": 23.274,
+      "clean": true
+    },
+    {
+      "chunk": 9,
+      "exit_code": 0,
+      "elapsed_s": 22.777,
+      "clean": true
+    },
+    {
+      "chunk": 10,
+      "exit_code": 0,
+      "elapsed_s": 21.181,
+      "clean": true
+    },
+    {
+      "chunk": 11,
+      "exit_code": 0,
+      "elapsed_s": 23.354,
+      "clean": true
+    },
+    {
+      "chunk": 12,
+      "exit_code": 0,
+      "elapsed_s": 21.218,
+      "clean": true
+    },
+    {
+      "chunk": 13,
+      "exit_code": 0,
+      "elapsed_s": 20.575,
+      "clean": true
+    },
+    {
+      "chunk": 14,
+      "exit_code": 0,
+      "elapsed_s": 22.42,
+      "clean": true
+    },
+    {
+      "chunk": 15,
+      "exit_code": 0,
+      "elapsed_s": 17.99,
+      "clean": true
+    },
+    {
+      "chunk": 16,
+      "exit_code": 0,
+      "elapsed_s": 13.433,
+      "clean": true
+    }
+  ],
+  "analytic_source_sha256": "fa0327009a98e6e26ab543cf4bc5af04c4475cd4727682578ec63c667f0b8fb3",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check00.lean": "e814c0dad5d66d8d0fb31a0c5221c2cbe9ef71014ed784157a355bcd9644c748",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check01.lean": "0a880f51739389f76f076d8c226480729c23f815e4cb37b3b3c4fa90a739d436",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check02.lean": "453907e54fb120bc64376dd97ade828d4407b42bea71a3173463866348d660a4",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check03.lean": "f2335d19644a8c4ebafdbd524f904b412aa8d6b1f33f694081cac38af776be37",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check04.lean": "0aa38b6da5f48d0fa3ecc7e317336f131d30c297bcb5ee36bc15a91b0d702435",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check05.lean": "c524504eff1f78fd18b97f81ba531bc91a527f83a9ce37cf9e7a020a0580af97",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check06.lean": "2fcab48a63aea99552db5ec6bbf6366b6f2e3d9d63edb837763ba10fe5ea2615",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check07.lean": "21c61ac8cb756e4a4f9fc1a4af020a490e2710a2a8a5269d229b9d60476bba20",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check08.lean": "17dcee7c44de9a89f7fe14cd917e6ae411f3ed9fd82de075daaf8d9090cf495a",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check09.lean": "45aab218f4a2033dd66e7499b58c0abaa46658663142fd2a9e1927bb625c3fbd",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check10.lean": "740e10ff0b73180b914486cae93a90ae0bc4db4acd8d03efb6e30ffaad3612ac",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check11.lean": "9a048eac75a4f384b891fc0f93e55650e333773a3981c696004366236c0d0650",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check12.lean": "b6de8eae8cc03ac0f1f8b2c069f504ec4864e143ce35977286604af0a0cf02d0",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check13.lean": "a9cada4236584e86ad0cc6174b92626d4e95bc156663d0bf7dbdae42e9e85d36",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check14.lean": "5b61c027e26d386aae98bbadeb4f08fe3652c54e2400789544bc61b6d011e7f4",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check15.lean": "982c472a4aa66ba33ca3457de378c6e4d41ba95ee83e343bf77246a90067b840",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Check16.lean": "3dc7df8fa497332d6bd0a3dcd7bd6d7253574e358e77a84d84bae5398f2b94a1",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Checks.lean": "6d8535ef3bee04059486958e0cc9f8d79f82ff6873c95f9e7ac16e019d0a180a",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Columns.lean": "497fc35c42c2948e723016199e9da97eeb7e79a10cfc6d02eb113500efec6b58",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Data.lean": "067db9305ec8698d864e7d8c2cf777515c5156e693fcb2c441ca920d890d445c",
+    "lean/sl3_F_2/triangle_free_min6_equivalence18/Main.lean": "b1fcfd1a44cfefbf90a660c78dfd9390dfc41b8060d3c4e8c71c6ca10c521d61"
+  },
+  "stopped_utc": "2026-10-14T19:48:52.579951+00:00",
+  "elapsed_s": 2.066
+}

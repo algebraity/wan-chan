@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The complete precise other-C-eight active-(2,2) support family is excluded. All43758 original supports and33605 exact simultaneous original-factor leaf maps close through P2/H6, P3/H5 and P4/H4. The remaining point-eight ordered active pairs are exactly (2,1) and (3,1), both in the necessary P5/H3 common-selected-H-line form.
+
+Root read the full [primary proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_two_two_obstruction18/README.md), frozen source, [separate review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_two_two_obstruction18/INDEPENDENT_REVIEW.md) and independent audit source. Both complete frozen implementations passed final fresh replay in 54.452916 seconds. Their complete semantic receipts matched, and all historical receipt bytes were restored. Exact pins and mathematical scope are in the [root receipt](parent_audit.json).
+
+The generic restriction proof was supplied by root and independently reconstructed with a self-contained sparse-row trace primitive by Agent4. The application and support composition were supplied by Agent2 and separately reviewed by Agent4. Earlier Agent4-authored G7/G8 leaves used inside the P3/H5 predecessor retain their completed separate Agent2/root mathematical and finite gates. Exact original factors, zero/repeated restricted products and all invisible full lifts remain retained.
+
+The scope remains the precise SEM13 mu-one source A5, selected B thirteen-live, other C8 setting. The generic restriction lemma has its separately stated canonical domain; the actual application checks all28 center transports. The remaining P5/H3 common-selected-line family is a necessary form and remains open. Actual Lean composition and production admission are pending. The certified global interval is18–19, with no algebraic-closure conclusion.

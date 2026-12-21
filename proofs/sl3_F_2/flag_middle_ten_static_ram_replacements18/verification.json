@@ -1,0 +1,38 @@
+{
+  "status": "TWO_STATIC_RAM_LEAF_REPLACEMENTS_PASS",
+  "scope": "Only representatives4,14; no globalrankbound",
+  "data_sha256": "668ef6a86dcc755cf425c54b6b0fc5e6fe2b37335ed2a4316ea952b4ec08ace9",
+  "verifier_sha256": "095bb9be57d634f5a5ff97301347bc81930da7de803d3f21506d89a61b2898a2",
+  "cases": [
+    {
+      "index": 4,
+      "near_slices": [
+        8,
+        9,
+        10,
+        11,
+        13,
+        15
+      ],
+      "complete_near_orientations": 64,
+      "base_capacity": 58,
+      "mode_capacity": 2,
+      "linear_negative_pairs": 32,
+      "separator_generator_checks": 4160,
+      "pair_orientations": 4
+    },
+    {
+      "index": 14,
+      "near_slices": [],
+      "complete_near_orientations": 1,
+      "product_leaves": 64,
+      "minor_polynomials": 366912,
+      "minor_xor_identities": 64,
+      "linear_negative_pairs": 192,
+      "separator_generator_checks": 20268,
+      "pair_orientations": 1
+    }
+  ],
+  "solver_calls": 0,
+  "seconds": 2.0775409559719265
+}

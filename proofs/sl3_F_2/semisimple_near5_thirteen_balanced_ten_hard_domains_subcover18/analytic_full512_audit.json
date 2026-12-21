@@ -1,0 +1,219 @@
+{
+  "status": "ANALYTIC_INDEPENDENT_HARD161_ALL168_FULL512_LEAF_PASS",
+  "data_sha256": "4614c938e17473199a4e8737af5a64b6edc26c3bca82d138c568c052457bb8b9",
+  "primary_source_sha256": "3d389c06dc564fcc540a724baba9f109f786eac076c1590147a331a932b65e18",
+  "full512_source_sha256": "5d4f21e7da791dbe2da72bb1924be205ecf6bb8cc92f264d5dbb9bc29a73ef40",
+  "certificates_sha256": "ef68e2920dea66de9fb49fb72af38fde507afd6958763ab81b8ca451beaa37d9",
+  "independent_source_sha256": "3750b375acfd6af8f372572a8a770ee1bc098b34040d72713f0c9323cb0739a8",
+  "independent_helper_sha256": "614a9a13238b6055167f80afd87b954ad65810c884a16fdc8e8664eb784115a3",
+  "profile": 161,
+  "sole_full512_terminal_node": 758,
+  "full_domain_context": {
+    "profile": 161,
+    "node": 758,
+    "A_full_bases": [
+      [
+        4,
+        49
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        33
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        12,
+        33
+      ],
+      [
+        14,
+        49,
+        133
+      ],
+      [
+        14,
+        49,
+        133
+      ],
+      [
+        12,
+        49,
+        132
+      ],
+      [
+        12,
+        49,
+        132
+      ],
+      [
+        14,
+        33,
+        129
+      ],
+      [
+        14,
+        33,
+        129
+      ],
+      [
+        128
+      ]
+    ],
+    "C_full_bases": [
+      [
+        4,
+        49
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        33
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        12,
+        33
+      ],
+      [
+        14,
+        49,
+        133
+      ],
+      [
+        14,
+        49,
+        133
+      ],
+      [
+        12,
+        49,
+        132
+      ],
+      [
+        12,
+        49,
+        132
+      ],
+      [
+        14,
+        33,
+        129
+      ],
+      [
+        14,
+        33,
+        129
+      ],
+      [
+        128
+      ]
+    ],
+    "remaining_constraints": []
+  },
+  "full_domain_context_sha256": "1a0a003b156b0894baeadd340b7f6956bae3eaf15f9607383dec7452c8c96327",
+  "independently_recovered_path": [
+    {
+      "node": 3605,
+      "constraint_index": 0,
+      "physical_input": 1,
+      "unique_child_index": 8,
+      "child_node": 885
+    },
+    {
+      "node": 885,
+      "constraint_index": 5,
+      "physical_input": 193,
+      "unique_child_index": 15,
+      "child_node": 884
+    },
+    {
+      "node": 884,
+      "constraint_index": 1,
+      "physical_input": 4,
+      "unique_child_index": 16,
+      "child_node": 803
+    },
+    {
+      "node": 803,
+      "constraint_index": 6,
+      "physical_input": 196,
+      "unique_child_index": 15,
+      "child_node": 802
+    },
+    {
+      "node": 802,
+      "constraint_index": 2,
+      "physical_input": 69,
+      "unique_child_index": 32,
+      "child_node": 785
+    },
+    {
+      "node": 785,
+      "constraint_index": 3,
+      "physical_input": 129,
+      "unique_child_index": 0,
+      "child_node": 769
+    },
+    {
+      "node": 769,
+      "constraint_index": 4,
+      "physical_input": 132,
+      "unique_child_index": 5,
+      "child_node": 758
+    }
+  ],
+  "all168_original_frames_retained_separately": true,
+  "all168_outside_full512_affine_polynomials_pairwise_distinct": true,
+  "full_target_cells_per_round": 512,
+  "all52_original_middle_lift_bits_and14_shared_outside_bits_retained": true,
+  "complete_affine_free_coordinate_converses": true,
+  "counts": {
+    "outside_original_symbolic_cells": 86016,
+    "all_frame_retained_affine_identities": 64512,
+    "affine_preimages": 330,
+    "derived_pivot_rows_checked": 12183,
+    "all_original_affine_rows_checked": 47463,
+    "full512_equations_rebuilt": 168960,
+    "full512_rounds": 330,
+    "raw_rectangular_minors_rebuilt": 972,
+    "full512_derived_affine_rows": 4455,
+    "frames_constant_one": 168
+  },
+  "round_histogram": {
+    "3": 81,
+    "1": 87
+  },
+  "all_bounded_unique_polynomial_XOR_hints_checked": true,
+  "Boolean_F2_scope_only": true,
+  "zero_and_repeated_original_factors_retained": true,
+  "frozen_subject_math_files_unchanged": true,
+  "other_hard_DAG_contexts_and_leaves_reviewed_separately": true,
+  "global_certified_interval": [
+    18,
+    19
+  ],
+  "formal_pending": true,
+  "solver_calls": 0,
+  "seconds": 6.044079810148105
+}

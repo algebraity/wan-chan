@@ -1,0 +1,40 @@
+{
+  "status": "ALL_EXISTING_CLASSIFICATION_LEAVES_STRICT_POSITIVE_LRAT_VERIFIED",
+  "records": [
+    {
+      "case": 0,
+      "started_utc": "2026-10-14T19:05:16.580703+00:00",
+      "stopped_utc": "2026-10-14T19:05:16.615920+00:00",
+      "elapsed_s": 0.035225179977715015,
+      "strict_checker_exit": 0,
+      "strict_checker_output": "c VERIFIED_POSITIVE_LRAT original=9867 derived=22370 deleted=24542\n",
+      "cnf_sha256": "3283b8ccc0d3cb6b53e4d1f260ac9513816b09735fac2743ff0c02f4f5dd15ef",
+      "proof_sha256": "2c380b5b25d01a14c999739fb3651172c026a3790beb2b066889d545b6ede21a",
+      "formal_status": "Lean_semantics_pending"
+    },
+    {
+      "case": 1,
+      "started_utc": "2026-10-14T19:05:16.656489+00:00",
+      "stopped_utc": "2026-10-14T19:05:16.693546+00:00",
+      "elapsed_s": 0.037058355985209346,
+      "strict_checker_exit": 0,
+      "strict_checker_output": "c VERIFIED_POSITIVE_LRAT original=10081 derived=20923 deleted=22601\n",
+      "cnf_sha256": "9363d38afbfbc38c00c16de01eec36167bbb8c708753e075896bd8b6d56986d0",
+      "proof_sha256": "ad239000cd3e68b61ac6a3cb53e106dd99a1400f740e36aa58f22525851762e6",
+      "formal_status": "Lean_semantics_pending"
+    },
+    {
+      "case": "cap",
+      "started_utc": "2026-10-14T19:05:16.721593+00:00",
+      "stopped_utc": "2026-10-14T19:05:16.845291+00:00",
+      "elapsed_s": 0.12370909214951098,
+      "strict_checker_exit": 0,
+      "strict_checker_output": "c VERIFIED_POSITIVE_LRAT original=768 derived=31786 deleted=30701\n",
+      "cnf_sha256": "bfaf3630e8c165b98d7564f711f8da695e88c693bb84b21a0e56428d850f82eb",
+      "proof_sha256": "c8f13738fafa9f9cd3bb1498934d644e4f7614e1ab13bc015345c74632c62c3c",
+      "formal_status": "complete_affine_leaf"
+    }
+  ],
+  "global_rank_claim": null,
+  "checker_sha256": "3ab378b24de5f68200f4d1ae413c0bac200f1b7850523fbeb0af7a258d5ea04d"
+}

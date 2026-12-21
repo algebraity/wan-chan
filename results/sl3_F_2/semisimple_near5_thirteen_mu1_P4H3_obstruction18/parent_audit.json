@@ -1,0 +1,85 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T04:56:37.932922+00:00",
+  "stopped_utc": "2026-10-16T04:56:59.262656+00:00",
+  "elapsed_s": 21.329741,
+  "mathematical_scope_reviewed": "Read complete P4H3 proof, full master and independent sources and reviews. Beta-one is an explicit earlier full-completion ancestor; beta-zero gives196 central contexts and disjoint3724 weight cases, all own4/6/7/8 negatives with retained full factors. Root separately replayed23 new underlying primary and peer leaves. Precise active-rank(2,1) point-seven branch excluded, other P3H4 and general SEM13 remain open. Lean composition pending.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "89d770bd692bec56099258165367c0a6a876bd48f101db34d9149fc1f6e356f7",
+    "verify.py": "6ccf511399f94fdf5f2d6d6d05eb4d991956449a003ae3e1195b5689c10d70de",
+    "independent_audit.py": "667f9bebb9bd4e5a117effef29f2a80a2a95b3c6cfb18c066686c88f3582f8fe"
+  },
+  "primary": {
+    "status": "COMPLETE_PRECISE_MU1_POINT7_P4H3_ANALYTIC_COMPOSITION_PASS",
+    "source_sha256": "6ccf511399f94fdf5f2d6d6d05eb4d991956449a003ae3e1195b5689c10d70de",
+    "data_sha256": "89d770bd692bec56099258165367c0a6a876bd48f101db34d9149fc1f6e356f7",
+    "actual_SEM_inputs": 28,
+    "beta_zero_contexts": 196,
+    "complete_negative_own_weights": [
+      4,
+      6,
+      7,
+      8
+    ],
+    "disjoint_point_weight_cases": 3724,
+    "seconds": 19.14657732914202,
+    "formal_pending": true,
+    "global_rank_claim": null
+  },
+  "independent": {
+    "status": "INDEPENDENT_COMPLETE_PRECISE_MU1_POINT7_P4H3_ANALYTIC_COMPOSITION_PASS",
+    "subject_data_sha256": "89d770bd692bec56099258165367c0a6a876bd48f101db34d9149fc1f6e356f7",
+    "subject_source_sha256": "6ccf511399f94fdf5f2d6d6d05eb4d991956449a003ae3e1195b5689c10d70de",
+    "audit_source_sha256": "667f9bebb9bd4e5a117effef29f2a80a2a95b3c6cfb18c066686c88f3582f8fe",
+    "packed_actual_helper_sha256": "ec94d8c3cb9b88e08b7884952afc59f4225be60d2d211a61a8f6d91d41dfac47",
+    "actual_SEM_centers": 28,
+    "actual_central_contexts": 196,
+    "class_context_census": {
+      "0": 84,
+      "1": 84,
+      "2": 28
+    },
+    "fresh_ten_compositions_per_class": 8008,
+    "fresh_necessary_profile_counts": [
+      281,
+      6,
+      21
+    ],
+    "fresh_center_upper_bounds": [
+      8,
+      4,
+      6
+    ],
+    "disjoint_point_weight_cases": 3724,
+    "weight_reason_census": {
+      "actual rank-four point floor": 784,
+      "complete independently reviewed own-4 analytic obstruction": 196,
+      "two positive opposite ranks contradict point-five defect": 112,
+      "complete independently reviewed own-6 analytic obstruction": 112,
+      "complete independently reviewed own-7 analytic obstruction": 84,
+      "complete independently reviewed own-8 analytic obstruction": 84,
+      "standalone central E3 ten-term center upper bound": 2352
+    },
+    "complete_beta_one_and_all4_own_weight_reviews_authenticated": true,
+    "actual_mode_symmetry_cells": 3072,
+    "actual_immutable_data_DAG_nodes": 74,
+    "actual_data_edges": 190,
+    "transitive_pin_checks": 416,
+    "full_original_factor_scope_reviewed": true,
+    "primary_bytes_preserved": true,
+    "no_subject_import": true,
+    "formal_pending": true,
+    "other_P3H4_orientation_not_excluded": true,
+    "general_SEM13_not_excluded": true,
+    "global_rank_claim": null,
+    "seconds": 2.069450916023925
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

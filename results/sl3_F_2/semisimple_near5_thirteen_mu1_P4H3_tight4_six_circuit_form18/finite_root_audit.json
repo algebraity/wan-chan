@@ -1,0 +1,48 @@
+{
+  "package": "semisimple_near5_thirteen_mu1_P4H3_tight4_six_circuit_form18",
+  "status": "FROZEN_PRIMARY_AND_PEER_FINITE_ROOT_REPLAY_PASS",
+  "started_utc": "2026-10-16T04:53:00.815721+00:00",
+  "stopped_utc": "2026-10-16T04:53:11.689149+00:00",
+  "elapsed_s": 10.873446,
+  "pins": {
+    "data.json": "62ffde31732a18e1d4b57c433babd63d5f3d4686c82aa6b353b8c8f537bc7ad2",
+    "verify.py": "336f49e09d62c753504001208ca39235cc64d7bbe5b8c7672137594ea322e960",
+    "independent_audit.py": "8cebdc5e74c14e085891573bdce8c2371e12477c37d2a56e29f02ef73d10367e",
+    "verification.json": "87d78df032d49770bef307e7e2e330336afc8b97a5eeab4dad37bf25cff4d1b0",
+    "independent_audit.json": "fd60f733170c3dcc37052169c4daf5199fc0ee18f72b5d0bd9fc23636fe89259"
+  },
+  "primary": {
+    "status": "P4H3_TIGHT4_ALL_SIX_CIRCUITS_AND_ZERO_KY_PASS",
+    "source_sha256": "336f49e09d62c753504001208ca39235cc64d7bbe5b8c7672137594ea322e960",
+    "data_sha256": "62ffde31732a18e1d4b57c433babd63d5f3d4686c82aa6b353b8c8f537bc7ad2",
+    "actual_common_kernel_pairs": 252,
+    "ordinary_AB_comparisons": 395136,
+    "all_even_kernel_quotient_models": 31,
+    "seconds": 8.670007299864665
+  },
+  "independent": {
+    "status": "P4H3_SIX_CIRCUIT_ZERO_KY_FULL_TRANSLATION_INDEPENDENT_PASS",
+    "subject_data_sha256": "62ffde31732a18e1d4b57c433babd63d5f3d4686c82aa6b353b8c8f537bc7ad2",
+    "subject_source_sha256": "336f49e09d62c753504001208ca39235cc64d7bbe5b8c7672137594ea322e960",
+    "audit_source_sha256": "8cebdc5e74c14e085891573bdce8c2371e12477c37d2a56e29f02ef73d10367e",
+    "even_kernel_models": 31,
+    "inactive_quotient_nonzero_classes": 270,
+    "canonical_Gram_translation_controls": 32,
+    "actual_pairs": 252,
+    "actual_positive_two_minors": 504,
+    "actual_W_image_checks": 4032,
+    "ordinary_AB_physical_four_variable_scalar_candidates": 49392,
+    "all256_full_output_values_covered_by_nonzero_coefficient": true,
+    "AB_factorizations": 1512,
+    "seconds": 2.091255671111867,
+    "formal_pending": true,
+    "global_rank_claim": null
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "semantic_scope_reviewed_by_this_finite_driver": false,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

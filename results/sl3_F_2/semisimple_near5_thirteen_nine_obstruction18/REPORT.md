@@ -1,0 +1,5 @@
+Balanced SEM13 selected weight nine is impossible. Tight and near Cartan slices force full column spans that contradict both possible outside common-line evaluations. At selected weights at least ten, both active opposite radical ranks equal three.
+
+The complete written necessity argument, primary finite checks and independent implementation have been reviewed and freshly replayed by root. The parent replay ran from 2026-10-15T16:28:23.907460+00:00 to 2026-10-15T16:28:25.353478+00:00, in 1.446026 seconds, preserving every frozen receipt byte. No solver was used; CDCL variables and clauses do not apply. Lean composition is pending, no production clauses are admitted from this package, and the certified global interval remains 18–19.
+
+See the [written proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_nine_obstruction18/README.md), [independent review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_nine_obstruction18/ANALYTIC_INDEPENDENT_REVIEW.md), and [parent audit](parent_audit.json).

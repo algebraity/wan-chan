@@ -1,0 +1,7 @@
+# Historical primary preserved: ordinary replay serialization failure
+
+The initial primary freeze passed all mathematical assertions and wrote source `05476167c99d97ef10ae78366a78ffeb3499b5f0123d21e26f9ff0b72b6b314a`, data `438f34548f1e8854c9e52d112a1339765e37d52efdd609011742ef98fc73fe75` and its original receipt. Ordinary replay subsequently failed the final Python-object equality comparison. Every mathematical assertion still passed.
+
+The rank-two affine-family `literal_equations` field was constructed as a list of Python tuple pairs. JSON writes those tuples as lists, so the freshly computed tuples compare unequal to the loaded lists. This is a reporting/serialization mismatch, not a missing factor, branch or coefficient. All initial frozen source, data and receipt bytes remain unchanged and this initial package must not be used as an ordinary-replay PASS.
+
+The corrected replacement is `semisimple_near5_thirteen_mu1_point8_P3H5_two_two_own_point7_distinct_R_full_domain18`, whose source explicitly constructs list rows. Its separate normalization diagnosis compares the complete corrected frozen payload to this historical payload after restoring only subject source hash and own graph path. A successful corrected freeze and ordinary replay are required before use. The initial dependent `...distinct_obstruction18` freeze is also preserved historically and superseded by the corrected `...distinct_full_obstruction18` package.

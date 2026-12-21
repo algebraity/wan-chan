@@ -1,0 +1,32 @@
+{
+  "started_utc": "2026-10-15T16:57:33.083777+00:00",
+  "variables": 8246,
+  "clauses": 28793,
+  "cnf_sha256": "16d4fa50c860d4db451d2d85158608ab0aa9d5160f36562c054227092d1c13b0",
+  "proof_storage": "anonymous RAM pipe and transient memfd; no disk proof file",
+  "holder_pid": 558563,
+  "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+  "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "solver_pid": 559612,
+  "checker_pid": 559611,
+  "stopped_utc": "2026-10-15T16:57:36.465946+00:00",
+  "elapsed_s": 3.382,
+  "solver_exit": 20,
+  "checker_exit": 0,
+  "checker_output": "c parsed a formula with 8246 variables and 28793 clauses\nc VERIFIED\nc allocated 1024 437292 82460\nc Added clauses = 176542.  Deleted clauses = 151023.  Max live clauses = 42728\nc verification time = 3.36 secs\n",
+  "status": "UNSAT_STATIC_STRICT_VERIFIED_PENDING_LEAN_AND_COVER",
+  "proof_path": "/proc/558563/fd/11",
+  "proof_bytes": 22694525,
+  "proof_sha256": "0b873437f23e9994e6ee94611434e033405fd13c358a9ea4078e6701e89c74cd",
+  "case_index": 11,
+  "parameters": {
+    "profile": 308,
+    "frame": 167,
+    "inside_nine": true
+  },
+  "global_rank_claim": null,
+  "formal_status": "PENDING_LEAN_FULL_ENCODER_AND_COMPLETE_CASE_COVER",
+  "cnf_path": "/proc/558563/fd/7",
+  "strict_checker_exit": 0,
+  "strict_checker_output": "c VERIFIED_POSITIVE_LRAT original=28793 derived=147749 deleted=151023\n"
+}

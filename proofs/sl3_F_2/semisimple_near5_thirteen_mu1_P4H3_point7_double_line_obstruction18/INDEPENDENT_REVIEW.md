@@ -1,0 +1,11 @@
+# Independent review: PASS
+
+The own-seven `(1,1)` support proof is sound under the precise full-form hypotheses. Six supplied outer columns have rank at least five and the supplied full middle coefficient span contains D and the nonzero N vector dv. The target rank-three flattening gives exact ranks five and four. A functional annihilating D and evaluating one on dv gives the unique outer relation with its first H coordinate one; deleting that H column therefore leaves the five independent essential original products. This argument retains zero supplied products and arbitrary full coefficient lifts.
+
+The P5 classification then supplies the six distinct points `(r,r+m)`. The permitted H patterns follow from its single-valued first-factor fibres and the relation's mandatory first coordinate. At the first kernel input, choosing the original s-zero lift leaves I0 and R3. The point floor and tightness force all three R first values one and third values zero, yielding the missing first factor `t=alpha+a`. At the third kernel input, the original c-zero lift leaves H0 and R3, and one R third factor is t and hence vanishes. At most three original terms remain, contradicting the same actual point floor. The physical lifts are legitimate because s(x)=c(x)=1. No projected equality is substituted for a full equality.
+
+The separate `independent_audit.py` imports neither the subject source nor its actual helper. It re-enumerates all 651 quotient two-planes and the seven positive P5 spaces, their six-point circuits and all five-subset bases; reconstructs the exact 5,040 ordered H/K/R support cases and their 3,024/1,008/1,008 census; rebuilds all 2,016 physical double-W coefficients using packed actual 3-by-3 algebra; and checks all 255 positive four-minors and self-radical identities. Primary data, source and timing receipt bytes are preserved. Replay passed in 0.380 seconds.
+
+Subject data `066f2263c4c2422a408279aa01a30b4b60028406f679f9771dd62d2e0fdf5192`; subject source `4dd76b148975c602b78499fdd3ba642d81d5ec75c07c3684142e4f8e3853196a`; audit source `eab07615e68b64f7d084a2f73ce6c3fc7bb012854a8e001d80531d6fb5dd03e8`.
+
+The conclusion excludes the own-seven double-line rank pair only. The other two active-rank pairs, whole point-seven exclusion, Lean composition and global exact rank remain separate.

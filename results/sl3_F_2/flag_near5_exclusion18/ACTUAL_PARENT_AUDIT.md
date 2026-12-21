@@ -1,0 +1,13 @@
+# Actual no-FLAG-five composition using fresh leaf libraries
+
+The public actual theorems `Sl3Rank.Sl3.FlagNoFive.all_weights_ne_five` and `Sl3Rank.Sl3.FlagNoFive.all_radical_lives_ge_fourteen` passed the stronger independent composition gate from 2026-10-16T06:28:59.007013+00:00 to 2026-10-16T06:29:20.222359+00:00 (21.215351 seconds).
+
+For every ordinary binary full decomposition of the actual tensor of length at most eighteen, every actual FLAG direction and all three factor families, the point weight is different from five and the full-decomposition radical live count is at least fourteen. Zero factors, repeated products and shorter expressions remain covered. The intrinsic ordinary rank of the local FLAG restriction is thirteen; this is a stronger capacity requirement on the original full decomposition, not a claim that the restriction rank became fourteen.
+
+The isolated composition freshly compiled `Cases`, `FlagTransport`, `Main` and the full public aliases. It imported actual representative26, representative1 and representative5 from their independently rebuilt regular objects. The other seven actual representatives have separate authenticated root replay receipts; their established cached dependency objects are used here. The original 9,372-source, five-input, nine-leaf primary inventory and receipt are unchanged. Before and after this composition, all frozen pins and the three new independent leaf audit hashes plus the six older audit receipts covering seven representatives were rechecked.
+
+The complete ordinary sixty-four-to-ten representative cover and full original-factor completions yield the canonical live-thirteen contradiction. Actual conjugation transport and complete whole-mode permutations extend it to every actual FLAG direction and all three factor families. The existing ordinary floor thirteen, near-five support bound and exclusion of thirteen give the public live-fourteen and no-weight-five results.
+
+All public aliases have exactly the inherited 74 qualified axioms: three standard, seventy old pencil certificates, and the existing FLAG lower-thirteen native certificate. There is no new native premise or `sorryAx`. These proof gates do not mutate the production manifest, solver learned state or RAM packet. Production admission is managed separately. No exact global tensor rank or extension-field result is claimed; the certified global interval remains 18–19 at this proof gate.
+
+See [the stronger audit receipt](actual_parent_audit.json), [the exact reproducer](../../../code/sl3_F_2/verify_flag_no5_from_fresh_leaves.py), and [the mathematical composition semantics](../../../proofs/sl3_F_2/flag_near5_exclusion18/LEAN_ACTUAL_COMPOSITION.md).

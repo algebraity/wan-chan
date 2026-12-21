@@ -1,0 +1,874 @@
+{
+  "status": "INDEPENDENT_NEAR_PAIR_COVERS_VERIFIED",
+  "certificate_sha256": "73d1f9af12f77a66e3a454246303aa8dcf99b6afab6f1aa4c12dbc313219b55b",
+  "tensor_source": "actual packed3x3 commutators and trace",
+  "rank_method": "exhaustive row spans; kernels by exhaustive byte vectors",
+  "reports": [
+    {
+      "seed": 702,
+      "near_count": 32,
+      "forced_zero_slots": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        12,
+        16
+      ],
+      "compact_slot_certificates": [
+        {
+          "slot": 0,
+          "direction_count": 7,
+          "directions": [
+            60,
+            122,
+            166,
+            176,
+            182,
+            184,
+            225
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 64,
+          "full_radical_span_side_counts": [
+            41,
+            29
+          ]
+        },
+        {
+          "slot": 2,
+          "direction_count": 7,
+          "directions": [
+            74,
+            92,
+            106,
+            136,
+            137,
+            153,
+            184
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 64,
+          "full_radical_span_side_counts": [
+            49,
+            23
+          ]
+        }
+      ],
+      "exclusion_composes_with_certified_lower17": true,
+      "independent_single_coefficient_obstruction": {
+        "coordinate": [
+          5,
+          3,
+          6
+        ],
+        "trace_tensor_value": 1,
+        "active_first_slots": [
+          0,
+          1,
+          6,
+          14,
+          15,
+          17
+        ],
+        "all_near_compatible_summands_zero_on_coordinate": true,
+        "global_lower17_not_used": true
+      },
+      "direct_coordinate_exclusion_uses_no_lower_bound": true
+    },
+    {
+      "seed": 709,
+      "near_count": 29,
+      "forced_zero_slots": [
+        6,
+        7,
+        8,
+        12,
+        13,
+        15,
+        16
+      ],
+      "compact_slot_certificates": [
+        {
+          "slot": 6,
+          "direction_count": 4,
+          "directions": [
+            56,
+            177,
+            228,
+            230
+          ],
+          "nonzero_vector_count": 63,
+          "ordered_pairs_checked": 3969,
+          "tight_active": true,
+          "color_partitions_up_to_exchange_checked": 8,
+          "full_radical_span_side_counts": [
+            5,
+            3
+          ]
+        },
+        {
+          "slot": 7,
+          "direction_count": 6,
+          "directions": [
+            134,
+            150,
+            212,
+            230,
+            244,
+            247
+          ],
+          "nonzero_vector_count": 63,
+          "ordered_pairs_checked": 3969,
+          "tight_active": true,
+          "color_partitions_up_to_exchange_checked": 32,
+          "full_radical_span_side_counts": [
+            19,
+            16
+          ]
+        }
+      ],
+      "exclusion_composes_with_certified_lower17": true,
+      "independent_single_coefficient_obstruction": {
+        "coordinate": [
+          0,
+          3,
+          4
+        ],
+        "trace_tensor_value": 1,
+        "active_first_slots": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "all_near_compatible_summands_zero_on_coordinate": true,
+        "global_lower17_not_used": true
+      },
+      "direct_coordinate_exclusion_uses_no_lower_bound": true
+    },
+    {
+      "seed": 711,
+      "near_count": 34,
+      "forced_zero_slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "compact_slot_certificates": [
+        {
+          "slot": 1,
+          "direction_count": 7,
+          "directions": [
+            104,
+            124,
+            142,
+            169,
+            190,
+            204,
+            254
+          ],
+          "nonzero_vector_count": 63,
+          "ordered_pairs_checked": 3969,
+          "tight_active": true,
+          "color_partitions_up_to_exchange_checked": 64,
+          "full_radical_span_side_counts": [
+            51,
+            32
+          ]
+        },
+        {
+          "slot": 2,
+          "direction_count": 8,
+          "directions": [
+            33,
+            34,
+            104,
+            124,
+            142,
+            161,
+            182,
+            209
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 128,
+          "full_radical_span_side_counts": [
+            97,
+            59
+          ]
+        }
+      ],
+      "exclusion_composes_with_certified_lower17": true,
+      "independent_single_coefficient_obstruction": {
+        "coordinate": [
+          0,
+          2,
+          7
+        ],
+        "trace_tensor_value": 1,
+        "active_first_slots": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "all_near_compatible_summands_zero_on_coordinate": true,
+        "global_lower17_not_used": true
+      },
+      "direct_coordinate_exclusion_uses_no_lower_bound": true
+    },
+    {
+      "seed": 712,
+      "near_count": 32,
+      "forced_zero_slots": [
+        0,
+        1,
+        7,
+        8,
+        13,
+        16,
+        17
+      ],
+      "compact_slot_certificates": [
+        {
+          "slot": 0,
+          "direction_count": 6,
+          "directions": [
+            129,
+            144,
+            172,
+            177,
+            228,
+            230
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 32,
+          "full_radical_span_side_counts": [
+            23,
+            14
+          ]
+        },
+        {
+          "slot": 1,
+          "direction_count": 7,
+          "directions": [
+            96,
+            99,
+            112,
+            172,
+            177,
+            228,
+            230
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 64,
+          "full_radical_span_side_counts": [
+            45,
+            33
+          ]
+        }
+      ],
+      "exclusion_composes_with_certified_lower17": true,
+      "independent_single_coefficient_obstruction": {
+        "coordinate": [
+          1,
+          4,
+          7
+        ],
+        "trace_tensor_value": 1,
+        "active_first_slots": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          15,
+          16,
+          17
+        ],
+        "all_near_compatible_summands_zero_on_coordinate": true,
+        "global_lower17_not_used": true
+      },
+      "direct_coordinate_exclusion_uses_no_lower_bound": true
+    },
+    {
+      "seed": 713,
+      "near_count": 35,
+      "forced_zero_slots": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17
+      ],
+      "compact_slot_certificates": [
+        {
+          "slot": 0,
+          "direction_count": 9,
+          "directions": [
+            172,
+            177,
+            228,
+            230,
+            236,
+            237,
+            238,
+            240,
+            241
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 256,
+          "full_radical_span_side_counts": [
+            205,
+            126
+          ]
+        },
+        {
+          "slot": 1,
+          "direction_count": 9,
+          "directions": [
+            144,
+            150,
+            151,
+            152,
+            177,
+            210,
+            216,
+            240,
+            241
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 256,
+          "full_radical_span_side_counts": [
+            200,
+            144
+          ]
+        }
+      ],
+      "exclusion_composes_with_certified_lower17": true,
+      "independent_single_coefficient_obstruction": {
+        "coordinate": [
+          1,
+          2,
+          5
+        ],
+        "trace_tensor_value": 1,
+        "active_first_slots": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          15,
+          16,
+          17
+        ],
+        "all_near_compatible_summands_zero_on_coordinate": true,
+        "global_lower17_not_used": true
+      },
+      "direct_coordinate_exclusion_uses_no_lower_bound": true
+    },
+    {
+      "seed": 714,
+      "near_count": 37,
+      "forced_zero_slots": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "compact_slot_certificates": [
+        {
+          "slot": 0,
+          "direction_count": 10,
+          "directions": [
+            34,
+            96,
+            104,
+            105,
+            118,
+            161,
+            230,
+            238,
+            240,
+            241
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 512,
+          "full_radical_span_side_counts": [
+            399,
+            300
+          ]
+        },
+        {
+          "slot": 2,
+          "direction_count": 11,
+          "directions": [
+            73,
+            95,
+            104,
+            105,
+            137,
+            158,
+            172,
+            206,
+            207,
+            216,
+            238
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 1024,
+          "full_radical_span_side_counts": [
+            856,
+            604
+          ]
+        }
+      ],
+      "exclusion_composes_with_certified_lower17": true,
+      "independent_single_coefficient_obstruction": {
+        "coordinate": [
+          0,
+          2,
+          7
+        ],
+        "trace_tensor_value": 1,
+        "active_first_slots": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "all_near_compatible_summands_zero_on_coordinate": true,
+        "global_lower17_not_used": true
+      },
+      "direct_coordinate_exclusion_uses_no_lower_bound": true
+    },
+    {
+      "seed": 715,
+      "near_count": 31,
+      "forced_zero_slots": [
+        1,
+        5,
+        12,
+        15,
+        16
+      ],
+      "compact_slot_certificates": [
+        {
+          "slot": 1,
+          "direction_count": 9,
+          "directions": [
+            30,
+            31,
+            60,
+            85,
+            95,
+            112,
+            118,
+            144,
+            214
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 256,
+          "full_radical_span_side_counts": [
+            203,
+            159
+          ]
+        },
+        {
+          "slot": 5,
+          "direction_count": 9,
+          "directions": [
+            78,
+            135,
+            144,
+            174,
+            204,
+            205,
+            209,
+            228,
+            238
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 256,
+          "full_radical_span_side_counts": [
+            193,
+            165
+          ]
+        }
+      ],
+      "exclusion_composes_with_certified_lower17": true,
+      "independent_single_coefficient_obstruction": {
+        "coordinate": [
+          6,
+          1,
+          4
+        ],
+        "trace_tensor_value": 1,
+        "active_first_slots": [
+          3,
+          4,
+          9,
+          11,
+          15,
+          16
+        ],
+        "all_near_compatible_summands_zero_on_coordinate": true,
+        "global_lower17_not_used": true
+      },
+      "direct_coordinate_exclusion_uses_no_lower_bound": true
+    },
+    {
+      "seed": 716,
+      "near_count": 30,
+      "forced_zero_slots": [
+        1,
+        6,
+        13,
+        15,
+        17
+      ],
+      "compact_slot_certificates": [
+        {
+          "slot": 1,
+          "direction_count": 8,
+          "directions": [
+            21,
+            23,
+            92,
+            93,
+            144,
+            148,
+            177,
+            216
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 128,
+          "full_radical_span_side_counts": [
+            100,
+            67
+          ]
+        },
+        {
+          "slot": 6,
+          "direction_count": 9,
+          "directions": [
+            21,
+            23,
+            41,
+            70,
+            137,
+            148,
+            216,
+            228,
+            230
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 256,
+          "full_radical_span_side_counts": [
+            189,
+            137
+          ]
+        }
+      ],
+      "exclusion_composes_with_certified_lower17": true,
+      "independent_single_coefficient_obstruction": {
+        "coordinate": [
+          0,
+          2,
+          7
+        ],
+        "trace_tensor_value": 1,
+        "active_first_slots": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "all_near_compatible_summands_zero_on_coordinate": true,
+        "global_lower17_not_used": true
+      },
+      "direct_coordinate_exclusion_uses_no_lower_bound": true
+    },
+    {
+      "seed": 717,
+      "near_count": 38,
+      "forced_zero_slots": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        8,
+        11,
+        17
+      ],
+      "compact_slot_certificates": [
+        {
+          "slot": 0,
+          "direction_count": 9,
+          "directions": [
+            56,
+            62,
+            63,
+            112,
+            116,
+            118,
+            177,
+            240,
+            241
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 256,
+          "full_radical_span_side_counts": [
+            200,
+            161
+          ]
+        },
+        {
+          "slot": 1,
+          "direction_count": 9,
+          "directions": [
+            41,
+            62,
+            63,
+            104,
+            105,
+            172,
+            174,
+            236,
+            238
+          ],
+          "nonzero_vector_count": 255,
+          "ordered_pairs_checked": 65025,
+          "tight_active": false,
+          "color_partitions_up_to_exchange_checked": 256,
+          "full_radical_span_side_counts": [
+            206,
+            139
+          ]
+        }
+      ],
+      "exclusion_composes_with_certified_lower17": true,
+      "independent_single_coefficient_obstruction": {
+        "coordinate": [
+          1,
+          4,
+          6
+        ],
+        "trace_tensor_value": 1,
+        "active_first_slots": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          15,
+          16,
+          17
+        ],
+        "all_near_compatible_summands_zero_on_coordinate": true,
+        "global_lower17_not_used": true
+      },
+      "direct_coordinate_exclusion_uses_no_lower_bound": true
+    }
+  ],
+  "known19_positive_controls": [
+    {
+      "path": "data/D19_F2.json",
+      "mode": 0,
+      "input_sha256": "9341aeae7d6b3d84d57bec194f2c70d053c7b39224b699c21d8e147d58291fc6",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "data/D19_F2.json",
+      "mode": 1,
+      "input_sha256": "9341aeae7d6b3d84d57bec194f2c70d053c7b39224b699c21d8e147d58291fc6",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "data/D19_F2.json",
+      "mode": 2,
+      "input_sha256": "9341aeae7d6b3d84d57bec194f2c70d053c7b39224b699c21d8e147d58291fc6",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "mode": 0,
+      "input_sha256": "e07003a2eeb7f1f441a073b0f20166c328aecf0fdfa4d7549235672d9f39a620",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "mode": 1,
+      "input_sha256": "e07003a2eeb7f1f441a073b0f20166c328aecf0fdfa4d7549235672d9f39a620",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "mode": 2,
+      "input_sha256": "e07003a2eeb7f1f441a073b0f20166c328aecf0fdfa4d7549235672d9f39a620",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "mode": 0,
+      "input_sha256": "ee0b99718e0cc6497370a40213093f758219cba1afbe7468a5faa015bb6e632d",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "mode": 1,
+      "input_sha256": "ee0b99718e0cc6497370a40213093f758219cba1afbe7468a5faa015bb6e632d",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "mode": 2,
+      "input_sha256": "ee0b99718e0cc6497370a40213093f758219cba1afbe7468a5faa015bb6e632d",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "mode": 0,
+      "input_sha256": "0297d01f353bef8313e5602dc9b0dee5165f719d9c9323be06214241440b95fa",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "mode": 1,
+      "input_sha256": "0297d01f353bef8313e5602dc9b0dee5165f719d9c9323be06214241440b95fa",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "mode": 2,
+      "input_sha256": "0297d01f353bef8313e5602dc9b0dee5165f719d9c9323be06214241440b95fa",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "mode": 0,
+      "input_sha256": "baad804b8bd28d4d8747f6db6f9e9e602d711e852e7b208bb45c5c05585e6208",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "mode": 1,
+      "input_sha256": "baad804b8bd28d4d8747f6db6f9e9e602d711e852e7b208bb45c5c05585e6208",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "mode": 2,
+      "input_sha256": "baad804b8bd28d4d8747f6db6f9e9e602d711e852e7b208bb45c5c05585e6208",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "mode": 0,
+      "input_sha256": "d1070b28cd28b9781cf0f572975cb997632366299399aedf4b80233d82157094",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "mode": 1,
+      "input_sha256": "d1070b28cd28b9781cf0f572975cb997632366299399aedf4b80233d82157094",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "mode": 2,
+      "input_sha256": "d1070b28cd28b9781cf0f572975cb997632366299399aedf4b80233d82157094",
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_pairs_retained": true
+    }
+  ],
+  "elapsed_seconds": 1.9344348907470703,
+  "new_global_rank_bound_admitted": false,
+  "formalization_status": "FINITE_SPECIALIZATION_PENDING"
+}

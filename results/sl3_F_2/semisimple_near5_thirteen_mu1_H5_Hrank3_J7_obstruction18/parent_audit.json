@@ -1,0 +1,55 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T14:20:15.265096+00:00",
+  "stopped_utc": "2026-10-16T14:21:33.605320+00:00",
+  "elapsed_s": 78.34024655399844,
+  "frozen_pins": {
+    "verify.py": "1fdd0fd4c17be3e6b366767203a01b00524a6556805687e7b8bb356c1c36b7c1",
+    "data.json": "04c17b82b1e217404cc0986a1964ea14f0c93629c6d2765ef06a88423e08f4ef",
+    "README.md": "b37963524367f76ddffe4a06be05b492b8de03efb61f61a16155af52d3fe3b0b",
+    "verification.json": "16a3f9a42695aef824a347a3f2b03d1b48d32f715889069c9451248a412462d4",
+    "independent_audit.py": "a209c88a0fb9b3d0400d29e56fa16144938de659a1b3cc38308d9abcd6a03f31",
+    "independent_audit.json": "2c2c97cdf61d56aa28ca234222f8892c2cd98e8a9371bbea5a5342141495be24",
+    "independent_geometry.py": "c1f1bcc2a4e3896353c2c20a49f961e84147928a4fc3fa0697ee0fe7b898d07e",
+    "independent_basis_cover.cpp": "001a07c39d46543950f50865352fa999b934f9b0ba687309f213615aad0671c5",
+    "geometry.py": "927bbe1e656bb7e4c251d6ab446ef1863d3d7237666afda4e7409e6db254e465",
+    "original_basis_cover.cpp": "2ccacea9db7b87e4bb9710b86413264a495ef18670ebd7409a7ac2a347886736",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_REVIEW.md": "d8bffed5924f7458ae22fe20805976136f310d2192dde7a1d35b876a68b5db2e"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "cpu": 20,
+      "status": "COMPLETE_PRECISE_MU1_P4_P5_H5_FULL_AH3_J7_ORIGINAL_FACTOR_OBSTRUCTION_PASS",
+      "elapsed_s": 53.85123754898086,
+      "semantic_receipt_match": true,
+      "fresh_stdout_sha256": "06afe0a3beda53f01e41b712b2c494e063fe37904b349a29fd14ddf54ebf112d"
+    },
+    {
+      "script": "independent_audit.py",
+      "cpu": 21,
+      "status": "INDEPENDENT_COMPLETE_ORIGINAL_P4_P5_H5_FULL_AH3_J7_OBSTRUCTION_REVIEW_PASS",
+      "elapsed_s": 76.57077311980538,
+      "semantic_receipt_match": true,
+      "fresh_stdout_sha256": "67a33fd2a967509f6bac6184402736b1740e737fb3671e891b9d57e064a5b4a3"
+    }
+  ],
+  "full_primary_and_separate_mathematical_source_helper_review": true,
+  "historical_primary_and_peer_receipt_bytes_preserved": true,
+  "scoped_claim": "Precise mu1 P4/P5 H5 full original AH rank3 actual restriction third-image rank7 impossible",
+  "all_actual_S3_contexts": 11811,
+  "actual_J7_contexts": 11502,
+  "original_provided_spaces": 822,
+  "independent_original_bases": 675186,
+  "lower_J_contexts_excluded": false,
+  "whole_H5_excluded": false,
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

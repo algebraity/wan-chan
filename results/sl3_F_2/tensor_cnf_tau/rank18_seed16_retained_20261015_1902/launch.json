@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-10-15T19:04:02.462407+00:00",
+  "seed": 16,
+  "tool_session": 35497,
+  "started_utc": "2026-10-15T19:02:44.335060+00:00",
+  "parameters": {
+    "rank": 18,
+    "cpu": 16,
+    "checker_cpu": 17,
+    "seconds": 14400,
+    "max_proof_gib": 16,
+    "max_normalized_proof_gib": 24,
+    "updates": ".work/sl3_F_2/admitted_tau18.json",
+    "release_proof_file": ".work/sl3_F_2/release_seed16_retained"
+  },
+  "sources": {
+    "code/sl3_F_2/tensor_rank_search_cached_ram.py": "fec0791a23eaae604f45d4625c701d208eff13e355a8c32ce8fb05af2b006295",
+    "code/sl3_F_2/tensor_rank_search_cached.py": "f398b59418a7e402ae11a7e4ac7aba0ba3feffa5857e25f69e08dfe09bdbc296",
+    "code/sl3_F_2/verified_packet_dependencies.py": "5ee804e95d321ede6e4d5fd3853b42b05e915facd11e3a7a6009f90122b93c40",
+    "code/sl3_F_2/live_proof_ram.py": "71d9ad5d1e3e20c1f9f1570963f575c339de0bedc0cad8e17e29644279c27559",
+    "code/sl3_F_2/check_positive_lrat.cpp": "5d329027ee08e8827698f3495d7f6787e4034bd46bd05f128604482d5f99137b",
+    "code/search/live_rup_check.cpp": "d678d47bb77cb4cbff880812bf9f857ccbf32a8289e9222bcb2280cd4a449866",
+    ".work/sl3_F_2/check_positive_lrat": "3ab378b24de5f68200f4d1ae413c0bac200f1b7850523fbeb0af7a258d5ea04d"
+  },
+  "original_processes": {
+    "controller_pid": 869640,
+    "solver_pid": 869752,
+    "checker_pid": 869751
+  },
+  "original_process_start_ticks": {
+    "controller_pid": 188297514,
+    "solver_pid": 188297737,
+    "checker_pid": 188297737
+  },
+  "prior_searches_actually_terminal": true,
+  "prior_status": "UNKNOWN_TIMEOUT",
+  "global_rank_claim": null
+}

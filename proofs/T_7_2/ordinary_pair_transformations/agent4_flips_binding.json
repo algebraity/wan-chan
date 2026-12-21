@@ -1,0 +1,268 @@
+{
+  "status": "INDEPENDENT_T7_LIST_QUOTIENT_AND_PAIR_FLIP_RELEASE_BINDING_PASSED",
+  "tensor_dimensions": [
+    7,
+    7,
+    7
+  ],
+  "field": 2,
+  "scope": "Accepted list/actual quotient semantics, three-slot pair flips in both orientations, and ordered-pair involutions. Compression, mask-arithmetic and GL2 claims are separate.",
+  "independent_actual_checks": {
+    "status": "INDEPENDENT_T7_LIST_QUOTIENT_AND_PAIR_FLIP_BINDINGS_PASSED",
+    "accepted_list_and_genuine_quotient_semantics": {
+      "audit": "lean/T_7_2/ordinary_pair_transformations/semantics_verification.json",
+      "audit_sha256": "7cd0619b909d0c6e1df091a9b1b14446125662b04a1c7ecf1352f15c0a6e3034",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_pair_transformations/Semantics.lean"
+      ],
+      "recursive_public_project_sources": 3,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 2,
+      "physical_before_manifest_checks": 3,
+      "physical_original_import_pairs": 3,
+      "standard_axiom_reports": 15,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_pair_transformations/Semantics.lean",
+          "source_sha256": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+          "object_sha256": "66f0585291a217cd97c35b931e994dd17a02deefccc71de887c63d4fc3f7a6ec",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_pair_transformations/semantics_verification.json",
+          "accepted_producer_audit_sha256": "7cd0619b909d0c6e1df091a9b1b14446125662b04a1c7ecf1352f15c0a6e3034",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/pair_semantics_check_v2/olean/T_7_2/ordinary_pair_transformations/Semantics.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/pair_semantics_check_v2/olean/_verification_inputs/T_7_2/ordinary_pair_transformations/Semantics.json",
+          "before_command_manifest_sha256": "7a5432496260e509e8610b2cd69c1e7d701a2a0be1a4bc20613aff2450ceb0b5",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "089e79e554e8f7807d31769a6833e5ab8d78a5bfd3ab5cc9238612d901ac389e",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+          "accepted_producer_audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "2e400a3fbfca7b3c5169f4863be29ae12ec4e6ade4d6254f207ae402481fe359",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+          "accepted_producer_audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+          "accepted_producer_record_location": [
+            "checks",
+            2
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 4,
+          "before_command_manifest": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Masks.json",
+          "before_command_manifest_sha256": "6b0af9956e049ac1aba396fecdd58c8c50c802de13f55f15edcf3b756d5ded3b",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "eeba07102f97c615d5c583a73deb9fa83b4feb8183501fd63321e382d6edc72b",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "accepted_three_slot_two_orientation_flips": {
+      "audit": "lean/T_7_2/ordinary_pair_transformations/flips_verification.json",
+      "audit_sha256": "e26f558ccd6584040fd37ac8f5fb1271a3d9b13c38ab1d5476a2124830d79201",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_pair_transformations/Flips.lean"
+      ],
+      "recursive_public_project_sources": 4,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 3,
+      "physical_before_manifest_checks": 4,
+      "physical_original_import_pairs": 6,
+      "standard_axiom_reports": 20,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_pair_transformations/Flips.lean",
+          "source_sha256": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+          "object_sha256": "a9abc2c80ba60d54741f7eb317103967786a0b05a9d5bdd33e579e5dd8844ff6",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_pair_transformations/flips_verification.json",
+          "accepted_producer_audit_sha256": "e26f558ccd6584040fd37ac8f5fb1271a3d9b13c38ab1d5476a2124830d79201",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/pair_flips_check_v1/olean/T_7_2/ordinary_pair_transformations/Flips.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/pair_flips_check_v1/olean/_verification_inputs/T_7_2/ordinary_pair_transformations/Flips.json",
+          "before_command_manifest_sha256": "6b8154a00ddfeff298dabfa8a18b2228de4bdc7e85b33b970a585c1f4612ff05",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "d1ceb8b131146ef4e0001a32e7b2bf0ac6ff95e30159eb35a78fb835aaa36102",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+          "accepted_producer_audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "2e400a3fbfca7b3c5169f4863be29ae12ec4e6ade4d6254f207ae402481fe359",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+          "accepted_producer_audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+          "accepted_producer_record_location": [
+            "checks",
+            2
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 4,
+          "before_command_manifest": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Masks.json",
+          "before_command_manifest_sha256": "6b0af9956e049ac1aba396fecdd58c8c50c802de13f55f15edcf3b756d5ded3b",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "eeba07102f97c615d5c583a73deb9fa83b4feb8183501fd63321e382d6edc72b",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_pair_transformations/Semantics.lean",
+          "source_sha256": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+          "object_sha256": "66f0585291a217cd97c35b931e994dd17a02deefccc71de887c63d4fc3f7a6ec",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_pair_transformations/semantics_verification.json",
+          "accepted_producer_audit_sha256": "7cd0619b909d0c6e1df091a9b1b14446125662b04a1c7ecf1352f15c0a6e3034",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/pair_semantics_check_v2/olean/T_7_2/ordinary_pair_transformations/Semantics.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/pair_semantics_check_v2/olean/_verification_inputs/T_7_2/ordinary_pair_transformations/Semantics.json",
+          "before_command_manifest_sha256": "7a5432496260e509e8610b2cd69c1e7d701a2a0be1a4bc20613aff2450ceb0b5",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "089e79e554e8f7807d31769a6833e5ab8d78a5bfd3ab5cc9238612d901ac389e",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "native_binary_identity_corroboration": {
+      "status": "INDEPENDENT_T7_PAIR_BINARY_IDENTITY_CORROBORATION_PASSED",
+      "actual_slot_constructors": 3,
+      "both_flip_orientations": true,
+      "scalar_coefficient_identity_cases": 192,
+      "ordered_pair_involution_cases": 192,
+      "unchanged_eighteen_term_witness_coefficient_cases": 343,
+      "unchanged_eighteen_term_witness_actual_input_pairs": 16384,
+      "actual_existing_witness_shared_factor_pairs_by_slot": [
+        2,
+        1,
+        4
+      ],
+      "actual_existing_witness_flip_replacements": 14,
+      "actual_changed_witness_coefficient_checks": 4802,
+      "native_tests_are_not_a_universal_kernel_proof": true,
+      "no_slot_permutation_or_identification_of_input_families": true,
+      "new_Lean_or_solver_or_construction_search_started": false,
+      "upper_seventeen_or_rank_exclusion_claimed": false,
+      "artifact_sha256": {
+        "proofs/T_7_2/ordinary_pair_transformations/proof.md": "fdac5d271a87896eb95ca0ed48fac46b0825bddb0bca35e7085e0ab16a206add",
+        "lean/T_7_2/ordinary_pair_transformations/Semantics.lean": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+        "lean/T_7_2/ordinary_pair_transformations/Flips.lean": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+        "proofs/T_7_2/rank_18_upper_bound/witness.json": "df143f519132a23df03b741fc43bec90260590745396726b4e8b70b4e8037c41",
+        "proofs/T_7_2/ordinary_pair_transformations/verify_native_identities.py": "424cfbcd2d0818bc5a54f4e3c95053c17c8af50f9f3786f9212758110274e520"
+      }
+    },
+    "exact_list_semantics_unconditional_for_independent_input_families_and_arbitrary_outputs": true,
+    "empty_lists_zero_factors_and_repeated_terms_permitted": true,
+    "all_343_actual_coefficient_equations_including_degree_at_least_seven_retained": true,
+    "replacement_and_complete_triple_permutation_preserve_actual_tensor": true,
+    "both_ordered_flip_orientations_are_involutions_under_the_actual_shared_factor_premise": true,
+    "compression_mask_arithmetic_or_GL2_kernel_scope_claimed": false,
+    "global_flip_reachability_or_shorter_formula_exclusion_claimed": false,
+    "concrete_seventeen_term_formula_or_upper_bound_claimed": false,
+    "new_Lean_or_solver_execution": false,
+    "artifact_sha256": {
+      "lean/T_7_2/ordinary_pair_transformations/Semantics.lean": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+      "lean/T_7_2/ordinary_pair_transformations/Flips.lean": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+      "lean/T_7_2/ordinary_pair_transformations/semantics_verification.json": "7cd0619b909d0c6e1df091a9b1b14446125662b04a1c7ecf1352f15c0a6e3034",
+      "lean/T_7_2/ordinary_pair_transformations/flips_verification.json": "e26f558ccd6584040fd37ac8f5fb1271a3d9b13c38ab1d5476a2124830d79201",
+      "proofs/T_7_2/residual_projection_support/verify_component_bindings.py": "33765f227606a0c51be7013262f66673b07cd684582e8be1a1177bb09e6d323d",
+      "proofs/T_7_2/ordinary_pair_transformations/proof.md": "fdac5d271a87896eb95ca0ed48fac46b0825bddb0bca35e7085e0ab16a206add",
+      "proofs/T_7_2/rank_18_upper_bound/witness.json": "df143f519132a23df03b741fc43bec90260590745396726b4e8b70b4e8037c41",
+      "proofs/T_7_2/ordinary_pair_transformations/verify_native_identities.py": "424cfbcd2d0818bc5a54f4e3c95053c17c8af50f9f3786f9212758110274e520",
+      "proofs/T_7_2/ordinary_pair_transformations/verify_flips_bindings.py": "22a429cd1cc8cc9d16e2e47974d89f564e466d3c2415c5609daaff1674b462c0"
+    }
+  },
+  "actual_independent_inputs_arbitrary_outputs_zero_and_repeated_terms_permitted": true,
+  "exact_same_actual_tensor_preserved_under_explicit_Shared_factor_premise": true,
+  "a_concrete_seventeen_term_witness_or_upper_bound_certified": false,
+  "global_flip_reachability_or_shorter_formula_exclusion_certified": false,
+  "new_Lean_or_solver_execution": false,
+  "artifact_sha256": {
+    "lean/T_7_2/encoding_semantics/Masks.lean": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+    "lean/T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "lean/T_7_2/ordinary_pair_transformations/Flips.lean": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+    "lean/T_7_2/ordinary_pair_transformations/Semantics.lean": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+    "lean/T_7_2/ordinary_pair_transformations/flips_verification.json": "e26f558ccd6584040fd37ac8f5fb1271a3d9b13c38ab1d5476a2124830d79201",
+    "lean/T_7_2/ordinary_pair_transformations/semantics_verification.json": "7cd0619b909d0c6e1df091a9b1b14446125662b04a1c7ecf1352f15c0a6e3034",
+    "proofs/T_7_2/ordinary_pair_transformations/agent4_flips_review.md": "199e211b37f881bdefcb1f71d325719128a677c108d5032dd83075754bc1a3e6",
+    "proofs/T_7_2/ordinary_pair_transformations/proof.md": "fdac5d271a87896eb95ca0ed48fac46b0825bddb0bca35e7085e0ab16a206add",
+    "proofs/T_7_2/ordinary_pair_transformations/verify_flips_bindings.py": "22a429cd1cc8cc9d16e2e47974d89f564e466d3c2415c5609daaff1674b462c0",
+    "proofs/T_7_2/ordinary_pair_transformations/verify_native_identities.py": "424cfbcd2d0818bc5a54f4e3c95053c17c8af50f9f3786f9212758110274e520",
+    "proofs/T_7_2/rank_18_upper_bound/witness.json": "df143f519132a23df03b741fc43bec90260590745396726b4e8b70b4e8037c41",
+    "proofs/T_7_2/residual_projection_support/verify_component_bindings.py": "33765f227606a0c51be7013262f66673b07cd684582e8be1a1177bb09e6d323d"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "status": "COMPLETE_SEM12_POINT6_ANALYTIC_PRIMARY_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T16:16:27.252975+00:00",
+  "stopped_utc": "2026-10-15T16:16:35.435673+00:00",
+  "elapsed_s": 8.1827,
+  "mathematical_necessity_and_full_case_cover_read_and_reviewed": true,
+  "primary_parent_audit": "results/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/parent_primary_audit.json",
+  "primary_parent_audit_sha256": "94be4d4af4217d2a79dd8ac737b6323d27711546d290bf87d554bfacdfb9e5ac",
+  "pins": {
+    "data.json": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+    "proof.py": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+    "verify.py": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+    "cover.json": "a1dc2d8b10a987d22da617663236d5a9de47048891e53be6996034fd9c9c9c94"
+  },
+  "independent_source_sha256": "48a2a24e14e1f5623bc0962b0408e8c18589ced05a92c05080ca48e280f2095f",
+  "independent_receipt_sha256": "2a7906a004c9a3eb64ea31a80f9c9c1d7fa65a3c6f290a9e22a022cf6faf7382",
+  "independent_shards": [
+    {
+      "status": "INDEPENDENT_SEM12_POINT6_STATIC_SHARD_PASS",
+      "shard": 0,
+      "audit_source_sha256": "48a2a24e14e1f5623bc0962b0408e8c18589ced05a92c05080ca48e280f2095f",
+      "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+      "certificates_sha256": "2a0d335648adf1731f29092a934eb9dc6789e0ce34ea9dbe73836f2b346024b4",
+      "cases": 2241,
+      "statistics": {
+        "COMMON_POINT_XOR": 236,
+        "MINOR_CONSTANT_ONE": 1731,
+        "affine_preimages": 2698,
+        "derived_pivot_rows_checked": 298880,
+        "all_original_affine_rows_checked": 488499,
+        "distinct_raw_minors_rebuilt": 123745,
+        "bounded_XOR_hints_checked": 41156,
+        "ACTIVE_LINE_ZERO": 22,
+        "zero_line_entry_polynomials_checked": 660,
+        "LINEAR_TARGET": 252
+      },
+      "seconds": 4.550635716179386
+    },
+    {
+      "status": "INDEPENDENT_SEM12_POINT6_STATIC_SHARD_PASS",
+      "shard": 1,
+      "audit_source_sha256": "48a2a24e14e1f5623bc0962b0408e8c18589ced05a92c05080ca48e280f2095f",
+      "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+      "certificates_sha256": "8764d8bdc6aafbb9947a0d0172791ab9961e1bc7a92efa72fe83e457cfa27e40",
+      "cases": 2241,
+      "statistics": {
+        "MINOR_CONSTANT_ONE": 1750,
+        "affine_preimages": 2676,
+        "derived_pivot_rows_checked": 300831,
+        "all_original_affine_rows_checked": 492197,
+        "distinct_raw_minors_rebuilt": 123058,
+        "bounded_XOR_hints_checked": 40775,
+        "COMMON_POINT_XOR": 216,
+        "ACTIVE_LINE_ZERO": 19,
+        "zero_line_entry_polynomials_checked": 570,
+        "LINEAR_TARGET": 256
+      },
+      "seconds": 4.629976958036423
+    },
+    {
+      "status": "INDEPENDENT_SEM12_POINT6_STATIC_SHARD_PASS",
+      "shard": 2,
+      "audit_source_sha256": "48a2a24e14e1f5623bc0962b0408e8c18589ced05a92c05080ca48e280f2095f",
+      "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+      "certificates_sha256": "94698dea1c3960ff06971e3a3dfb55ff159389e0727b948934b429c4a553d4ac",
+      "cases": 2241,
+      "statistics": {
+        "MINOR_CONSTANT_ONE": 1746,
+        "affine_preimages": 2676,
+        "derived_pivot_rows_checked": 300020,
+        "all_original_affine_rows_checked": 490300,
+        "distinct_raw_minors_rebuilt": 126478,
+        "bounded_XOR_hints_checked": 41447,
+        "COMMON_POINT_XOR": 225,
+        "ACTIVE_LINE_ZERO": 13,
+        "zero_line_entry_polynomials_checked": 390,
+        "LINEAR_TARGET": 257
+      },
+      "seconds": 4.781682715984061
+    },
+    {
+      "status": "INDEPENDENT_SEM12_POINT6_STATIC_SHARD_PASS",
+      "shard": 3,
+      "audit_source_sha256": "48a2a24e14e1f5623bc0962b0408e8c18589ced05a92c05080ca48e280f2095f",
+      "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+      "certificates_sha256": "c0ec469420d1646c07374c8507a8f81e2e34b1c50045edbf5e94fd6b59598adf",
+      "cases": 2241,
+      "statistics": {
+        "ACTIVE_LINE_ZERO": 22,
+        "affine_preimages": 2645,
+        "derived_pivot_rows_checked": 298525,
+        "all_original_affine_rows_checked": 489908,
+        "distinct_raw_minors_rebuilt": 118116,
+        "bounded_XOR_hints_checked": 38414,
+        "zero_line_entry_polynomials_checked": 660,
+        "MINOR_CONSTANT_ONE": 1747,
+        "COMMON_POINT_XOR": 219,
+        "LINEAR_TARGET": 253
+      },
+      "seconds": 4.552874760935083
+    }
+  ],
+  "independent_aggregate": {
+    "status": "INDEPENDENT_COMPLETE_SEM12_POINT6_STATIC_OBSTRUCTION_PASS",
+    "audit_source_sha256": "48a2a24e14e1f5623bc0962b0408e8c18589ced05a92c05080ca48e280f2095f",
+    "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+    "primary_proof_sha256": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+    "primary_verifier_sha256": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+    "cover_sha256": "a1dc2d8b10a987d22da617663236d5a9de47048891e53be6996034fd9c9c9c94",
+    "geometry": {
+      "actual_SEM_normalizations": 28,
+      "broad_profile_transports": 268,
+      "actual_automorphisms": 12,
+      "raw_case_maps": 29160,
+      "representatives": 8964,
+      "full_five_space_bases": 16,
+      "ordered_tensorproduct_basis_maps_checked": 256,
+      "common_point_support_patterns": 57,
+      "zero_row_nonzero_factor_truth_cases": 1024,
+      "local_positive_actual_cells": 256
+    },
+    "certificate_leaf_counts": {
+      "ACTIVE_LINE_ZERO": 76,
+      "COMMON_POINT_XOR": 896,
+      "LINEAR_TARGET": 1018,
+      "MINOR_CONSTANT_ONE": 6974
+    },
+    "raw_transported_leaf_counts": {
+      "COMMON_POINT_XOR": 1836,
+      "MINOR_CONSTANT_ONE": 22770,
+      "ACTIVE_LINE_ZERO": 396,
+      "LINEAR_TARGET": 4158
+    },
+    "statistics": {
+      "COMMON_POINT_XOR": 896,
+      "MINOR_CONSTANT_ONE": 6974,
+      "affine_preimages": 10695,
+      "derived_pivot_rows_checked": 1198256,
+      "all_original_affine_rows_checked": 1960904,
+      "distinct_raw_minors_rebuilt": 491397,
+      "bounded_XOR_hints_checked": 161792,
+      "ACTIVE_LINE_ZERO": 76,
+      "zero_line_entry_polynomials_checked": 2280,
+      "LINEAR_TARGET": 1018
+    },
+    "independent_affine_method": "lowest unknown pivots with supplied literal free coordinate unit bijection; all original and derived equations checked",
+    "independent_polynomial_method": "rectangular mixed-monomial encoding, independently checked against formal set products",
+    "all_XOR_indices_distinct_and_bounded": true,
+    "all_full_slot_preimages_retained": true,
+    "all_selected_extension_and_outside_factors_unrestricted": true,
+    "requires_analytic_noFLAG5_only_in_count_cover": true,
+    "extension_field_claim": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 1.5046787159517407
+  },
+  "complete_first_profile_count_replay": {
+    "status": "COMPLETE_SEM12_POINT6_RANK7_COUNT_DIAGNOSTIC_PASS",
+    "data_sha256": "959685faf8bc07b68ae683a45513329dddfc07777834ebfa4f433bb19c8bf7a7",
+    "source_sha256": "d4b89bcf4f77719512a51b66627c3704f7e6090900fcc6dd0e4f9316f69d69da",
+    "CXX_source_sha256": "b6e5764d2f5390b8c182f76cf3fe3b73ff60efb13e157bfad4c600027473341e",
+    "all_own6_multisets": 1585584,
+    "point_pencil_codes": 853,
+    "conditional_noFLAG5_codes": 268,
+    "codes_with_no_possible_rank7_kernel": 85,
+    "codes_with_at_least_one_possible_kernel": 183,
+    "candidate_U_survivors_each": 60,
+    "surviving_ordered_code_U_pairs": 360,
+    "actual_SEM_transports": 28,
+    "actual_tensor_transport_cells": 14336,
+    "uses_analytic_noFLAG5": true,
+    "uses_reviewed_selected_Ulive10": true,
+    "fullrank8_branch_excluded": false,
+    "rank7_branch_excluded": false,
+    "tensor_witness_claim": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 1.5003197251353413
+  },
+  "all268_profiles_retained_including_selected_rank8": true,
+  "actual_parameter_cases": 29160,
+  "actual_symmetry_representatives": 8964,
+  "requires_analytic_noFLAG5_only_in_first_count_cover": true,
+  "all_frozen_receipts_preserved": true,
+  "solver_calls": 0,
+  "Lean_composition_pending": true,
+  "production_admitted": false,
+  "certified_global_interval": [
+    18,
+    19
+  ],
+  "global_rank_claim": null,
+  "extension_field_claim": false,
+  "parent_auditor_sha256": "aaef228b79db6f6bb9143d20ba5e2246bbdf8bf47c258eb252e50dc8451a8342"
+}

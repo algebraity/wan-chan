@@ -1,0 +1,7 @@
+# One selected permutation extends to the whole original family
+
+`ProfilePermutation.lean` supplies the original-slot bridge needed after histogram normalization. If two ordered twelve-profile families have identical multiplicities of all fifteen nonzero types, then one permutation matches every selected profile. The proof chooses equivalences between the actual finite fibers of each type and combines these fiber equivalences into one bijection. Equal profiles and repeated factors are counted with their full original multiplicity.
+
+That permutation is extended through the selected embedding to a permutation of the entire original factor index set. Every original index outside the embedding is fixed pointwise. Reindexing the decomposition moves all three full factor families together, preserves the exact tensor evaluation, and retains every full lift and original slot. The theorem explicitly records the equality of all three full outside columns. It therefore does not independently reorder the factor families or replace the selected family with a different expression.
+
+The isolated fresh source gate passes3.084440 seconds with two exact STD3-only public gates, zero new native assumptions and the frozen original histogram object/source/log authenticated. It requires no tensor-rank or SEM premise. Actual profile-action realization, the finite40-representative reduction, physical transport and nonlinear-case gluing remain separate.

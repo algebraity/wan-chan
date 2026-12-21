@@ -1,0 +1,61 @@
+{
+  "status": "ACTUAL_FIVE_FRAME_AND_GENERIC_FULL_LIFT_CANCELLATION_LEAN_VERIFIED",
+  "verified_utc": "2026-10-15T14:24:29.354698+00:00",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_double_ten_residual18/FrameLifts.lean": "b2b2fddcc79b21516cca0c666319015ae1ff83ff262dd791dc09402e1713b06b",
+    "lean/sl3_F_2/flag_near5_double_ten_residual18/ActualFrame.lean": "1014d74cc8c6b5ba54b45659eb374ce3597c329c07aa8a1bc7d3e9f3fb742035",
+    "lean/sl3_F_2/flag_near5_double_ten_residual18/PlaneCubes.lean": "a9d3fbda5c4cabd28839f503029414cd4b2b5c4766cf1f97bf19ec786a5e0d4d"
+  },
+  "compile_sources": [
+    "FrameLifts",
+    "ActualFrame",
+    "PlaneCubes"
+  ],
+  "qualified_actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "qualified_generic_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_native_premises": 0,
+  "scope": "Actual r18 D and physical FLAG with two opposite fives yield complete full rank4 middle frame with sole constant kernel, sum0, both full matrix factorizations and radical annihilation. Generic projected_frame_lifts describes every arbitrary full opposite factor lift; lift_cube_elimination removes those lifts on a zero restricted slice. cube2_coefficients proves every binary two-plane frame cube has two coefficients. Actual three-frame projections and the complete double-ten contradiction remain pending.",
+  "theorems": [
+    "Sl3Rank.Sl3.FlagDoubleTen.frame_facts",
+    "Sl3Rank.DoubleTen.projected_frame_lifts",
+    "Sl3Rank.DoubleTen.lift_cube_elimination",
+    "Sl3Rank.DoubleTen.cube2_coefficients"
+  ],
+  "reproducer": "code/sl3_F_2/verify_double_ten_frame_lifts_lean.py",
+  "fresh_compile_receipt": ".work/agent3/double_ten_frame_fresh_source_replay/replay.json",
+  "actual_double_ten_obstruction_complete": false,
+  "production_changed": false,
+  "global_tensor_rank_claim": null,
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_ACTUAL_FRAME_AND_FULL_LIFTS_REPLAY_PASS",
+    "started_utc": "2026-10-15T14:24:34.395673+00:00",
+    "stopped_utc": "2026-10-15T14:24:45.260186+00:00",
+    "elapsed_seconds": 10.864531335188076,
+    "new_sources_compiled": 3,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 3,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "230adaa4b452208bbd2c3d458dd9a758db54dc3ec9b87e77d5c9a9a7097f68ae"
+}

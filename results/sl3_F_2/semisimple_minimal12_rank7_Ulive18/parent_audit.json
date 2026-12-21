@@ -1,0 +1,52 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T14:19:41.124141+00:00",
+  "stopped_utc": "2026-10-15T14:19:43.132707+00:00",
+  "elapsed_s": 2.008579,
+  "mathematical_scope_reviewed": "SEM12 selected weight5 forces full inside span8; hypothetical rank7 at weight>=5 gives both opposite U-live>=9 and active support>=k-3. No noFLAG5 or new SEM4 premise.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "b3a89ee2088cc5652370fe6153e2b4be753a78e037eb500c18bf48982486dfca",
+    "verify.py": "157ba47366e197ec0c71263091d1d0d36a88f7af113fe8ea6f3f62cba2c3e5ce",
+    "analytic_independent_audit.py": "dcaed6669ed2f8bb8654fbe01868b586b84a28298c13c116597405ed0e94eb28"
+  },
+  "primary": {
+    "status": "SEM12_RANK7_STRICT_U_LIVE_AND_POINT5_FULLSPAN_PASS",
+    "data_sha256": "b3a89ee2088cc5652370fe6153e2b4be753a78e037eb500c18bf48982486dfca",
+    "verifier_sha256": "157ba47366e197ec0c71263091d1d0d36a88f7af113fe8ea6f3f62cba2c3e5ce",
+    "actual_candidate_pairs": 336,
+    "actual_cross_coefficients": 24192,
+    "active_line_values_checked": 2352,
+    "allowed_active_line_values": 2016,
+    "live_count_cases": 104,
+    "weight6_marker_pairs": 906,
+    "selected_point5_full_inside_rank": 8,
+    "noFLAG5_used": false,
+    "new_tightSEM4_used": false,
+    "global_min6_used": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank19_claim": false,
+    "seconds": 1.5138108918908983
+  },
+  "independent": {
+    "status": "AGENT2_RANK7_ULIVE_INDEPENDENT_PASS",
+    "data_sha256": "b3a89ee2088cc5652370fe6153e2b4be753a78e037eb500c18bf48982486dfca",
+    "source_sha256": "157ba47366e197ec0c71263091d1d0d36a88f7af113fe8ea6f3f62cba2c3e5ce",
+    "audit_source_sha256": "dcaed6669ed2f8bb8654fbe01868b586b84a28298c13c116597405ed0e94eb28",
+    "complete_actual_geometry": 336,
+    "cross_coefficients": 10752,
+    "line_values": 2352,
+    "marker_pairs": 906,
+    "count_cases": 104,
+    "solver_calls": 0,
+    "seconds": 0.3160475860349834
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

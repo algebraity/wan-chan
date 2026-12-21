@@ -1,0 +1,11 @@
+# Independent review of the FLAG middle-ten dual-kernel normal form
+
+**PASS as a necessary complete slice parametrization, not an obstruction.** Agent 2 reviewed the matrix algebra and independently replayed all finite partial controls. Data `bbf3e7c41f8759e5c3f21b91edf3f48ecfa9d5052364c072366f828c262a79ab` and verifier `0b8175810161772d32ba024189bc6e65db7b3ab7347e2fe443339e61186e5cd1` are unchanged.
+
+The preceding high-profile proof gives full active A,C spans equal to Ann(x), dimension seven. At ten active slots each factor matrix therefore has a three-dimensional kernel. The last three coordinate rows are exactly the restriction to U, and the radical equations put those rows in the opposite complete kernel, so equality follows by dimensions.
+
+Choosing seven independent A columns requires only a simultaneous permutation of whole active terms. The matrix L remains freely invertible in the actual fixed coordinate basis; it is not normalized by an unsupported mode transformation. For A=[L D], the equation A C^T=M is equivalent to F^T=L^{-1}(M-D E^T) for C=[F E]. Every E is allowed in the full affine preimage. The exact kernel N=[-L^{-1}D;I] is injective and exhaustive by solving the first seven coordinates. C_U=E_U N^T therefore has rank three precisely when E_U is invertible. Twelve E_AnnW coordinates remain free. This includes all full factor lifts and all 168 U orientations.
+
+The independent script uses direct packed-row array arithmetic and a separate actual tensor helper. It rebuilds both inverse identities, the affine formula, the actual seven-coordinate and original eight-coordinate slice, and both full ten-slot kernels by all 1,024 masks per control. All 32 controls, 65,536 kernel tests and 2,048 actual slice cells pass in 0.062 seconds. See `analytic_independent_audit.py` and `analytic_independent_audit.json`.
+
+The controls meet only one contraction equation and the displayed local active-rank conditions. They are neither full eighteen-term decompositions nor witnesses that the remaining near-five branch is feasible. No rank exclusion, global rank change, field-lift classification or production admission is supplied by this result. A future query must keep all remaining tensor equations and the complete whole-term label cover.

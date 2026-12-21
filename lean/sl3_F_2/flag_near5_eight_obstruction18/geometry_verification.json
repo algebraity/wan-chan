@@ -1,0 +1,65 @@
+{
+  "status": "GENERIC_BINARY_PLANE_OBSTRUCTIONS_AND_CONDITIONAL_ACTUAL_IMAGE_LEMMA_LEAN_VERIFIED",
+  "verified_utc": "2026-10-15T01:25:29.753514+00:00",
+  "scope": "Generic binary plane tensor-space dimensions, rank-one preimage and rankone_sup_impossible; actual tau18 near-five normal form with active first-opposite columns in a plane P and remaining middle span dimension<=2 implies remaining middle span=P. Actual profile(5,8,5) contradiction not yet composed.",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_eight_obstruction18/ActualImages.lean": "095bfde050ecb8c85b5898073e08bf6a0c6603d1d6c1cc799b789ff2826a8e7f",
+    "lean/sl3_F_2/flag_near5_eight_obstruction18/AnnForces.lean": "8c6ffdef74dffbb69c69dbc06f46fccba2783bc2599e20dab29338be9d7c6d83",
+    "lean/sl3_F_2/flag_near5_eight_obstruction18/AnnPlanes.lean": "57ef120e9f8185468ad570083f01120d93eb1bcb4ab5b1b0f6c807cde0a5a265",
+    "lean/sl3_F_2/flag_near5_eight_obstruction18/PlaneProducts.lean": "eb43d32a350af5b7f78ab01974294fa31e1fb02a09c489aff9ea60d5ba989255",
+    "lean/sl3_F_2/flag_near5_eight_obstruction18/PlaneSpaces.lean": "e020d6ddd0a0df33c3eab2e2f26fc67cbb84a3f25ea389c2da62345929e36563",
+    "lean/sl3_F_2/flag_near5_eight_obstruction18/PlaneTables.lean": "a534bc22f29a4b6f95d934eed42e51bfaf0ea901b8ba2e64890d6c042d0fc317",
+    "lean/sl3_F_2/flag_near5_eight_obstruction18/RankOneSup.lean": "308b2cce1d7c40fb53567747812664d081423d824f6e534962dc64c9b6082a2c"
+  },
+  "theorems": [
+    "Sl3Rank.AltThree.PlaneGeometry.rankone_sup_impossible",
+    "Sl3Rank.AltThree.PlaneGeometry.same_plane_product",
+    "Sl3Rank.AltThree.PlaneGeometry.half_dim",
+    "Sl3Rank.AltThree.PlaneGeometry.fixed_annihilator_plane",
+    "Sl3Rank.Sl3.FlagEight.proper_remaining_plane"
+  ],
+  "qualified_generic_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "qualified_actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "new_native_premises": 0,
+  "finite_method": "Kernel reduction of49 plane tensor ranks,7 half-tensor ranks,448 binary rank-one preimages,56 plane membership tests,49 plane-union checks and21 one-row alternating checks; all generic implications proved in Lean.",
+  "inherited_verifications": [
+    "lean/sl3_F_2/flag_near5_line_block18/line_verification.json"
+  ],
+  "reproducer": "code/sl3_F_2/verify_flag_plane_geometry18_lean.py",
+  "fresh_compile_receipt": ".work/agent3/k8_plane_geometry_replay/replay.json",
+  "actual_profile_eight_exclusion_complete": false,
+  "production_admitted": false,
+  "global_tensor_rank_claim": null,
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_FLAG_BINARY_PLANE_GEOMETRY_REPLAY_PASS",
+    "started_utc": "2026-10-15T01:25:29.827990+00:00",
+    "stopped_utc": "2026-10-15T01:25:52.560617+00:00",
+    "elapsed_seconds": 22.732644848059863,
+    "new_sources_compiled": 7,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 7,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "b0b18a9a1162102facad2560e6a788b0e4cf4256ec0e0b1a9f43c8eb944d479a"
+}

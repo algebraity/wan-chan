@@ -1,0 +1,11 @@
+# Independent analytic review: PASS
+
+The frozen data `8284bfb5d28ce14ccbda75eca34cc5c7f86e706a19af19bbc87f92f0ea1b9a07` and verifier `1a8ed715caae582e53d1d811b3c259cb8dda837731353034ea6d3df8bd536e5b` were preserved. The owned [independent audit](analytic_independent_audit.py) imports no primary verifier and uses separate explicit `3 x 3` matrix arrays for the actual tensor. Its source SHA256 is `cc92915ccd6782e78a268e21ef159adf0569e4563ffb7950d8a98cbc53ee535a`; its replay passes in2.069 seconds.
+
+The audit reconstructs all63 symmetric forms and all4,032 ordinary quadratic-coefficient pairings, all zero-retaining allowed pair sets and their rank-eight matrix spans,10,584 abstract congruence checks, all28 actual SEM inputs and196 physical rank-one directions, and the exact five admissible conditional FLAG scalar cases. Every frozen dependency hash matches. Abstract congruence is correctly distinguished from a physical tensor automorphism.
+
+The mathematical necessity argument is sound. Full selected rank eight leaves a five-dimensional kernel for the thirteen selected full output columns. The six unreduced square/cross coefficient rows of the formal alternating identity lie in that kernel. A nonzero binary row dependence gives the stated symmetric-form annihilator for every slot. No polynomial square is replaced by a linear monomial, and zero quotient factors satisfy the same equations. The full output coordinates are retained throughout. The finite63 cover is specifically binary; no extension-field dependence is silently normalized to a binary one.
+
+The regular rank-one form makes two opposite inside supports disjoint, contradicting their reviewed lower-nine counts. The FLAG rank-one refinement is correctly conditional on the earlier analytic FLAG chain. Its three both-zero-outside-bit profiles bound the selected full span by seven: both disjoint active spans contain the same actual rank-four image, and the remaining selected columns cannot recover rank eight. The other two profiles remain necessary controls with outside difference bit one. No whole point-ten exclusion follows from this cover.
+
+This review certifies the stated necessary cover and conditional refinements, not a full ordinary algorithm or a new global rank bound. Lean composition remains pending. The primary source, data and operational receipts were not changed.

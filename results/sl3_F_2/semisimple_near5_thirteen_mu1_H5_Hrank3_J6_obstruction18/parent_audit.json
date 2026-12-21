@@ -1,0 +1,55 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T14:38:59.026134+00:00",
+  "stopped_utc": "2026-10-16T14:39:08.480429+00:00",
+  "elapsed_s": 9.454302095109597,
+  "frozen_pins": {
+    "verify.py": "923a7420732c0ca8892c99fa4f74f4aa3e0e6f6f11ada63d3ed08342727b2a02",
+    "data.json": "5f2e77e2ecb61b154a123119534305b81bedca49fc1416573a423ef9b97ef140",
+    "README.md": "8ddb1ae67103b7741e53929331b979c5467b5644d7474d9394e671de5ebec0a3",
+    "independent_audit.py": "bdcd08717871151d03867a8e5fee1b3ce6dc26d903f48136aac753f42b8e65eb",
+    "independent_audit.json": "25e58e82bba8ed9969dd9a0a45e77abbaab5a9fd48853851c6f28418eba8faab",
+    "verification.json": "fddae921c5c425c1b1fe795aed3b53df1aec9640a6a1daece2de76b2a896b40b",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_REVIEW.md": "fbd5f59ae737cb69f91963e312101b2606c5e46ce4b7d87ef4ae180ce9bce16a"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_H5_FULL_AH3_J6_SAME_H_MIDDLE_IMAGE_OBSTRUCTION_PASS",
+      "elapsed_s": 5.1983203671406955,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "93db6e1c1ac72218d3ce2140e20433c00baa46c5acc4c8b3d0c03df5f0d5bab9"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "SEPARATE_COMPLETE_PRECISE_MU1_H5_FULL_AH3_J6_ORIGINAL_INTERFACE_FINITE_REVIEW_PASS",
+      "elapsed_s": 4.239478924078867,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "a19e5d28a423accb5457377ba2fca38cdafb45710f906283a05f282227093445"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Complete precise mu1 H5/G8 full original AHrank3 actual J6 exclusion:210 exact common-C cancellations and36 shared-H middle-rank contradictions, with no P-size premise.",
+  "finite_census": {
+    "all_S3": 11811,
+    "all_J6": 246,
+    "common_C": 210,
+    "shared_H": 36,
+    "positive_actual_rank3_minors": 72,
+    "centers": 28,
+    "transported_kernel_matrices": 2016
+  },
+  "review_contribution_disclosure": "Agent2 authored the full primary specification and implementation; Agent4 contributed the shared-H capacity idea and implemented the separate finite/interface review. Root separately read the complete original-factor proof, primary implementation, literal matrix helper, independent report and source before final replay. This is separate verification, not independent discovery of the argument.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

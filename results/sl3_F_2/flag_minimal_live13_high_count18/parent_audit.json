@@ -1,0 +1,39 @@
+{
+  "status": "ROOT_FROZEN_INDEPENDENT_REPLAY_PASS",
+  "recorded_utc": "2026-10-14T21:24:42.986837+00:00",
+  "description": "Four existing pencil bounds force own point weight at most twelve when exactly thirteen factors are live on a FLAG radical.",
+  "data_sha256": "650441a8dbdd387a41005e51eef8e8adf3b5bb4a928f4beab9c32297458f894a",
+  "primary_verifier_sha256": "350f510ccd80a4d7a1a51093b105c557b71e1475ccc8ae76adf325357511427c",
+  "independent_verifier_sha256": "f1c05f50cee411fe07a31924175ca86fd30ec9085a3ec10e06957697ecaaab7f",
+  "root_replay_exit_code": 0,
+  "root_replay": {
+    "status": "PASS",
+    "data_sha256": "650441a8dbdd387a41005e51eef8e8adf3b5bb4a928f4beab9c32297458f894a",
+    "primary_verifier_sha256": "350f510ccd80a4d7a1a51093b105c557b71e1475ccc8ae76adf325357511427c",
+    "independent_audit_sha256": "f1c05f50cee411fe07a31924175ca86fd30ec9085a3ec10e06957697ecaaab7f",
+    "actual_helper_sha256": "452a627e44b705946038d8876c4fad843a0cc03eff8893b9068c86600de18053",
+    "canonical_rank10_pencils": 4,
+    "covector_incidence_coefficients": 15,
+    "FLAG_radical_transports": 21,
+    "existing_rank10_witness_maps": 84,
+    "actual_automorphisms_replayed": 101,
+    "actual_tensor_cells": 51712,
+    "generic_live13_count_argument_reviewed": true,
+    "term_limit_required": false,
+    "near5_required": false,
+    "formal_pending": true,
+    "global_rank19_claim": false,
+    "solver_calls": 0,
+    "seconds": 1.1964729172177613
+  },
+  "global_rank_claim": null,
+  "certified_rank_interval": [
+    18,
+    19
+  ],
+  "solver_calls": 0,
+  "formalization_status": "POINT_UPPER12_ACTUAL_LEAN_VERIFIED",
+  "production_admitted": true,
+  "production_scope": "Point bound and two-five upper12 corollary only; stronger covector multiplicity inequality not formalized",
+  "full_model_parent": "results/sl3_F_2/flag_near5_upper12_capacity18/parent_admission.json"
+}

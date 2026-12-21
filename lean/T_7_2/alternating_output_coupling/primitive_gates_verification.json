@@ -1,0 +1,74 @@
+{
+  "status": "CHECKED",
+  "started_utc": "2026-10-12T19:03:56.278593+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "targets": [
+    "T_7_2/alternating_output_coupling/PrimitiveGates.lean"
+  ],
+  "checks": [
+    {
+      "source": "lean/T_7_2/alternating_output_coupling/PrimitiveGates.lean",
+      "source_sha256": "15cce55e4240cc6c1b8df82fa1ef90824c50c825e43be3fa58d737b32ac621a2",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/coupling_primitive_gates_v2/olean/T_7_2/alternating_output_coupling/PrimitiveGates.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/alternating_output_coupling/PrimitiveGates.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T19:03:56.328487+00:00",
+      "checked_utc": "2026-10-12T19:03:59.608482+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "b57b77a6c8db666d2c8a72b91eb30c3ff24827523f236b32a63331546d0e0c75",
+      "stdout": "'TanukiT72.AlternatingOutputCoupling.eq_cnf_exact' does not depend on any axioms\n'TanukiT72.AlternatingOutputCoupling.list_and_cnf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.AlternatingOutputCoupling.list_or_cnf_exact' depends on axioms: [propext, Quot.sound]\n'TanukiT72.AlternatingOutputCoupling.ofFn_all_true' depends on axioms: [propext, Quot.sound]\n'TanukiT72.AlternatingOutputCoupling.ofFn_any_true' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent3/T_7_2/coupling_primitive_gates_v2/olean/_verification_inputs/T_7_2/alternating_output_coupling/PrimitiveGates.json",
+      "inputs_before_compilation_sha256": "1be19727d86247626265f70990921c00e931ac541706269777ea5d2f4942a2cd",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Gates": {
+          "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+          "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/coupling_primitive_gates_v2/olean/T_7_2/encoding_semantics/Gates.olean",
+          "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+      "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+      "olean_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/coupling_primitive_gates_v2/olean/T_7_2/encoding_semantics/Gates.olean",
+      "audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+      "audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+      "exact_record_location": [
+        "checks",
+        10
+      ]
+    }
+  ],
+  "project_import_graph": {
+    "T_7_2/encoding_semantics/Gates.lean": [],
+    "T_7_2/alternating_output_coupling/PrimitiveGates.lean": [
+      "T_7_2/encoding_semantics/Gates.lean"
+    ]
+  },
+  "all_project_sources_pinned_before_commands": {
+    "T_7_2/encoding_semantics/Gates.lean": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+    "T_7_2/alternating_output_coupling/PrimitiveGates.lean": "15cce55e4240cc6c1b8df82fa1ef90824c50c825e43be3fa58d737b32ac621a2"
+  },
+  "scope": "Complete actual project import closure, source pins made before commands, fresh kernel checks or exact accepted source/object reuse, actual imported objects fixed before and rehashed after every new command. Numeric literal emission and solver conclusions remain separate.",
+  "stopped_utc": "2026-10-12T19:03:59.611696+00:00",
+  "project_source_count": 2,
+  "fresh_kernel_checks": 1,
+  "authenticated_reuse_count": 1,
+  "all_project_sources_and_objects_unchanged_at_completion": true
+}

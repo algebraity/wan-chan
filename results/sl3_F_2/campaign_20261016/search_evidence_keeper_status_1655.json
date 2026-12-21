@@ -1,0 +1,88 @@
+{
+  "status": "SEARCH_EVIDENCE_REFERENCES_ALIVE",
+  "observed_utc": "2026-10-16T22:47:42.164995+00:00",
+  "keeper_process": {
+    "pid": 476313,
+    "start_ticks": 196194329
+  },
+  "searches": [
+    {
+      "seed": 23,
+      "original_processes": {
+        "controller_pid": {
+          "identity_matches": false
+        },
+        "solver_pid": {
+          "identity_matches": false
+        },
+        "checker_pid": {
+          "identity_matches": false
+        }
+      },
+      "reported_search": {
+        "status": "UNKNOWN_TIMEOUT",
+        "observed_utc": "2026-10-16T20:55:05.988465+00:00",
+        "epoch": 21,
+        "cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03"
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "bytes": 4938231459,
+          "keeper_path": "/proc/476313/fd/3"
+        },
+        "authenticated_axioms": {
+          "bytes": 78040933,
+          "keeper_path": "/proc/476313/fd/4"
+        },
+        "solver_log": {
+          "bytes": 67617,
+          "keeper_path": "/proc/476313/fd/5"
+        },
+        "checker_log": {
+          "bytes": 0,
+          "keeper_path": "/proc/476313/fd/6"
+        }
+      }
+    },
+    {
+      "seed": 24,
+      "original_processes": {
+        "controller_pid": {
+          "identity_matches": false
+        },
+        "solver_pid": {
+          "identity_matches": false
+        },
+        "checker_pid": {
+          "identity_matches": false
+        }
+      },
+      "reported_search": {
+        "status": "UNKNOWN_TIMEOUT",
+        "observed_utc": "2026-10-16T20:55:20.067537+00:00",
+        "epoch": 21,
+        "cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03"
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "bytes": 5193336090,
+          "keeper_path": "/proc/476313/fd/7"
+        },
+        "authenticated_axioms": {
+          "bytes": 78040933,
+          "keeper_path": "/proc/476313/fd/8"
+        },
+        "solver_log": {
+          "bytes": 67789,
+          "keeper_path": "/proc/476313/fd/9"
+        },
+        "checker_log": {
+          "bytes": 0,
+          "keeper_path": "/proc/476313/fd/10"
+        }
+      }
+    }
+  ],
+  "terminal_proof_validation_performed": false,
+  "global_rank_claim": null
+}

@@ -1,0 +1,89 @@
+{
+  "status": "LIVE_CAPTURE_AUTHENTICATED_FORMULA_AND_CONTINUITY_PASS",
+  "started_utc": "2026-10-16T07:02:48.630770+00:00",
+  "global_rank_claim": null,
+  "manifest_sha256": "e4e8976e1b49e1084ed79199a4373f6aa9a331d55fc18f996d7dd517c7454f1f",
+  "searches": [
+    {
+      "seed": 17,
+      "started_utc": "2026-10-16T04:48:55.030834+00:00",
+      "status_observed_utc": "2026-10-16T07:02:41.676503+00:00",
+      "epoch": 19,
+      "variables": 1179031,
+      "clauses": 3271075,
+      "authenticated_full_cnf_sha256": "7e16afb06561e57ea5ff1e2cab4c08dbd94f961148a02af610605f21d33d871c",
+      "authenticated_body_bytes": 72159511,
+      "checker_reader_fetched_complete_body": true,
+      "checker_reader_position": 72159511,
+      "original_process_identities": {
+        "controller_pid": {
+          "pid": 2473334,
+          "state": "S",
+          "start_ticks": 191814547
+        },
+        "solver_pid": {
+          "pid": 2473431,
+          "state": "R",
+          "start_ticks": 191814806
+        },
+        "checker_pid": {
+          "pid": 2473430,
+          "state": "S",
+          "start_ticks": 191814806
+        }
+      },
+      "latest_solver_statistics": "stats 19 10873483 92705682 1247341",
+      "checker_log_bytes": 0,
+      "checker_active_without_observed_rejection": true,
+      "proof_storage": "compressed anonymous RAM memfd",
+      "proof_path": "/proc/2473334/fd/3",
+      "compressed_bytes_at_observation": 2629043178,
+      "gzip_header_verified": true,
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed17_retained_20261016_0453/status.json",
+      "terminal_proof_capture_validation_pending": true,
+      "completed_unsat_certificate": false
+    },
+    {
+      "seed": 18,
+      "started_utc": "2026-10-16T04:49:20.211627+00:00",
+      "status_observed_utc": "2026-10-16T07:02:40.353925+00:00",
+      "epoch": 19,
+      "variables": 1179031,
+      "clauses": 3271075,
+      "authenticated_full_cnf_sha256": "7e16afb06561e57ea5ff1e2cab4c08dbd94f961148a02af610605f21d33d871c",
+      "authenticated_body_bytes": 72159511,
+      "checker_reader_fetched_complete_body": true,
+      "checker_reader_position": 72159511,
+      "original_process_identities": {
+        "controller_pid": {
+          "pid": 2474452,
+          "state": "S",
+          "start_ticks": 191817110
+        },
+        "solver_pid": {
+          "pid": 2474610,
+          "state": "R",
+          "start_ticks": 191817324
+        },
+        "checker_pid": {
+          "pid": 2474609,
+          "state": "S",
+          "start_ticks": 191817324
+        }
+      },
+      "latest_solver_statistics": "stats 19 13017161 21219494 960793",
+      "checker_log_bytes": 0,
+      "checker_active_without_observed_rejection": true,
+      "proof_storage": "compressed anonymous RAM memfd",
+      "proof_path": "/proc/2474452/fd/3",
+      "compressed_bytes_at_observation": 5658225638,
+      "gzip_header_verified": true,
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed18_retained_20261016_0453/status.json",
+      "terminal_proof_capture_validation_pending": true,
+      "completed_unsat_certificate": false
+    }
+  ],
+  "auditor_sha256": "010bd3404f7541174b6d765f31491058c01fec83accda5ff1334a6f9bb0edd98",
+  "stopped_utc": "2026-10-16T07:02:49.139288+00:00",
+  "observation_scope": "Authenticated bytes and active capture are checked; no terminal UNSAT, compressed-stream replay, or Lean certificate verification is claimed."
+}

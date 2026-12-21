@@ -1,0 +1,76 @@
+{
+  "status": "SCOPED_SEM_POINT5_LIVE12_PACKET_ACCEPTED_BY_BOTH_ORIGINAL_SEARCHES_FULL_FORMULA_CAPTURE_PASS",
+  "confirmed_utc": "2026-10-16T07:47:19.294564+00:00",
+  "admission_receipt_sha256": "7ce9552a25a4a21f22db7d53afcd294e48fade32a13d0f4b6c98ed78ed917f59",
+  "root_fresh_model_receipt": "results/sl3_F_2/sem12_point5_live12_fresh_capacity18/parent_audit.json",
+  "root_fresh_model_sha256": "0c3ea652e488a6fe3481e5b3c35cb54e3b01e1f3023013e7171dd647bd13c48f",
+  "capture_audit": "results/sl3_F_2/campaign_20261016/capture_observation_0746_epoch20.json",
+  "capture_audit_sha256": "d9e73b8b7344fbca5eae8caf088fb17dbed7034f7d130d179e6907581455a228",
+  "manifest_sha256": "df596c0106f6fb96b5abbc0392ea17bf132628a891d4f708a608087a92c0d952",
+  "epoch": 20,
+  "variables": 1235953,
+  "clauses": 3401743,
+  "full_cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+  "guard_count": 84,
+  "accepted_events": [
+    {
+      "seed": 17,
+      "accepted_utc": "2026-10-16T07:45:43.153477+00:00",
+      "event": {
+        "utc": "2026-10-16T07:45:43.153477+00:00",
+        "admitted": {
+          "name": "sem12_point5_live12_fresh_capacity18",
+          "admitted_by": "Agent1",
+          "lean_verified": true,
+          "clauses_file": "/proc/3019015/fd/3",
+          "clauses_sha256": "e58d13ab9e8f4f65b50212a5003985fd26e7f63b0e228f9419b2385cc14847c1",
+          "formalization": "lean/sl3_F_2/sem12_point5_live12_fresh_capacity18/Main.lean",
+          "semantic_review": "proofs/sl3_F_2/sem12_point5_live12_fresh_capacity18/LEAN_SEMANTICS.md",
+          "verification": "lean/sl3_F_2/sem12_point5_live12_fresh_capacity18/verification.json",
+          "full_cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1"
+        },
+        "epoch": 20,
+        "full_cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+        "dependency_policy": {
+          "policy": "RAW_INPUTS_AND_FRESH_VARIABLES",
+          "cached_variables": 0
+        }
+      }
+    },
+    {
+      "seed": 18,
+      "accepted_utc": "2026-10-16T07:45:42.279896+00:00",
+      "event": {
+        "utc": "2026-10-16T07:45:42.279896+00:00",
+        "admitted": {
+          "name": "sem12_point5_live12_fresh_capacity18",
+          "admitted_by": "Agent1",
+          "lean_verified": true,
+          "clauses_file": "/proc/3019015/fd/3",
+          "clauses_sha256": "e58d13ab9e8f4f65b50212a5003985fd26e7f63b0e228f9419b2385cc14847c1",
+          "formalization": "lean/sl3_F_2/sem12_point5_live12_fresh_capacity18/Main.lean",
+          "semantic_review": "proofs/sl3_F_2/sem12_point5_live12_fresh_capacity18/LEAN_SEMANTICS.md",
+          "verification": "lean/sl3_F_2/sem12_point5_live12_fresh_capacity18/verification.json",
+          "full_cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1"
+        },
+        "epoch": 20,
+        "full_cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+        "dependency_policy": {
+          "policy": "RAW_INPUTS_AND_FRESH_VARIABLES",
+          "cached_variables": 0
+        }
+      }
+    }
+  ],
+  "original_controller_solver_checker_startticks_unchanged": true,
+  "sealed_new_packet_holder_alive": true,
+  "new_packet_holder_pid": 3019015,
+  "new_packet_holder_start_ticks": 192857810,
+  "new_packet_sha256": "e58d13ab9e8f4f65b50212a5003985fd26e7f63b0e228f9419b2385cc14847c1",
+  "new_packet_seals": 15,
+  "original_admission_receipt_preserved_with_historical_pending_flag": true,
+  "production_admitted": true,
+  "full_SEM12_completion_claimed": false,
+  "terminal_certificate_verified": false,
+  "global_rank_claim": null
+}

@@ -1,0 +1,13 @@
+# Independent review of the actual T₇(2) support datasets
+
+The [independent read-only checker](independent_verify.py) passed every saved identity in the [full contraction certificate](certificate.json), [residual certificate](../normalized_residual_support/certificate.json) and [unit table](../bilateral_socle_normalization/unit_table.json). The immutable [receipt](agent4_native_review.json) binds the reviewed sources and data. Run from the repository root:
+
+```sh
+python3 -B proofs/T_7_2/contraction_support/independent_verify.py --full-literals lean/T_7_2/contraction_support/Data.lean --unit-literals lean/T_7_2/bilateral_socle_normalization/Unit.lean
+```
+
+The checks reconstruct matrices directly from the truncated coefficient rule `i+j=k`, verify both orders of every saved inverse, and test all 1,048,576 unit-isotopy input pairs. There are 254 full and 190 residual records, with 19,444 and 11,382 inverse entries respectively. Independent elimination corroborates every actual matrix threshold; it supplies no formal premise. The public contraction literals match all 254 records, including the transpose from packed inverse columns to inverse rows. Restricted parsing verifies every selector branch and its default for all natural indices. Both public 64-element unit arrays match the actual selected-mask order.
+
+The [bilateral proof](../bilateral_socle_normalization/proof.md) first unit-normalizes a selected covector, then replaces its socle slice and deletes the corresponding tail input coordinate. The second operation preserves the first fixed triple. Inactive cleanup uses `(1,1,0)`, permitting zero outputs; sorting permutes entire tail triples by only their first masks. No minimality or previously known lower bound is needed. The [full support proof](proof.md) counts active terms of actual matrix factorizations, leaving the two input families independent. The [residual proof](../normalized_residual_support/proof.md) keeps degree six in its seven-dimensional output. Its top-output determinant is `q0+q3+q4+q5+q4*q5+q2*q5` over F₂; the 64 top-bit masks split into 32 rank-five and 32 rank-six cases. The shift by two fixed output terms applies only after the exact bilateral normalization.
+
+These are native saved-data and mathematical scope checks. The [contraction kernel scope](../../../lean/T_7_2/contraction_support/semantics.md) and [shape clause scope](../../../lean/T_7_2/bilateral_socle_normalization/clause_semantics.md) are separate accepted components. Numeric production allocation requires its own literal and compiler binding. This review proves no infeasibility or exact tensor rank.

@@ -1,0 +1,62 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T19:56:02.402435+00:00",
+  "stopped_utc": "2026-10-15T19:56:07.126162+00:00",
+  "elapsed_s": 4.723749,
+  "mathematical_scope_reviewed": "Complete necessary full-coordinate P4/H3 point7 normal form:840 physical B frames times56 full A_H choices, cross-slot C_I0 equals unique N-column A_H, all52 coordinates and whole G10 retained, ordinary full-slice polynomial identities and partial controls; no branch exclusion or global witness.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "1506f85aff41277a0317f28d625e7bb1264fd1f0252f25f39c5b5e61180f93fa",
+    "verify.py": "2119af083b9344b5be5c9e9b08fdddc1b3ca37f16ddff52b2df248b04d4cadc5",
+    "independent_audit.py": "655d93c07a66661d5f9c04cc5852da485593e2caf0688563b170bf01f57fbbf1"
+  },
+  "primary": {
+    "status": "MU1_POINT7_P4H3_FULL_FORM_PASS",
+    "source_sha256": "2119af083b9344b5be5c9e9b08fdddc1b3ca37f16ddff52b2df248b04d4cadc5",
+    "data_sha256": "1506f85aff41277a0317f28d625e7bb1264fd1f0252f25f39c5b5e61180f93fa",
+    "outside_B_frames": 840,
+    "H_full_plane_choices_per_frame": 56,
+    "raw_symbolic_slice_checks": 840,
+    "partial_slice_controls": 13440,
+    "actual_input_maps": 28,
+    "seconds": 2.0552107139956206
+  },
+  "independent": {
+    "status": "INDEPENDENT_P4H3_FULL_COORDINATE_NORMAL_FORM_PASS",
+    "data_sha256": "1506f85aff41277a0317f28d625e7bb1264fd1f0252f25f39c5b5e61180f93fa",
+    "primary_source_sha256": "2119af083b9344b5be5c9e9b08fdddc1b3ca37f16ddff52b2df248b04d4cadc5",
+    "independent_source_sha256": "655d93c07a66661d5f9c04cc5852da485593e2caf0688563b170bf01f57fbbf1",
+    "actual_helper_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "complete_P4_circuits": 105,
+    "complete_outside_frames": 840,
+    "actual_a_choices": 47040,
+    "distinct_full_AH_planes": 840,
+    "unreduced_scalar_full_matrix_identities": 107520,
+    "partial_matrix_controls": 13440,
+    "actual_SEM_maps": 28,
+    "transport_tensor_cells": 14336,
+    "free_bits_per_fixed_frame_a_beta": 52,
+    "nonzero_zeta_options": 7,
+    "e7_and_full_CH21_coordinates_remain_free": true,
+    "G_full_factors_unrestricted_beyond_original_hypotheses": true,
+    "bidirectional_full_preimage_semantically_reviewed": true,
+    "ordinary_monomials_not_Boolean_reduced": true,
+    "no_subject_or_predecessor_verifier_import": true,
+    "no_mode_GL4_quotient": true,
+    "primary_artifacts_and_receipt_unchanged": true,
+    "not_a_branch_negative_or_full_tensor_control": true,
+    "formal_pending": true,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 2.459312809864059
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

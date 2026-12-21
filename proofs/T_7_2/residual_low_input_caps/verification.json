@@ -1,0 +1,30 @@
+{
+  "status": "ACTUAL_T7_RESIDUAL_LOW_INPUT_CAPS_WITNESSES_PASSED",
+  "artifact_sha256": {
+    "proofs/T_7_2/residual_low_input_caps/proof.md": "6edf36839f1b8be2922b74c8bec8b9ff7ae49ec4298c48ab8407c7296f9a0098",
+    "proofs/T_7_2/residual_low_input_caps/cover_table.json": "8e22592e734f9c451aa9606e696658c08896b6d295a859967e0e1002e11ef458",
+    "proofs/T_7_2/residual_low_input_caps/verify.py": "5e68a27c2665b1a407c1cc11e0db4446025ca0c90de7ad2f4620a4bd12164e4c",
+    "proofs/T_7_2/rank_16_lower_bound/certificate.json": "33399dadc722527f849035a63260bec8576414089e7127905fdf3813a582a19c",
+    "proofs/T_7_2/rank_16_lower_bound/edge_coordinates.json": "62a2aa062bf6b81850e717df524e514df027ce0b0e918c8fc6c1a3faf10a90cb"
+  },
+  "actual_cover_rows": 3,
+  "tensor_vector_equations": 147,
+  "tensor_scalar_entries": 1029,
+  "two_order_map_inverse_vectors": 2304,
+  "kernel_coordinate_equations": 18,
+  "kernel_coordinate_scalar_entries": 126,
+  "actual_annihilator_words": 384,
+  "signed_word_predicate_cases": 189,
+  "both_family_prefix_subtraction_cases": 96,
+  "tail_matching_patterns": 32768,
+  "clauses": 8190,
+  "signed_literals": 196560,
+  "new_variables": 0,
+  "logical_boundary": "Universal child support and joint same-formula extension require the referenced formal proof; native identities alone authorize no solver insertion.",
+  "native_verification_only": true,
+  "rank_conclusion_claimed": false,
+  "command": [
+    "python3",
+    "proofs/T_7_2/residual_low_input_caps/verify.py"
+  ]
+}

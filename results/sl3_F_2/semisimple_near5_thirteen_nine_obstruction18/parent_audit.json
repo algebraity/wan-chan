@@ -1,0 +1,60 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T16:28:23.907460+00:00",
+  "stopped_utc": "2026-10-15T16:28:25.353478+00:00",
+  "elapsed_s": 1.446026,
+  "mathematical_scope_reviewed": "Balanced SEM13 selectedpoint9 impossible by full Cartan spans and both outside-line bits; selectedpoint>=10 active opposite radical ranks3; no universalFLAG5 or newSEM12own6 dependence.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "0667a135a318881d35d4f1f2545b75f187550868dd6ce4ecd5ed137f78f617a3",
+    "verify.py": "a267cdefdc7fd06a226556dce5b5984a5def3969400ce06258d23190a0717694",
+    "analytic_independent_audit.py": "41404e1eb7916d331abc51c3bf58b8ae0f779af46390e00581b67b635da34070"
+  },
+  "primary": {
+    "status": "BALANCED_SEM13_POINT9_OBSTRUCTION_AND_HIGH_ACTIVE_RANK_REFINEMENT_PASS",
+    "source_sha256": "a267cdefdc7fd06a226556dce5b5984a5def3969400ce06258d23190a0717694",
+    "data_sha256": "0667a135a318881d35d4f1f2545b75f187550868dd6ce4ecd5ed137f78f617a3",
+    "actual_SEM_inputs": 28,
+    "rank4_point_image_records": 252,
+    "ordered_Cartan_pair_records": 168,
+    "rank2_source_mode_choices": 1568,
+    "rank2_source_mode_classifications": {
+      "SEM_CARTAN_RANK2_SIDE": 672,
+      "PAIRED_POINT_FLOORS_SUM10_ABOVE9": 336,
+      "FOUR_REMAINDER_TERMS_BELOW_RANK6": 560
+    },
+    "delta_support_cases": 2,
+    "balanced_point9_excluded": true,
+    "uses_noFLAG5": false,
+    "uses_global_lower18": false,
+    "uses_new_SEM12_point6_obstruction": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 1.1421416620723903
+  },
+  "independent": {
+    "status": "AGENT2_INDEPENDENT_BALANCED_SEM13_POINT9_OBSTRUCTION_PASS",
+    "primary_data_sha256": "0667a135a318881d35d4f1f2545b75f187550868dd6ce4ecd5ed137f78f617a3",
+    "primary_source_sha256": "a267cdefdc7fd06a226556dce5b5984a5def3969400ce06258d23190a0717694",
+    "audit_source_sha256": "41404e1eb7916d331abc51c3bf58b8ae0f779af46390e00581b67b635da34070",
+    "actual_rank4_point_images": 252,
+    "ordered_Cartan_pairs": 168,
+    "complete_rank2_source_modes": 1568,
+    "source_mode_counts": {
+      "regular": 560,
+      "FLAG": 336,
+      "Cartan": 672
+    },
+    "delta_support_cases": 2,
+    "uses_new_SEM12_point6": false,
+    "solver_calls": 0,
+    "seconds": 0.1154379858635366
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

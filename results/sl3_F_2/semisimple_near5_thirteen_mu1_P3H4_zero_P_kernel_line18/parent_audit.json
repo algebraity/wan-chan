@@ -1,0 +1,47 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T05:21:20.260023+00:00",
+  "stopped_utc": "2026-10-16T05:21:20.691919+00:00",
+  "elapsed_s": 0.431915,
+  "mathematical_scope_reviewed": "Read complete zero-P proof and primary/independent sources/review. Every original C_P(v) word is covered: first span dimension, full pair differences and N+Nv dimension rule out vanishing C_G(v). Reviewed rank-eight absorption then applies without a full C_G-rank assumption. All2208 remaining original cases have full I/H rank7 and a unique actual rank-four common kernel; necessary form only.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "57102630c8d9dc3306cb66ba03e373b5df5953d0992effaef8a3dd20ede91c63",
+    "verify.py": "c22ca2ced4f5c43922ba56edab653c2b2ff27b4172baf47707e6b0cdd791ea4f",
+    "independent_audit.py": "645278bb61dde426cbe08e64e94f89b4beef0a81e71e194bb1481b44f210cc0b"
+  },
+  "primary": {
+    "status": "P3H4_ZERO_P_NONZERO_CG_V_AND_UNIQUE_IH_KERNEL_LINE_PASS",
+    "data_sha256": "57102630c8d9dc3306cb66ba03e373b5df5953d0992effaef8a3dd20ede91c63",
+    "source_sha256": "c22ca2ced4f5c43922ba56edab653c2b2ff27b4172baf47707e6b0cdd791ea4f",
+    "zero_P_full_frame_cases": 192,
+    "positive_two_P_difference_witnesses": 576,
+    "physical_T_planes": 6,
+    "remaining_original_cases": 2208,
+    "full_IH_first_rank": 7,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "seconds": 0.22271589888259768
+  },
+  "independent": {
+    "status": "INDEPENDENT_P3H4_ZERO_P_GAMMA_NONZERO_AND_UNIQUE_IH_LINE_PASS",
+    "subject_data_sha256": "57102630c8d9dc3306cb66ba03e373b5df5953d0992effaef8a3dd20ede91c63",
+    "subject_verifier_sha256": "c22ca2ced4f5c43922ba56edab653c2b2ff27b4172baf47707e6b0cdd791ea4f",
+    "audit_sha256": "645278bb61dde426cbe08e64e94f89b4beef0a81e71e194bb1481b44f210cc0b",
+    "actual_zero_P_contexts": 12,
+    "original_frame_cases": 192,
+    "positive_difference_witnesses": 576,
+    "positive6minors": 12,
+    "full_s_choices": 576,
+    "seconds": 0.10240770201198757,
+    "formal_pending": true,
+    "global_rank_claim": null
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The full original-factor argument, primary source, independent source and independent semantic review were read and reviewed. Fresh primary and independent replays pass with every frozen data/source/receipt byte preserved. The certified global ordinary tensor-rank interval remains **18–19**.
+
+Complete precise point8 P4/H4 active(1,2) exclusion, with original necessary-form extraction and exact420-context disjoint84zero/336nonzero union. Zero branch retains every even Pword and full L factor; nonzero branch uses generic ordinary G9-to-minimal8 absorption with zero H point word retained. Complete declared dependency graph114 JSON payloads311edges219pins; all original lifts, repeats and projectedzero factors retained. No max-opposite guard strengthened to both-opposite bound; no whole P3 support-specific theorem imported.
+
+The gate ran from 2026-10-16T07:03:05.108469+00:00 to 2026-10-16T07:03:09.541018+00:00 in 4.432566 seconds. No solver was called; variable and clause counts do not apply. Full actual Lean composition and production admission remain separate. This scoped result does not establish exact global rank or an algebraic-closure bound.
+
+See the [full proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P4H4_obstruction18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P4H4_obstruction18/INDEPENDENT_REVIEW.md), [primary source](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P4H4_obstruction18/verify.py), [independent source](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P4H4_obstruction18/independent_audit.py), [root machine receipt](parent_audit.json), and [fresh replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py).

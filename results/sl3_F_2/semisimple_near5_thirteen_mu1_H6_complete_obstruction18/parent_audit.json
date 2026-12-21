@@ -1,0 +1,57 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T16:03:28.606219+00:00",
+  "stopped_utc": "2026-10-16T16:05:23.085273+00:00",
+  "elapsed_s": 114.47906280588359,
+  "frozen_pins": {
+    "verify.py": "e332545a7a62f8523c4973c8582faebaf20c27c16d8eea80a5f622e2dacdb44a",
+    "data.json": "be751c485612dcc76ea167c1e71448045dd210586e3b42d08d73738b9eb16ef9",
+    "README.md": "a64ba1a3bc9ad47b76389bd8ee87baab41efab3c4b8c809aba45d74bba80e624",
+    "verification.json": "72ffbd7ebd8315fd7f7efc23bc07999fd453d6c7f3f9f082a6d30598ceffe7b6",
+    "independent_audit.py": "eaeb84c49a647ea249b44bee9ed0be2751aa842ca92c110ec20765304bf09652",
+    "independent_audit.json": "3b33bf1ee2dd70c3c93937ad00b7ababc21fd910dbd4b93797d2194368f28811",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_REVIEW.md": "4e58d91c755cb8b4f95dd84d34d431422a9cb1c3bf8bb9f1183d86bb896ff1ed",
+    "ORDINARY_REPLAY.md": "d17e0cbde60f17ba4352a1c1cdfd78b7ceea97af4de7342f2a5ca413943babe8"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_WHOLE_H6_ORIGINAL_FACTOR_COMPOSITION_PASS",
+      "elapsed_s": 54.085107635939494,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "9b1cf33b91d2c40257c3eae75883a40c3e049f10d238134a13a01846523521ae"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "SEPARATE_COMPLETE_PRECISE_MU1_WHOLE_H6_SAME_ORIGINAL_FACTOR_COMPOSITION_REVIEW_PASS",
+      "elapsed_s": 60.2842307400424,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "bc62384a7324ea590f03090f51de3ba345d3730baf555df742fd97d5c140e572"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Entire precise ordinary binary semisimple near-five mu-one H6 original-factor branch, every P and complete independent/dependent original G partition. All full first/middle/third lifts retained. Prior lower-H composition yields H>=7,G<=6; higher H, whole mu-one and global rank unresolved.",
+  "finite_census": {
+    "S4": 11811,
+    "literal_three_leaf_coefficients": 3401568,
+    "provided_actual_rank_routes": 36,
+    "all_P_H6_support_maps": 53196,
+    "exact_original_role_matches": 159588,
+    "frontier_cases": 70,
+    "centers": 28
+  },
+  "review_contribution_disclosure": "Agent2 authored the complete mathematical composition and clean primary after root completed the three constituent leaves. Root read the full specification, current corrected schema source, dependency resolver, complete independent review and audit, and previously fully read literal geometry/dependency helpers. Agent4 separately rebuilt all actual domain and role interfaces using explicit matrix trace and high-pivot enumeration, disclosing prior same-H ideas and older G7/G8 ancestry authorship. No primary or constituent verifier was executed by the peer audit. Root now replays both complete current implementations, preserving historical receipts.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": true,
+  "whole_H6_excluded": true,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

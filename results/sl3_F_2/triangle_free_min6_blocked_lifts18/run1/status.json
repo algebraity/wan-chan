@@ -1,0 +1,45 @@
+{
+  "status": "BOTH_LIFT_COVERS_REFUTED_PENDING_FORMAL_SEMANTICS",
+  "started_utc": "2026-10-14T16:42:48.297933+00:00",
+  "holder_pid": 639103,
+  "encoder_sha256": "6c70276d03c6e64fb67ee2d52ac923952984dddb1cc0fa831231aa01b7908fd1",
+  "input_sha256": "b354ae84c27d68ccb2840d0f9a530a9eb1af5e9b747c00a58bbb4194a3a222ff",
+  "review_sha256": "a006ef9dbab845611e7af11ffa0652093105210e49289da633ab198644bfaa44",
+  "driver_sha256": "bc9acbcdd13f3a5d4a0281ad62372b446616bec24241bb9306182aa437ad50bf",
+  "formal_coverage_status": "PENDING",
+  "global_rank_claim": null,
+  "release_file": ".work/sl3_F_2/release_blocked_lifts18",
+  "proof_storage": "anonymous RAM pipes and retained memfds",
+  "scope": "Normalized odd projective min6 triangle-free lift completeness; no tensor orientation",
+  "seconds_per_query": 600.0,
+  "records": [
+    {
+      "residual_type": 0,
+      "status": "UNSAT_VERIFIED",
+      "variables": 1122,
+      "clauses": 9867,
+      "started_utc": "2026-10-14T16:42:48.621229+00:00",
+      "stopped_utc": "2026-10-14T16:42:48.830796+00:00",
+      "elapsed_s": 0.21,
+      "proof_bytes": 1521700,
+      "proof_sha256": "2c380b5b25d01a14c999739fb3651172c026a3790beb2b066889d545b6ede21a",
+      "proof_path": "/proc/639103/fd/14"
+    },
+    {
+      "residual_type": 1,
+      "status": "UNSAT_VERIFIED",
+      "variables": 1144,
+      "clauses": 10081,
+      "started_utc": "2026-10-14T16:42:48.619789+00:00",
+      "stopped_utc": "2026-10-14T16:42:48.880357+00:00",
+      "elapsed_s": 0.261,
+      "proof_bytes": 1661815,
+      "proof_sha256": "ad239000cd3e68b61ac6a3cb53e106dd99a1400f740e36aa58f22525851762e6",
+      "proof_path": "/proc/639103/fd/4"
+    }
+  ],
+  "controls_verified": 2,
+  "stopped_utc": "2026-10-14T16:42:48.882090+00:00",
+  "retained_proofs": 2,
+  "proof_bytes": 3183515
+}

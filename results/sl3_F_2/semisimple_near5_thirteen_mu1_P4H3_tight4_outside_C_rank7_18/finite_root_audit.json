@@ -1,0 +1,49 @@
+{
+  "package": "semisimple_near5_thirteen_mu1_P4H3_tight4_outside_C_rank7_18",
+  "status": "FROZEN_PRIMARY_AND_PEER_FINITE_ROOT_REPLAY_PASS",
+  "started_utc": "2026-10-16T04:52:44.536626+00:00",
+  "stopped_utc": "2026-10-16T04:52:47.143655+00:00",
+  "elapsed_s": 2.607031,
+  "pins": {
+    "data.json": "bf88000a70c8610d3fd95d5a276254837321077c46872b078b6849b65950212c",
+    "verify.py": "95ee497d722697255fcf7bd85235d7531e955f3af522e840c4e3cb5e3174756b",
+    "independent_audit.py": "70d410b89d5256cab74a3e0ccf55b66bbbad6b3ea704936423cf4bf2f1d017b8",
+    "verification.json": "805dac25841a61f0fc285dae9c7670e339979af215435858b34685428082e1c2",
+    "independent_audit.json": "1dc3053205a5437fa60e9ee5c047b3b9963a6fcbd2882e82c6cbe5cdae6ecd8d"
+  },
+  "primary": {
+    "status": "P4H3_TIGHT4_OUTSIDE_C_RANK7_AND_COMMON_SY_PASS",
+    "source_sha256": "95ee497d722697255fcf7bd85235d7531e955f3af522e840c4e3cb5e3174756b",
+    "data_sha256": "bf88000a70c8610d3fd95d5a276254837321077c46872b078b6849b65950212c",
+    "ordinary_product_independence_cases": 294,
+    "outside_actual_positive_minors": 6720,
+    "actual_SEM_inputs": 28,
+    "all_full_lifts_retained": true,
+    "seconds": 0.3540222479496151
+  },
+  "independent": {
+    "status": "P4H3_C_OUTSIDE_RANK7_INDEPENDENT_PASS",
+    "subject_data_sha256": "bf88000a70c8610d3fd95d5a276254837321077c46872b078b6849b65950212c",
+    "subject_source_sha256": "95ee497d722697255fcf7bd85235d7531e955f3af522e840c4e3cb5e3174756b",
+    "audit_source_sha256": "70d410b89d5256cab74a3e0ccf55b66bbbad6b3ea704936423cf4bf2f1d017b8",
+    "ordinary_product_independence": 294,
+    "independent_quadruples": 20160,
+    "actual_SEM_centers": 28,
+    "literal_positive_minors": 6720,
+    "outside_rank_census": {
+      "3": 2016,
+      "4": 4368,
+      "2": 336
+    },
+    "seconds": 2.1275049329269677,
+    "formal_pending": true,
+    "global_rank_claim": null
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "semantic_scope_reviewed_by_this_finite_driver": false,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

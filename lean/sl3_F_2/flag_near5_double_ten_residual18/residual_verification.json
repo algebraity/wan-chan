@@ -1,0 +1,51 @@
+{
+  "status": "DOUBLE_TEN_64_RESIDUAL_FAMILY_NO_THREE_KERNEL_VERIFIED",
+  "verified_utc": "2026-10-15T14:17:08.831475+00:00",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_double_ten_residual18/Flatten.lean": "0a85c807480667dc144506a445d221b1f05342b545fb89c554b2ebd0a402c48a",
+    "lean/sl3_F_2/flag_near5_double_ten_residual18/Residual.lean": "e1c067bce2922b07cf76d39fd04d4f0f254a0b9e0b08c9e375d5a0f7a5916a1a",
+    "lean/sl3_F_2/flag_near5_double_ten_residual18/Family.lean": "e455125db9892e0f465d0596f922722b7756d4fd3cf061c3d13f81b84063854b"
+  },
+  "compile_sources": [
+    "Flatten",
+    "Residual",
+    "Family"
+  ],
+  "qualified_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_native_premises": 0,
+  "theorem": "Sl3Rank.DoubleTen.residual_family_no_three",
+  "scope": "Every six binary coefficients in the frozen actualK4-plus-six-Q residual family yields no ordinary three-term decomposition. This finite/generic leaf has no actual eighteen-term or frame premise; deriving this residual family from actual three-frame factors remains pending.",
+  "finite_method": "Generic ordinary flattening rank<=numberofterms; verified rankRows4 in one of three modes for all63nonzero coefficient masks. The zero residual restricts linearly to existingAlt3, which needsfive terms. Kernel-reduced family_checked covers all64sixcoefficientchoices.",
+  "mathematical_data_sha256": "baf71943c0eba81b3018d3b7eeb87e8e1993a0ff7902fe22e03b155c6cf4ff31",
+  "reproducer": "code/sl3_F_2/verify_double_ten_residual_family_lean.py",
+  "fresh_compile_receipt": ".work/agent3/double_ten_residual_fresh_source_replay/replay.json",
+  "actual_double_ten_obstruction_complete": false,
+  "production_changed": false,
+  "global_tensor_rank_claim": null,
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_DOUBLE_TEN_RESIDUAL_FAMILY_REPLAY_PASS",
+    "started_utc": "2026-10-15T14:18:45.539001+00:00",
+    "stopped_utc": "2026-10-15T14:19:18.512094+00:00",
+    "elapsed_seconds": 32.9731093829032,
+    "new_sources_compiled": 3,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 3,
+    "qualified_leaf_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "ebae35978b71c2a1a3f9f968fad9cb1d6992f2df6db73c043aa6b7038642c34d"
+}

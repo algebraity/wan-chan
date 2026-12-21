@@ -1,0 +1,67 @@
+{
+  "status": "ANALYTIC_INDEPENDENT_AND_ROOT_FULL_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T13:34:10.026425+00:00",
+  "stopped_utc": "2026-10-15T13:34:10.106069+00:00",
+  "elapsed_s": 0.079652,
+  "pins": {
+    "data.json": "e89d273485d171a2f3389c311ba0a640c6fbe7ccf116fe62508db3d52f2bf914",
+    "verify.py": "4e5636eb261192f288601b8d89e29174bf7b41b844b8acdb213ba7e141f1c57d",
+    "analytic_independent_audit.py": "5cd2a00ca0330160e2c829eddc24042d7a004bc6d9a77b728e3f720bc1b15516"
+  },
+  "primary": {
+    "status": "SEM_MINIMAL12_UNIVERSAL_OUTSIDE_RANKONE_DATA_PASS",
+    "data_sha256": "e89d273485d171a2f3389c311ba0a640c6fbe7ccf116fe62508db3d52f2bf914",
+    "verifier_sha256": "4e5636eb261192f288601b8d89e29174bf7b41b844b8acdb213ba7e141f1c57d",
+    "point_weight_pair_cases": 9,
+    "remaining_weight_pairs": [
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "unital_binary_kernel_planes": 31,
+    "coordinate_product_identities": 496,
+    "outside_block_rank_upper": 1,
+    "both6_outside_block_zero": true,
+    "uses_F2_coordinate_idempotence": true,
+    "near5_premise_used": false,
+    "new_noFLAG5_or_allFLAGlive14_used": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank19_claim": false,
+    "seconds": 0.004143786150962114
+  },
+  "independent": {
+    "status": "ANALYTIC_INDEPENDENT_UNIVERSAL_SEM_OUTSIDE_RANKONE_PASS",
+    "data_sha256": "e89d273485d171a2f3389c311ba0a640c6fbe7ccf116fe62508db3d52f2bf914",
+    "primary_verifier_sha256": "4e5636eb261192f288601b8d89e29174bf7b41b844b8acdb213ba7e141f1c57d",
+    "audit_sha256": "5cd2a00ca0330160e2c829eddc24042d7a004bc6d9a77b728e3f720bc1b15516",
+    "point_pair_cases": 9,
+    "complete_unital_planes": 31,
+    "coordinate_product_identities": 496,
+    "F2_coordinate_idempotence_explicit": true,
+    "near5_assumption": false,
+    "global_exclusion_claim": false,
+    "seconds": 0.000790162943303585
+  },
+  "mathematical_argument_read_and_reviewed": true,
+  "semantic_receipts_unchanged": true,
+  "original_frozen_receipts_preserved": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "476d557b213285cdc7071c4ccfbc4354aec253bbd529204285bd0a378175f75e"
+}

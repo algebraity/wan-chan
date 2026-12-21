@@ -1,0 +1,42 @@
+{
+  "status": "ACTUAL_SUPPORT_CERTIFICATE_IDENTITIES_PASS",
+  "scope": "All actual finite fields, inverses, ordinary isotopies, child kernel equalities, coverage and numeric rule inequalities.",
+  "logical_boundary": "The universal support induction, square-zero pencil lower bound and genuine ordinary semantics require their stated proof/Lean correspondence.",
+  "nodes": 200,
+  "maps": 441,
+  "edges": 2941,
+  "methods": {
+    "point_average": 20,
+    "hyperplane_average": 167,
+    "square_zero_pencil": 10,
+    "injectivity": 3
+  },
+  "dimensions": {
+    "2": 30,
+    "3": 66,
+    "4": 66,
+    "5": 30,
+    "6": 7,
+    "7": 1
+  },
+  "inverse_basis_checks": 18522,
+  "tensor_vector_checks": 21609,
+  "tensor_scalar_entries": 151263,
+  "square_zero_minor_inverse_entries": 120,
+  "endpoint_bounds": {
+    "13": 1,
+    "14": 6,
+    "15": 120
+  },
+  "endpoint_sum": 1897,
+  "sha256": {
+    "certificate.json": "33399dadc722527f849035a63260bec8576414089e7127905fdf3813a582a19c",
+    "proof.md": "f1486e14e421e09890075eea4e275e93311607c946ccd7e3da3ffc0e127ae90a",
+    "verify.py": "4230c0c886b470040c343ea6e8cb9ec98189d6e1581201c94ccd9879fbe0f203"
+  },
+  "command": [
+    "python3",
+    "proofs/T_7_2/rank_16_lower_bound/verify.py"
+  ],
+  "exit_code": 0
+}

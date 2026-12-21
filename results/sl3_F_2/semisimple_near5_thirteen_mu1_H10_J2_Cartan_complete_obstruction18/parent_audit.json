@@ -1,0 +1,124 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T19:51:09.086592+00:00",
+  "stopped_utc": "2026-10-16T19:52:40.214884+00:00",
+  "elapsed_s": 91.1283085248433,
+  "frozen_pins": {
+    "README.md": "93213c21148c808cdcbd24c2df4d6c51a5610ce5e03b1ab547d578d32f7bc2a5",
+    "verify.py": "8f72d8c67f44f6e628a12f69deb47cec9024323a71cc2ed3b7a11a46711d2271",
+    "data.json": "79aba360370ccc51a555e4393c5fb567b1c4919638537c7012e68ceda5392ff4",
+    "verification.json": "162749a3996b990a996786e4a0107114e3a10864c1690056143b7c53d8498f22",
+    "SECOND_MATHEMATICAL_REVIEW.md": "6166117d5cb950fe26a50413cae8dce758c7907a895fc0eb0e07cf13aa016af9",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "2f4b5786043d1152ee74b760bf46d7d47aae8b1e60e35abaa5e46662cfaa46d2",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "d5069c8cda4c1b4b366ab310ce618bef79464cfdc76acbd2ee9b56e122bec78a",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "independent_geometry.py": "58cfba30786bf17e566070c538d5c0657db0d8ae420c60ae760f153feb8bf205",
+    "independent_provenance.py": "c91f4654fbc6b00e2fe3a669be4c6fe2608b50a6ab068dfa36acb14c8f851d5e",
+    "PRE_FREEZE_SOURCE_REVIEW.json": "723a8bfd8100a000196aa684ab4109595b5ebb62a49ecef8046364b3b0991c41",
+    "ORDINARY_REPLAY.md": "26abcf4e5cf96d837df17697140e838bd060a5c8184244fc7ae44e65571ad57a",
+    "independent_audit.py": "54997bbdf392acca2928593def7e9f5535b873bdc5735d5b0d7c4bdc60427355",
+    "independent_verification.json": "9c440ddc96bdb86b061f12cc63bbc42d5cc50237d2a89e125f2f57ce66018e3b",
+    "INDEPENDENT_REVIEW.md": "c54b69138d3fd0237babe8d13b35847fce1b3608fac387149b15fa53d7d1ee47"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "COMPLETE_PRECISE_CARTAN_J2_ORIGINAL_FACTOR_COMPOSITION_PASS",
+      "elapsed_s": 46.31435741507448,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "1e957d9060772dfa4306109b557e98a3774652f5f26b2ad652940368179a0cfe"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "INDEPENDENT_COMPLETE_PRECISE_CARTAN_J2_SAME_ORIGINAL_CHILD_COMPOSITION_PASS",
+      "elapsed_s": 44.800507879117504,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "2f26e2ad9e96a6130b8e28bd3674fc5c17bc81ec7faaa1de010f4811b06c185a"
+    }
+  ],
+  "root_replay_helper_sha256": "725bd4d31a3c78b5be303311a565237f0957c3810e5c18e6dc6d458d63e29c68",
+  "peer_receipt_filename": "independent_verification.json",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "historical_primary_receipt_restored_before_peer": true,
+  "scope": "Complete precise binary same-original mu1 I5/H10/G3 at SEM x with full AH rank6, restricted BH_W rank4 and actual H first-kernel E one of all3 Cartan J2 planes. The same original G word has weight2 or3; actual point floors route every original activity word to completed two-G, source5/six or tight4/seven children. All28 actual source normalizations/84 Cartan incidences/168 ordered roles retain full original factors. Other J2, wholeH10 and global rank remain separate.",
+  "finite_census": {
+    "primary": {
+      "actual_planes": 127,
+      "J2": 13,
+      "J3": 36,
+      "J4": 78,
+      "Cartan_planes": 3,
+      "ordered_Cartan_roles": 6,
+      "labeled_I_G_words_per_role": 256,
+      "all_labeled_controls": 1536,
+      "exact_child_routes": 540,
+      "rank_floor_or_Q_rank_rejections": 996,
+      "physical_semisimple_sources": 28,
+      "physical_source_Cartan_incidences": 84,
+      "physical_ordered_roles": 168,
+      "actual_tensor_transport_coefficients": 14336,
+      "full_covector_pairings": 57344,
+      "declared_JSON_nodes": 402,
+      "declared_edges": 1590,
+      "declared_pins": 933
+    },
+    "independent_word_cover": {
+      "all_full_original_I_G_word_controls": 1536,
+      "complete_original_child_routes": {
+        "semisimple_near5_thirteen_mu1_H10_J2_Cartan_tight4_cross_obstruction18": 60,
+        "semisimple_near5_thirteen_mu1_H10_J2_Cartan_source5_obstruction18": 120,
+        "semisimple_near5_thirteen_mu1_H10_J2_Cartan_two_G_obstruction18": 360
+      },
+      "actual_Q_rank_or_matrix_floor_rejections": {
+        "ACTUAL_SOURCE_MATRIX_RANK4_FLOOR": 228,
+        "ACTUAL_Q_RANK2_EXCEEDS_ACTIVE_G_COUNT": 768
+      },
+      "total_exact_child_routes": 540
+    },
+    "independent_full_transports": {
+      "actual_GL3_maps_independently_covered": 168,
+      "full_selected_input_inverse_dual_maps": 28,
+      "physical_source_Cartan_incidences": 84,
+      "physical_ordered_roles": 168,
+      "all_tensor_transport_coefficients": 14336,
+      "all_full_original_dual_pairings": 57344
+    },
+    "independent_provenance": {
+      "JSON_nodes": 402,
+      "full_edges": 1590,
+      "direct_edges": 1144,
+      "unique_pins": 933,
+      "resolved_alias_records": 110,
+      "paired_source_records": 7,
+      "both_Kahn_orders_complete": true,
+      "all_shortcut_edges_directly_redundant": true
+    }
+  },
+  "scope_flags": {
+    "complete_precise_Cartan_J2_original_factor_excluded": true,
+    "all3_Cartan_J2_planes_excluded": true,
+    "whole_J2_excluded": false,
+    "whole_H10_excluded": false,
+    "whole_mu1_excluded": false,
+    "actual_Lean_assembly_complete": false,
+    "production_admitted": false,
+    "intrinsic_SEM13_claim": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "complete_precise_Cartan_J2_original_factor_excluded": true,
+  "all3_Cartan_J2_planes_excluded": true,
+  "whole_J2_excluded": false,
+  "whole_H10_excluded": false,
+  "whole_mu1_excluded": false,
+  "actual_Lean_assembly_complete": false,
+  "intrinsic_SEM13_claim": false
+}

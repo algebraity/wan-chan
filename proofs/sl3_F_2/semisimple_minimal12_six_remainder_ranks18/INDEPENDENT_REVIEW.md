@@ -1,0 +1,11 @@
+# Agent4 independent review
+
+**PASS.** Frozen data `5358642e4368f366489c2c7a556addfeb9d3e4881116331e3759877280263b2e` and primary verifier `01c792ffd90890514bffad146e23520cac824ef0f2bb95df24207f738c9dc729` remain unchanged.
+
+The full-column rank argument is sound. On the kernel `H` of one active opposite radical line, the outside and selected-active terms drop from the formal identity `tau(Z,Z,-)=0`. If all six remaining full opposite columns were independent, each individual quadratic product would vanish as an ordinary formal polynomial. A product of two linear forms over a field is zero only if one factor is zero. Each remainder term would consequently vanish on the whole double restriction `H x H x W`, contradicting the supplied nonzero actual triple. This applies symmetrically and retains arbitrary full extensions and zero projections.
+
+The formal-polynomial step is essential. Tensor alternation gives the zero homogeneous polynomial directly. This review does not replace squares by degree-one monomials or infer a formal identity solely from binary point evaluations. The rank-five description in the README also follows: every quadratic coefficient row lies in the one-dimensional kernel of the six-column full map, so the nonzero slot products coincide with one common quadratic and are marked by the unique relation.
+
+The separate [audit](independent_audit.py) imports no primary verifier. Packed three-by-three matrix multiplication reconstructs all twenty-eight semisimple radicals, all 196 eligible active-line kernels and their nonzero restriction witnesses. It additionally checks all 1,792 radical-cube basis coefficients and 448 contractions, confirming the expected one-dimensional cube radical. A different polynomial representation uses exponent triples and retains square monomials; it verifies all 64 formal products, zero-product alternatives and all 28 nonzero factor fibres, with factor pairs unique up to exchange.
+
+No original nonzero/distinct-factor assumption, global lower-eighteen premise, no-FLAG-five theorem, minimum-six condition, solver or extension-field classification is used. The result bounds each full six-column remainder rank by five and does not exclude the point-six branch. Lean formalization remains pending.

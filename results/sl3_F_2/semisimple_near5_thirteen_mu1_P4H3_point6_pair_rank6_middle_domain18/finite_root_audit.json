@@ -1,0 +1,64 @@
+{
+  "package": "semisimple_near5_thirteen_mu1_P4H3_point6_pair_rank6_middle_domain18",
+  "status": "FROZEN_PRIMARY_AND_PEER_FINITE_ROOT_REPLAY_PASS",
+  "started_utc": "2026-10-16T04:53:35.802988+00:00",
+  "stopped_utc": "2026-10-16T04:53:37.029522+00:00",
+  "elapsed_s": 1.22653,
+  "pins": {
+    "data.json": "6eaf2f3952b5804392dc5b7d86b280eb234e4c8788c50b6dbef4b4bb9dd67bad",
+    "verify.py": "8c08765bbd9b3bb682150f3889d39abccbec64751a23420962391cf0cba4f3d4",
+    "independent_audit.py": "26c24f43f4464270c2533247e52d8ecb8aec19db08f001b2eaa38c61722dc09d",
+    "verification.json": "4bf48a2fc4969c1425631245a8c3bf2dbfac225bd110ad3c1263a42e2e7a0f1e",
+    "independent_audit.json": "518aa5f394d503b92346ccb91bfb26ed5b838b50695e9ba514af30e5b6f85816"
+  },
+  "primary": {
+    "status": "P4H3_OWN6_PAIRS_RANK6_EXACT_MIDDLE_PASS",
+    "source_sha256": "8c08765bbd9b3bb682150f3889d39abccbec64751a23420962391cf0cba4f3d4",
+    "data_sha256": "6eaf2f3952b5804392dc5b7d86b280eb234e4c8788c50b6dbef4b4bb9dd67bad",
+    "full_middle_domains": 420,
+    "mu_zero_basis_cases": 1050,
+    "original_ordered_cases": 25200,
+    "scalar_point_leaves": 50400,
+    "scalar_leaf_census": {
+      "TIGHT4_NONZERO_OPPOSITE": 13104,
+      "NEAR5_BOTH_OPPOSITES_NONZERO": 1008,
+      "POINT_FLOOR": 36288
+    },
+    "actual_volume_coefficients": 14112,
+    "own6_negative_claim": false,
+    "formal_pending": true,
+    "seconds": 0.6450369840022177
+  },
+  "independent": {
+    "status": "INDEPENDENT_OWN6_PAIR_RANK6_EXACT_MIDDLE_PASS",
+    "subject_data_sha256": "6eaf2f3952b5804392dc5b7d86b280eb234e4c8788c50b6dbef4b4bb9dd67bad",
+    "subject_source_sha256": "8c08765bbd9b3bb682150f3889d39abccbec64751a23420962391cf0cba4f3d4",
+    "fresh_P5_quotient_planes": 651,
+    "all_six_column_plane_codes": 4096,
+    "saturated_codes": 90,
+    "active_annihilator_truths": 12,
+    "complete_basis_contexts": 1050,
+    "all_original_scalar_point_leaves": 50400,
+    "scalar_leaf_census": {
+      "TIGHT4_NONZERO_OPPOSITE": 13104,
+      "NEAR5_BOTH_OPPOSITES_NONZERO": 1008,
+      "POINT_FLOOR": 36288
+    },
+    "physical_centers": 28,
+    "actual_full_volume_cells": 14112,
+    "exact_full_domains": 420,
+    "domain_memberships": 6720,
+    "primary_bytes_preserved": true,
+    "seconds": 0.46981079201214015,
+    "audit_source_sha256": "26c24f43f4464270c2533247e52d8ecb8aec19db08f001b2eaa38c61722dc09d",
+    "independent_support_sha256": "3534373a9e69fd72cba8f38517410c1b300f14b98b18bd9e0d9d531d619b95a5",
+    "packed_actual_helper_sha256": "ec94d8c3cb9b88e08b7884952afc59f4225be60d2d211a61a8f6d91d41dfac47"
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "semantic_scope_reviewed_by_this_finite_driver": false,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

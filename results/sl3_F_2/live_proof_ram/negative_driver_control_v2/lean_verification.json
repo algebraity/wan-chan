@@ -1,0 +1,63 @@
+{
+  "status": "RETAINED_DRIVER_CONTROL_AND_EXACT_CNF_LEAN_VERIFIED",
+  "started_utc": "2026-10-14T19:06:12.146697+00:00",
+  "scope": "one-term negative driver control only",
+  "production_admission": false,
+  "global_rank_claim": null,
+  "ram_source_sha256": "120026f31bc750c9a3a6a3ee930df65ebd61eaea7d889fc00bab4eb7a5843470",
+  "certificate": {
+    "started_utc": "2026-10-14T19:04:07.943220+00:00",
+    "holder_pid": 1066303,
+    "release_file": "/hdd/math/sl3_tensor_rank/.work/sl3_F_2/release_live_proof_negative_control_v2",
+    "formal_status": "PENDING_LEAN_REPLAY",
+    "global_rank_claim": null,
+    "proof_path": "/proc/1066303/fd/3",
+    "proof_format": "gzip authenticated incremental live events",
+    "compressed_bytes": 244369,
+    "compressed_sha256": "c116abe4c366c5a152e9be0d765971e4139454573b3668af7df9cdab52931ede",
+    "stream_bytes": 818592,
+    "stream_sha256": "c8194abc65be1330d6ab0d0ee0566587303169b01638612303788b951a6bd917",
+    "final_cnf_path": "/proc/1066303/fd/7",
+    "final_cnf_sha256": "8df54f4b3f4ae6994ad5b858f016266273f1479bc902e5b3c2929a4dec181185",
+    "normalized_lrat_path": "/proc/1066303/fd/8",
+    "final_variables": 8040,
+    "final_clauses": 26527,
+    "authenticated_original_events": 26527,
+    "unused_final_originals": 0,
+    "events": {
+      "o": 26527,
+      "a": 35,
+      "d": 26234,
+      "z": 1
+    },
+    "normalized_lrat_bytes": 410196,
+    "normalized_lrat_sha256": "309034015ecd5e45ca949e54ca2ca44e6406a917b072067f5ea1972420be2eb7",
+    "strict_checker_exit": 0,
+    "strict_checker_output": "c VERIFIED_POSITIVE_LRAT original=26527 derived=35 deleted=26234\n",
+    "status": "COMPRESSED_STREAM_AND_EXACT_STATIC_LRAT_REPLAY_VERIFIED",
+    "stopped_utc": "2026-10-14T19:04:08.218662+00:00",
+    "sources": {
+      "code/sl3_F_2/tensor_rank_search_ram.py": "cad62bc8645f06f453247f8c7c9f5f185f4e23563f0da2b46e6f2216e9d9eaa6",
+      "code/sl3_F_2/live_proof_ram.py": "71d9ad5d1e3e20c1f9f1570963f575c339de0bedc0cad8e17e29644279c27559",
+      "code/sl3_F_2/tensor_rank_search.py": "3d5337a1601cf24a4cefd35d7a010c4a43da26cad6bcb81cd403107567471942",
+      "code/sl3_F_2/check_positive_lrat.cpp": "5d329027ee08e8827698f3495d7f6787e4034bd46bd05f128604482d5f99137b",
+      "code/search/live_rup_check.cpp": "d678d47bb77cb4cbff880812bf9f857ccbf32a8289e9222bcb2280cd4a449866",
+      ".work/sl3_F_2/check_positive_lrat": "3ab378b24de5f68200f4d1ae413c0bac200f1b7850523fbeb0af7a258d5ea04d"
+    }
+  },
+  "exit_code": 0,
+  "lean_output": "'Sl3Rank.RamLiveProofControl.unsat' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamLiveProofControl.verified._native.native_decide.ax_1_1]\n",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.RamLiveProofControl.verified._native.native_decide.ax_1_1"
+  ],
+  "new_native_control_premises": 1,
+  "production_baseline124_unchanged": true,
+  "exact_final_cnf_bytes_verified": true,
+  "artifact": "/dev/shm/sl3rank18-unconditional-iu39_n4t/LiveProofControl.olean",
+  "artifact_sha256": "6e9cecacb64cacc7c2b902faa2cdd9d2dbd316c811a3dcef4eb561eb3a3cbcf4",
+  "stopped_utc": "2026-10-14T19:06:15.384817+00:00",
+  "elapsed_s": 3.237965
+}

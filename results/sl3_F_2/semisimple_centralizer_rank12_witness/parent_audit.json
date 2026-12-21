@@ -1,0 +1,274 @@
+{
+  "status": "ANALYTIC_INDEPENDENT_AND_ROOT_FULL_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T13:34:07.585329+00:00",
+  "stopped_utc": "2026-10-15T13:34:07.851267+00:00",
+  "elapsed_s": 0.265958,
+  "pins": {
+    "data.json": "4b105ed58784178136d74902167fbc4b146da1c88e1c09816d47db0dc238f9db",
+    "verify.py": "165949ea64216bcc273f0204d19efe1a876626dc0fb247abba88fe4fd45c1b86",
+    "independent_audit.py": "1c1555c19dff2e60139b338c4c5ba2afe0297ddc510b030e31273386736f612d"
+  },
+  "primary": {
+    "status": "SEMISIMPLE_RESTRICTION_TWELVE_TERM_ALGORITHMS_PASS",
+    "scope": "Only tau restricted to W times V times V; no eighteen-term full tensor algorithm",
+    "data_sha256": "4b105ed58784178136d74902167fbc4b146da1c88e1c09816d47db0dc238f9db",
+    "verifier_sha256": "165949ea64216bcc273f0204d19efe1a876626dc0fb247abba88fe4fd45c1b86",
+    "distinct_algorithms": 36,
+    "actual_cells_per_algorithm": 256,
+    "actual_coefficient_identities": 9216,
+    "existing_lower_bound": 12,
+    "new_lower_bound_proved_here": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 0.03833886398933828
+  },
+  "independent": {
+    "status": "INDEPENDENT_SEM_RESTRICTION_RANK12_POSITIVE_CONTROL_PASS",
+    "data_sha256": "4b105ed58784178136d74902167fbc4b146da1c88e1c09816d47db0dc238f9db",
+    "primary_verifier_sha256": "165949ea64216bcc273f0204d19efe1a876626dc0fb247abba88fe4fd45c1b86",
+    "independent_verifier_sha256": "1c1555c19dff2e60139b338c4c5ba2afe0297ddc510b030e31273386736f612d",
+    "distinct_algorithms": 36,
+    "full_actual_cells_per_algorithm": 256,
+    "actual_coefficient_identities": 9216,
+    "independent_packed_outer_product_reconstructions": 36,
+    "all_opposite_factors_annihilate_sem_input": true,
+    "minimal_restricted_pair_ranks": [
+      12,
+      12
+    ],
+    "opposite_factor_and_pair_rank_records": [
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ],
+      [
+        7,
+        7,
+        12,
+        12
+      ]
+    ],
+    "inherited_lower_bound": 12,
+    "local_rank_exactly12_over_F2": true,
+    "new_lower_bound_proved_here": false,
+    "no_full_eighteen_term_algorithm_claim": true,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank19_claim": false,
+    "seconds": 0.14256528485566378
+  },
+  "mathematical_argument_read_and_reviewed": true,
+  "semantic_receipts_unchanged": true,
+  "original_frozen_receipts_preserved": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "476d557b213285cdc7071c4ccfbc4354aec253bbd529204285bd0a378175f75e"
+}

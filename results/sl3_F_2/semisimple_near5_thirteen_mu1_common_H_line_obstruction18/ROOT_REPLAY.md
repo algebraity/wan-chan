@@ -1,0 +1,9 @@
+# Complete common-H and other-point-eight root verification
+
+The precise original SEM13 mu-one common-selected-H-line form and every other-C-point-eight case are excluded at the stated mathematical and finite scope. The resulting precise inequalities are C(x)>=9 and active first/selected radical ranks at least2. Source A5, selected B13 and other C remain fixed. There is no new lower bound on selected B(x), zero-mu conclusion or whole SEM13/global rank claim.
+
+The [full mathematical composition](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_common_H_line_obstruction18/README.md), frozen primary/peer sources and complete [separate review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_common_H_line_obstruction18/INDEPENDENT_REVIEW.md) were read and reviewed. Primary48.266884seconds, ordinary49.710063seconds and independent37.197573seconds passed. The final fresh root replay completed both frozen implementations in68.488683seconds, from2026-10-16T13:47:38.590449+00:00 to2026-10-16T13:48:47.079129+00:00. The [root receipt](parent_audit.json) confirms all semantic fields matched and all historical JSON receipt bytes were restored.
+
+All2667 full S planes match the exact35/840/1785/7 completed original-factor leaves. All107520 full-defect/radical/A5 cases retain zero/equal S restrictions. The complete C8 alternatives(2,1),(2,2),(3,1) map to the same common-line or already completed active-two/two proof. Full factors, invisible N lifts, zeros and repetitions remain covered. No new tensor-mode symmetry or own-point premise is used.
+
+Actual Lean composition and production admission remain pending. This solver-free verification has no CDCL variable/clause counts and changes no search process or retained proof history. The global certified ordinary interval remains18–19; no extension-field claim is made.

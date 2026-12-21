@@ -1,0 +1,7 @@
+# Full-C quotient-defect root review
+
+Root read the complete [generic proof](../../../proofs/sl3_F_2/semisimple_near5_common_C_quotient_defect_cancellation18/README.md), primary implementation and helpers, and full [separate review](../../../proofs/sl3_F_2/semisimple_near5_common_C_quotient_defect_cancellation18/INDEPENDENT_REVIEW.md), audit and independently written matrix helper. The same original slot maps give Q=C(image(P transpose)), so all hidden full third lifts have quotient dimension at most g-rho. The resulting common-c cancellation follows from rho+k>=g+2 without projected-pair independence.
+
+Primary, ordinary, separate mathematical/finite and final fresh root gates pass. Fresh primary and separate replays took7.130586 seconds total, with complete semantic receipts matching and every frozen historical receipt byte restored. The [root receipt](parent_audit.json) records exact pins and individual times.
+
+The finite application covers all11,811 actual three-planes, all309 lower-image contexts,246 complete J6 and one J4 ordinary-rank lower covers, and211 cancellation contexts. All98 other lower-image contexts remain separate. The full original factors, zero/repeated/dependent products and hidden third lifts are retained. Actual Lean composition and production admission remain pending. This is neither a whole H5 exclusion nor a new global or extension-field bound; the binary interval remains18–19.

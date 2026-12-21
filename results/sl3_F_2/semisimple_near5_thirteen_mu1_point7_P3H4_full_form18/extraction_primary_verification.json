@@ -1,0 +1,127 @@
+{
+  "status": "ACTUAL_NEAR_FIVE_ORIGINAL_SUPPORT_ORIENTATION_AND_P3_H4_G9_EXTRACTION_FROM_COMPLETION_FLOORS_LEAN_PASS",
+  "started_utc": "2026-10-16T06:06:13.197511+00:00",
+  "stopped_utc": "2026-10-16T06:06:34.314476+00:00",
+  "elapsed_seconds": 21.116968457121402,
+  "source": "lean/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P3H4_full_form18/Extraction.lean",
+  "rebuilt_olean_sha256": "9b1941beeb22e25a293ad21ef43db9beb0af0e98039d5612192cfe4cb2359a13",
+  "compile_log_sha256": "c4ed2d8944081406f097ccdb70550b3b5df0c0647078cbf29e14bdc3105391bc",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P3H4_full_form18/Extraction.lean": "9588ffbd6b0fd91cbce863e7641e4485cbd44ada57083081fbffd5892a027a5d",
+    "lean/Sl3Rank/LowerBound.lean": "80af29320779668965f925c229bc98d43b38b4e766aa8b2dcf809074e01b19fd",
+    "lean/Sl3Rank/UpperBound.lean": "d50fbcaab5a8ebfcc60bfa8cbdf7eea7ae347dc8d60f499968b822dbea5f0e2a",
+    "lean/Sl3Rank/UpperBoundData.lean": "a2668472df56a129dfba4b87a45514b61c8ef69da953eef9dcdedf6b500a00a1",
+    "lean/Sl3Rank/Sl3.lean": "162bb467ee328c88844f720993788a75513f6ab4347b599ebbe2882ffdfec301",
+    "lean/Sl3Rank/Restrict.lean": "9100e5517db45112b48feefdb0f1747c21e6b848fa9d5a15e4f2e1b7fb693fdd",
+    "lean/Sl3Rank/Tensor.lean": "5e5c336a3826b50429c91af006c7cd2c115d4df985ff87e3feabe85bf857799c",
+    "lean/Sl3Rank/Basic.lean": "d704d04858566f85129f91be4dc6178f43f919126432401946a8d3e614e89e65",
+    "lean/Sl3Rank/Codes.lean": "f10298497fd923fee32df94e936e75fc4694b84c8e867540b1424ca9ea8e1eef",
+    "lean/Sl3Rank/Finite.lean": "fe496f0efdf4c35c212177b5b989641114c1bc5f490ab478e6b6eb7cc5ae9c90",
+    "lean/Sl3Rank/FiniteData.lean": "d4418151d7aa7ed4058b8bd20aad5824a0617ecf4613173d641295d7562870a7",
+    "lean/Sl3Rank/Bits.lean": "d82db683ebe642fba0785e3360c6a6f565f71f76b27fe53f8e3fdd472a8b3b5b",
+    "lean/Sl3RankComp/Bits.lean": "f750280fef84fa81c83e5e6f557d7dd0e6b1d3e443c90a55b6457bce9c191964",
+    "lean/Sl3Rank/Transport.lean": "8fb91e5b30ef904e72564d5a4c686741cf216ece4e3d7620d91197ebacfc12ad",
+    "lean/Sl3Rank/Complement.lean": "d62cf972f85bd38f401706dff83146592bed5baf296f71da0694fc03b3461fa8",
+    "lean/Sl3Rank/SliceRadical.lean": "ee743f7979ffcd5f920a1aa07380ace524b07cce9385f3e7091108d24b82c829",
+    "lean/Sl3Rank/Sat/CentralizerCert.lean": "2be697e6ac1f5455c30ea4c8fff55b62eee363f771eaef5b72b58e32eb3ccd58",
+    "lean/Sl3Rank/Sat/Centralizer.lean": "77f3c9245c7b9916a565579d753f4a819c662ce5b3fa51cd9d3787d05cdf155e",
+    "lean/Sl3Rank/Sat/Builders.lean": "aceb7a76cfc4721230202a80c8055ab20f5010f8940bad910a094a2e3dc6b97f",
+    "lean/Sl3Rank/Sat/Gates.lean": "c84685c42ec1ed4bd2db4fcda356b1280058655a9cca406e0921f3fd7c7fe9cb",
+    "lean/Sl3Rank/Sat/CentralizerSound.lean": "1bfc2a220b67c026eaa41a46b8e8038b19a107af7ee908f003b2f654bb9080a4",
+    "lean/Sl3Rank/Sat/CentralizerGlue.lean": "0392fa44bbe0fc834a2bdd23ded9cce0630cffa3f9484a311f1e733314d57a83",
+    "lean/Sl3Rank/Sat/BuilderSpecs.lean": "621d8a88aa0eeda6809dbab1ef3ec5f22a25bd28ecd00cc7ff847d2650778cb5",
+    "lean/sl3_F_2/minimal_restriction_live18/Strict.lean": "f85a8636e946b376b8a2c59df4156cbd74b75d717fc8f59ec241413ccb147d96"
+  },
+  "reproducer_source_hashes": {
+    "code/sl3_F_2/verify_sem_P3H4_original_extraction_lean.py": "2fa95d3f862501ac0afdf880639a4982736199504c4d0ac85d46e7c31755726f",
+    "code/sl3_F_2/verify_cartan_graph_lean.py": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c"
+  },
+  "reviewed_input_hashes": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P3H4_full_form18/data.json": "39a9936c0f60e4fb1ddcc35f55a418925639d75add7e78c9940f30891c5b4dd8",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P3H4_full_form18/verify.py": "b5e254097d9e78604437b44103f068f4fd5efe0b7de59da14d57340ad5df9e5a"
+  },
+  "inherited_cached_dependency_olean_hashes": {
+    "lean/.lake/build/lib/lean/Sl3Rank/LowerBound.olean": "e56bc21b9e23c94389343e7325e686b21779e65aeb37a13c36aed440114247d9",
+    "lean/.lake/build/lib/lean/Sl3Rank/UpperBound.olean": "3f411f06555db89e605b12a7b5857765cbf3ee79b95daca8188e79c662cd4fd9",
+    "lean/.lake/build/lib/lean/Sl3Rank/UpperBoundData.olean": "27666e652ee92dbb620d9ac23a11dcb387a36dba68b3e08b28bd86225d8a3b51",
+    "lean/.lake/build/lib/lean/Sl3Rank/Sl3.olean": "525ae42bde6a41df0ac4ff7b0851bc4115c109028e906bc8db02fe3f71ff02ed",
+    "lean/.lake/build/lib/lean/Sl3Rank/Restrict.olean": "e3243ee95e4df36c6d9b2a82f5f55a6fd6935b9af378ff0f36b95c629376f310",
+    "lean/.lake/build/lib/lean/Sl3Rank/Tensor.olean": "acc074f9a9f78b812abe417503b3d3db337875c84b9309337dabe7554a326b05",
+    "lean/.lake/build/lib/lean/Sl3Rank/Basic.olean": "caa76dddef23c609b9a37dd23a68a77ad6121764fd1d67378cf1a61cfa6fb687",
+    "lean/.lake/build/lib/lean/Sl3Rank/Codes.olean": "088380b97cd05e8b4bb35e4022f8b3c624cacd81ed690f7d263a8c9bb1ed4ebd",
+    "lean/.lake/build/lib/lean/Sl3Rank/Finite.olean": "d141bdbf8ff9acf05924da234f8babf0c758f3f9e3b0fce575edd832a76388e8",
+    "lean/.lake/build/lib/lean/Sl3Rank/FiniteData.olean": "8f7c41df4686b3856c8c0a9b5bde37c07be7c1f6c134833a504cac9313396246",
+    "lean/.lake/build/lib/lean/Sl3Rank/Bits.olean": "6f295f443519eb9c8a80455f2f29452fb8a9f338e841c02bdde67640ef6bd76c",
+    "lean/.lake/build/lib/lean/Sl3RankComp/Bits.olean": "4571dffc419f90ea93af69e8cdde31e636d583e4b92f5151b104c50672fed797",
+    "lean/.lake/build/lib/lean/Sl3Rank/Transport.olean": "ff2fe3c90049e1b0e4ac721f16a8ddfb849126c4cf8daa14f16856dfd0618079",
+    "lean/.lake/build/lib/lean/Sl3Rank/Complement.olean": "bfeafee6f22525c5e7c9fc6be48283ba6d889ae56f7cb542d714c32b05ea31d7",
+    "lean/.lake/build/lib/lean/Sl3Rank/SliceRadical.olean": "9f3500f5b15ceee014a1bf1fe58785f10a087b8636665621d1f4f9b9f748bb19",
+    "lean/.lake/build/lib/lean/Sl3Rank/Sat/CentralizerCert.olean": "ec1b176946696456ed6bb9f2d95af4b0e7b90e2913b665c3ca2757f3fea650f8",
+    "lean/.lake/build/lib/lean/Sl3Rank/Sat/Centralizer.olean": "c30f195c8b37fcdf9191cd260181dc9b35e3e158ecdddf1468fd3848d633f09f",
+    "lean/.lake/build/lib/lean/Sl3Rank/Sat/Builders.olean": "1d5d8f55ed438ebf86a2aece669fcd0b0238fc497e69f7738a979e29bad90a30",
+    "lean/.lake/build/lib/lean/Sl3Rank/Sat/Gates.olean": "7749b035e36d28fbf40828d948ce7a59360e6337e009371766da815a86e5dfe0",
+    "lean/.lake/build/lib/lean/Sl3Rank/Sat/CentralizerSound.olean": "0c3925d37618121a0c40fe53b6fda6e3c3961898937c51a23188bf71f080a37a",
+    "lean/.lake/build/lib/lean/Sl3Rank/Sat/CentralizerGlue.olean": "c75a7e40e5a6d29259acca7cafea59b1cf019d9b8622699227b2a24ef15c0d34",
+    "lean/.lake/build/lib/lean/Sl3Rank/Sat/BuilderSpecs.olean": "9433e37a0f18407860168c6fb820c43ce086d93edd720b42b6e5aafa2936e91b",
+    "lean/.lake/build/lib/lean/sl3_F_2/minimal_restriction_live18/Strict.olean": "8b958fcdd4addc572d5308811574fb3027be6e5f2bbb4b35401bcffbd350f86b"
+  },
+  "exact_public_axiom_gates": {
+    "Sl3Rank.Sl3.SemP3H4Extraction.zero_card_add_live": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.SemP3H4Extraction.exact_five_original_zero_slots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.SemP3H4Extraction.actual_near_five_orientations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.SemP3H4Extraction.original_IHG_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.SemP3H4Extraction.original_P3_H4_G9_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.SemP3H4Extraction.original_IHG_factor_facts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.SemP3H4Extraction.length_eighteen_of_zero_side": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.SemP3H4Extraction.actual_near_five_length_eighteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_native_premises": 0,
+  "original_length18_from_actual_rank4_near5_and_completion_floors": true,
+  "full_original_zero_side_and_selected_live13_orientations_extracted": true,
+  "original_I5_P3_L2_H4_G9_support_counts_and_factor_facts_extracted": true,
+  "all_original_slots_covered": true,
+  "full_completion_B_C_live_floors13_are_explicit_hypotheses": true,
+  "intrinsic_SEM_radical_restriction_rank13_premise_used": false,
+  "actual_no_SEM_live_le12_completion_theorem_formalized": false,
+  "full_P3H4_parameterization_G_rank7_and_literal_context_coverage_formalized": false,
+  "production_changed": false,
+  "extension_field_formalization": false,
+  "global_rank_claim": null
+}

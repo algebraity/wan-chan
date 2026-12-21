@@ -1,0 +1,56 @@
+{
+  "status": "ACTUAL_FLAG_CONTINUATION_FRESH_SOURCE_EXACT4_PARENT_PASS",
+  "started_utc": "2026-10-15T14:14:29.146669+00:00",
+  "stopped_utc": "2026-10-15T14:14:37.145366+00:00",
+  "elapsed_s": 7.998702064156532,
+  "fresh_source_replay": {
+    "status": "FRESH_SOURCE_ACTUAL_COMMUTING_MINIMAL_PAIR_REPLAY_PASS",
+    "started_utc": "2026-10-15T14:14:29.146669+00:00",
+    "stopped_utc": "2026-10-15T14:14:37.145366+00:00",
+    "elapsed_seconds": 7.998702064156532,
+    "new_sources_compiled": 2,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 2,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "records": [
+      {
+        "source": "lean/sl3_F_2/flag_commuting_minimal_live_pair18/Support.lean",
+        "elapsed_seconds": 2.762905620969832,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_commuting_minimal_live_pair18/Main.lean",
+        "elapsed_seconds": 2.8661353001371026,
+        "returncode": 0
+      },
+      {
+        "source": ".work/root_flag_minimal_pair_replay/PublicAlias.lean",
+        "elapsed_seconds": 2.3694066861644387,
+        "returncode": 0
+      }
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "formal_verification_sha256": "3dbaec3a4048ab2740f3ec73f39eb599eee07dcd100091dd56f3911222e221ac",
+  "reproducer": "code/sl3_F_2/verify_flag_minimal_pair_lean.py",
+  "reproducer_sha256": "49f780a7eadf8e1b2e2248572a85ca1658db07e0b22d8b16b29675f420569631",
+  "reproduction_command": "taskset -c 12 python3 -B code/sl3_F_2/verify_flag_minimal_pair_lean.py --output .work/root_flag_minimal_pair_replay",
+  "explicit_actual_public_alias_sha256": "7520836af2f2e83e3ac241df4ef493da8789a76406e16110274a7a9c3b4ccef6",
+  "public_alias_log_sha256": "d9c2fd1987eaefffeb6d9899f36153244f3d46a7f5265b880e561bc51ccfd8d2",
+  "new_native_premises": 0,
+  "zero_and_repeated_original_factors_allowed": true,
+  "formal_final_noFLAG5_still_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

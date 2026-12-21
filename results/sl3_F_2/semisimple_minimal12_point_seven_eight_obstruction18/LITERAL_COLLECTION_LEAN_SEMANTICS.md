@@ -1,0 +1,7 @@
+# Planned common full-domain certificate interface and literal collection
+
+The ongoing395 ordinary literal proofs use two certificate formats, linear separators and physical-minor chains. A common metadata record can retain their complete twelve profiles, both full seven-vector-per-slot domains and the exact profile/orientation/leaf key. Its impossibility predicate uses the same original full factors and all256 actual restricted coefficient equations. A certificate packages that predicate with the corresponding already checked ordinary proof.
+
+The common actual wrapper derives those256 equations from the actual original decomposition, its exact twelve-slot selected equivalence and every outside slot's complete selected-factor annihilation. Its only remaining per-case inputs are the exact profile and full-domain memberships for those unchanged original factors. It has no extra arbitrary coefficient, positive-factor, rank-one-matrix, support, rank or whole SEM12 premise.
+
+Future collection chunks must reuse every completed ordinary object and authenticate each exact metadata record and key without rebuilding an accepted leaf. The current static batch sources and generator remain unchanged. No complete395 collection, exact finite domain cover or whole seven/eight exclusion is claimed before all corresponding frozen gates pass. This document is the proof-first plan for the new interface; successful interface gates will be recorded separately before review.

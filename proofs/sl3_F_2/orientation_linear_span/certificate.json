@@ -1,0 +1,3239 @@
+{
+  "status": "EXACT_NECESSARY_ORIENTATION_FILTERS_CHECKED",
+  "not_a_global_rank_bound": true,
+  "coefficient_index": "64*i+8*j+k",
+  "source_files": [
+    {
+      "path": ".work/analytic/anneal18_family_checked.json",
+      "sha256": "18378a90a1eecd8588acae7aacb6f24dd95633b41d5abe94484f9d456e92c509"
+    },
+    {
+      "path": ".work/analytic/families18_batch.json",
+      "sha256": "01090671d881eeef5d8636239df52875d010fe1e4a51f2ed25ab7270c477bea9"
+    },
+    {
+      "path": ".work/analytic/families18_batch2.json",
+      "sha256": "b71d763338ff053e0eca1f1d684867aa6e0e15ace8b8b7114c0c99dbec6eee65"
+    }
+  ],
+  "reports": [
+    {
+      "A": [
+        128,
+        32,
+        120,
+        148,
+        140,
+        108,
+        60,
+        252,
+        210,
+        218,
+        246,
+        57,
+        165,
+        157,
+        123,
+        39,
+        175,
+        159
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        15,
+        24,
+        29,
+        43,
+        75,
+        85,
+        113,
+        116,
+        125,
+        141,
+        215,
+        219,
+        228,
+        255
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          1,
+          2,
+          96
+        ],
+        [
+          127,
+          128
+        ],
+        [],
+        [],
+        [],
+        [
+          130
+        ],
+        [],
+        [
+          200
+        ],
+        [
+          5,
+          201
+        ],
+        [],
+        [
+          108
+        ],
+        [],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        11,
+        14,
+        16,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 20,
+        "span_rank": 20,
+        "target_in_span": false,
+        "separating_functional_hex": "00000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 15,
+        "slice_rank": 6,
+        "active_slots": [
+          2,
+          3,
+          8,
+          13,
+          14,
+          15
+        ],
+        "subset_slots": [
+          2
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 11,
+      "input": ".work/analytic/anneal18_family_checked.json"
+    },
+    {
+      "A": [
+        104,
+        120,
+        140,
+        108,
+        92,
+        74,
+        86,
+        142,
+        206,
+        238,
+        17,
+        249,
+        133,
+        141,
+        45,
+        189,
+        139,
+        251
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        7,
+        42,
+        76,
+        89,
+        109,
+        149,
+        153,
+        180,
+        181,
+        184,
+        198,
+        202,
+        230,
+        255
+      ],
+      "domain_bases": [
+        [],
+        [
+          149
+        ],
+        [
+          78,
+          149
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          18,
+          130
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          33,
+          208
+        ],
+        [
+          36,
+          91
+        ],
+        [
+          120
+        ],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 18,
+        "span_rank": 18,
+        "target_in_span": false,
+        "separating_functional_hex": "40740092000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 7,
+        "slice_rank": 6,
+        "active_slots": [
+          2,
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "subset_slots": [
+          3
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 12,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        164,
+        180,
+        138,
+        106,
+        134,
+        166,
+        174,
+        126,
+        129,
+        145,
+        3,
+        203,
+        123,
+        135,
+        71,
+        119,
+        31,
+        159
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        30,
+        61,
+        62,
+        87,
+        116,
+        127,
+        133,
+        141,
+        146,
+        199,
+        207,
+        211,
+        231
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [
+          145
+        ],
+        [],
+        [],
+        [],
+        [
+          62,
+          211
+        ],
+        [
+          148
+        ],
+        [
+          45
+        ],
+        [
+          148
+        ],
+        [],
+        [
+          148
+        ],
+        [
+          148
+        ],
+        [],
+        [
+          4,
+          8,
+          18,
+          227
+        ],
+        [
+          63,
+          211
+        ],
+        [
+          138
+        ],
+        [
+          5
+        ]
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        4,
+        2,
+        1,
+        1
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        10,
+        13
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 32,
+        "span_rank": 32,
+        "target_in_span": false,
+        "separating_functional_hex": "60001002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 30,
+        "slice_rank": 6,
+        "active_slots": [
+          0,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "subset_slots": [
+          0
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 13,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        192,
+        80,
+        208,
+        24,
+        4,
+        140,
+        44,
+        172,
+        114,
+        42,
+        26,
+        17,
+        101,
+        141,
+        67,
+        243,
+        7,
+        231
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        14,
+        34,
+        38,
+        43,
+        57,
+        78,
+        81,
+        121,
+        125,
+        163,
+        184,
+        198,
+        217,
+        221,
+        234,
+        248
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [],
+        [
+          177
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          225
+        ],
+        [],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 2,
+        "span_rank": 2,
+        "target_in_span": false,
+        "separating_functional_hex": "00000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 14,
+        "slice_rank": 6,
+        "active_slots": [
+          3,
+          4,
+          8,
+          12,
+          14,
+          15
+        ],
+        "subset_slots": [
+          4
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 14,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        112,
+        200,
+        164,
+        12,
+        76,
+        204,
+        236,
+        66,
+        202,
+        214,
+        54,
+        81,
+        141,
+        221,
+        51,
+        59,
+        15,
+        111
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        14,
+        17,
+        19,
+        82,
+        89,
+        91,
+        101,
+        108,
+        140,
+        173,
+        176,
+        185,
+        207,
+        229,
+        250
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [
+          38,
+          134
+        ],
+        [],
+        [
+          54,
+          217
+        ],
+        [],
+        [
+          245
+        ],
+        [],
+        [],
+        [
+          221
+        ],
+        [
+          134
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          6
+        ]
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 12,
+        "span_rank": 12,
+        "target_in_span": false,
+        "separating_functional_hex": "00000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 14,
+        "slice_rank": 6,
+        "active_slots": [
+          1,
+          2,
+          7,
+          14,
+          16,
+          17
+        ],
+        "subset_slots": [
+          1
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 15,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        32,
+        240,
+        200,
+        24,
+        148,
+        244,
+        108,
+        252,
+        142,
+        46,
+        62,
+        97,
+        57,
+        185,
+        147,
+        83,
+        43,
+        27
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        30,
+        39,
+        54,
+        71,
+        75,
+        77,
+        90,
+        146,
+        152,
+        158,
+        199,
+        205,
+        229,
+        242,
+        248
+      ],
+      "domain_bases": [
+        [
+          127
+        ],
+        [],
+        [],
+        [],
+        [
+          11,
+          116
+        ],
+        [],
+        [
+          127
+        ],
+        [],
+        [
+          32,
+          148
+        ],
+        [],
+        [
+          127
+        ],
+        [
+          43,
+          84,
+          142
+        ],
+        [
+          30
+        ],
+        [
+          127
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "domain_dimensions": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        3,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forced_zero_slots": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 22,
+        "span_rank": 21,
+        "target_in_span": false,
+        "separating_functional_hex": "00080002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 30,
+        "slice_rank": 6,
+        "active_slots": [
+          1,
+          2,
+          7,
+          8,
+          9,
+          17
+        ],
+        "subset_slots": [
+          1
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 16,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        232,
+        84,
+        244,
+        44,
+        114,
+        138,
+        90,
+        198,
+        197,
+        157,
+        253,
+        19,
+        147,
+        11,
+        135,
+        215,
+        55,
+        127
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        29,
+        43,
+        57,
+        78,
+        90,
+        100,
+        108,
+        118,
+        126,
+        146,
+        156,
+        162,
+        164,
+        170,
+        182,
+        199,
+        237,
+        247,
+        249
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 0,
+        "span_rank": 0,
+        "target_in_span": false,
+        "separating_functional_hex": "00000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 29,
+        "slice_rank": 6,
+        "active_slots": [
+          0,
+          4,
+          5,
+          7,
+          15,
+          16
+        ],
+        "subset_slots": [
+          0
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 17,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        192,
+        88,
+        36,
+        116,
+        92,
+        226,
+        110,
+        129,
+        145,
+        241,
+        57,
+        121,
+        45,
+        147,
+        171,
+        251,
+        111,
+        95
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        21,
+        44,
+        47,
+        50,
+        52,
+        82,
+        104,
+        118,
+        139,
+        180,
+        201,
+        209,
+        235,
+        237,
+        240,
+        246
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [],
+        [
+          9
+        ],
+        [],
+        [],
+        [
+          2
+        ],
+        [],
+        [],
+        [
+          244
+        ],
+        [],
+        [],
+        [],
+        [
+          139
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 4,
+        "span_rank": 4,
+        "target_in_span": false,
+        "separating_functional_hex": "00000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 21,
+        "slice_rank": 6,
+        "active_slots": [
+          1,
+          2,
+          6,
+          7,
+          14,
+          17
+        ],
+        "subset_slots": [
+          1
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 18,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        128,
+        16,
+        136,
+        4,
+        244,
+        220,
+        18,
+        38,
+        153,
+        181,
+        13,
+        221,
+        51,
+        203,
+        107,
+        135,
+        215,
+        247
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        23,
+        34,
+        37,
+        51,
+        91,
+        94,
+        105,
+        107,
+        137,
+        140,
+        170,
+        187
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [],
+        [],
+        [
+          170
+        ],
+        [],
+        [
+          4,
+          16
+        ],
+        [
+          112,
+          181
+        ],
+        [
+          36,
+          138
+        ],
+        [
+          166
+        ],
+        [
+          4,
+          51,
+          75,
+          131
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          242
+        ],
+        [
+          4,
+          162
+        ],
+        [
+          44
+        ]
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 36,
+        "span_rank": 36,
+        "target_in_span": false,
+        "separating_functional_hex": "40000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 23,
+        "slice_rank": 6,
+        "active_slots": [
+          1,
+          3,
+          9,
+          11,
+          12,
+          15
+        ],
+        "subset_slots": [
+          1
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 19,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        160,
+        80,
+        48,
+        84,
+        92,
+        6,
+        225,
+        49,
+        25,
+        153,
+        13,
+        125,
+        3,
+        19,
+        243,
+        155,
+        135,
+        223
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        11,
+        55,
+        68,
+        83,
+        85,
+        120,
+        126,
+        175,
+        185,
+        190,
+        231,
+        240,
+        241,
+        247
+      ],
+      "domain_bases": [
+        [
+          97,
+          175
+        ],
+        [
+          184
+        ],
+        [
+          182
+        ],
+        [],
+        [],
+        [
+          57
+        ],
+        [],
+        [],
+        [
+          13,
+          197
+        ],
+        [
+          113
+        ],
+        [],
+        [],
+        [
+          206
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "domain_dimensions": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forced_zero_slots": [
+        3,
+        4,
+        6,
+        7,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tight_pair_violations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 13,
+        "span_rank": 13,
+        "target_in_span": false,
+        "separating_functional_hex": "00000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 11,
+        "slice_rank": 6,
+        "active_slots": [
+          4,
+          5,
+          6,
+          7,
+          15,
+          17
+        ],
+        "subset_slots": [
+          4
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 20,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        172,
+        188,
+        2,
+        138,
+        26,
+        150,
+        246,
+        1,
+        129,
+        5,
+        197,
+        229,
+        181,
+        43,
+        219,
+        215,
+        15,
+        127
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        15,
+        18,
+        26,
+        36,
+        60,
+        102,
+        137,
+        140,
+        153,
+        162,
+        175,
+        229,
+        237,
+        248
+      ],
+      "domain_bases": [
+        [
+          165
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          100,
+          129
+        ],
+        [
+          20,
+          43,
+          64,
+          142
+        ],
+        [],
+        [
+          99,
+          165
+        ],
+        [
+          165
+        ],
+        [
+          229
+        ],
+        [
+          84
+        ],
+        [
+          242
+        ],
+        [],
+        [
+          165
+        ],
+        [
+          165
+        ],
+        [
+          237
+        ],
+        []
+      ],
+      "domain_dimensions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "forced_zero_slots": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        13,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 32,
+        "span_rank": 31,
+        "target_in_span": false,
+        "separating_functional_hex": "360000a2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 15,
+        "slice_rank": 6,
+        "active_slots": [
+          2,
+          7,
+          8,
+          13,
+          14,
+          15
+        ],
+        "subset_slots": [
+          2
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 21,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        160,
+        152,
+        84,
+        180,
+        172,
+        28,
+        60,
+        170,
+        134,
+        214,
+        225,
+        17,
+        57,
+        197,
+        3,
+        7,
+        215,
+        223
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        23,
+        40,
+        65,
+        91,
+        100,
+        120,
+        121,
+        147,
+        149,
+        170,
+        172,
+        176,
+        182,
+        216,
+        251,
+        253
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          222
+        ],
+        [],
+        [
+          6,
+          57,
+          67
+        ],
+        [],
+        [
+          182
+        ],
+        [],
+        [],
+        [],
+        [
+          223
+        ],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        13,
+        14,
+        15,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 12,
+        "span_rank": 12,
+        "target_in_span": false,
+        "separating_functional_hex": "80004402000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 23,
+        "slice_rank": 6,
+        "active_slots": [
+          1,
+          4,
+          7,
+          9,
+          10,
+          15
+        ],
+        "subset_slots": [
+          1
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 22,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        48,
+        112,
+        232,
+        20,
+        226,
+        190,
+        33,
+        209,
+        169,
+        133,
+        85,
+        213,
+        19,
+        167,
+        247,
+        15,
+        175,
+        191
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        5,
+        6,
+        97,
+        119,
+        122,
+        160,
+        163,
+        180,
+        181,
+        182,
+        185,
+        209,
+        220
+      ],
+      "domain_bases": [
+        [],
+        [
+          76
+        ],
+        [
+          23,
+          195
+        ],
+        [],
+        [],
+        [
+          138
+        ],
+        [],
+        [],
+        [
+          8,
+          167
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          11,
+          48,
+          64,
+          133
+        ],
+        [
+          120,
+          140
+        ],
+        [
+          114
+        ],
+        [
+          73,
+          191
+        ],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2,
+        1,
+        2,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        15,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 35,
+        "span_rank": 35,
+        "target_in_span": false,
+        "separating_functional_hex": "3030a292000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 5,
+        "slice_rank": 6,
+        "active_slots": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          12
+        ],
+        "subset_slots": [
+          3
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 23,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        208,
+        240,
+        116,
+        60,
+        34,
+        18,
+        178,
+        74,
+        42,
+        110,
+        113,
+        169,
+        197,
+        117,
+        243,
+        219,
+        15,
+        79
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        37,
+        84,
+        104,
+        115,
+        149,
+        156,
+        169,
+        178,
+        179,
+        186,
+        195,
+        216,
+        237,
+        246,
+        247,
+        255
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          113
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          93,
+          155
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 5,
+        "span_rank": 5,
+        "target_in_span": false,
+        "separating_functional_hex": "80800002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 37,
+        "slice_rank": 6,
+        "active_slots": [
+          1,
+          4,
+          6,
+          8,
+          13,
+          15
+        ],
+        "subset_slots": [
+          1
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 24,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        8,
+        36,
+        164,
+        52,
+        116,
+        76,
+        146,
+        6,
+        198,
+        38,
+        126,
+        97,
+        73,
+        153,
+        249,
+        157,
+        131,
+        7
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        9,
+        24,
+        30,
+        37,
+        47,
+        83,
+        100,
+        115,
+        150,
+        173,
+        176,
+        198,
+        209,
+        215,
+        230,
+        234
+      ],
+      "domain_bases": [
+        [],
+        [],
+        [],
+        [
+          186
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          208
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 2,
+        "span_rank": 2,
+        "target_in_span": false,
+        "separating_functional_hex": "00000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 9,
+        "slice_rank": 6,
+        "active_slots": [
+          0,
+          5,
+          10,
+          11,
+          16,
+          17
+        ],
+        "subset_slots": [
+          0
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 25,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        176,
+        56,
+        12,
+        236,
+        66,
+        210,
+        102,
+        158,
+        137,
+        37,
+        221,
+        195,
+        19,
+        179,
+        171,
+        219,
+        223,
+        63
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        29,
+        44,
+        52,
+        89,
+        93,
+        97,
+        121,
+        163,
+        174,
+        195,
+        219,
+        223,
+        227,
+        231,
+        238,
+        246
+      ],
+      "domain_bases": [
+        [],
+        [
+          24
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          24,
+          135
+        ],
+        [
+          104
+        ],
+        [
+          36
+        ],
+        [],
+        [
+          218
+        ],
+        [],
+        [],
+        [],
+        [
+          37
+        ],
+        [],
+        []
+      ],
+      "domain_dimensions": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "forced_zero_slots": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 9,
+        "span_rank": 9,
+        "target_in_span": false,
+        "separating_functional_hex": "00000082000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 29,
+        "slice_rank": 6,
+        "active_slots": [
+          0,
+          5,
+          6,
+          7,
+          11,
+          15
+        ],
+        "subset_slots": [
+          0
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 26,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        160,
+        132,
+        188,
+        124,
+        218,
+        150,
+        222,
+        1,
+        113,
+        137,
+        25,
+        153,
+        77,
+        45,
+        253,
+        3,
+        207,
+        159
+      ],
+      "length": 18,
+      "floor_violations": [],
+      "tight_directions": [
+        24,
+        38,
+        50,
+        60,
+        73,
+        91,
+        113,
+        151,
+        167,
+        220,
+        228,
+        234,
+        236,
+        246,
+        248
+      ],
+      "domain_bases": [
+        [],
+        [
+          87
+        ],
+        [],
+        [
+          39
+        ],
+        [
+          43,
+          70,
+          152
+        ],
+        [
+          33
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          99
+        ],
+        [
+          40
+        ]
+      ],
+      "domain_dimensions": [
+        0,
+        1,
+        0,
+        1,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "forced_zero_slots": [
+        0,
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tight_pair_violations": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "linear_span": {
+        "generator_count": 14,
+        "span_rank": 14,
+        "target_in_span": false,
+        "separating_functional_hex": "60900002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "separating_functional_checked": true
+      },
+      "affine_span": {
+        "tested": false,
+        "reason": "tight_pair_dimension_failure"
+      },
+      "hall_violation": {
+        "x": 24,
+        "slice_rank": 6,
+        "active_slots": [
+          5,
+          8,
+          9,
+          12,
+          13,
+          16
+        ],
+        "subset_slots": [
+          8
+        ],
+        "subset_span_rank": 0,
+        "required_rank": 1
+      },
+      "seed": 27,
+      "input": ".work/analytic/families18_batch2.json"
+    }
+  ],
+  "known19_positive_controls": [
+    {
+      "path": "data/D19_F2.json",
+      "mode": 0,
+      "domain_dimensions": [
+        8,
+        4,
+        5,
+        2,
+        4,
+        2,
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        2
+      ],
+      "linear_span_rank": 223,
+      "affine_span_rank": 218,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "data/D19_F2.json",
+      "mode": 1,
+      "domain_dimensions": [
+        8,
+        2,
+        3,
+        3,
+        4,
+        2,
+        2,
+        2,
+        8,
+        2,
+        8,
+        4,
+        2,
+        5,
+        5,
+        4,
+        2,
+        4,
+        2
+      ],
+      "linear_span_rank": 256,
+      "affine_span_rank": 252,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "data/D19_F2.json",
+      "mode": 2,
+      "domain_dimensions": [
+        8,
+        3,
+        2,
+        2,
+        2,
+        8,
+        8,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        3,
+        4,
+        2,
+        2,
+        4,
+        2
+      ],
+      "linear_span_rank": 213,
+      "affine_span_rank": 205,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "mode": 0,
+      "domain_dimensions": [
+        8,
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "linear_span_rank": 135,
+      "affine_span_rank": 119,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "mode": 1,
+      "domain_dimensions": [
+        8,
+        5,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        6,
+        2,
+        2,
+        2,
+        3,
+        2,
+        6,
+        2,
+        5,
+        2,
+        4
+      ],
+      "linear_span_rank": 225,
+      "affine_span_rank": 222,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "mode": 2,
+      "domain_dimensions": [
+        8,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        2,
+        4,
+        2,
+        4,
+        5,
+        4
+      ],
+      "linear_span_rank": 231,
+      "affine_span_rank": 230,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "mode": 0,
+      "domain_dimensions": [
+        3,
+        2,
+        8,
+        5,
+        2,
+        3,
+        2,
+        2,
+        8,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        5
+      ],
+      "linear_span_rank": 229,
+      "affine_span_rank": 222,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "mode": 1,
+      "domain_dimensions": [
+        2,
+        3,
+        2,
+        5,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        5
+      ],
+      "linear_span_rank": 135,
+      "affine_span_rank": 125,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "mode": 2,
+      "domain_dimensions": [
+        2,
+        3,
+        2,
+        5,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        5
+      ],
+      "linear_span_rank": 135,
+      "affine_span_rank": 125,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "mode": 0,
+      "domain_dimensions": [
+        3,
+        2,
+        8,
+        2,
+        5,
+        2,
+        3,
+        2,
+        2,
+        8,
+        3,
+        2,
+        3,
+        5,
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      "linear_span_rank": 229,
+      "affine_span_rank": 222,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "mode": 1,
+      "domain_dimensions": [
+        2,
+        3,
+        2,
+        2,
+        5,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "linear_span_rank": 135,
+      "affine_span_rank": 125,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "mode": 2,
+      "domain_dimensions": [
+        2,
+        3,
+        2,
+        2,
+        5,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        5,
+        2,
+        2,
+        3,
+        2,
+        3
+      ],
+      "linear_span_rank": 135,
+      "affine_span_rank": 125,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "mode": 0,
+      "domain_dimensions": [
+        3,
+        2,
+        8,
+        2,
+        5,
+        2,
+        2,
+        2,
+        8,
+        3,
+        3,
+        2,
+        3,
+        5,
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      "linear_span_rank": 229,
+      "affine_span_rank": 222,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "mode": 1,
+      "domain_dimensions": [
+        2,
+        3,
+        2,
+        2,
+        5,
+        2,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        3,
+        5,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "linear_span_rank": 135,
+      "affine_span_rank": 125,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "mode": 2,
+      "domain_dimensions": [
+        2,
+        3,
+        2,
+        2,
+        5,
+        3,
+        2,
+        3,
+        2,
+        2,
+        3,
+        2,
+        2,
+        5,
+        2,
+        2,
+        3,
+        2,
+        3
+      ],
+      "linear_span_rank": 135,
+      "affine_span_rank": 125,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "mode": 0,
+      "domain_dimensions": [
+        3,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        3,
+        2,
+        2,
+        4,
+        6,
+        6,
+        8,
+        6,
+        6,
+        4
+      ],
+      "linear_span_rank": 283,
+      "affine_span_rank": 283,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "mode": 1,
+      "domain_dimensions": [
+        3,
+        2,
+        5,
+        3,
+        8,
+        2,
+        8,
+        6,
+        2,
+        3,
+        3,
+        2,
+        2,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6
+      ],
+      "linear_span_rank": 289,
+      "affine_span_rank": 289,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "mode": 2,
+      "domain_dimensions": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        6,
+        6,
+        6,
+        6,
+        4,
+        6,
+        6,
+        8
+      ],
+      "linear_span_rank": 272,
+      "affine_span_rank": 272,
+      "full_tensor_checked": true,
+      "actual_opposite_factors_retained": true,
+      "hall_and_linear_span_passed": true
+    }
+  ]
+}

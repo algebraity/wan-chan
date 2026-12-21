@@ -1,0 +1,63 @@
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck0
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck1
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck2
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck3
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck4
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck5
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck6
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck7
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck8
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck9
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck10
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck11
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck12
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck13
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck14
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck15
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck16
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck17
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck18
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck19
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck20
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck21
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck22
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck23
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck24
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck25
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck26
+import sl3_F_2.semisimple_minimal12_point5_obstruction18.PencilCheck27
+
+namespace Sl3Rank.Sl3.Sem12Point5
+theorem sem_contexts_ready (i : Fin 28) : (semContexts i).ready := by
+  fin_cases i
+  exact sem_context_0_ready
+  exact sem_context_1_ready
+  exact sem_context_2_ready
+  exact sem_context_3_ready
+  exact sem_context_4_ready
+  exact sem_context_5_ready
+  exact sem_context_6_ready
+  exact sem_context_7_ready
+  exact sem_context_8_ready
+  exact sem_context_9_ready
+  exact sem_context_10_ready
+  exact sem_context_11_ready
+  exact sem_context_12_ready
+  exact sem_context_13_ready
+  exact sem_context_14_ready
+  exact sem_context_15_ready
+  exact sem_context_16_ready
+  exact sem_context_17_ready
+  exact sem_context_18_ready
+  exact sem_context_19_ready
+  exact sem_context_20_ready
+  exact sem_context_21_ready
+  exact sem_context_22_ready
+  exact sem_context_23_ready
+  exact sem_context_24_ready
+  exact sem_context_25_ready
+  exact sem_context_26_ready
+  exact sem_context_27_ready
+
+end Sl3Rank.Sl3.Sem12Point5
+#print axioms Sl3Rank.Sl3.Sem12Point5.sem_contexts_ready

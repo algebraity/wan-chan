@@ -1,0 +1,9 @@
+Every actual rep14 completion reaches one of the64 product pairs.
+
+`Sl3Rank.BinaryMinor.Rep14Domains.actual_product_pair_domains14` takes only `CompletionAt 14`. It derives two `Fin16` choices, membership of both ordinary factor families in their exact displayed slot spans, and zero of the corresponding pair-separator entry. The zero entries are exactly the64 frozen product-certificate cases.
+
+The proof imports the frozen actual single-mode reduction, which derives all memberships and restricts each family to sixteen choices. `pairSeparators14` contains the192 remaining nonzero linear separators. Each is one on the actual196 coefficient target and zero on every outer product of a displayed basis vector from each family, with its prescribed first factor. `Sl3Rank.BinaryMinor.two_mode_separator_impossible` extends the identities to the actual ordinary factors by span induction, expands their tensor sum, and obtains a contradiction. All192 literal separator identities are checked by the Lean kernel in sixteen chunks. Neither zero factors nor dependent or repeated basis vectors are excluded.
+
+Reproduce with `python3 code/sl3_F_2/verify_flag_rep14_pair_reduction_lean.py --jobs 4`. The frozen receipt `pair_reduction_verification.json` records an isolated19-source replay,133 source hashes,17 byte-exact regenerated exports, and explicit actual/generic public aliases. Actual conclusions use exactly the inherited four qualified axioms; the generic bilinear separator proof uses the standard three. No native premise is added.
+
+This does not yet exclude rep14. The64 product certificates are already verified on their source-equation interfaces, but their original coefficient rows and ordinary-factor minor readouts must still be instantiated. No production or global tensor-rank claim changes.

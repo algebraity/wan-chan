@@ -1,0 +1,127 @@
+{
+  "status": "COMPLETE_HARD18_BALANCED_SEM13_DOMAIN_SUBCOVER_PASS_LEAN_PENDING",
+  "data_sha256": "4614c938e17473199a4e8737af5a64b6edc26c3bca82d138c568c052457bb8b9",
+  "verifier_sha256": "3d389c06dc564fcc540a724baba9f109f786eac076c1590147a331a932b65e18",
+  "certificates_sha256": "ef68e2920dea66de9fb49fb72af38fde507afd6958763ab81b8ca451beaa37d9",
+  "geometry": {
+    "actual_tensor_coefficients": 512,
+    "actual_tight_slice_images": 15,
+    "actual_SEM_transports": 28,
+    "transport_coefficients": 14336,
+    "actual_stabilizer_maps": 12,
+    "stabilizer_tensor_cells": 6144,
+    "additional_profiles": 24,
+    "additional_FLAG_six_profiles": 78,
+    "prior_disjoint_profiles": 261,
+    "additional_full_output_profiles": 30,
+    "all_disjoint_profiles_excluded": 192,
+    "remaining_profiles": 117,
+    "additional_hard_profiles": 18,
+    "all_full_outside_frames": 168
+  },
+  "additional_profiles_excluded": 18,
+  "representative_profiles": [
+    21,
+    161,
+    168,
+    187
+  ],
+  "counters": {
+    "dag_nodes_checked": 59590,
+    "complete_RANK4_SIX_splits": 1482,
+    "original_full_domain_choices_checked": 72618,
+    "tree_nodes": 53933,
+    "MINOR_CONSTANT_ONE": 41242,
+    "LINEAR_TARGET": 12691,
+    "FULL384_CONSTANT_ONE": 336,
+    "full_polynomial_rounds": 1198,
+    "full_polynomial_rows": 1910358,
+    "full_affine_consequences": 8425,
+    "full_output_constant_one": 336,
+    "UPPER_DOMAIN_LIVE_CAP": 3754,
+    "full512_terminal_domains": 1,
+    "full512_rounds": 330,
+    "full512_tensor_equations": 168960,
+    "full512_affine_consequences": 4455,
+    "full512_frame_constant_one": 168,
+    "external_static_leaves_checked": 1,
+    "UPPER_DOMAIN_REGULAR_POINT_CAP": 84
+  },
+  "by_profile": [
+    {
+      "profile": 21,
+      "counters": {
+        "dag_nodes_checked": 15436,
+        "complete_RANK4_SIX_splits": 315,
+        "original_full_domain_choices_checked": 15435,
+        "tree_nodes": 14947,
+        "MINOR_CONSTANT_ONE": 7503,
+        "LINEAR_TARGET": 7444,
+        "FULL384_CONSTANT_ONE": 104,
+        "full_polynomial_rounds": 506,
+        "full_polynomial_rows": 821854,
+        "full_affine_consequences": 3873,
+        "full_output_constant_one": 104,
+        "UPPER_DOMAIN_LIVE_CAP": 70
+      }
+    },
+    {
+      "profile": 161,
+      "counters": {
+        "dag_nodes_checked": 3606,
+        "complete_RANK4_SIX_splits": 116,
+        "original_full_domain_choices_checked": 5684,
+        "tree_nodes": 2816,
+        "MINOR_CONSTANT_ONE": 2107,
+        "LINEAR_TARGET": 709,
+        "UPPER_DOMAIN_LIVE_CAP": 441,
+        "FULL384_CONSTANT_ONE": 232,
+        "full_polynomial_rounds": 692,
+        "full_polynomial_rows": 1088504,
+        "full_affine_consequences": 4552,
+        "full_output_constant_one": 232,
+        "full512_terminal_domains": 1,
+        "full512_rounds": 330,
+        "full512_tensor_equations": 168960,
+        "full512_affine_consequences": 4455,
+        "full512_frame_constant_one": 168,
+        "external_static_leaves_checked": 1
+      }
+    },
+    {
+      "profile": 168,
+      "counters": {
+        "dag_nodes_checked": 36893,
+        "complete_RANK4_SIX_splits": 973,
+        "original_full_domain_choices_checked": 47677,
+        "tree_nodes": 32825,
+        "LINEAR_TARGET": 2728,
+        "MINOR_CONSTANT_ONE": 30097,
+        "UPPER_DOMAIN_LIVE_CAP": 3053,
+        "UPPER_DOMAIN_REGULAR_POINT_CAP": 42
+      }
+    },
+    {
+      "profile": 187,
+      "counters": {
+        "dag_nodes_checked": 3655,
+        "complete_RANK4_SIX_splits": 78,
+        "original_full_domain_choices_checked": 3822,
+        "tree_nodes": 3345,
+        "MINOR_CONSTANT_ONE": 1535,
+        "LINEAR_TARGET": 1810,
+        "UPPER_DOMAIN_LIVE_CAP": 190,
+        "UPPER_DOMAIN_REGULAR_POINT_CAP": 42
+      }
+    }
+  ],
+  "complete_choice_maps_and_exact_DAG_contexts": true,
+  "all_full_lifts_zero_products_repeats_retained": true,
+  "all168_outside_frames_covered": true,
+  "SEM13_FLAG14_analytic_live_floors_and_REGinside9_explicit": true,
+  "ordinary_field": "F2",
+  "solver_calls": 0,
+  "formal_pending": true,
+  "whole_balanced_case_or_global_rank_claim": false,
+  "seconds": 1361.5602638598066
+}

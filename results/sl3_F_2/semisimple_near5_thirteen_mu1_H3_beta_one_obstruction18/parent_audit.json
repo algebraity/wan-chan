@@ -1,0 +1,182 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T19:18:35.043004+00:00",
+  "stopped_utc": "2026-10-15T19:19:58.031022+00:00",
+  "elapsed_s": 82.988035,
+  "mathematical_scope_reviewed": "Complete precise mu1 common selected H-line with beta(x)=1 impossible: repeatcap+D>=2 givesH3, full AHcircuit residualrank<=2, all31104localmodels/all1024Gx and2070912defectpassing literalpositive3minors; noAH_Wrank orPweightrestriction; genericH3core independentSEM12 FLAGoptimality; no globalrankclaim",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "300b6141f4b0bedb8bc1588a8b4d7e682a2c02eb031ac0ae9cf031debb1f57a3",
+    "verify.py": "525087b0a7aac5eb281e99fcf1e69747a08eae8debef38e82b17f22e5ecba960",
+    "independent_audit.py": "e409779f640c706bb4f6c4b26a0085a0e67368ab7f636544d04ed12b5abb0eba"
+  },
+  "primary": {
+    "status": "MU1_H3_BETA_ONE_FULL_CONTRACTION_OBSTRUCTION_PASS",
+    "data_sha256": "300b6141f4b0bedb8bc1588a8b4d7e682a2c02eb031ac0ae9cf031debb1f57a3",
+    "source_sha256": "525087b0a7aac5eb281e99fcf1e69747a08eae8debef38e82b17f22e5ecba960",
+    "minor_certificate_sha256": "e76f9f3069a663d244cd1bed1a6a102c664477026894186ea78a2fc22f32a7a5",
+    "positive_3minor_cases": 2070912,
+    "certificate_bytes": 4141824,
+    "all_local_models": 31104,
+    "all15_parameters_and1024selected_masks_complete": true,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 41.38356807292439
+  },
+  "independent": {
+    "status": "INDEPENDENT_MU1_H3_BETA_ONE_OBSTRUCTION_PASS",
+    "data_sha256": "300b6141f4b0bedb8bc1588a8b4d7e682a2c02eb031ac0ae9cf031debb1f57a3",
+    "primary_source_sha256": "525087b0a7aac5eb281e99fcf1e69747a08eae8debef38e82b17f22e5ecba960",
+    "certificate_sha256": "e76f9f3069a663d244cd1bed1a6a102c664477026894186ea78a2fc22f32a7a5",
+    "independent_source_sha256": "e409779f640c706bb4f6c4b26a0085a0e67368ab7f636544d04ed12b5abb0eba",
+    "actual_helper_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "previous_local_classification_peer_source_sha256": "6ca7aacb44521ed391fda0eb81d17577185f31005cbb7623ee4cd342d0f29425",
+    "all4_complete_families": [
+      {
+        "family": 0,
+        "core_indices": [
+          2016,
+          0,
+          900
+        ],
+        "first10": [
+          1,
+          1,
+          2,
+          2,
+          5,
+          5,
+          6,
+          6,
+          7,
+          7
+        ],
+        "counts": {
+          "complete_local_rankone_models": 7776,
+          "zero_g_masks_rejected_by_rank4_point_floor": 7776,
+          "selected_masks_failing_necessary_radical_defect": 7437120,
+          "positive_full_residual_3minors": 517728,
+          "assignments_failing_ordinary_slot_rank1": 24992
+        }
+      },
+      {
+        "family": 1,
+        "core_indices": [
+          2052,
+          0,
+          1600
+        ],
+        "first10": [
+          1,
+          1,
+          2,
+          2,
+          4,
+          4,
+          6,
+          6,
+          7,
+          7
+        ],
+        "counts": {
+          "complete_local_rankone_models": 7776,
+          "zero_g_masks_rejected_by_rank4_point_floor": 7776,
+          "selected_masks_failing_necessary_radical_defect": 7437120,
+          "positive_full_residual_3minors": 517728,
+          "assignments_failing_ordinary_slot_rank1": 24992
+        }
+      },
+      {
+        "family": 2,
+        "core_indices": [
+          2059,
+          0,
+          950
+        ],
+        "first10": [
+          1,
+          1,
+          2,
+          2,
+          4,
+          4,
+          5,
+          5,
+          7,
+          7
+        ],
+        "counts": {
+          "complete_local_rankone_models": 7776,
+          "zero_g_masks_rejected_by_rank4_point_floor": 7776,
+          "selected_masks_failing_necessary_radical_defect": 7437120,
+          "positive_full_residual_3minors": 517728,
+          "assignments_failing_ordinary_slot_rank1": 24992
+        }
+      },
+      {
+        "family": 3,
+        "core_indices": [
+          2061,
+          0,
+          1650
+        ],
+        "first10": [
+          1,
+          1,
+          2,
+          2,
+          4,
+          4,
+          5,
+          5,
+          6,
+          6
+        ],
+        "counts": {
+          "complete_local_rankone_models": 7776,
+          "zero_g_masks_rejected_by_rank4_point_floor": 7776,
+          "selected_masks_failing_necessary_radical_defect": 7437120,
+          "positive_full_residual_3minors": 517728,
+          "assignments_failing_ordinary_slot_rank1": 24992
+        }
+      }
+    ],
+    "counts": {
+      "exact_full147_affine_coefficient_vectors": 64,
+      "complete_local_rankone_models": 31104,
+      "zero_g_masks_rejected_by_rank4_point_floor": 31104,
+      "selected_masks_failing_necessary_radical_defect": 29748480,
+      "positive_full_residual_3minors": 2070912,
+      "assignments_failing_ordinary_slot_rank1": 99968
+    },
+    "all_four_times32768_parameter_assignments": true,
+    "all31104_times1024_G_masks": true,
+    "stream_bytes_consumed_exactly": 4141824,
+    "rank_one_factors_checked_by_literal_outer_product": true,
+    "all128_projected_presence_rank_sets_checked": true,
+    "all512_determinants_checked_by_cross_product": true,
+    "every_defect_passing_case_has_explicit_positive_full3minor": true,
+    "no_negative_Gaussian_rank_oracle": true,
+    "no_subject_verifier_import": true,
+    "no_P_size_or_AH_radical_rank_premise": true,
+    "generic_core_no_SEM12_FLAG_optimality_premise": true,
+    "full_composition_SEM12_and_repetition_ancestors_explicit": true,
+    "all_full_lifts_zeros_repeats_retained": true,
+    "primary_files_and_receipt_unchanged": true,
+    "formal_pending": true,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 41.35939945396967
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

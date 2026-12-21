@@ -1,0 +1,7 @@
+# Actual FLAG-four subcase verified
+
+The [full proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H10_J2_noncommuting_FLAG4_obstruction18/README.md) completed mathematical and source review, primary verification, unchanged replay, separate reconstruction and [final restored root replay](ROOT_REPLAY.md). The final root run started 2026-10-16T20:49:04.455547+00:00 and stopped 2026-10-16T20:49:36.608353+00:00 after 32.152816 seconds. Both complete semantic receipts matched; all sixteen frozen files and both historical receipts were restored and authenticated. The [parent receipt](parent_audit.json) records exact hashes and counts.
+
+The scope is the original binary mu-one I5/H10/G3 form with explicit selected-B thirteen-live, full first H rank six and restricted middle H rank four, six noncommuting J2 planes and FLAG source activity four. The calibration covers all168 actual source/FLAG pairs,624960 original source frames,8064 coupled tight quadruples and the same original G evaluation in the same C_G basis. Only the completed pure FLAG-nine/ten relation-map obstruction supplies a negative input; its three local proof seeds are explicitly authenticated.
+
+Whole-H10 composition, actual Lean assembly and production admission remain separate. No new CDCL run or clause was used in this finite analytic check. The certified ordinary binary tensor rank remains18–19; no global or extension-field rank result follows.

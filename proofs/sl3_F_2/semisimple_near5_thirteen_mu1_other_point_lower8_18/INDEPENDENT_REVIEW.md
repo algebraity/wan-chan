@@ -1,0 +1,9 @@
+# Independent review of the precise mu-one other-point lower eight
+
+The independent semantic and finite review passes. The exact statement is source A(x)=5, selected B radical-live thirteen and mu one imply other C(x)>=8. It leaves the own selected point B(x) unrestricted and proves nothing for mu zero or an unoriented near-five instance. The global interval remains 18–19; actual Lean composition and admission remain separate.
+
+The full-defect source explicitly proves that h=0 forces C(x)=5, P=11111 and identical opposite point supports I. The actual third contraction rules out weight four because every active A_I evaluates one at x. Thus the balanced ancestor receives precisely its established original support hypotheses, rather than an unsupported assertion that any two point-five families are balanced. That complete ancestor excludes this case.
+
+For h nonzero, the C=x slice has at least one active original P slot with A(x)=1 and at least one original H slot with nonzero B radical restriction. Both active opposite radical ranks are therefore positive. The actual rank-four slice defect excludes all C weights below six. The complete other-point-six and other-point-seven negatives then exclude six and seven, leaving exactly the claimed lower bound. Their source/selected/other mode conventions match this statement throughout.
+
+The independent checker imports no subject source. It checks all eight immediate frozen source/data pins and independently reconstructs all thirty-eight balanced/nonbalanced weight cases. It preserves the distinction between negative cases and the eleven necessary remaining weights eight through eighteen. Subject data, verifier and original verification receipt remain byte-identical. Separate audit source and receipt record the review. All original full factors, repeats and both zero-product orientations remain included; no solver, proof history or extension-field assertion enters.

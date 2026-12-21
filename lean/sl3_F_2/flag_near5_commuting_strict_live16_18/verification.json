@@ -1,0 +1,74 @@
+{
+  "status": "ACTUAL_FLAG_NEAR5_COMMUTING_STRICT_AND_OWN_LIVE16_LEAN_VERIFIED",
+  "verified_utc": "2026-10-15T13:59:38.395266+00:00",
+  "scope": "For every actual ordinary F2 decomposition with r<=18 and physical FLAG x, any factor family of point weight5 is strictly above the actual matrix rank at all nonzero y in W_x and its own W_x-live count is>=16. Zeros, repetitions and arbitrary full lifts retained; no supplied frame, minimum-six, nonzero, independent-normalization or catalogue premise.",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Code.lean": "64f44a129012e079208c4ed883e782078a5d49265fd6499e0538b2a13a8edc02",
+    "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Dependence.lean": "0acae86583363ee1ac19273f5c7c25ba95fd7d3bd7946ebebfaccdc18b7a04fa",
+    "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Main.lean": "9d1f6296a773a6fda3e478e8544bb4bf3e101022863acb8f571b72328d271079",
+    "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Paired.lean": "f600a2d0f6a519faeaf8a958daa9cedb952a3fca60c572b326d3031d8df8cb26",
+    "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Scalar.lean": "08ec9dfb050cf27a64fda6056ecc7199596ff5fcbe9fbdcf7f06f7b6377d02e4",
+    "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Strict.lean": "79418d921c54761690b48ed7bde889fa2433db4d5f0e29ce73207425d7eec16d",
+    "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Transport.lean": "2317e2d485996f049b915616c7aa76dc4c6117abf1bb1237cce9fc516178151f"
+  },
+  "compile_sources": [
+    "Code",
+    "Main",
+    "Paired",
+    "Scalar",
+    "Strict",
+    "Transport"
+  ],
+  "qualified_actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "qualified_generic_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_native_premises": 0,
+  "theorems": [
+    "Sl3Rank.Sl3.FlagStrict.five_commuting_strict",
+    "Sl3Rank.Sl3.FlagStrict.five_own_live_sixteen",
+    "Sl3Rank.Sl3.FlagStrict.five_strict_and_live_sixteen",
+    "Sl3Rank.Sl3.FlagStrict.quotient_sum_ge_fortytwo",
+    "Sl3Rank.Sl3.FlagStrict.codeLive_ge_eleven"
+  ],
+  "finite_method": "Same-D actual common five-frame, lower10 and remainder<=3 give strictness by tight-column independence. All thirteen complement quotient columns, including zero/repeated columns, have linear F2 parity. For each8common lines and8parityfunctions, strict paired floors rounded to the required parity sum>=42 (64 kernel-reduced checks). Every nonzero quotient column contributes4, so there are>=11; add the five live frame slots. Actual conjugations cover all21FLAGs.",
+  "inherited_frozen_verifications": [
+    "lean/sl3_F_2/flag_near5_high_profile18/verification.json",
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/verification.json",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/verification.json"
+  ],
+  "reproducer": "code/sl3_F_2/verify_flag_strict_live16_lean.py",
+  "fresh_compile_receipt": ".work/agent3/flag_strict_live16_fresh_source_replay/replay.json",
+  "production_admitted": false,
+  "global_tensor_rank_claim": null,
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_ACTUAL_FLAG_STRICT_AND_LIVE16_REPLAY_PASS",
+    "started_utc": "2026-10-15T13:59:42.838055+00:00",
+    "stopped_utc": "2026-10-15T13:59:59.005438+00:00",
+    "elapsed_seconds": 16.16739889420569,
+    "new_sources_compiled": 6,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 7,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "e3012e39a2ff9b6152ed0d9a84e000875c1ba4ce78d2727f4aecd3673487b2bd"
+}

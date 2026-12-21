@@ -1,0 +1,164 @@
+{
+  "status": "INDEPENDENT_COMPLETE_CLASSES1_2_26_LINE_AFFINE_AND_MINOR_PASS",
+  "data_sha256": "b8e9fab65e2acf19d2e440d4cd5cdbbae08086f63e17d07bdcd68f44d8dd2309",
+  "primary_verifier_sha256": "4fc8864d89fcccd88be716e4c5a91241149e46d6538c09ccede655c7454dbe6a",
+  "audit_sha256": "c227f8fe5affde0a86f1d800f9899d6559cb2ae546e9709837c6e3996082cc46",
+  "cases": [
+    {
+      "index": 1,
+      "line_inputs": [
+        2,
+        3,
+        5
+      ],
+      "single_mode_choices": 343,
+      "full_slot_domains_checked": 4459,
+      "capacity_histogram": {
+        "ALL_LINES_FAIL": 206,
+        "SURVIVES": 130,
+        "LIVE_CAPACITY": 7
+      },
+      "all_commonline_failures": 1648,
+      "near_slice_choices_omitted": [],
+      "capacity_survivors": 130,
+      "actual_orbit_first_lists": [
+        1,
+        7,
+        23,
+        39,
+        43,
+        50,
+        57,
+        58
+      ],
+      "ordered_pairs": 16900,
+      "negative_separator_pairs": 16164,
+      "generator_separator_pairings": 2131064,
+      "positive_pairs": 736,
+      "product_leaves": 196,
+      "pair_transport_witnesses": 736,
+      "minor_round_histogram": {
+        "1": 188,
+        "2": 2,
+        "3": 6
+      },
+      "actual_aut_cells": 1024,
+      "full_covector_identities": 1792,
+      "commonline_W_identities": 256,
+      "full_slot_domain_transport_equalities": 3380,
+      "affine_systems": 210,
+      "certified_pivot_rows": 14820,
+      "original_affine_rows": 38540,
+      "free_coordinate_units": 12458,
+      "minor_rounds": 210,
+      "minor_xors": 320,
+      "minor_mask_terms": 708,
+      "distinct_minor_polynomials_rebuilt": 652
+    },
+    {
+      "index": 2,
+      "line_inputs": [
+        2,
+        3,
+        4
+      ],
+      "single_mode_choices": 343,
+      "full_slot_domains_checked": 4459,
+      "capacity_histogram": {
+        "LIVE_CAPACITY": 343
+      },
+      "all_commonline_failures": 0,
+      "near_slice_choices_omitted": [],
+      "capacity_survivors": 0,
+      "actual_orbit_first_lists": [
+        2,
+        8,
+        12,
+        13,
+        21,
+        33,
+        36,
+        37
+      ],
+      "complete_single_mode_capacity_obstruction": true
+    },
+    {
+      "index": 26,
+      "line_inputs": [
+        2,
+        3,
+        4
+      ],
+      "single_mode_choices": 343,
+      "full_slot_domains_checked": 4459,
+      "capacity_histogram": {
+        "ALL_LINES_FAIL": 198,
+        "SURVIVES": 132,
+        "LIVE_CAPACITY": 13
+      },
+      "all_commonline_failures": 1584,
+      "near_slice_choices_omitted": [],
+      "capacity_survivors": 132,
+      "actual_orbit_first_lists": [
+        26,
+        44,
+        55,
+        56
+      ],
+      "ordered_pairs": 17424,
+      "negative_separator_pairs": 17384,
+      "generator_separator_pairings": 1494584,
+      "positive_pairs": 40,
+      "product_leaves": 10,
+      "pair_transport_witnesses": 40,
+      "minor_round_histogram": {
+        "1": 8,
+        "2": 2
+      },
+      "actual_aut_cells": 2048,
+      "full_covector_identities": 3584,
+      "commonline_W_identities": 512,
+      "full_slot_domain_transport_equalities": 6864,
+      "affine_systems": 12,
+      "certified_pivot_rows": 566,
+      "original_affine_rows": 1978,
+      "free_coordinate_units": 492,
+      "minor_rounds": 12,
+      "minor_xors": 28,
+      "minor_mask_terms": 76,
+      "distinct_minor_polynomials_rebuilt": 74
+    }
+  ],
+  "total_product_leaves": 206,
+  "complete_actual_first_lists": [
+    1,
+    2,
+    7,
+    8,
+    12,
+    13,
+    21,
+    23,
+    26,
+    33,
+    36,
+    37,
+    39,
+    43,
+    44,
+    50,
+    55,
+    56,
+    57,
+    58
+  ],
+  "full_covectors_and_affine_preimages_retained": true,
+  "near_constraints_not_inserted_into_domains": true,
+  "separate_boolean_monomial_representation": true,
+  "field_scope": "F2 only; Boolean squares explicit",
+  "primary_verifier_imported": false,
+  "formal_pending": true,
+  "solver_calls": 0,
+  "global_rank19_claim": false,
+  "seconds": 5.290590742835775
+}

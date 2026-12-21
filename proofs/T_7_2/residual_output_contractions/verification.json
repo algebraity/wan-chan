@@ -1,0 +1,41 @@
+{
+  "status": "ACTUAL_T7_RESIDUAL_OUTPUT_CONTRACTIONS_WITNESSES_PASSED",
+  "artifact_sha256": {
+    "proofs/T_7_2/residual_output_contractions/certificate.json": "ee4865fb1206544f476d741d7cedfae50a619386658aa7044ddd0ccfab0f09e1",
+    "proofs/T_7_2/residual_output_contractions/proof.md": "c0240838bf84d0075117df9058b532a77948a1b862531a77452f336989caf9d3",
+    "proofs/T_7_2/residual_output_contractions/verify.py": "94fa9667eed1afa2cf36de7bb92c22b74a9216ccc1feb9f0098fa1924a2cb67e",
+    "proofs/T_7_2/normalized_residual_support/certificate.json": "010942b19bcca92155696f50019203fa159c598d0d65846355b85e1c985888c8",
+    "code/T_7_2/output_union.py": "145cd05a707794c746ac668c07c6e4cf0e78b0906eaf54bdc1dcaa7f97641b24"
+  },
+  "actual_nonzero_output_queries": 127,
+  "actual_matrix_entries": 4572,
+  "two_order_inverse_entries": 7354,
+  "actual_minor_index_entries": 1346,
+  "actual_kernel_equations": 534,
+  "rank_distribution": {
+    "1": 1,
+    "2": 2,
+    "3": 4,
+    "4": 8,
+    "5": 48,
+    "6": 64
+  },
+  "additional_rank_six_queries": 59,
+  "group_combination_count": 15,
+  "group_rank_sum": 84,
+  "four_bit_dot_product_cases": 240,
+  "actual_output_linearity_cases": 1920,
+  "existing_flag_meaning_cases": 512,
+  "row_union_patterns": 32768,
+  "clauses": 3003,
+  "literals": 60060,
+  "new_variables": 0,
+  "canonical_mathematical_packet_sha256": "78d92a666eb0ec8711800e33857583d0c970105df39a8f0080d8ab3f8682575c",
+  "optional_candidate_exact_match": false,
+  "native_verification_only": true,
+  "rank_conclusion_claimed": false,
+  "command": [
+    "python3",
+    "proofs/T_7_2/residual_output_contractions/verify.py"
+  ]
+}

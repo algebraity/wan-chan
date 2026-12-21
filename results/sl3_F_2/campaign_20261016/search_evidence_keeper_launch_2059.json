@@ -1,0 +1,132 @@
+{
+  "status": "READ_ONLY_SEARCH_EVIDENCE_MEMFDS_RETAINED_METADATA_ONLY",
+  "started_utc": "2026-10-16T21:00:02.061406+00:00",
+  "keeper_process": {
+    "pid": 1136764,
+    "start_ticks": 197641493
+  },
+  "source_sha256": "17ddec9e6e658ab15a97a791ffb8a63d26e87254bbb932a277e15767aaf800ea",
+  "release_marker": "/hdd/math/sl3_tensor_rank/.work/sl3_F_2/release_search_evidence_keeper_20261016_2059",
+  "searches": [
+    {
+      "seed": 25,
+      "source_status": "/hdd/math/sl3_tensor_rank/results/sl3_F_2/tensor_cnf_tau/rank18_seed25_retained_20261016_2059/status.json",
+      "original_processes": {
+        "controller_pid": {
+          "pid": 1131931,
+          "start_ticks": 197631080
+        },
+        "solver_pid": {
+          "pid": 1132169,
+          "start_ticks": 197631344
+        },
+        "checker_pid": {
+          "pid": 1132168,
+          "start_ticks": 197631344
+        }
+      },
+      "source_launch_sha256": "796101e01753ce819bf90b111bce06f09273cc5c0a26d27b59d9a135783f2db3",
+      "files": {
+        "compressed_proof": {
+          "keeper_path": "/proc/1136764/fd/3",
+          "original_path": "/proc/1131931/fd/3",
+          "device": 1,
+          "inode": 760218,
+          "bytes_at_launch": 52024047,
+          "descriptor": 3,
+          "read_only": true
+        },
+        "authenticated_axioms": {
+          "keeper_path": "/proc/1136764/fd/4",
+          "original_path": "/proc/1131931/fd/4",
+          "device": 1,
+          "inode": 760219,
+          "bytes_at_launch": 78040933,
+          "descriptor": 4,
+          "read_only": true
+        },
+        "solver_log": {
+          "keeper_path": "/proc/1136764/fd/5",
+          "original_path": "/proc/1131931/fd/5",
+          "device": 1,
+          "inode": 760220,
+          "bytes_at_launch": 1256,
+          "descriptor": 5,
+          "read_only": true
+        },
+        "checker_log": {
+          "keeper_path": "/proc/1136764/fd/6",
+          "original_path": "/proc/1131931/fd/6",
+          "device": 1,
+          "inode": 760221,
+          "bytes_at_launch": 0,
+          "descriptor": 6,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "seed": 26,
+      "source_status": "/hdd/math/sl3_tensor_rank/results/sl3_F_2/tensor_cnf_tau/rank18_seed26_retained_20261016_2059/status.json",
+      "original_processes": {
+        "controller_pid": {
+          "pid": 1132707,
+          "start_ticks": 197632502
+        },
+        "solver_pid": {
+          "pid": 1132914,
+          "start_ticks": 197632735
+        },
+        "checker_pid": {
+          "pid": 1132913,
+          "start_ticks": 197632735
+        }
+      },
+      "source_launch_sha256": "9d1269d673603835bffd5859243dab435e4f2cc62ec051deaccddf3ac6646784",
+      "files": {
+        "compressed_proof": {
+          "keeper_path": "/proc/1136764/fd/7",
+          "original_path": "/proc/1132707/fd/3",
+          "device": 1,
+          "inode": 741114,
+          "bytes_at_launch": 70334691,
+          "descriptor": 7,
+          "read_only": true
+        },
+        "authenticated_axioms": {
+          "keeper_path": "/proc/1136764/fd/8",
+          "original_path": "/proc/1132707/fd/4",
+          "device": 1,
+          "inode": 741115,
+          "bytes_at_launch": 78040933,
+          "descriptor": 8,
+          "read_only": true
+        },
+        "solver_log": {
+          "keeper_path": "/proc/1136764/fd/9",
+          "original_path": "/proc/1132707/fd/5",
+          "device": 1,
+          "inode": 741116,
+          "bytes_at_launch": 1225,
+          "descriptor": 9,
+          "read_only": true
+        },
+        "checker_log": {
+          "keeper_path": "/proc/1136764/fd/10",
+          "original_path": "/proc/1132707/fd/6",
+          "device": 1,
+          "inode": 741117,
+          "bytes_at_launch": 0,
+          "descriptor": 10,
+          "read_only": true
+        }
+      }
+    }
+  ],
+  "proof_axiom_and_log_body_bytes_read": 0,
+  "body_bytes_written_or_copied": 0,
+  "original_capture_offsets_changed": false,
+  "controller_formula_hash_not_independently_rehashed": true,
+  "terminal_proof_validation_performed": false,
+  "global_rank_claim": null
+}

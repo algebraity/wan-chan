@@ -1,0 +1,5346 @@
+{
+  "scope": "Precise SEM13 nonzero mu1 cannot have both active opposite radical ranks1; no entire mu1 or globalrank conclusion",
+  "source_sha256": "713b1f5902c190a45a24e46d9b9a61e2667063ccc16cc595eb3a5ee3b01ca65c",
+  "immutable_dependencies": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_nonzero_relation_refinements18/data.json": "849d51bd0d340850e8a3424f32ce26584c448018f248af87f22b5d184a8c5861",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_nonzero_relation_refinements18/verify.py": "6b63e2261aaf0c04f87b8a291a85e5f3895de40603702bc48411ccc603ea8317",
+    "proofs/sl3_F_2/semisimple_minimal12_exclusion18/data.json": "025f19b00b5b435b6971731a37b054c4b029d7df14f17a0a60a13a1c7edc9945",
+    "proofs/sl3_F_2/semisimple_minimal12_exclusion18/verify.py": "77e204306c1af908e3ca1035d2dfb9b2da06bfa71440bd8b4a2babfd967df389",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_small_support18/data.json": "e4fddf21e71f38719601e2906dec467624ba6d908bd8c25902f5538668d8160c",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_small_support18/verify.py": "baec63b5f498c328e509b35940f75537366ce588ff19524b6b9b5ff852fcebbb",
+    "proofs/sl3_F_2/semisimple_avoiding_hyperplane_lower11_F2/data.json": "eb36258d0cb552511deb14c5a87e8d0e2927ff7ae9690738dd2933cde0c8d14e",
+    "proofs/sl3_F_2/semisimple_avoiding_hyperplane_lower11_F2/verify.py": "99c195aee7d2abf7979a57d6acaba76f926656e6ab7342d4e4c0bd7de22f5ddb",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_rank2_beta_zero18/data.json": "9f4e0af270f9780c44975e582dc001bb5ee39cee3c614167087fba4857bcfef6",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_rank2_beta_zero18/verify.py": "480bfa087a63b46e0b7404259780e5d3383d943820fc6d00b0d6aef4cf5a998c",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_zero_ten_obstruction18/data.json": "24036a4ede571384d15d3c0ce3e6ea6f6c7b1a2075d0efcbb88a2e2fecf96d96",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_zero_ten_obstruction18/verify.py": "8643bf996e7c890da2cee555fb6b89dc2043dacc7da0f917188c9b0d5c37c2be",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_one_obstruction18/data.json": "57b7611184fdda10638d594006c8c631612e94f70eb3486bb180cb91285d09bb",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_one_obstruction18/verify.py": "4afcea01281e08e4144ae1e977b2eba61dc7c5b2683e6c802e26e2b5316441d7",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_one_obstruction18/algebra.py": "7bf48bc56d9ae975cbe21bfb4f8ff4e89cbb9387fd1abe7ce19707c2e06439fa",
+    "proofs/sl3_F_2/pencil_capacity18/data.json": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788"
+  },
+  "all13_H_support_cases": [
+    {
+      "inside_H_support": 1,
+      "reason": "full_defect_rank_at_least2_requires_h_at_least3"
+    },
+    {
+      "inside_H_support": 2,
+      "reason": "full_defect_rank_at_least2_requires_h_at_least3"
+    },
+    {
+      "inside_H_support": 3,
+      "reason": "RETAIN_FOR_BETA_SPLIT"
+    },
+    {
+      "inside_H_support": 4,
+      "reason": "RETAIN_FOR_BETA_SPLIT"
+    },
+    {
+      "inside_H_support": 5,
+      "reason": "RETAIN_FOR_BETA_SPLIT"
+    },
+    {
+      "inside_H_support": 6,
+      "reason": "all_A_H_radicalzero_violates_global_SEM_live13"
+    },
+    {
+      "inside_H_support": 7,
+      "reason": "all_A_H_radicalzero_violates_global_SEM_live13"
+    },
+    {
+      "inside_H_support": 8,
+      "reason": "all_A_H_radicalzero_violates_global_SEM_live13"
+    },
+    {
+      "inside_H_support": 9,
+      "reason": "all_A_H_radicalzero_violates_global_SEM_live13"
+    },
+    {
+      "inside_H_support": 10,
+      "reason": "all_A_H_radicalzero_violates_global_SEM_live13"
+    },
+    {
+      "inside_H_support": 11,
+      "reason": "all_A_H_radicalzero_violates_global_SEM_live13"
+    },
+    {
+      "inside_H_support": 12,
+      "reason": "all_A_H_radicalzero_violates_global_SEM_live13"
+    },
+    {
+      "inside_H_support": 13,
+      "reason": "all_A_H_radicalzero_violates_global_SEM_live13"
+    }
+  ],
+  "all224_actual_rank_one_A_marker_forcings": [
+    {
+      "SEM_input": 63,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line": 2,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line": 2,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line": 3,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line": 2,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line": 2,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line": 3,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line": 2,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line": 12,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line": 3,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line": 3,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line": 6,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line": 10,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line": 2,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line": 3,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line": 5,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line": 9,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line": 15,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line": 1,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line": 2,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line": 4,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line": 7,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line": 8,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line": 11,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line": 13,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line": 14,
+      "outside_P_column_line_marker": 1,
+      "inside_H_column_line_marker": 0
+    }
+  ],
+  "all224_selected13_repetition_bounds": [
+    {
+      "SEM_input": 63,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        38,
+        69,
+        142
+      ],
+      "rank10_pencil": [
+        38,
+        203,
+        237
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 63,
+      "normal_on_W": 2,
+      "avoiding_hyperplane_basis3": [
+        25,
+        69,
+        142
+      ],
+      "rank10_pencil": [
+        25,
+        142,
+        151
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 63,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        38,
+        92,
+        142
+      ],
+      "rank10_pencil": [
+        38,
+        92,
+        122
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 63,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        25,
+        99,
+        142
+      ],
+      "rank10_pencil": [
+        25,
+        99,
+        122
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 63,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        38,
+        69,
+        151
+      ],
+      "rank10_pencil": [
+        38,
+        151,
+        177
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 63,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        25,
+        69,
+        168
+      ],
+      "rank10_pencil": [
+        25,
+        237,
+        244
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 63,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        38,
+        92,
+        151
+      ],
+      "rank10_pencil": [
+        38,
+        92,
+        122
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 63,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        25,
+        99,
+        168
+      ],
+      "rank10_pencil": [
+        25,
+        99,
+        122
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 64,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        1,
+        4,
+        128
+      ],
+      "rank10_pencil": [
+        5,
+        128,
+        133
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 64,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        4,
+        65,
+        128
+      ],
+      "rank10_pencil": [
+        65,
+        132,
+        197
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 64,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        1,
+        68,
+        128
+      ],
+      "rank10_pencil": [
+        68,
+        129,
+        197
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 64,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        5,
+        65,
+        128
+      ],
+      "rank10_pencil": [
+        5,
+        65,
+        68
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 64,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        1,
+        4,
+        192
+      ],
+      "rank10_pencil": [
+        5,
+        192,
+        197
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 64,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        4,
+        65,
+        129
+      ],
+      "rank10_pencil": [
+        65,
+        133,
+        196
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 64,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        1,
+        68,
+        132
+      ],
+      "rank10_pencil": [
+        68,
+        133,
+        193
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 64,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        5,
+        65,
+        129
+      ],
+      "rank10_pencil": [
+        5,
+        65,
+        68
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 66,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        1,
+        12,
+        130
+      ],
+      "rank10_pencil": [
+        13,
+        130,
+        143
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 66,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        12,
+        67,
+        130
+      ],
+      "rank10_pencil": [
+        67,
+        142,
+        205
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 66,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        1,
+        78,
+        130
+      ],
+      "rank10_pencil": [
+        78,
+        131,
+        205
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 66,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        13,
+        67,
+        130
+      ],
+      "rank10_pencil": [
+        13,
+        67,
+        78
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 66,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        1,
+        12,
+        192
+      ],
+      "rank10_pencil": [
+        13,
+        192,
+        205
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 66,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        12,
+        67,
+        131
+      ],
+      "rank10_pencil": [
+        67,
+        143,
+        204
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 66,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        1,
+        78,
+        142
+      ],
+      "rank10_pencil": [
+        78,
+        143,
+        193
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 66,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        13,
+        67,
+        131
+      ],
+      "rank10_pencil": [
+        13,
+        67,
+        78
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 72,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        3,
+        4,
+        128
+      ],
+      "rank10_pencil": [
+        7,
+        128,
+        135
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 72,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        4,
+        75,
+        128
+      ],
+      "rank10_pencil": [
+        75,
+        132,
+        207
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 72,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        3,
+        76,
+        128
+      ],
+      "rank10_pencil": [
+        76,
+        131,
+        207
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 72,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        7,
+        75,
+        128
+      ],
+      "rank10_pencil": [
+        7,
+        75,
+        76
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 72,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        3,
+        4,
+        200
+      ],
+      "rank10_pencil": [
+        7,
+        200,
+        207
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 72,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        4,
+        75,
+        131
+      ],
+      "rank10_pencil": [
+        75,
+        135,
+        204
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 72,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        3,
+        76,
+        132
+      ],
+      "rank10_pencil": [
+        76,
+        135,
+        203
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 72,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        7,
+        75,
+        131
+      ],
+      "rank10_pencil": [
+        7,
+        75,
+        76
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 74,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        12,
+        69,
+        129
+      ],
+      "rank10_pencil": [
+        73,
+        141,
+        196
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 74,
+      "normal_on_W": 2,
+      "avoiding_hyperplane_basis3": [
+        3,
+        69,
+        129
+      ],
+      "rank10_pencil": [
+        70,
+        129,
+        199
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 74,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        3,
+        12,
+        129
+      ],
+      "rank10_pencil": [
+        15,
+        130,
+        141
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 74,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        15,
+        70,
+        129
+      ],
+      "rank10_pencil": [
+        15,
+        70,
+        73
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 74,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        12,
+        69,
+        130
+      ],
+      "rank10_pencil": [
+        73,
+        142,
+        199
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 74,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        3,
+        69,
+        141
+      ],
+      "rank10_pencil": [
+        70,
+        141,
+        203
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 74,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        3,
+        12,
+        196
+      ],
+      "rank10_pencil": [
+        15,
+        199,
+        200
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 74,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        15,
+        70,
+        130
+      ],
+      "rank10_pencil": [
+        15,
+        70,
+        73
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 80,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        4,
+        33,
+        144
+      ],
+      "rank10_pencil": [
+        37,
+        144,
+        181
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 80,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        33,
+        84,
+        144
+      ],
+      "rank10_pencil": [
+        84,
+        177,
+        229
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 80,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        4,
+        113,
+        144
+      ],
+      "rank10_pencil": [
+        113,
+        148,
+        229
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 80,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        37,
+        84,
+        144
+      ],
+      "rank10_pencil": [
+        37,
+        84,
+        113
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 80,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        4,
+        33,
+        192
+      ],
+      "rank10_pencil": [
+        37,
+        192,
+        229
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 80,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        33,
+        84,
+        148
+      ],
+      "rank10_pencil": [
+        84,
+        181,
+        225
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 80,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        4,
+        113,
+        177
+      ],
+      "rank10_pencil": [
+        113,
+        181,
+        196
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 80,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        37,
+        84,
+        148
+      ],
+      "rank10_pencil": [
+        37,
+        84,
+        113
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 92,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        59,
+        88,
+        144
+      ],
+      "rank10_pencil": [
+        59,
+        88,
+        99
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 92,
+      "normal_on_W": 3,
+      "avoiding_hyperplane_basis3": [
+        63,
+        88,
+        144
+      ],
+      "rank10_pencil": [
+        63,
+        88,
+        103
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 92,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        4,
+        59,
+        144
+      ],
+      "rank10_pencil": [
+        59,
+        148,
+        175
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 92,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        4,
+        99,
+        144
+      ],
+      "rank10_pencil": [
+        103,
+        144,
+        247
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 92,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        59,
+        88,
+        148
+      ],
+      "rank10_pencil": [
+        59,
+        88,
+        99
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 92,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        63,
+        88,
+        148
+      ],
+      "rank10_pencil": [
+        63,
+        88,
+        103
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 92,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        4,
+        59,
+        200
+      ],
+      "rank10_pencil": [
+        59,
+        204,
+        247
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 92,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        4,
+        99,
+        171
+      ],
+      "rank10_pencil": [
+        103,
+        175,
+        200
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 96,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        1,
+        20,
+        128
+      ],
+      "rank10_pencil": [
+        21,
+        128,
+        149
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 96,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        20,
+        97,
+        128
+      ],
+      "rank10_pencil": [
+        97,
+        148,
+        245
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 96,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        1,
+        116,
+        128
+      ],
+      "rank10_pencil": [
+        116,
+        129,
+        245
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 96,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        21,
+        97,
+        128
+      ],
+      "rank10_pencil": [
+        21,
+        97,
+        116
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 96,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        1,
+        20,
+        224
+      ],
+      "rank10_pencil": [
+        21,
+        224,
+        245
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 96,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        20,
+        97,
+        129
+      ],
+      "rank10_pencil": [
+        97,
+        149,
+        244
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 96,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        1,
+        116,
+        148
+      ],
+      "rank10_pencil": [
+        116,
+        149,
+        225
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 96,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        21,
+        97,
+        129
+      ],
+      "rank10_pencil": [
+        21,
+        97,
+        116
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 99,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        62,
+        92,
+        130
+      ],
+      "rank10_pencil": [
+        62,
+        92,
+        98
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 99,
+      "normal_on_W": 2,
+      "avoiding_hyperplane_basis3": [
+        1,
+        92,
+        130
+      ],
+      "rank10_pencil": [
+        93,
+        130,
+        223
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 99,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        1,
+        62,
+        130
+      ],
+      "rank10_pencil": [
+        62,
+        131,
+        189
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 99,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        63,
+        93,
+        130
+      ],
+      "rank10_pencil": [
+        63,
+        93,
+        98
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 99,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        62,
+        92,
+        131
+      ],
+      "rank10_pencil": [
+        62,
+        92,
+        98
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 99,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        1,
+        92,
+        188
+      ],
+      "rank10_pencil": [
+        93,
+        189,
+        224
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 99,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        1,
+        62,
+        222
+      ],
+      "rank10_pencil": [
+        62,
+        223,
+        225
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 99,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        63,
+        93,
+        131
+      ],
+      "rank10_pencil": [
+        63,
+        93,
+        98
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 112,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        33,
+        69,
+        132
+      ],
+      "rank10_pencil": [
+        100,
+        165,
+        193
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 112,
+      "normal_on_W": 2,
+      "avoiding_hyperplane_basis3": [
+        20,
+        69,
+        132
+      ],
+      "rank10_pencil": [
+        81,
+        132,
+        213
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 112,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        20,
+        33,
+        132
+      ],
+      "rank10_pencil": [
+        53,
+        144,
+        165
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 112,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        53,
+        81,
+        132
+      ],
+      "rank10_pencil": [
+        53,
+        81,
+        100
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 112,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        33,
+        69,
+        144
+      ],
+      "rank10_pencil": [
+        100,
+        177,
+        213
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 112,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        20,
+        69,
+        165
+      ],
+      "rank10_pencil": [
+        81,
+        165,
+        244
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 112,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        20,
+        33,
+        193
+      ],
+      "rank10_pencil": [
+        53,
+        213,
+        224
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 112,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        53,
+        81,
+        144
+      ],
+      "rank10_pencil": [
+        53,
+        81,
+        100
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 128,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        8,
+        32,
+        64
+      ],
+      "rank10_pencil": [
+        40,
+        64,
+        104
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 128,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        32,
+        64,
+        136
+      ],
+      "rank10_pencil": [
+        96,
+        136,
+        232
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 128,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        8,
+        64,
+        160
+      ],
+      "rank10_pencil": [
+        72,
+        160,
+        232
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 128,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        40,
+        64,
+        136
+      ],
+      "rank10_pencil": [
+        40,
+        64,
+        104
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 128,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        8,
+        32,
+        192
+      ],
+      "rank10_pencil": [
+        40,
+        192,
+        232
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 128,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        32,
+        72,
+        136
+      ],
+      "rank10_pencil": [
+        104,
+        136,
+        224
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 128,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        8,
+        96,
+        160
+      ],
+      "rank10_pencil": [
+        104,
+        160,
+        200
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 128,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        40,
+        72,
+        136
+      ],
+      "rank10_pencil": [
+        40,
+        136,
+        160
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 129,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        10,
+        32,
+        64
+      ],
+      "rank10_pencil": [
+        42,
+        64,
+        106
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 129,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        32,
+        64,
+        139
+      ],
+      "rank10_pencil": [
+        96,
+        139,
+        235
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 129,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        10,
+        64,
+        161
+      ],
+      "rank10_pencil": [
+        74,
+        161,
+        235
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 129,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        42,
+        64,
+        139
+      ],
+      "rank10_pencil": [
+        42,
+        64,
+        106
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 129,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        10,
+        32,
+        193
+      ],
+      "rank10_pencil": [
+        42,
+        193,
+        235
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 129,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        32,
+        74,
+        139
+      ],
+      "rank10_pencil": [
+        106,
+        139,
+        225
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 129,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        10,
+        96,
+        161
+      ],
+      "rank10_pencil": [
+        106,
+        161,
+        203
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 129,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        42,
+        74,
+        139
+      ],
+      "rank10_pencil": [
+        42,
+        139,
+        161
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 130,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        8,
+        33,
+        66
+      ],
+      "rank10_pencil": [
+        41,
+        66,
+        107
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 130,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        33,
+        66,
+        138
+      ],
+      "rank10_pencil": [
+        99,
+        138,
+        233
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 130,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        8,
+        66,
+        163
+      ],
+      "rank10_pencil": [
+        74,
+        163,
+        233
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 130,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        41,
+        66,
+        138
+      ],
+      "rank10_pencil": [
+        41,
+        66,
+        107
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 130,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        8,
+        33,
+        192
+      ],
+      "rank10_pencil": [
+        41,
+        192,
+        233
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 130,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        33,
+        74,
+        138
+      ],
+      "rank10_pencil": [
+        107,
+        138,
+        225
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 130,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        8,
+        99,
+        163
+      ],
+      "rank10_pencil": [
+        107,
+        163,
+        200
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 130,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        41,
+        74,
+        138
+      ],
+      "rank10_pencil": [
+        41,
+        138,
+        163
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 131,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        10,
+        33,
+        66
+      ],
+      "rank10_pencil": [
+        43,
+        66,
+        105
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 131,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        33,
+        66,
+        137
+      ],
+      "rank10_pencil": [
+        99,
+        137,
+        234
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 131,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        10,
+        66,
+        162
+      ],
+      "rank10_pencil": [
+        72,
+        162,
+        234
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 131,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        43,
+        66,
+        137
+      ],
+      "rank10_pencil": [
+        43,
+        66,
+        105
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 131,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        10,
+        33,
+        193
+      ],
+      "rank10_pencil": [
+        43,
+        193,
+        234
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 131,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        33,
+        72,
+        137
+      ],
+      "rank10_pencil": [
+        105,
+        137,
+        224
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 131,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        10,
+        99,
+        162
+      ],
+      "rank10_pencil": [
+        105,
+        162,
+        203
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 131,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        43,
+        72,
+        137
+      ],
+      "rank10_pencil": [
+        43,
+        137,
+        162
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 132,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        8,
+        48,
+        64
+      ],
+      "rank10_pencil": [
+        56,
+        64,
+        120
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 132,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        48,
+        64,
+        140
+      ],
+      "rank10_pencil": [
+        112,
+        140,
+        252
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 132,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        8,
+        64,
+        180
+      ],
+      "rank10_pencil": [
+        72,
+        180,
+        252
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 132,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        56,
+        64,
+        140
+      ],
+      "rank10_pencil": [
+        56,
+        64,
+        120
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 132,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        8,
+        48,
+        196
+      ],
+      "rank10_pencil": [
+        56,
+        196,
+        252
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 132,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        48,
+        72,
+        140
+      ],
+      "rank10_pencil": [
+        120,
+        140,
+        244
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 132,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        8,
+        112,
+        180
+      ],
+      "rank10_pencil": [
+        120,
+        180,
+        204
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 132,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        56,
+        72,
+        140
+      ],
+      "rank10_pencil": [
+        56,
+        140,
+        180
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 142,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        55,
+        66,
+        134
+      ],
+      "rank10_pencil": [
+        55,
+        134,
+        177
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 142,
+      "normal_on_W": 3,
+      "avoiding_hyperplane_basis3": [
+        63,
+        66,
+        134
+      ],
+      "rank10_pencil": [
+        63,
+        134,
+        185
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 142,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        55,
+        74,
+        134
+      ],
+      "rank10_pencil": [
+        55,
+        74,
+        125
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 142,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        63,
+        74,
+        134
+      ],
+      "rank10_pencil": [
+        63,
+        134,
+        185
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 142,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        8,
+        55,
+        66
+      ],
+      "rank10_pencil": [
+        55,
+        74,
+        125
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 142,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        8,
+        66,
+        177
+      ],
+      "rank10_pencil": [
+        66,
+        185,
+        251
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 142,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        8,
+        55,
+        196
+      ],
+      "rank10_pencil": [
+        55,
+        204,
+        251
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 142,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        8,
+        117,
+        177
+      ],
+      "rank10_pencil": [
+        125,
+        185,
+        196
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 144,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        12,
+        32,
+        80
+      ],
+      "rank10_pencil": [
+        44,
+        80,
+        124
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 144,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        32,
+        80,
+        156
+      ],
+      "rank10_pencil": [
+        112,
+        156,
+        236
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 144,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        12,
+        80,
+        176
+      ],
+      "rank10_pencil": [
+        92,
+        176,
+        236
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 144,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        44,
+        80,
+        156
+      ],
+      "rank10_pencil": [
+        44,
+        80,
+        124
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 144,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        12,
+        32,
+        192
+      ],
+      "rank10_pencil": [
+        44,
+        192,
+        236
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 144,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        32,
+        92,
+        156
+      ],
+      "rank10_pencil": [
+        124,
+        156,
+        224
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 144,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        12,
+        112,
+        176
+      ],
+      "rank10_pencil": [
+        124,
+        176,
+        204
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 144,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        44,
+        92,
+        156
+      ],
+      "rank10_pencil": [
+        44,
+        156,
+        176
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 148,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        12,
+        48,
+        80
+      ],
+      "rank10_pencil": [
+        60,
+        80,
+        108
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 148,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        48,
+        80,
+        152
+      ],
+      "rank10_pencil": [
+        96,
+        152,
+        248
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 148,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        12,
+        80,
+        164
+      ],
+      "rank10_pencil": [
+        92,
+        164,
+        248
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 148,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        60,
+        80,
+        152
+      ],
+      "rank10_pencil": [
+        60,
+        80,
+        108
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 148,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        12,
+        48,
+        196
+      ],
+      "rank10_pencil": [
+        60,
+        196,
+        248
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 148,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        48,
+        92,
+        152
+      ],
+      "rank10_pencil": [
+        108,
+        152,
+        244
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 148,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        12,
+        96,
+        164
+      ],
+      "rank10_pencil": [
+        108,
+        164,
+        200
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 148,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        60,
+        92,
+        152
+      ],
+      "rank10_pencil": [
+        60,
+        152,
+        164
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 177,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        32,
+        79,
+        142
+      ],
+      "rank10_pencil": [
+        111,
+        174,
+        193
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 177,
+      "normal_on_W": 2,
+      "avoiding_hyperplane_basis3": [
+        31,
+        79,
+        142
+      ],
+      "rank10_pencil": [
+        31,
+        142,
+        145
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 177,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        32,
+        80,
+        142
+      ],
+      "rank10_pencil": [
+        80,
+        174,
+        254
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 177,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        31,
+        111,
+        142
+      ],
+      "rank10_pencil": [
+        31,
+        111,
+        112
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 177,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        31,
+        32,
+        79
+      ],
+      "rank10_pencil": [
+        31,
+        111,
+        112
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 177,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        63,
+        79,
+        145
+      ],
+      "rank10_pencil": [
+        63,
+        145,
+        174
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 177,
+      "normal_on_W": 12,
+      "avoiding_hyperplane_basis3": [
+        31,
+        32,
+        193
+      ],
+      "rank10_pencil": [
+        31,
+        225,
+        254
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 177,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        63,
+        80,
+        145
+      ],
+      "rank10_pencil": [
+        63,
+        145,
+        174
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 192,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        2,
+        16,
+        128
+      ],
+      "rank10_pencil": [
+        18,
+        128,
+        146
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 192,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        16,
+        66,
+        128
+      ],
+      "rank10_pencil": [
+        82,
+        144,
+        194
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 192,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        2,
+        80,
+        128
+      ],
+      "rank10_pencil": [
+        82,
+        130,
+        208
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 192,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        18,
+        66,
+        128
+      ],
+      "rank10_pencil": [
+        18,
+        128,
+        146
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 192,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        2,
+        16,
+        64
+      ],
+      "rank10_pencil": [
+        18,
+        64,
+        82
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 192,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        16,
+        64,
+        130
+      ],
+      "rank10_pencil": [
+        80,
+        146,
+        194
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 192,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        2,
+        64,
+        144
+      ],
+      "rank10_pencil": [
+        66,
+        146,
+        208
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 192,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        18,
+        64,
+        130
+      ],
+      "rank10_pencil": [
+        18,
+        64,
+        82
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 193,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        2,
+        48,
+        129
+      ],
+      "rank10_pencil": [
+        50,
+        129,
+        179
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 193,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        48,
+        66,
+        129
+      ],
+      "rank10_pencil": [
+        114,
+        177,
+        195
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 193,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        2,
+        112,
+        129
+      ],
+      "rank10_pencil": [
+        114,
+        131,
+        241
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 193,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        50,
+        66,
+        129
+      ],
+      "rank10_pencil": [
+        50,
+        129,
+        179
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 193,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        2,
+        48,
+        64
+      ],
+      "rank10_pencil": [
+        50,
+        64,
+        114
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 193,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        48,
+        64,
+        131
+      ],
+      "rank10_pencil": [
+        112,
+        179,
+        195
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 193,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        2,
+        64,
+        177
+      ],
+      "rank10_pencil": [
+        66,
+        179,
+        241
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 193,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        50,
+        64,
+        131
+      ],
+      "rank10_pencil": [
+        50,
+        64,
+        114
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 196,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        10,
+        16,
+        132
+      ],
+      "rank10_pencil": [
+        26,
+        132,
+        158
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 196,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        16,
+        74,
+        132
+      ],
+      "rank10_pencil": [
+        90,
+        148,
+        206
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 196,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        10,
+        80,
+        132
+      ],
+      "rank10_pencil": [
+        90,
+        142,
+        212
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 196,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        26,
+        74,
+        132
+      ],
+      "rank10_pencil": [
+        26,
+        132,
+        158
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 196,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        10,
+        16,
+        64
+      ],
+      "rank10_pencil": [
+        26,
+        64,
+        90
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 196,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        16,
+        64,
+        142
+      ],
+      "rank10_pencil": [
+        80,
+        158,
+        206
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 196,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        10,
+        64,
+        148
+      ],
+      "rank10_pencil": [
+        74,
+        158,
+        212
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 196,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        26,
+        64,
+        142
+      ],
+      "rank10_pencil": [
+        26,
+        64,
+        90
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 200,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        2,
+        20,
+        128
+      ],
+      "rank10_pencil": [
+        22,
+        128,
+        150
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 200,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        20,
+        74,
+        128
+      ],
+      "rank10_pencil": [
+        94,
+        148,
+        202
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 200,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        2,
+        92,
+        128
+      ],
+      "rank10_pencil": [
+        94,
+        130,
+        220
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 200,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        22,
+        74,
+        128
+      ],
+      "rank10_pencil": [
+        22,
+        128,
+        150
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 200,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        2,
+        20,
+        72
+      ],
+      "rank10_pencil": [
+        22,
+        72,
+        94
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 200,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        20,
+        72,
+        130
+      ],
+      "rank10_pencil": [
+        92,
+        150,
+        202
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 200,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        2,
+        72,
+        148
+      ],
+      "rank10_pencil": [
+        74,
+        150,
+        220
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 200,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        22,
+        72,
+        130
+      ],
+      "rank10_pencil": [
+        22,
+        72,
+        94
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 203,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        61,
+        72,
+        129
+      ],
+      "rank10_pencil": [
+        61,
+        201,
+        244
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 203,
+      "normal_on_W": 3,
+      "avoiding_hyperplane_basis3": [
+        63,
+        72,
+        129
+      ],
+      "rank10_pencil": [
+        63,
+        201,
+        246
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 203,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        2,
+        61,
+        129
+      ],
+      "rank10_pencil": [
+        61,
+        131,
+        190
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 203,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        2,
+        117,
+        129
+      ],
+      "rank10_pencil": [
+        119,
+        129,
+        246
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 203,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        2,
+        61,
+        72
+      ],
+      "rank10_pencil": [
+        61,
+        74,
+        119
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 203,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        2,
+        72,
+        188
+      ],
+      "rank10_pencil": [
+        72,
+        190,
+        246
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 203,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        61,
+        74,
+        131
+      ],
+      "rank10_pencil": [
+        61,
+        74,
+        119
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 203,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        63,
+        74,
+        131
+      ],
+      "rank10_pencil": [
+        63,
+        201,
+        246
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 204,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        20,
+        66,
+        132
+      ],
+      "rank10_pencil": [
+        86,
+        144,
+        198
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 204,
+      "normal_on_W": 3,
+      "avoiding_hyperplane_basis3": [
+        30,
+        66,
+        132
+      ],
+      "rank10_pencil": [
+        30,
+        132,
+        154
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 204,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        10,
+        20,
+        132
+      ],
+      "rank10_pencil": [
+        30,
+        132,
+        154
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 204,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        10,
+        86,
+        132
+      ],
+      "rank10_pencil": [
+        86,
+        142,
+        216
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 204,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        10,
+        20,
+        66
+      ],
+      "rank10_pencil": [
+        30,
+        72,
+        86
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 204,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        10,
+        66,
+        144
+      ],
+      "rank10_pencil": [
+        66,
+        154,
+        216
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 204,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        20,
+        72,
+        142
+      ],
+      "rank10_pencil": [
+        92,
+        154,
+        198
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 204,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        30,
+        72,
+        142
+      ],
+      "rank10_pencil": [
+        30,
+        72,
+        86
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 224,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        3,
+        16,
+        128
+      ],
+      "rank10_pencil": [
+        19,
+        128,
+        147
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 224,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        16,
+        99,
+        128
+      ],
+      "rank10_pencil": [
+        115,
+        144,
+        227
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 224,
+      "normal_on_W": 6,
+      "avoiding_hyperplane_basis3": [
+        3,
+        112,
+        128
+      ],
+      "rank10_pencil": [
+        115,
+        131,
+        240
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 224,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        19,
+        99,
+        128
+      ],
+      "rank10_pencil": [
+        19,
+        128,
+        147
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 224,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        3,
+        16,
+        96
+      ],
+      "rank10_pencil": [
+        19,
+        96,
+        115
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 224,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        16,
+        96,
+        131
+      ],
+      "rank10_pencil": [
+        112,
+        147,
+        227
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 224,
+      "normal_on_W": 10,
+      "avoiding_hyperplane_basis3": [
+        3,
+        96,
+        144
+      ],
+      "rank10_pencil": [
+        99,
+        147,
+        240
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 224,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        19,
+        96,
+        131
+      ],
+      "rank10_pencil": [
+        19,
+        96,
+        115
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 225,
+      "normal_on_W": 2,
+      "avoiding_hyperplane_basis3": [
+        3,
+        80,
+        129
+      ],
+      "rank10_pencil": [
+        83,
+        130,
+        209
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 225,
+      "normal_on_W": 3,
+      "avoiding_hyperplane_basis3": [
+        51,
+        80,
+        129
+      ],
+      "rank10_pencil": [
+        51,
+        129,
+        178
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 225,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        3,
+        48,
+        129
+      ],
+      "rank10_pencil": [
+        51,
+        129,
+        178
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 225,
+      "normal_on_W": 5,
+      "avoiding_hyperplane_basis3": [
+        48,
+        83,
+        129
+      ],
+      "rank10_pencil": [
+        83,
+        177,
+        226
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 225,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        3,
+        48,
+        80
+      ],
+      "rank10_pencil": [
+        51,
+        83,
+        96
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 225,
+      "normal_on_W": 9,
+      "avoiding_hyperplane_basis3": [
+        48,
+        80,
+        130
+      ],
+      "rank10_pencil": [
+        80,
+        178,
+        226
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 225,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        3,
+        96,
+        177
+      ],
+      "rank10_pencil": [
+        99,
+        178,
+        209
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 225,
+      "normal_on_W": 15,
+      "avoiding_hyperplane_basis3": [
+        51,
+        83,
+        130
+      ],
+      "rank10_pencil": [
+        51,
+        83,
+        96
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 244,
+      "normal_on_W": 1,
+      "avoiding_hyperplane_basis3": [
+        47,
+        79,
+        132
+      ],
+      "rank10_pencil": [
+        47,
+        203,
+        228
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 244,
+      "normal_on_W": 2,
+      "avoiding_hyperplane_basis3": [
+        16,
+        79,
+        132
+      ],
+      "rank10_pencil": [
+        95,
+        132,
+        219
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 244,
+      "normal_on_W": 4,
+      "avoiding_hyperplane_basis3": [
+        16,
+        47,
+        132
+      ],
+      "rank10_pencil": [
+        47,
+        148,
+        187
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 244,
+      "normal_on_W": 7,
+      "avoiding_hyperplane_basis3": [
+        63,
+        95,
+        132
+      ],
+      "rank10_pencil": [
+        63,
+        219,
+        228
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 244,
+      "normal_on_W": 8,
+      "avoiding_hyperplane_basis3": [
+        16,
+        47,
+        79
+      ],
+      "rank10_pencil": [
+        47,
+        95,
+        112
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 244,
+      "normal_on_W": 11,
+      "avoiding_hyperplane_basis3": [
+        63,
+        79,
+        148
+      ],
+      "rank10_pencil": [
+        63,
+        219,
+        228
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 244,
+      "normal_on_W": 13,
+      "avoiding_hyperplane_basis3": [
+        47,
+        95,
+        148
+      ],
+      "rank10_pencil": [
+        47,
+        95,
+        112
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    },
+    {
+      "SEM_input": 244,
+      "normal_on_W": 14,
+      "avoiding_hyperplane_basis3": [
+        16,
+        96,
+        171
+      ],
+      "rank10_pencil": [
+        96,
+        187,
+        219
+      ],
+      "selected_live13_repeated_covector_upper": 3
+    }
+  ],
+  "all6_selected_small_weight_cases": [
+    {
+      "h": 3,
+      "k": 4,
+      "reason": "positive_A_radical_rank_contradicts_tight4"
+    },
+    {
+      "h": 3,
+      "k": 5,
+      "reason": "positive_C_gives_defect_contradiction_else_reorient_exact_mu0_h5"
+    },
+    {
+      "h": 4,
+      "k": 4,
+      "reason": "positive_A_radical_rank_contradicts_tight4"
+    },
+    {
+      "h": 4,
+      "k": 5,
+      "reason": "positive_C_gives_defect_contradiction_else_reorient_exact_mu0_h5"
+    },
+    {
+      "h": 5,
+      "k": 4,
+      "reason": "positive_A_radical_rank_contradicts_tight4"
+    },
+    {
+      "h": 5,
+      "k": 5,
+      "reason": "positive_C_gives_defect_contradiction_else_reorient_exact_mu0_h5"
+    }
+  ],
+  "all_beta_zero_positive_rank_cases": [
+    {
+      "h": 3,
+      "g": 10,
+      "k": 6,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 4,
+      "reason": "minimal_five_double_W_full_D_then_first_kernel_action6"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 7,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 3,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 7,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 2,
+      "remaining_R": 3,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 7,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 1,
+      "remaining_R": 3,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 8,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 2,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 8,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 2,
+      "remaining_R": 2,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 8,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 3,
+      "remaining_R": 2,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 8,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 1,
+      "remaining_R": 2,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 8,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 2,
+      "remaining_R": 2,
+      "reason": "Alt3_two_plane_block_requires_three_outside_terms"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 8,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 1,
+      "remaining_R": 2,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 9,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 9,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 2,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 9,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 3,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 9,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 1,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 9,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 2,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 9,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 3,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 9,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 1,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 9,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 2,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 10,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 10,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 2,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 10,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 3,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 10,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 1,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 10,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 2,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 10,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 3,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 10,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 1,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 10,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 2,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 3,
+      "g": 10,
+      "k": 10,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 3,
+      "remaining_R": 0,
+      "reason": "local_H3_merge_then_exact23_times7_first_count_negative"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 6,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 3,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 7,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 2,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 7,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 2,
+      "remaining_R": 2,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 7,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 1,
+      "remaining_R": 2,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 8,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 8,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 2,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 8,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 3,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 8,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 1,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 8,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 2,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 8,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 1,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 9,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 9,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 2,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 9,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 3,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 9,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 1,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 9,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 2,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 9,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 3,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 9,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 1,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 4,
+      "g": 9,
+      "k": 9,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 2,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 6,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 2,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 7,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 7,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 2,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 7,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 1,
+      "remaining_R": 1,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 8,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 1,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 8,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 2,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 8,
+      "active_A_K_rank": 1,
+      "active_C_K_rank": 3,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 8,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 1,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 8,
+      "active_A_K_rank": 2,
+      "active_C_K_rank": 2,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    },
+    {
+      "h": 5,
+      "g": 8,
+      "k": 8,
+      "active_A_K_rank": 3,
+      "active_C_K_rank": 1,
+      "remaining_R": 0,
+      "reason": "kernel_volume_lower"
+    }
+  ],
+  "beta1_core_general_hypotheses": [
+    "I5_selected_B_radicalzero",
+    "H3_selected_B_same_beta_beta_x1",
+    "A_H_radicalzero",
+    "C_H_x1",
+    "G10_full_A_C_annx",
+    "actual_zero_slice_T_W_x_V"
+  ],
+  "beta1_core_does_not_use_outside_P_size": true,
+  "beta0_core_extra_outside_cancellation": "C_I=P*c and A_P=alpha with sum_P_B_I0",
+  "beta0_core_does_not_use_outside_P_size": true,
+  "small_k5_reorientation_is_oriented_mu0_h5_not_unrestricted_two_fives": true,
+  "all_full_original_lifts_retained": true,
+  "zero_and_repeated_full_factors_retained": true,
+  "uses_analytic_SEM12_live13": true,
+  "uses_global_lower18_after_precise_branch_hypotheses": false,
+  "point7_consequence_active_rank_pairs": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "new_solver_calls": 0,
+  "formal_pending": true,
+  "global_rank_claim": null,
+  "global_certified_interval": [
+    18,
+    19
+  ]
+}

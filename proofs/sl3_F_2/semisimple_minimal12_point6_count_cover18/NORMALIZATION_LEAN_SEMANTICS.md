@@ -1,0 +1,11 @@
+# Complete finite268-to40 original profile normalization
+
+`ProfileNormalization.lean` proves that every original ordered twelve-profile family whose histogram belongs to the literal268 count cover is equivalent to one of the40 exact ordered profile representatives. The transformation is one of twelve literal permutations of the fifteen nonzero types followed by one permutation of the original twelve slots. This source proves the finite reduction; realization by a physical full tensor automorphism is a separate subsequent theorem.
+
+All twelve type actions and their literal inverse actions are kernel checked as bijections. Every one of the268 input count rows has an explicit action and representative index. Lean checks that the complete source-row list equals the frozen literal268 list, and that each selected action sends its source multiplicities to the corresponding representative counts. A separate complete check identifies all40 representative counts with the multiplicities of their exact ordered twelve-profile families.
+
+The generic histogram transformation identity proves that applying a type permutation to an arbitrary ordered original family changes its multiplicities by the inverse type permutation. Thus the literal count witnesses apply to the actual original ordered family, with every repetition retained. The frozen fiber-permutation theorem then constructs one permutation matching the transformed family to the chosen ordered representative. No original slot is dropped, and no independent matching of the three factor families is introduced.
+
+The isolated fresh source gate passes231.034604 seconds. All six exact public gates are standard-three only; the three closed finite action/count checks use only propext. The source is compared byte-for-byte with the pinned exporter and both immutable diagnostic/query data inputs. Prior histogram, permutation and count-cover source/object/log bytes are authenticated and preserved. No solver, CNF, production change or new native premise is involved.
+
+The physical profile-action realization, arbitrary28 SEM-center transport, coupled pair representatives, remaining nonlinear/forced-zero leaves and whole SEM12 exclusion remain separate. The result is over the finite binary profile set and has no extension-field tensor-rank claim.

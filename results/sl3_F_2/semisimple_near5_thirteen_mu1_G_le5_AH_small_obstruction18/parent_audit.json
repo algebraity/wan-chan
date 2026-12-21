@@ -1,0 +1,58 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T16:46:36.311017+00:00",
+  "stopped_utc": "2026-10-16T16:46:50.141204+00:00",
+  "elapsed_s": 13.83018779498525,
+  "frozen_pins": {
+    "verify.py": "cb07518055b9d4e5413925562e6fbf38b6c9464da80241cdfd6eca2ab0000cf9",
+    "data.json": "243d92ce95699c3a31b6199c6ede7643f3ad9919741755c65db1dce192f7fc1f",
+    "README.md": "9005c47ddd8844319304082ff89ed153de6018ff6076e463d71f863036fca3b9",
+    "verification.json": "551009f4267ae4a88b1c6b355cf6643ea06bc3b3111848a7c24bab69de127a67",
+    "independent_audit.py": "f7f803d8a9042092624145b93af5e7c808c5158675408b04c73a0cbf33388cb4",
+    "independent_audit.json": "2ba76d7385135c16dfbaa6d9e8c860e7a827a9a41bbff091d80e22a0aa5c76dc",
+    "INDEPENDENT_REVIEW.md": "7a56d8aa394ffb4584e5836481765c53d00450ac518827c3abbe2da3515926e0",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COUNT_INDEPENDENT_PRECISE_MU1_G_AT_MOST5_FULL_AH_RANK_GE5_PASS",
+      "elapsed_s": 6.674809708958492,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "a3eb268dcd4a4f40d85a1bb3c9d42c2810c257c9ed55aca2bc8124928a0bd058"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "INDEPENDENT_COUNT_INDEPENDENT_G_LE5_FULL_AH_GE5_PASS",
+      "elapsed_s": 7.096817785874009,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "69f6bb06c5e2e5fdeead1af5548a456fa8fd703338f9ad948a0fd1224bec1583"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Count-independent precise ordinary binary mu1 original G<=5 implies rank(full original AH)>=5, every H and P, using only unconditional actual generated-space geometry and inherited intrinsic FIRST-W ordinary lower12; no completion13, H7 negative, wholeH8 or global claim.",
+  "finite_census": {
+    "actual_S4_domains": 11811,
+    "literal_actual_S4_coefficients": 1133856,
+    "actual_dimension6_positive_minors": 11469,
+    "J5_proper_span_witnesses": 312,
+    "J4_domains": 29,
+    "complete_J4_occupied_line_witnesses": 2166,
+    "actual_H1_reduced_coefficients": 196,
+    "original_support_count_controls": 2380,
+    "original_P_support_joins": 73780
+  },
+  "review_contribution_disclosure": "Root wrote the full proof specification and reviewed the source. Agent2 implemented the primary and Agent4 independently rederived physical domains and positive witnesses with separate explicit-matrix/high-pivot primitives; prior related contributions are disclosed in the separate report. Existing intrinsic lower12 is inherited and authenticated, not newly LRAT-checked or formally reproved.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "whole_H7_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

@@ -1,0 +1,9 @@
+This directory proves the complete projected nine-term obstruction in the independently reviewed [FLAG (5,4,5) argument](../../../../../../proofs/sl3_F_2/flag_near5_tight_four_obstruction18/README.md).
+
+`Main.nine_impossible` quantifies over arbitrary three families of nine vectors in F2^3. Its premises retain all three alternating pair-space containments, rank six of the first/third product span, nonzero and distinct first/third products, the zero triple tensor, and both paired physical point-floor conditions. It concludes False. The paired floors remain explicit hypotheses; this theorem alone is not yet the actual FLAG decomposition contradiction.
+
+The frozen selection bridge chooses one of the complete 6,202 lists using one common permutation of all three families. `Interpret` identifies the binary factors of each nonzero rank-one product uniquely. For 6,146 lists, `Point` checks eight proposed common restrictions and derives a violated point floor. For the remaining 56 lists, `Kernel` first covers every row of an arbitrary middle family by the displayed three kernel coordinates, then checks all 512 joint coordinate choices with a separating linear functional. Rank-deficient choices are included. No independence of the middle family is assumed.
+
+`Fast` and `FastKernel` prove that the compact Boolean checkers imply these field statements. Every finite check uses Lean kernel reduction (`decide +kernel`), with no native premise. The large lists are checked in 572 bounded chunks; the wrappers assemble them before `Checked.certificate_for` and `Main.nine_impossible`. The qualified axiom set is exactly `propext`, `Classical.choice`, and `Quot.sound`.
+
+`verification.json` freezes all 678 Lean sources and records the explicit scope. The previous actual pair-space bridge and the physical paired-weight binding are separate obligations. No stronger ordinary restriction rank or global tensor-rank claim follows from this directory alone.

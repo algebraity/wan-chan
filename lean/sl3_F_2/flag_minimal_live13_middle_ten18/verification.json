@@ -1,0 +1,45 @@
+{
+  "status": "ACTUAL_FLAG_MINIMUM_LIVE13_UPPER10_LEAN_VERIFIED",
+  "verified_utc": "2026-10-14T22:22:35.217068+00:00",
+  "scope": "Actual ordinary tau decompositions with r <= 18, all 21 FLAGs and all modes; two other point weights 5 imply selected point weight <= 10. Selected radical live 13 also implies own point <= 10.",
+  "theorems": [
+    "Sl3Rank.Sl3.FlagTen.two_fives_middle_upper_le18",
+    "Sl3Rank.Sl3.FlagTen.minimal_middle_upper_le18",
+    "Sl3Rank.Sl3.FlagTen.all_two_fives_upper"
+  ],
+  "qualified_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "axiom_count": 4,
+  "new_native_premises": 0,
+  "existing_native_premise": "Already admitted FLAG radical thirteen-live certificate; no new finite-classification premise.",
+  "proof_data": "proofs/sl3_F_2/flag_minimal_live13_middle_ten18/data.json",
+  "proof_data_sha256": "ef958372f5c7c78f8abb2e3ee78687cf3d4da003c669570087acd60b621a21c9",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/Common.lean": "76c7b3c2a37beaf12bd8053a136857ec9cf490dff6791b64f82e61e7dff5616e",
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/Frame.lean": "f83cdc10d96ef6027167f78551a5d945a68a6a8fd77c6f04f83f95ec47a70cc2",
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/Geometry.lean": "ccf289e3c186bbb65f45c49144951385276da7528744ba9b36c9f8964ab45c5d",
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/Inside.lean": "adc0a85a7459c94689bb0499037b4729e9fa11084cd59db0d2c7f1821fd37d51",
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/Main.lean": "79a79eb7a4d6991a5adb045221f44df33e217fb7b4158bb8b1f57c778f1039a2",
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/Opposites.lean": "b862fabbc3f03e60eb87895599fececac6f70e50dc4b5667c3c89ce62d2c515c",
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/Strict.lean": "fdaff8ad07bf9dfaa5e0e2ce3a2fdfb09ddda682ebf9ca32cde8609992a07494",
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/Tight.lean": "a6a777a25d5e40ef5d9d7975b9eb0309356481c061fa0d5e97867da8df4f19b9",
+    "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Dependence.lean": "0acae86583363ee1ac19273f5c7c25ba95fd7d3bd7946ebebfaccdc18b7a04fa"
+  },
+  "compile_logs": {
+    ".work/agent3/flag_ten_frame.log": "1f8dd6a593461c49c979efb885d1bd448f8d58158295105c2a7f8aac4588ea55",
+    ".work/agent3/flag_ten_common.log": "bc19919026f9e422fbbcb35f786fbeb414d25b73e320d37e2b43477ec7b2345b",
+    ".work/agent3/flag_ten_strict.log": "630e5e49187973344b6fc0e971477dfb2e6dde1ac720120ce341c355f4a3d5ad",
+    ".work/agent3/flag_ten_inside.log": "460cd09157f86390db488d71db1f9ad6cb603005198ba9dc0628d5ce070566fa",
+    ".work/agent3/flag_ten_geometry.log": "091e23605ed68f9d42c209aefa7712cf9d94a10a741140beadc265fa12d3a71a",
+    ".work/agent3/flag_ten_opposites.log": "ffe98f8e5453223ae41b92e2de20e12ed21c7a3d847a2d8e9c0f7de9f57b3395",
+    ".work/agent3/flag_ten_tight.log": "456505a7f11bdd39b3a254beb7f501a8a31d6e2042b10f5e968f57ca8145c805",
+    ".work/agent3/flag_ten_main.log": "8106ac128e790a04cb5425070cc06abcdacc865dc9fc43afc85a8d12ca19d2a8",
+    ".work/agent3/flag_strict_dependence.log": "ec2c36ea5073a17e03f9750e259790b8af49171a15236baa292233253eaa2ad8"
+  },
+  "lean_output": "'Sl3Rank.Sl3.FlagTen.two_fives_middle_upper_le18' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagTen.minimal_middle_upper_le18' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagTen.all_two_fives_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n",
+  "does_not_prove": "No lower-ten conclusion or exact-ten profile, no intrinsic restricted rank fourteen, no tensor rank nineteen, and no CNF admission claim."
+}

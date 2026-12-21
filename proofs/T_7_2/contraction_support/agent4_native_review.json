@@ -1,0 +1,92 @@
+{
+  "status": "INDEPENDENT_ACTUAL_FIELD_AND_LITERAL_CHECKS_PASSED",
+  "full_contractions": {
+    "certificate_sha256": "cc9fb7dd2b66ae5c0760747c6d888ffb03cdca506f427778bc90d55b5c9dccf1",
+    "input_masks": 127,
+    "output_masks": 127,
+    "two_order_inverse_entries": 19444,
+    "independent_actual_matrix_rank_checks": 254,
+    "input_threshold_distribution": {
+      "1": 1,
+      "2": 2,
+      "3": 4,
+      "4": 8,
+      "5": 16,
+      "6": 32,
+      "7": 64
+    },
+    "output_threshold_distribution": {
+      "1": 1,
+      "2": 2,
+      "3": 4,
+      "4": 8,
+      "5": 16,
+      "6": 32,
+      "7": 64
+    },
+    "top_output_delta_distribution": {}
+  },
+  "residual_contractions": {
+    "certificate_sha256": "010942b19bcca92155696f50019203fa159c598d0d65846355b85e1c985888c8",
+    "input_masks": 63,
+    "output_masks": 127,
+    "two_order_inverse_entries": 11382,
+    "independent_actual_matrix_rank_checks": 190,
+    "input_threshold_distribution": {
+      "2": 1,
+      "3": 2,
+      "4": 4,
+      "5": 8,
+      "6": 48
+    },
+    "output_threshold_distribution": {
+      "1": 1,
+      "2": 2,
+      "3": 4,
+      "4": 8,
+      "5": 48,
+      "6": 64
+    },
+    "top_output_delta_distribution": {
+      "0": 32,
+      "1": 32
+    }
+  },
+  "units": {
+    "certificate_sha256": "1d7633bfd9eaae2548f0b9471fd97bb4fca2ea7aeb9e4851e2908967632c1768",
+    "unit_records": 64,
+    "two_order_unit_identities": 128,
+    "actual_covector_and_inverse_vector_checks": 8192,
+    "actual_isotopy_product_pairs": 1048576
+  },
+  "scope": "Exact saved field identities and literal binding only. No solver packet or rank exclusion is certified by this native checker.",
+  "full_literals": {
+    "source_sha256": "933fc400bfe8501adc5cb80db09cc67b50df90ec099ab141589a89c52b2aa5de",
+    "certificate_sha256": "cc9fb7dd2b66ae5c0760747c6d888ffb03cdca506f427778bc90d55b5c9dccf1",
+    "literal_records": 254,
+    "inverse_row_transposes_matched": 254,
+    "complete_getter_parse": true,
+    "all_natural_index_defaults_checked": true
+  },
+  "unit_literals": {
+    "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+    "literal_inverse_masks": 64,
+    "literal_paired_masks": 64
+  },
+  "reviewed_artifact_sha256": {
+    "proofs/T_7_2/contraction_support/independent_verify.py": "319c5ccf615022351f093e7484f188cb648d45dbf7faca8120ea2ac5cc831986",
+    "proofs/T_7_2/contraction_support/proof.md": "a6911408c2b86682a34105a57467f738686529874402ae19b7020e7c16a2adae",
+    "proofs/T_7_2/normalized_residual_support/proof.md": "2d422e0408ac037ff7db49dc74e8208610b1f634bdf2bb3e8e1fe1700557ead0",
+    "proofs/T_7_2/bilateral_socle_normalization/proof.md": "78b4d8e3af464169bdd9420ca61da40c082d43ce7433a6e1bed987a32c27db80",
+    "proofs/T_7_2/contraction_support/certificate.json": "cc9fb7dd2b66ae5c0760747c6d888ffb03cdca506f427778bc90d55b5c9dccf1",
+    "proofs/T_7_2/normalized_residual_support/certificate.json": "010942b19bcca92155696f50019203fa159c598d0d65846355b85e1c985888c8",
+    "proofs/T_7_2/bilateral_socle_normalization/unit_table.json": "1d7633bfd9eaae2548f0b9471fd97bb4fca2ea7aeb9e4851e2908967632c1768",
+    "lean/T_7_2/contraction_support/Data.lean": "933fc400bfe8501adc5cb80db09cc67b50df90ec099ab141589a89c52b2aa5de",
+    "lean/T_7_2/bilateral_socle_normalization/Unit.lean": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06"
+  },
+  "independent_analytic_review": {
+    "bilateral_socle_normalization": "No unproved analytic inference identified in the reviewed mathematical proof; executable packet and complete compiler binding are separate.",
+    "full_contraction_support": "Actual active-term rank inequalities permit arbitrary natural term counts and independently quantified factors.",
+    "normalized_residual_support": "Actual residual tensor is 6x6x7; Schur determinant delta and normalized full-support shift are correctly scoped."
+  }
+}

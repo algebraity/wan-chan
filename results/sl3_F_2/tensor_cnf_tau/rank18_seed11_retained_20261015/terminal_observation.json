@@ -1,0 +1,29 @@
+{
+  "status": "DRIVER_REJECTED_CACHED_COUNTER_UPDATE",
+  "root_observed_utc": "2026-10-15T14:57:10.653959+00:00",
+  "first_controller_absence_observed_utc": "2026-10-15T14:54:22+00:00",
+  "terminal_time_interval_utc": [
+    "2026-10-15T14:53:34.964042+00:00",
+    "2026-10-15T14:54:22+00:00"
+  ],
+  "exact_stop_timestamp_available": false,
+  "last_accepted_epoch": 17,
+  "rejected_manifest_epoch": 18,
+  "error": "AssertionError at tensor_rank_search.py:97: existing auxiliary counter references rejected before leaf.add_packet; solver stopped in finally.",
+  "all_original_processes_absent": true,
+  "processes": {
+    "controller_pid": 55401,
+    "solver_pid": 55421,
+    "checker_pid": 55420
+  },
+  "tool_session": 1792,
+  "old_driver_sha256": "3d5337a1601cf24a4cefd35d7a010c4a43da26cad6bcb81cd403107567471942",
+  "mathematical_packet_invalid": false,
+  "stage18_was_appended": false,
+  "completed_UNSAT_certificate": false,
+  "full_tensor_SAT_witness": false,
+  "partial_capture_closed_by_exception_cleanup": true,
+  "learned_clauses_lost": true,
+  "original_stale_driver_status_archive": "results/sl3_F_2/tensor_cnf_tau/rank18_seed11_retained_20261015/driver_status_before_cached_counter_failure.json",
+  "global_rank_claim": null
+}

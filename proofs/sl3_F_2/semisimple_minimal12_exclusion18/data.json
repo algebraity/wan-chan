@@ -1,0 +1,1062 @@
+{
+  "scope": "analytic composition: ordinary r<=18 forces every SEM radical live>=13 in all modes, conditional on reviewed analytic FLAG-no5; formal pending",
+  "field": "F2",
+  "source_sha256": "77e204306c1af908e3ca1035d2dfb9b2da06bfa71440bd8b4a2babfd967df389",
+  "immutable_dependency_sha256": {
+    "proofs/sl3_F_2/minimal_restriction_live18/data.json": "d75ef3d7ddc71e3e4bb907d574323cb3b58ce861449105fe154fba7b61ed9482",
+    "proofs/sl3_F_2/minimal_restriction_live18/verify.py": "00080ccc5658cdcbb839114632b76437b84e8af8b4b48de9a76fb1ce31a63a1d",
+    "proofs/sl3_F_2/flag_near5_exclusion18/data.json": "a4e1d00f8f50ad2153c04d8d8a98f7b5010d235378aa936757ec51939eb3061d",
+    "proofs/sl3_F_2/flag_near5_exclusion18/verify.py": "7e17a1c657777074abfc4ec056ca75b584d6ff1dad62fee16c6f05a4b70a30ad",
+    "proofs/sl3_F_2/semisimple_minimal12_point_upper8_18/data.json": "82f19b45ae054c4ecdcf19a4c33f3502ff558fde6b8c7c8a4225b2403c0b9edd",
+    "proofs/sl3_F_2/semisimple_minimal12_point_upper8_18/verify.py": "554ebadbf79894fb7cbe8451049034552e83c652fb70890edb3507aa9227e125",
+    "proofs/sl3_F_2/semisimple_centralizer_rank12_witness/data.json": "4b105ed58784178136d74902167fbc4b146da1c88e1c09816d47db0dc238f9db",
+    "proofs/sl3_F_2/semisimple_centralizer_rank12_witness/verify.py": "165949ea64216bcc273f0204d19efe1a876626dc0fb247abba88fe4fd45c1b86",
+    "proofs/sl3_F_2/semisimple_minimal12_point5_obstruction18/data.json": "1a871a1143719f8969b2fd8502ebf0557a063a2ac7a6cbd04e0db41a5d085128",
+    "proofs/sl3_F_2/semisimple_minimal12_point5_obstruction18/verify.py": "c0c96dac2d19de1b9e6936af4163d7b69be337c589411541479076fbb483fdc7",
+    "proofs/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/data.json": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+    "proofs/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/verify.py": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+    "proofs/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/data.json": "148d846a802b7c785e683ab09d4653ff95b34b6b1bcf02d49ca4c015696f321c",
+    "proofs/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/verify.py": "5ea39dd5d17f83ff117a2492a52cc166c58b9d16e1a3492631600125bf6aa46d",
+    "proofs/sl3_F_2/semisimple_minimal12_tight4_obstruction18/data.json": "35b576438e273b056cec5ebc34c67633fabeb3ab0192f68942c1e82c4e6b701b",
+    "proofs/sl3_F_2/semisimple_minimal12_tight4_obstruction18/verify.py": "4447b24c0958d730da29d62b38d3c1aa5e20dc2cbc82d48d4fb47ff6447c8da6",
+    "proofs/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/proof.py": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+    "proofs/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/cover.json": "a1dc2d8b10a987d22da617663236d5a9de47048891e53be6996034fd9c9c9c94",
+    "proofs/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/local_W_positive_control.json": "20ada1b0215eb051584cdc1717dec1d12bc28f726aac2dd700a0e9b5a9c4766d",
+    "proofs/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/certificates_shard0.json": "2a0d335648adf1731f29092a934eb9dc6789e0ce34ea9dbe73836f2b346024b4",
+    "proofs/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/certificates_shard1.json": "8764d8bdc6aafbb9947a0d0172791ab9961e1bc7a92efa72fe83e457cfa27e40",
+    "proofs/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/certificates_shard2.json": "94698dea1c3960ff06971e3a3dfb55ff159389e0727b948934b429c4a553d4ac",
+    "proofs/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/certificates_shard3.json": "c0ec469420d1646c07374c8507a8f81e2e34b1c50045edbf5e94fd6b59598adf"
+  },
+  "inherited_ordinary_SEM_restriction_lower": 12,
+  "inherited_point_matrix_rank": 4,
+  "selected_point_weight_interval_if_live12": [
+    4,
+    8
+  ],
+  "all5_excluded_point_weight_cases": [
+    {
+      "selected_point_weight": 4,
+      "package": "semisimple_minimal12_tight4_obstruction18",
+      "ordinary_term_limit": 18,
+      "selected_radical_live_count": 12,
+      "excluded": true
+    },
+    {
+      "selected_point_weight": 5,
+      "package": "semisimple_minimal12_point5_obstruction18",
+      "ordinary_term_limit": 18,
+      "selected_radical_live_count": 12,
+      "excluded": true
+    },
+    {
+      "selected_point_weight": 6,
+      "package": "semisimple_minimal12_point6_minor_obstruction18",
+      "ordinary_term_limit": 18,
+      "selected_radical_live_count": 12,
+      "excluded": true
+    },
+    {
+      "selected_point_weight": 7,
+      "package": "semisimple_minimal12_point_seven_eight_obstruction18",
+      "ordinary_term_limit": 18,
+      "selected_radical_live_count": 12,
+      "excluded": true
+    },
+    {
+      "selected_point_weight": 8,
+      "package": "semisimple_minimal12_point_seven_eight_obstruction18",
+      "ordinary_term_limit": 18,
+      "selected_radical_live_count": 12,
+      "excluded": true
+    }
+  ],
+  "semantic_dependency_DAG": [
+    [
+      "inherited_SEM12_lower_and_point_rank4",
+      "selected_live_exact12_and_point_weight_at_least4"
+    ],
+    [
+      "analytic_FLAG_no5_master",
+      "selected_SEM12_point_upper8"
+    ],
+    [
+      "selected_live_exact12_and_point_weight_at_least4",
+      "exhaustive_point_weights4_to8"
+    ],
+    [
+      "selected_SEM12_point_upper8",
+      "exhaustive_point_weights4_to8"
+    ],
+    [
+      "point4_exclusion",
+      "selected_live12_impossible"
+    ],
+    [
+      "point5_exclusion",
+      "selected_live12_impossible"
+    ],
+    [
+      "point6_exclusion",
+      "selected_live12_impossible"
+    ],
+    [
+      "point7_exclusion",
+      "selected_live12_impossible"
+    ],
+    [
+      "point8_exclusion",
+      "selected_live12_impossible"
+    ],
+    [
+      "exhaustive_point_weights4_to8",
+      "selected_live12_impossible"
+    ],
+    [
+      "selected_live12_impossible",
+      "all_modes_SEM_live_at_least13"
+    ],
+    [
+      "inherited_SEM12_lower_and_point_rank4",
+      "all_modes_SEM_live_at_least13"
+    ]
+  ],
+  "all84_ownSEM_live13_instances": [
+    {
+      "SEM_input": 63,
+      "radical_basis": [
+        25,
+        38,
+        69,
+        142
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 63,
+      "radical_basis": [
+        25,
+        38,
+        69,
+        142
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 63,
+      "radical_basis": [
+        25,
+        38,
+        69,
+        142
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 64,
+      "radical_basis": [
+        1,
+        4,
+        64,
+        128
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 64,
+      "radical_basis": [
+        1,
+        4,
+        64,
+        128
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 64,
+      "radical_basis": [
+        1,
+        4,
+        64,
+        128
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 66,
+      "radical_basis": [
+        1,
+        12,
+        66,
+        130
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 66,
+      "radical_basis": [
+        1,
+        12,
+        66,
+        130
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 66,
+      "radical_basis": [
+        1,
+        12,
+        66,
+        130
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 72,
+      "radical_basis": [
+        3,
+        4,
+        72,
+        128
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 72,
+      "radical_basis": [
+        3,
+        4,
+        72,
+        128
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 72,
+      "radical_basis": [
+        3,
+        4,
+        72,
+        128
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 74,
+      "radical_basis": [
+        3,
+        12,
+        69,
+        129
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 74,
+      "radical_basis": [
+        3,
+        12,
+        69,
+        129
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 74,
+      "radical_basis": [
+        3,
+        12,
+        69,
+        129
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 80,
+      "radical_basis": [
+        4,
+        33,
+        80,
+        144
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 80,
+      "radical_basis": [
+        4,
+        33,
+        80,
+        144
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 80,
+      "radical_basis": [
+        4,
+        33,
+        80,
+        144
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 92,
+      "radical_basis": [
+        4,
+        59,
+        88,
+        144
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 92,
+      "radical_basis": [
+        4,
+        59,
+        88,
+        144
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 92,
+      "radical_basis": [
+        4,
+        59,
+        88,
+        144
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 96,
+      "radical_basis": [
+        1,
+        20,
+        96,
+        128
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 96,
+      "radical_basis": [
+        1,
+        20,
+        96,
+        128
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 96,
+      "radical_basis": [
+        1,
+        20,
+        96,
+        128
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 99,
+      "radical_basis": [
+        1,
+        62,
+        92,
+        130
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 99,
+      "radical_basis": [
+        1,
+        62,
+        92,
+        130
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 99,
+      "radical_basis": [
+        1,
+        62,
+        92,
+        130
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 112,
+      "radical_basis": [
+        20,
+        33,
+        69,
+        132
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 112,
+      "radical_basis": [
+        20,
+        33,
+        69,
+        132
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 112,
+      "radical_basis": [
+        20,
+        33,
+        69,
+        132
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 128,
+      "radical_basis": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 128,
+      "radical_basis": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 128,
+      "radical_basis": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 129,
+      "radical_basis": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 129,
+      "radical_basis": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 129,
+      "radical_basis": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 130,
+      "radical_basis": [
+        8,
+        33,
+        66,
+        130
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 130,
+      "radical_basis": [
+        8,
+        33,
+        66,
+        130
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 130,
+      "radical_basis": [
+        8,
+        33,
+        66,
+        130
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 131,
+      "radical_basis": [
+        10,
+        33,
+        66,
+        131
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 131,
+      "radical_basis": [
+        10,
+        33,
+        66,
+        131
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 131,
+      "radical_basis": [
+        10,
+        33,
+        66,
+        131
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 132,
+      "radical_basis": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 132,
+      "radical_basis": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 132,
+      "radical_basis": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 142,
+      "radical_basis": [
+        8,
+        55,
+        66,
+        134
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 142,
+      "radical_basis": [
+        8,
+        55,
+        66,
+        134
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 142,
+      "radical_basis": [
+        8,
+        55,
+        66,
+        134
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 144,
+      "radical_basis": [
+        12,
+        32,
+        80,
+        144
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 144,
+      "radical_basis": [
+        12,
+        32,
+        80,
+        144
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 144,
+      "radical_basis": [
+        12,
+        32,
+        80,
+        144
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 148,
+      "radical_basis": [
+        12,
+        48,
+        80,
+        148
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 148,
+      "radical_basis": [
+        12,
+        48,
+        80,
+        148
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 148,
+      "radical_basis": [
+        12,
+        48,
+        80,
+        148
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 177,
+      "radical_basis": [
+        31,
+        32,
+        79,
+        142
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 177,
+      "radical_basis": [
+        31,
+        32,
+        79,
+        142
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 177,
+      "radical_basis": [
+        31,
+        32,
+        79,
+        142
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 192,
+      "radical_basis": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 192,
+      "radical_basis": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 192,
+      "radical_basis": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 193,
+      "radical_basis": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 193,
+      "radical_basis": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 193,
+      "radical_basis": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 196,
+      "radical_basis": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 196,
+      "radical_basis": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 196,
+      "radical_basis": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 200,
+      "radical_basis": [
+        2,
+        20,
+        72,
+        128
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 200,
+      "radical_basis": [
+        2,
+        20,
+        72,
+        128
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 200,
+      "radical_basis": [
+        2,
+        20,
+        72,
+        128
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 203,
+      "radical_basis": [
+        2,
+        61,
+        72,
+        129
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 203,
+      "radical_basis": [
+        2,
+        61,
+        72,
+        129
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 203,
+      "radical_basis": [
+        2,
+        61,
+        72,
+        129
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 204,
+      "radical_basis": [
+        10,
+        20,
+        66,
+        132
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 204,
+      "radical_basis": [
+        10,
+        20,
+        66,
+        132
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 204,
+      "radical_basis": [
+        10,
+        20,
+        66,
+        132
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 224,
+      "radical_basis": [
+        3,
+        16,
+        96,
+        128
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 224,
+      "radical_basis": [
+        3,
+        16,
+        96,
+        128
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 224,
+      "radical_basis": [
+        3,
+        16,
+        96,
+        128
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 225,
+      "radical_basis": [
+        3,
+        48,
+        80,
+        129
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 225,
+      "radical_basis": [
+        3,
+        48,
+        80,
+        129
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 225,
+      "radical_basis": [
+        3,
+        48,
+        80,
+        129
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 244,
+      "radical_basis": [
+        16,
+        47,
+        79,
+        132
+      ],
+      "selected_mode": 0,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 244,
+      "radical_basis": [
+        16,
+        47,
+        79,
+        132
+      ],
+      "selected_mode": 1,
+      "necessary_live_lower": 13
+    },
+    {
+      "SEM_input": 244,
+      "radical_basis": [
+        16,
+        47,
+        79,
+        132
+      ],
+      "selected_mode": 2,
+      "necessary_live_lower": 13
+    }
+  ],
+  "sharp_ordinary_SEM_rank12_control_preserved": true,
+  "ordinary_SEM_restriction_rank13_claim": false,
+  "uses_analytic_FLAG_no5": true,
+  "FLAG_master_depends_on_this_closure": false,
+  "uses_global_minimum_six": false,
+  "solver_result_used_as_premise": false,
+  "new_solver_calls": 0,
+  "formal_composition_pending": true,
+  "global_rank19_claim": false,
+  "global_certified_interval": [
+    18,
+    19
+  ]
+}

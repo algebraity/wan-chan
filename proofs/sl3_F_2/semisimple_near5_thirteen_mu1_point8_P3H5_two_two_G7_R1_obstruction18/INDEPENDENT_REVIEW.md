@@ -1,0 +1,15 @@
+# Independent original-factor and actual-coordinate review
+
+The generic K7/R1 obstruction passes this separate review. The subject verifier was not imported or invoked. The audit uses the independent direct trace tensor helper from `sem12_three_FLAG4_obstruction18`, reconstructs all actual full covectors, and chooses descending annihilator and quotient bases distinct from the subject's physical bases.
+
+The complete original-factor argument is sound. Quotienting third W covectors by Gamma leaves exactly the same single original R term. In the 21 beta-in-Gamma cases, the actual full middle image is the beta line, so its full original B_R is beta over F2, with no hidden N component. The other 28 quotients have positive rank two and cannot be supplied by one original term. This is a full coefficient readout, not a restriction-to-W inference.
+
+At middle x the same seven original K terms supply the rank-two Ann(S) matrix. Its first image P2 is the kernel of restriction to U. A two-dimensional provided first-U image therefore raises the same provided first Ann(S) rank to four. Seven-term Sylvester bounds the same full original C_K span by five. This includes all full third lifts.
+
+The separate finite audit regenerates all 35 N planes, all 980 full S spaces and all 7,840 odd-c physical keys. At every retained universal geometry it independently reconstructs the three Gamma planes through beta and the full R-only image on T0, accounting for all 3,456 original physical cases. The 3,366 incompatible cases have actual coefficients at a full middle input annihilating beta; every subject separator is checked and an independent separator is constructed. In the remaining 90 cases, the audit recomputes the full third rank seven using a different first basis and directly checks each subject literal seven-by-seven minor. Subtracting the same single R term lowers rank by at most one, so the resulting K full third rank is at least six, contradicting its already proved full span upper five.
+
+All 14,336 actual simultaneous-transport coefficients are checked using the independent tensor. The inherited complete-schema dependency resolver is authenticated, every one of its 420 file pins is checked, and the 221-vertex/1,150-edge graph is independently sorted by Kahn's algorithm. Those vertices include ancillary provenance and are not all theorem premises.
+
+The independent audit completed in 12.295248549897224 seconds. Its source is `97f216d29409a114046f11bd85df0eca61c5661c2fe9d040ef2c394a327fe414`. The frozen subject source/data are unchanged. Zero and repeated restricted products, arbitrary full R first and third lifts, and invisible K lifts are retained. The proof assumes only the stated K7/R1 original-subset hypotheses inside the universal precise P3/H5 form. It does not assume selected B9 or an H point count, and its possible B9/H2 application still needs the complete original support bridge.
+
+This is a complete scoped analytic review. Whole selected-B9, whole P3/H5 and global rank-nineteen conclusions do not follow. Actual Lean composition and production admission remain pending; certified global ordinary rank bounds remain 18–19.

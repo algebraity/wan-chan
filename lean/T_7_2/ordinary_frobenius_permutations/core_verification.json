@@ -1,0 +1,96 @@
+{
+  "status": "CHECKED",
+  "started_utc": "2026-10-12T07:48:46.116353+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "targets": [
+    "T_7_2/ordinary_frobenius_permutations/Core.lean"
+  ],
+  "checks": [
+    {
+      "source": "lean/T_7_2/ordinary_frobenius_permutations/Core.lean",
+      "source_sha256": "c4e6be54ce407b02993d09d81cc3a5aebe13d9577c1d30199545f3b4f0631c17",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/frobenius_core_check_v2/olean/T_7_2/ordinary_frobenius_permutations/Core.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_frobenius_permutations/Core.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T07:48:47.135785+00:00",
+      "checked_utc": "2026-10-12T07:48:51.260009+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "4d6f04e01149b5f48d3586a85748530e00f888fc1127d70aa94dc87e103ae1b0",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_frobenius_permutations/Core.lean:69:61: warning: This simp argument is unused:\n  Nat.add_assoc\n\nHint: Omit it from the simp argument list.\n  [apply] simp [symmetricTensor, Nat.add_comm, Nat.add_left_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_frobenius_permutations/Core.lean:77:61: warning: This simp argument is unused:\n  Nat.add_assoc\n\nHint: Omit it from the simp argument list.\n  [apply] simp [symmetricTensor, Nat.add_comm, Nat.add_left_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_frobenius_permutations/Core.lean:85:61: warning: This simp argument is unused:\n  Nat.add_assoc\n\nHint: Omit it from the simp argument list.\n  [apply] simp [symmetricTensor, Nat.add_comm, Nat.add_left_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_frobenius_permutations/Core.lean:93:61: warning: This simp argument is unused:\n  Nat.add_assoc\n\nHint: Omit it from the simp argument list.\n  [apply] simp [symmetricTensor, Nat.add_comm, Nat.add_left_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_frobenius_permutations/Core.lean:101:61: warning: This simp argument is unused:\n  Nat.add_assoc\n\nHint: Omit it from the simp argument list.\n  [apply] simp [symmetricTensor, Nat.add_comm, Nat.add_left_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiT72.FrobeniusPermutations.reversal_involution' depends on axioms: [propext, Quot.sound]\n'TanukiT72.FrobeniusPermutations.reversal_injective' depends on axioms: [propext, Quot.sound]\n'TanukiT72.FrobeniusPermutations.actual_tensor_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.FrobeniusPermutations.coefficient_iff_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.FrobeniusPermutations.six_are_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.FrobeniusPermutations.all_permutations_listed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.FrobeniusPermutations.frobenius_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.FrobeniusPermutations.actual_coefficient_preservation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiT72.FrobeniusPermutations.actual_quotient_preservation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent3/T_7_2/frobenius_core_check_v2/olean/_verification_inputs/T_7_2/ordinary_frobenius_permutations/Core.json",
+      "inputs_before_compilation_sha256": "c3485467f4f0893b50fca69afbe0362907fe8bad84261ef822b7d486c81209d3",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/frobenius_core_check_v2/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/frobenius_core_check_v2/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+      "olean_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/frobenius_core_check_v2/olean/T_7_2/encoding_semantics/Quotient.olean",
+      "audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+      "audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+      "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+      "olean_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/frobenius_core_check_v2/olean/T_7_2/encoding_semantics/Masks.olean",
+      "audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+      "audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+      "exact_record_location": [
+        "checks",
+        2
+      ]
+    }
+  ],
+  "project_import_graph": {
+    "T_7_2/encoding_semantics/Quotient.lean": [],
+    "T_7_2/encoding_semantics/Masks.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/ordinary_frobenius_permutations/Core.lean": [
+      "T_7_2/encoding_semantics/Masks.lean"
+    ]
+  },
+  "all_project_sources_pinned_before_commands": {
+    "T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "T_7_2/encoding_semantics/Masks.lean": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+    "T_7_2/ordinary_frobenius_permutations/Core.lean": "c4e6be54ce407b02993d09d81cc3a5aebe13d9577c1d30199545f3b4f0631c17"
+  },
+  "scope": "Complete actual project import closure, source pins made before commands, fresh kernel checks or exact accepted source/object reuse, actual imported objects fixed before and rehashed after every new command. Numeric literal emission and solver conclusions remain separate.",
+  "stopped_utc": "2026-10-12T07:48:51.266103+00:00",
+  "project_source_count": 3,
+  "fresh_kernel_checks": 1,
+  "authenticated_reuse_count": 2,
+  "all_project_sources_and_objects_unchanged_at_completion": true
+}

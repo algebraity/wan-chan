@@ -1,0 +1,44 @@
+{
+  "rank": 18,
+  "start_var": 231829,
+  "variables": 377701,
+  "status": "PREPARED_NOT_ADMITTED",
+  "counts": {
+    "pencil_prefix": 539946,
+    "rank6_cluster_clauses": 1128,
+    "rank4_clauses": 147,
+    "mixed_clauses": 588,
+    "plane_live_gates_and_counters": 7728,
+    "plane_live_new_variables": 3864,
+    "plane_pair_clauses": 24,
+    "total_new_variables": 145872,
+    "total_new_clauses": 549561,
+    "rank4_clause_type": "binary threshold5 pairs",
+    "plane_clause_type": "individual positive threshold11 units"
+  },
+  "original_packet_sha256": "58dde40d6583fbbb44aa096563d55cda9ccfafc821336a7f34deb7a693c984d1",
+  "source_sha256": {
+    "code/sl3_F_2/shared_capacity18_stronger.py": "6b58306cd4469ad571e95d483d4dbebf1505734b6c5c76f5c7ba276f0c21bf41",
+    "code/sl3_F_2/shared_capacity18.py": "bb65c02b12865d9b3ade8e4f26088c288d1070d7d2747b4afae815541734fbd8",
+    "proofs/sl3_F_2/cross_mode_rank4_pairs19/README.md": "85f89088f637e96954d1e174567f984abe8dcc260e96b8ef66fa638e50a3e1b4",
+    "proofs/sl3_F_2/plane65_capacity11_19/README.md": "3c3526af14446264c1c9b44dab6daa3aff6fd6ddbd4aeba50c31244761c595a1"
+  },
+  "packet_sha256": "ec6967b7414839fc7adf47891abb3996aa62eb239176a58b73f38bd2decf764a",
+  "D19_control": {
+    "started_utc": "2026-10-13T21:04:04.578911+00:00",
+    "variables": 156279,
+    "clauses": 573768,
+    "cnf_sha256": "ee028f49727910ee91542f366b91cd564608a728adcd42b573525d514025f4ea",
+    "seed": 0,
+    "proof_storage": "anonymous RAM pipe; no proof file",
+    "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+    "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+    "solver_pid": 1297800,
+    "checker_pid": 1297799,
+    "stopped_utc": "2026-10-13T21:04:05.321003+00:00",
+    "elapsed_s": 0.71,
+    "solver_exit": 10,
+    "checker_exit": 1,
+    "status": "SAT_CNF_VERIFIED"
+  }
+}

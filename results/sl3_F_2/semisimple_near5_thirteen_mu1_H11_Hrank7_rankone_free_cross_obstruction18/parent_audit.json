@@ -1,0 +1,150 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T21:51:53.624129+00:00",
+  "stopped_utc": "2026-10-16T21:52:38.426771+00:00",
+  "elapsed_s": 44.80264061805792,
+  "frozen_pins": {
+    "README.md": "0ff045afe74f039e81743d9882cd5c6a91268c9c466461ba60f7437bf9c8f227",
+    "CALIBRATION_PLAN.md": "db11e60c20eaf5511af7aba2896ff71958451c0650b1e4deb50da9f4a59969b3",
+    "CERTIFICATE_COMPRESSION_PLAN.md": "82b2704f860cd6234b14ee762a30cf4b367c0587585495b88bb3c41d536e9c01",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "fcd1c6356209a8a946b8d8618b258d68ad9b3a66469e61b2e6aca66f72dccbf4",
+    "SECOND_MATHEMATICAL_REVIEW.md": "6d3f97f0a66dd5a4a8d35a9a7f8b98fe03dce09ab46576adc10fb85c8c29e5d1",
+    "INDEPENDENT_SOURCE_MATHEMATICAL_REVIEW.md": "b68116c14be7e454ac751c9f1905fc84b7f9342c854bf597bc266104dfc29a08",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "824dff51109f150e6e4983cb225d54cbec007324da9da32cd41b4249185517ff",
+    "arithmetic.py": "b489769b34323c517f89849af6468c410d0f504850d6e4376ae79dcf52ef98b7",
+    "linear.py": "5ec9235218e5dafb54cccd09ee21964e8fdfba0e827849a4aa4c5f56455e2dd8",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "completed_inputs.json": "90f82a859e378aa313d6cf86f0e3d01d3677611dc55c28d08f81bbc24b826d5b",
+    "verify.py": "448b557daaefee7914a377832bf5cbc679bd4c3b0d38593037ef4d675aa85ab8",
+    "PRE_FREEZE_SOURCE_REVIEW.json": "096fc32a38fc2c1db8db24bfd62386a13a4f1cffcb58d5aa1dc549eb037f6bbb",
+    "data.json": "42d66903f35f974387817028c74c45a0058ba871722ad43a92b5443f33437059",
+    "verification.json": "718ad2a4bdbe94bab0641eef46e27e9d197e4a979609b66837afeb9055ce10fe",
+    "ORDINARY_REPLAY.md": "84bf8d038c0fdd74ee7455b14c8d86d923592e78139c00e497ca6d5b2a5ff307",
+    "independent_geometry.py": "58cfba30786bf17e566070c538d5c0657db0d8ae420c60ae760f153feb8bf205",
+    "independent_provenance.py": "c91f4654fbc6b00e2fe3a669be4c6fe2608b50a6ab068dfa36acb14c8f851d5e",
+    "independent_rankfree.py": "daf7201c01880a30e2bc72d2a4c5da1642a0313bbf5bdd994ef393938d9af7f1",
+    "independent_audit.py": "b5565a0f924b7bbd8ba8d742ed24030f8c455869de8265997132fd3fbc3658c4",
+    "independent_audit.json": "8b0d8d1fe29f72900be66ca0ecf98734077e3f4c9b167add802b78c658d1e695",
+    "INDEPENDENT_REVIEW.md": "b2a82e04cf3d6dc85782d75bc35b39f42232ad7e62a712aadd1e95214bf664ba"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "FRESH_ORIGINAL_H11_AH7_RANKONE_FREE_CROSS_OBSTRUCTION_PASS",
+      "elapsed_s": 17.748193421866745,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "c0e83f51e12c3450f6d3c696b978dbbeb33c4ed4a7bc0ef08658c3ef4ab76442"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "SEPARATE_ORIGINAL_H11_AH7_RANKONE_FREE_CROSS_AUDIT_PASS",
+      "elapsed_s": 26.969294608803466,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "f35dab5cb98cc6f1e0170846f98a5626f74e3c627f597e349cda4f18fc8af349"
+    }
+  ],
+  "root_replay_helper_sha256": "725bd4d31a3c78b5be303311a565237f0957c3810e5c18e6dc6d458d63e29c68",
+  "peer_receipt_filename": "independent_audit.json",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "historical_primary_receipt_restored_before_peer": true,
+  "scope": "Precise ordinary binary original mu-one I5/H11/G2 with full H first rank seven and restricted H middle rank four, conditional on a containing full-CG plane Q whose actual cross image is rank-one-free. Any smaller-CG padding is only used when this stated containing-Q condition holds. Rank-one-present, whole H11, H12/H13, actual Lean assembly, production admission, global and extension-field rank remain separate.",
+  "finite_census": {
+    "exact_counts": {
+      "all_actual_Q": 2667,
+      "rankone_free_Q": 1820,
+      "rankone_present_controls": 847,
+      "all_domain_support_tests": 2491580,
+      "positive_capacity_failures": 2490746,
+      "positive_capacity_minors": 55904,
+      "surviving_supports": 834,
+      "proper_image_systems": 780,
+      "coefficient_row_XOR_certificates": 5460,
+      "coefficient_scalar_identities": 360360,
+      "unique_original_AH_maps": 54,
+      "full_original_G_product_checks": 102870,
+      "canonical_G_pairs": 528,
+      "ordered_G_pairs": 1056,
+      "radical_witnesses": 510,
+      "pair_witnesses": 18,
+      "original_P_H11_G2_supports": 2418,
+      "actual_SEM_sources": 28,
+      "physical_Q_incidences": 74676,
+      "physical_rankone_free_Q_incidences": 50960,
+      "tensor_transport_coefficients": 14336,
+      "full_dual_pairings": 57344,
+      "family_mode_coefficients": 3072,
+      "declared_JSON_vertices": 95,
+      "declared_edges": 224,
+      "declared_pins": 191
+    },
+    "separate_geometry": {
+      "domains": 2667,
+      "census": {
+        "(5, True)": 2,
+        "(6, False)": 7,
+        "(7, False)": 840,
+        "(7, True)": 1818
+      },
+      "support_tests": 2491580,
+      "capacity_failures": 2490746,
+      "published_positive_minor_pool_checks": 55904,
+      "exact_survivor_pairs": 834
+    },
+    "separate_membership_routes": {
+      "PROPER_IMAGE": 780,
+      "UNIQUE_ORIGINAL_AH": 54
+    },
+    "separate_physical_transports": {
+      "actual_sources": 28,
+      "physical_cross_bindings": 74676,
+      "physical_first_witness_bindings": 14784,
+      "direct_tensor_coefficients": 14336,
+      "full_dual_pairings": 57344,
+      "family_mode_coefficients": 3072
+    },
+    "provenance": {
+      "JSON_nodes": 95,
+      "full_edges": 224,
+      "direct_edges": 224,
+      "unique_pins": 191,
+      "resolved_alias_records": 110,
+      "paired_source_records": 5,
+      "both_Kahn_orders_complete": true,
+      "all_shortcut_edges_directly_redundant": true
+    }
+  },
+  "scope_flags": {
+    "precise_H11_AH7_rankone_free_containing_Q_excluded": true,
+    "rankone_present_cross_excluded": false,
+    "whole_H11_excluded": false,
+    "H12_H13_excluded": false,
+    "universal_smaller_CG_padding_availability_claim": false,
+    "actual_Lean_assembly_complete": false,
+    "production_admitted": false,
+    "intrinsic_tensor_rank_claim": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "precise_H11_AH7_rankone_free_containing_Q_excluded": true,
+  "rankone_present_cross_excluded": false,
+  "whole_H11_excluded": false,
+  "H12_H13_excluded": false,
+  "universal_smaller_CG_padding_availability_claim": false,
+  "actual_Lean_assembly_complete": false,
+  "intrinsic_tensor_rank_claim": false,
+  "metadata_normalization": {
+    "reason": "The initial scope flags used the reserved global_rank_claim key with boolean false. Rename that no-rank-result flag to intrinsic_tensor_rank_claim and preserve the canonical null global-rank field. No proof, source, counts, run, receipt or frozen pin changed.",
+    "raw_emitted_parent_sha256": "f3666a6806e464c7fed9a4331c2682cdada90899efbbdbb22e2a4db854008ee3",
+    "raw_emitted_parent_scratch": ".work/sl3_F_2/rankfree_final_root_metadata_as_emitted_20261016.json",
+    "normalized_utc": "2026-10-16T21:54:05.117334+00:00",
+    "mathematical_reexecution_required": false
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "status": "INDEPENDENT_AND_ROOT_COMPLETE_NEAR_LINE_STATIC_CERTIFICATES_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-14T23:17:44.275264+00:00",
+  "pins": {
+    "data.json": "abd9b77a585e086ff384444b4488c3f16319ee3fc56207d6a9e12f067f3f3fbf",
+    "verify.py": "0f6cee431142cd20161b2c1ac735c7558679d2ad5e9b834721f29dfffb73ebae",
+    "independent_audit.py": "ef1ccfc54849bf9bc591c21a5408e0b6f2d10b7257ca5950738d0e6d74148306"
+  },
+  "mathematical_argument_read_and_reviewed": true,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "d2fbc12a1117fda378a40eaeb8f1ff9a276e8a48caeaa53b7b5a566e76367716",
+  "phase": "independent_audit.py",
+  "primary": {
+    "status": "FINAL_TWO_MIDDLE10_NEAR_LINE_OBSTRUCTIONS_PASS",
+    "scope": "Only representatives0,10; no globalrankbound",
+    "data_sha256": "abd9b77a585e086ff384444b4488c3f16319ee3fc56207d6a9e12f067f3f3fbf",
+    "verifier_sha256": "0f6cee431142cd20161b2c1ac735c7558679d2ad5e9b834721f29dfffb73ebae",
+    "cases": [
+      {
+        "index": 0,
+        "near_slices": [
+          9,
+          10,
+          11,
+          13,
+          14,
+          15
+        ],
+        "complete_near_orientations": 64,
+        "base_capacity": 52,
+        "mode_capacity": 4,
+        "linear_negative_pairs": 896,
+        "separator_generator_checks": 76416,
+        "pair_orientations": 8,
+        "product_leaves": 32,
+        "minor_polynomials": 183456,
+        "minor_xor_identities": 32
+      },
+      {
+        "index": 10,
+        "near_slices": [
+          8,
+          9,
+          11,
+          12,
+          13,
+          15
+        ],
+        "complete_near_orientations": 64,
+        "base_capacity": 52,
+        "mode_capacity": 10,
+        "linear_negative_pairs": 128,
+        "separator_generator_checks": 8544,
+        "pair_orientations": 2
+      }
+    ],
+    "solver_calls": 0,
+    "seconds": 9.294974521035329
+  },
+  "independent": {
+    "status": "INDEPENDENT_COMPLETE_CLASSES0_10_NEAR_LINE_AND_MINOR_PASS",
+    "data_sha256": "abd9b77a585e086ff384444b4488c3f16319ee3fc56207d6a9e12f067f3f3fbf",
+    "primary_verifier_sha256": "0f6cee431142cd20161b2c1ac735c7558679d2ad5e9b834721f29dfffb73ebae",
+    "audit_sha256": "ef1ccfc54849bf9bc591c21a5408e0b6f2d10b7257ca5950738d0e6d74148306",
+    "cases": [
+      {
+        "index": 0,
+        "near_inputs": [
+          9,
+          10,
+          11,
+          13,
+          14,
+          15
+        ],
+        "complete_near_orientations": 64,
+        "line_inputs": [
+          2,
+          3,
+          5
+        ],
+        "base_capacity_orientations": 52,
+        "base_all_commonline_failures": 208,
+        "mode_line_tables": 20,
+        "line_all_commonline_failures": 3584,
+        "full_line_slot_domains": 89180,
+        "complete_zero_survivor_mode_orientations": 4,
+        "pair_orientations": 8,
+        "ordered_pair_leaves": 928,
+        "separator_generator_pairings": 76416,
+        "linear_negative_pairs": 896,
+        "product_leaves": 32,
+        "line_mode_capacity_histogram": {
+          "LIVE_CAPACITY": 6236,
+          "ALL_LINES_FAIL": 448,
+          "SURVIVES": 176
+        },
+        "minor_round_histogram": {
+          "1": 32
+        },
+        "affine_systems": 32,
+        "certified_pivot_rows": 1752,
+        "original_affine_rows": 6272,
+        "free_coordinate_units": 968,
+        "minor_rounds": 32,
+        "minor_xors": 32,
+        "minor_mask_terms": 32,
+        "distinct_minor_polynomials_rebuilt": 32,
+        "actual_orbit_first_lists": [
+          0,
+          6,
+          41,
+          52
+        ]
+      },
+      {
+        "index": 10,
+        "near_inputs": [
+          8,
+          9,
+          11,
+          12,
+          13,
+          15
+        ],
+        "complete_near_orientations": 64,
+        "line_inputs": [
+          2,
+          3,
+          5
+        ],
+        "base_capacity_orientations": 52,
+        "base_all_commonline_failures": 240,
+        "mode_line_tables": 14,
+        "line_all_commonline_failures": 1856,
+        "full_line_slot_domains": 62426,
+        "complete_zero_survivor_mode_orientations": 10,
+        "pair_orientations": 2,
+        "ordered_pair_leaves": 128,
+        "separator_generator_pairings": 8544,
+        "linear_negative_pairs": 128,
+        "line_mode_capacity_histogram": {
+          "LIVE_CAPACITY": 4514,
+          "FLAG_ACTIVITY_CAPACITY": 16,
+          "ALL_LINES_FAIL": 232,
+          "SURVIVES": 40
+        },
+        "minor_round_histogram": {},
+        "affine_systems": 0,
+        "certified_pivot_rows": 0,
+        "original_affine_rows": 0,
+        "free_coordinate_units": 0,
+        "minor_rounds": 0,
+        "minor_xors": 0,
+        "minor_mask_terms": 0,
+        "distinct_minor_polynomials_rebuilt": 0,
+        "actual_orbit_first_lists": [
+          10,
+          11,
+          24,
+          29,
+          34,
+          40,
+          46,
+          51
+        ]
+      }
+    ],
+    "actual_target_coefficients": 196,
+    "complete_actual_first_lists": [
+      0,
+      6,
+      10,
+      11,
+      24,
+      29,
+      34,
+      40,
+      41,
+      46,
+      51,
+      52
+    ],
+    "full_covector_extensions_and_affine_preimages_retained": true,
+    "all_common_outside_lines_retained": true,
+    "no_internal_pair_symmetry_reduction_used": true,
+    "separate_boolean_monomial_representation": true,
+    "field_scope": "F2 only; Boolean squares explicit",
+    "primary_verifier_imported": false,
+    "formal_pending": true,
+    "solver_calls": 0,
+    "global_rank19_claim": false,
+    "seconds": 25.56835383991711
+  },
+  "excluded_representatives": [
+    0,
+    10
+  ],
+  "transported_first_lists": [
+    0,
+    6,
+    10,
+    11,
+    24,
+    29,
+    34,
+    40,
+    41,
+    46,
+    51,
+    52
+  ],
+  "solver_calls": 0,
+  "previous_solver_outcomes_unchanged": true,
+  "retained_RAM_histories_untouched": true,
+  "all_full_factor_extensions_retained": true,
+  "complete_middle10_excluded": false,
+  "frozen_receipts_preserved": true,
+  "stopped_utc": "2026-10-14T23:18:19.471839+00:00",
+  "elapsed_s": 35.196499
+}

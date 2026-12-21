@@ -1,0 +1,61 @@
+{
+  "status": "UNCONDITIONAL_ORDINARY_RANK_LOWER_BOUND_SIXTEEN_VERIFIED",
+  "algebra": "T_7_2",
+  "field": 2,
+  "tensor": "truncated",
+  "tensor_dimensions": [
+    7,
+    7,
+    7
+  ],
+  "lower_bound": 16,
+  "upper_bound_separately_verified": 18,
+  "exact_rank_claimed": false,
+  "ordinary_independent_input_functional_families": true,
+  "arbitrary_outputs_zero_and_repeated_summands_allowed": true,
+  "all_natural_formula_lengths": true,
+  "lower_bound_uses_cdcl_or_external_rank_result": false,
+  "kernel_verification_started_utc": "2026-10-12T06:04:58.439278+00:00",
+  "kernel_verification_stopped_utc": "2026-10-12T06:05:17.904298+00:00",
+  "published_utc": "2026-10-12T06:11:57.594307+00:00",
+  "formal_release_project_source_count": 109,
+  "fresh_kernel_checks": 4,
+  "authenticated_original_compilation_reuses": 105,
+  "independent_binding_status": "INDEPENDENT_INTERNAL_T7_ORDINARY_LOWER16_RELEASE_BINDING_PASSED",
+  "reported_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "separate_rank17_search_snapshot": {
+    "record_path": "results/T_7_2/rank17/status.json",
+    "snapshot_updated_utc": "2026-10-12T06:11:21.641026+00:00",
+    "started_utc": "2026-10-12T04:36:58.460552+00:00",
+    "stopped_utc": null,
+    "status": "RUNNING",
+    "variables": 12352,
+    "clauses": 80440,
+    "applied_packet_count": 5,
+    "epoch_five_dimacs_sha256": "ca0675c297470518d8c9900257fae94735fd18ec2a903def767ed0e318b35629",
+    "conclusion": "No SAT/UNSAT result; this search is not a premise of the lower bound."
+  },
+  "artifact_sha256": {
+    "results/T_7_2/rank_16_lower_bound/result.md": "cd9c36248449d6872007d3246ecedd77e38bcbcbf1922083f0c9ea8b0c909c14",
+    "results/T_7_2/rank_16_lower_bound/formal_verification.json": "cbcddabdf4c007a7b8171f0603a226c8bbf58e78765d69f8a7520b2887d595c3",
+    "proofs/T_7_2/rank_16_lower_bound/proof.md": "f1486e14e421e09890075eea4e275e93311607c946ccd7e3da3ffc0e127ae90a",
+    "proofs/T_7_2/rank_16_lower_bound/certificate.json": "33399dadc722527f849035a63260bec8576414089e7127905fdf3813a582a19c",
+    "proofs/T_7_2/rank_16_lower_bound/edge_containment.md": "d03e742803bfa6e78d7bbb4777647cfd0385074f924be3b79dca9d55a9928e42",
+    "proofs/T_7_2/rank_16_lower_bound/edge_coordinates.json": "62a2aa062bf6b81850e717df524e514df027ce0b0e918c8fc6c1a3faf10a90cb",
+    "proofs/T_7_2/rank_16_lower_bound/agent4_formal_binding.json": "99b77aafb861cac7640c8b349c4db38f82d03eaa63395637e7cd415477770463",
+    "proofs/T_7_2/rank_16_lower_bound/agent4_formal_review.md": "b5c16c5147547de0b0f5c8e260d803b75bafb0f936a3c618953a2e3b307922ec",
+    "proofs/T_7_2/rank_16_lower_bound/agent4_native_binding.json": "2ae2ad3f7f6f276a7cfc5b528f2bfa5e599edfbc8909cfd61ae00367ac24a95d",
+    "proofs/T_7_2/rank_16_lower_bound/verify_formal_bindings.py": "56092356a81f7b90b86b187855c94a6533ddd194fddd15da4736629c2abe2b62",
+    "proofs/T_7_2/rank_16_lower_bound/verify_lean_literals.py": "9cf5cc312de751163a533d719f6287ffffd984072c7f34cdd53b6f70781f707a",
+    "lean/T_7_2/rank_16_lower_bound/Complete.lean": "49bf4597fb2ba99dd3e2fe54717585b1c1c12e050451472d0ef736d213ecc60e",
+    "lean/T_7_2/rank_16_lower_bound/EndpointTypes.lean": "1d43b791a7c8c5b576d01402b75877ed046b56753c6beab38dd2e00a86f88517",
+    "lean/T_7_2/rank_16_lower_bound/semantics.md": "a56d09ab7aa7f38378abd225d6a1f26db82c999dd5c28fe004d481e745fffab6",
+    "lean/T_7_2/rank_16_lower_bound/reproduce.md": "3c7fdbbd1d01b225f7f03e330ea59ae36a92d7e62db1b266c9c41db7da539b79",
+    "lean/T_7_2/rank_16_lower_bound/formal_verification.json": "b4dda8cb0393b971503e2b3219dc50d0acc7a0c64d244367493d2f62e54a92dd",
+    "lean/T_7_2/rank_16_lower_bound/endpoint_types_verification.json": "efc6ef6c528e0233bbdfcfeb83bf8bcee1c831649733fdcb830847346ef86907"
+  }
+}

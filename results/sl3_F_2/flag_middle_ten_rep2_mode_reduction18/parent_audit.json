@@ -1,0 +1,66 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T17:14:57.873259+00:00",
+  "stopped_utc": "2026-10-15T17:15:05.097718+00:00",
+  "elapsed_s": 7.224481,
+  "mathematical_scope_reviewed": "Whole FLAG middle-ten representative2: all343 actual full-domain choices,315 linear separators plus28 live capacities below11; no global rank claim",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "64d7c51f6260d4d8bf879c044656b02959193d63f574d570f40c40a2d8348056",
+    "verify.py": "ad444f11247cbc27432dc9d881fdb9cb9beef32ed9b730ecbf8e8ea3f578890c",
+    "independent_audit.py": "adcbfa4a702b21d166bf5ca5e1b32b93e5343c8577323e0db7dd367f6aefa09b"
+  },
+  "primary": {
+    "status": "REP2_ALL343_MODES_315_LINEAR_28_INSIDE_LIVE_CAPACITY_PASS",
+    "data_sha256": "64d7c51f6260d4d8bf879c044656b02959193d63f574d570f40c40a2d8348056",
+    "source_sha256": "ad444f11247cbc27432dc9d881fdb9cb9beef32ed9b730ecbf8e8ea3f578890c",
+    "single_mode_choices": 343,
+    "LINEAR_SEPARATOR": 315,
+    "INSIDE_LIVE_CAPACITY": 28,
+    "other_mode_unrestricted_Annx7": true,
+    "inside_W_live_lower": 11,
+    "residual_inside_live_cap_upper": 10,
+    "inside_live_capacity_histogram": {
+      "7": 4,
+      "9": 12,
+      "10": 12
+    },
+    "whole_rep2_excluded": true,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 2.1699022920802236
+  },
+  "independent": {
+    "status": "INDEPENDENT_REP2_ALL343_MODES_315_FULL_LINEAR_DUALS_AND28_LIVE_CAPS_PASS",
+    "data_sha256": "64d7c51f6260d4d8bf879c044656b02959193d63f574d570f40c40a2d8348056",
+    "primary_source_sha256": "ad444f11247cbc27432dc9d881fdb9cb9beef32ed9b730ecbf8e8ea3f578890c",
+    "independent_source_sha256": "adcbfa4a702b21d166bf5ca5e1b32b93e5343c8577323e0db7dd367f6aefa09b",
+    "complete_mode_choices": 343,
+    "full_slot_domain_sets": 4459,
+    "unrestricted_other_mode_dimension": 7,
+    "linear_separators": 315,
+    "literal_generator_pairings": 77161,
+    "inside_live_capacity_cases": 28,
+    "inside_live_capacity_histogram": {
+      "7": 4,
+      "9": 12,
+      "10": 12
+    },
+    "required_inside_live": 11,
+    "whole_rep2_excluded": true,
+    "other_representatives_excluded_here": false,
+    "full_lifts_zeros_repeats_retained": true,
+    "primary_normal_roundtrip_pass": true,
+    "primary_receipt_unchanged": true,
+    "solver_calls": 0,
+    "global_rank_claim": null,
+    "seconds": 4.67977874702774
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

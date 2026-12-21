@@ -1,0 +1,38 @@
+{
+  "status": "ACTUAL_FLAG_SIX_COMMON_LINES_SUPPORT_AND_PARITY_LEAN_VERIFIED",
+  "verified_utc": "2026-10-14T23:04:45.070695+00:00",
+  "theorems": [
+    "Sl3Rank.Sl3.FlagSlack.six_ranks_and_supports",
+    "Sl3Rank.Sl3.FlagSlack.six_line_witnesses",
+    "Sl3Rank.Sl3.FlagSlack.six_line_masks"
+  ],
+  "scope": "Actual ordinary tau decompositions r <= 18, any of the21 frozen FlagRec radical bases. The selected family has point weight6; both opposite active restrictions have rank1, nonzero line witnesses, supports>=2 and even intersection in F2. Any selected mode follows by applying actual tensor symmetry.",
+  "qualified_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "axiom_count": 4,
+  "new_native_premises": 0,
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_slack_lines18/Counts.lean": "6ceebb7f7354233666d8dca8dae806c4545daa933155378d005dde6d6a80144e",
+    "lean/sl3_F_2/flag_slack_lines18/Geometry.lean": "6a285227bdff6c8b5fccc4fda1017584ebb2d6af9a02b473893eeab97b9d3bdb",
+    "lean/sl3_F_2/flag_slack_lines18/Lines.lean": "a3914e36305c8f9b9bf295d5aaf82748d657a031aa09bfe8933d2154805d1b00",
+    "lean/sl3_F_2/flag_slack_lines18/Main.lean": "3eb5e563187af31812ca41d2d98f1a700a70834fc65139827de779eb91fca3fb",
+    "lean/sl3_F_2/flag_slack_lines18/Parity.lean": "7446145ab2ddb79688d27261809f83b3ddebd7c0eef9b19c95b90156b604ba40",
+    "lean/sl3_F_2/flag_slack_lines18/Ranks.lean": "636914d8482929d7bfabb34299cefca3b4263b99d53005db55622c5f2a320531"
+  },
+  "compile_logs": {
+    ".work/agent3/flag_slack_counts.log": "590f63596f8d9ba191b896e07716a3e8d35e1dbd5e26e3dd4dcb8103e9fa192d",
+    ".work/agent3/flag_slack_geometry.log": "a5a47f0b5ab85fa7a974da6ae8bdce202518d652a85ffe0bd40f9f1d023bf781",
+    ".work/agent3/flag_slack_ranks.log": "d43e0f2b8707b5f323a3f787231f525d815b42d1e027960e3e9e8699e12a3390",
+    ".work/agent3/flag_slack_lines.log": "20155b7e78d60691f12736cc572cef868dfe2a82f576a8409a1fd274b2d0c611",
+    ".work/agent3/flag_slack_parity.log": "798f265a24d271c6d0611d9732a9425ea3a8813c97e291dc1346fae138bb648d",
+    ".work/agent3/flag_slack_main.log": "71a1a80e7f450866e9e9c6e97846f48dc64bf515417b14de5f940f287edcccac"
+  },
+  "data_sha256": "7a84c28af4a3175eedd43e7726a033eb34b8b25355233931f0f612aebb9a6a29",
+  "lean_output": "'Sl3Rank.Sl3.FlagSlack.six_line_witnesses' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagSlack.six_line_masks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n",
+  "additional_partial_result": "seven_ranks_and_supports proves one opposite rank1 and supports>=3; common_line supplies a witness in that family.",
+  "not_claimed": "Full active matrices rank5/unique dependence normal form still pending. CNF mirror and production admission pending. No new global tensor-rank bound."
+}

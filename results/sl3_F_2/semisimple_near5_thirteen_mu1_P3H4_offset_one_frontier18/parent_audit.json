@@ -1,0 +1,53 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T05:49:39.714958+00:00",
+  "stopped_utc": "2026-10-16T05:49:40.969972+00:00",
+  "elapsed_s": 1.25503,
+  "mathematical_scope_reviewed": "Read complete frontier composition and primary/independent sources/review. SEM weight5 and nonzero-P tight4 are excluded by the three reviewed ancestors. All576 zero-P fixed frame/point cases have exactly one outside B_P in Nt, giving an extra fifth zero that excludes FLAG; the384 SEM cases have one extra C_L too and exact distinct B/C zero sets of size5. All actual covector memberships and positive image witnesses rebuilt. This necessary form precedes a separate final offset1 negative; m0 retained.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "458e2481d8112f3fd62d30327f81f0eee69864d6cfe5f2d8649d594b044a7483",
+    "verify.py": "913b5aa736832fc99d33432dfbe944c0047794350a2414427fd29514f3d1f9fc",
+    "independent_audit.py": "004f18e4cc6d0522df9e02ad363a700a749d3c14d2c7591b04ca4e5207879384"
+  },
+  "primary": {
+    "status": "P3H4_OFFSET_ONE_COMPLETE_REMAINING_ZERO_P_SEM_TIGHT4_FORM_PASS",
+    "source_sha256": "913b5aa736832fc99d33432dfbe944c0047794350a2414427fd29514f3d1f9fc",
+    "data_sha256": "458e2481d8112f3fd62d30327f81f0eee69864d6cfe5f2d8649d594b044a7483",
+    "original_frame_point_cases": 576,
+    "FLAG_cases_excluded": 192,
+    "SEM_domain_cases_retained": 384,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "seconds": 0.9387696371413767
+  },
+  "independent": {
+    "status": "INDEPENDENT_P3H4_OFFSET_ONE_FULL_ORIGINAL_FRONTIER_PASS",
+    "subject_data_sha256": "458e2481d8112f3fd62d30327f81f0eee69864d6cfe5f2d8649d594b044a7483",
+    "subject_source_sha256": "913b5aa736832fc99d33432dfbe944c0047794350a2414427fd29514f3d1f9fc",
+    "audit_source_sha256": "004f18e4cc6d0522df9e02ad363a700a749d3c14d2c7591b04ca4e5207879384",
+    "packed_actual_helper_sha256": "ec94d8c3cb9b88e08b7884952afc59f4225be60d2d211a61a8f6d91d41dfac47",
+    "complete_original_frame_point_cases": 576,
+    "original_frame_kernel_cases": 192,
+    "FLAG_cases_excluded": 192,
+    "SEM_domain_cases": 384,
+    "distinct_full_S_SEM_point_geometries": 12,
+    "exact_distinct_extra_B_P_and_C_L_zeros_reviewed": true,
+    "analytic_composition_and_actual_live_floor_semantics_reviewed": true,
+    "all_original_lifts_and_either_zero_product_orientation_retained": true,
+    "primary_bytes_preserved": true,
+    "no_subject_import": true,
+    "formal_pending": true,
+    "whole_P3H4_not_excluded": true,
+    "global_rank_claim": null,
+    "seconds": 0.21044574002735317
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

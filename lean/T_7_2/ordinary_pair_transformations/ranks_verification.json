@@ -1,0 +1,184 @@
+{
+  "status": "CHECKED",
+  "started_utc": "2026-10-12T07:23:37.746053+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "targets": [
+    "T_7_2/ordinary_pair_transformations/Ranks.lean"
+  ],
+  "checks": [
+    {
+      "source": "lean/T_7_2/ordinary_pair_transformations/Ranks.lean",
+      "source_sha256": "1cb86df8cbf0ce04dd3c2bb601fabf325f1073e62003c8e85f3e2617af5547f0",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/ordinary_pair_transformations/Ranks.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_pair_transformations/Ranks.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T07:23:37.831903+00:00",
+      "checked_utc": "2026-10-12T07:23:41.448428+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "277866bb58f74fe9d0264d2ecb9ee8c1e3a45198a2a0f1673b3fc3678177f3c4",
+      "stdout": "'TanukiT72.PairTransformations.rank_two_of_independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.PairTransformations.dependent_rank_lt_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.PairTransformations.dependent_pair_shortening' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent3/T_7_2/pair_ranks_check_v2/olean/_verification_inputs/T_7_2/ordinary_pair_transformations/Ranks.json",
+      "inputs_before_compilation_sha256": "454aecc6c49352a5875933d897dd7cdf1dbded1204911dfdd7840aabf14148c9",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        },
+        "T_7_2.ordinary_pair_transformations.BasisChanges": {
+          "source": "lean/T_7_2/ordinary_pair_transformations/BasisChanges.lean",
+          "source_sha256": "850addec9d0dc1b4130189ef97796e76876b1873d2a7aa8ad9aec6f61bf384e2",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/ordinary_pair_transformations/BasisChanges.olean",
+          "object_sha256": "c27f92571c9838f45fcc36a7b538069174574d12bb305f8ca21eca7b7c7e333b"
+        },
+        "T_7_2.ordinary_pair_transformations.Compression": {
+          "source": "lean/T_7_2/ordinary_pair_transformations/Compression.lean",
+          "source_sha256": "837fb34dfb6c3bbe6d8442745e8e3200b2896dbc85b07d88e3d15b00491d3bd4",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/ordinary_pair_transformations/Compression.olean",
+          "object_sha256": "618f3f22d55d0676287174fac61896b29041a73328a29f40cb70c15c9bc6a81b"
+        },
+        "T_7_2.ordinary_pair_transformations.Flips": {
+          "source": "lean/T_7_2/ordinary_pair_transformations/Flips.lean",
+          "source_sha256": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/ordinary_pair_transformations/Flips.olean",
+          "object_sha256": "a9abc2c80ba60d54741f7eb317103967786a0b05a9d5bdd33e579e5dd8844ff6"
+        },
+        "T_7_2.ordinary_pair_transformations.Semantics": {
+          "source": "lean/T_7_2/ordinary_pair_transformations/Semantics.lean",
+          "source_sha256": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/ordinary_pair_transformations/Semantics.olean",
+          "object_sha256": "66f0585291a217cd97c35b931e994dd17a02deefccc71de887c63d4fc3f7a6ec"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+      "olean_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/encoding_semantics/Quotient.olean",
+      "audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+      "audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+      "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+      "olean_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/encoding_semantics/Masks.olean",
+      "audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+      "audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+      "exact_record_location": [
+        "checks",
+        2
+      ]
+    },
+    {
+      "source": "lean/T_7_2/ordinary_pair_transformations/Semantics.lean",
+      "source_sha256": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+      "olean_sha256": "66f0585291a217cd97c35b931e994dd17a02deefccc71de887c63d4fc3f7a6ec",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/ordinary_pair_transformations/Semantics.olean",
+      "audit": "lean/T_7_2/ordinary_pair_transformations/semantics_verification.json",
+      "audit_sha256": "7cd0619b909d0c6e1df091a9b1b14446125662b04a1c7ecf1352f15c0a6e3034",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    },
+    {
+      "source": "lean/T_7_2/ordinary_pair_transformations/Flips.lean",
+      "source_sha256": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+      "olean_sha256": "a9abc2c80ba60d54741f7eb317103967786a0b05a9d5bdd33e579e5dd8844ff6",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/ordinary_pair_transformations/Flips.olean",
+      "audit": "lean/T_7_2/ordinary_pair_transformations/flips_verification.json",
+      "audit_sha256": "e26f558ccd6584040fd37ac8f5fb1271a3d9b13c38ab1d5476a2124830d79201",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    },
+    {
+      "source": "lean/T_7_2/ordinary_pair_transformations/Compression.lean",
+      "source_sha256": "837fb34dfb6c3bbe6d8442745e8e3200b2896dbc85b07d88e3d15b00491d3bd4",
+      "olean_sha256": "618f3f22d55d0676287174fac61896b29041a73328a29f40cb70c15c9bc6a81b",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/ordinary_pair_transformations/Compression.olean",
+      "audit": "lean/T_7_2/ordinary_pair_transformations/compression_verification.json",
+      "audit_sha256": "a2a7f27ad0f5e26ad9ecbbccafc6f810fd7c9d547a986782693dab4074e41b44",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    },
+    {
+      "source": "lean/T_7_2/ordinary_pair_transformations/BasisChanges.lean",
+      "source_sha256": "850addec9d0dc1b4130189ef97796e76876b1873d2a7aa8ad9aec6f61bf384e2",
+      "olean_sha256": "c27f92571c9838f45fcc36a7b538069174574d12bb305f8ca21eca7b7c7e333b",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_ranks_check_v2/olean/T_7_2/ordinary_pair_transformations/BasisChanges.olean",
+      "audit": "lean/T_7_2/ordinary_pair_transformations/basis_verification.json",
+      "audit_sha256": "d67118e5f98c1e7b035897dd7f36008b8ebf5e80ad9ac205da2da1de7d380ae2",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    }
+  ],
+  "project_import_graph": {
+    "T_7_2/encoding_semantics/Quotient.lean": [],
+    "T_7_2/encoding_semantics/Masks.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/ordinary_pair_transformations/Semantics.lean": [
+      "T_7_2/encoding_semantics/Masks.lean"
+    ],
+    "T_7_2/ordinary_pair_transformations/Flips.lean": [
+      "T_7_2/ordinary_pair_transformations/Semantics.lean"
+    ],
+    "T_7_2/ordinary_pair_transformations/Compression.lean": [
+      "T_7_2/ordinary_pair_transformations/Flips.lean"
+    ],
+    "T_7_2/ordinary_pair_transformations/BasisChanges.lean": [
+      "T_7_2/ordinary_pair_transformations/Compression.lean"
+    ],
+    "T_7_2/ordinary_pair_transformations/Ranks.lean": [
+      "T_7_2/ordinary_pair_transformations/BasisChanges.lean"
+    ]
+  },
+  "all_project_sources_pinned_before_commands": {
+    "T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "T_7_2/encoding_semantics/Masks.lean": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+    "T_7_2/ordinary_pair_transformations/Semantics.lean": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+    "T_7_2/ordinary_pair_transformations/Flips.lean": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+    "T_7_2/ordinary_pair_transformations/Compression.lean": "837fb34dfb6c3bbe6d8442745e8e3200b2896dbc85b07d88e3d15b00491d3bd4",
+    "T_7_2/ordinary_pair_transformations/BasisChanges.lean": "850addec9d0dc1b4130189ef97796e76876b1873d2a7aa8ad9aec6f61bf384e2",
+    "T_7_2/ordinary_pair_transformations/Ranks.lean": "1cb86df8cbf0ce04dd3c2bb601fabf325f1073e62003c8e85f3e2617af5547f0"
+  },
+  "scope": "Complete actual project import closure, source pins made before commands, fresh kernel checks or exact accepted source/object reuse, actual imported objects fixed before and rehashed after every new command. Numeric literal emission and solver conclusions remain separate.",
+  "stopped_utc": "2026-10-12T07:23:41.450212+00:00",
+  "project_source_count": 7,
+  "fresh_kernel_checks": 1,
+  "authenticated_reuse_count": 6,
+  "all_project_sources_and_objects_unchanged_at_completion": true
+}

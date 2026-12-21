@@ -1,0 +1,70 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T17:18:44.352092+00:00",
+  "stopped_utc": "2026-10-15T17:18:55.063375+00:00",
+  "elapsed_s": 10.71129,
+  "mathematical_scope_reviewed": "All196 actual3x4x4 action restrictions have ordinary binary rank at least6, excluding full zero-mu SEM13 oppositeweight9 via original I5 factors and full C_G in D3; no whole SEM13/global rank claim",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "c6e0b36963b2690f3770d1800c8e6ae46469f85fe28c6aab8a8bea9e8d4905bb",
+    "verify.py": "26ef0eef2ced5f0ccdae91235c0c3198e7caa7d42c1093f4f89a90a5d3d2ea75",
+    "independent_audit.py": "b740198a3d29f8bacd0e9688cfe6795b8ac4a90a751f8eefd0c19258f17b5ce3"
+  },
+  "primary": {
+    "status": "ACTUAL196_HYPERPLANE_ACTION_RANK6_AND_ZERO_MU_POINT9_OBSTRUCTION_PASS",
+    "data_sha256": "c6e0b36963b2690f3770d1800c8e6ae46469f85fe28c6aab8a8bea9e8d4905bb",
+    "source_sha256": "26ef0eef2ced5f0ccdae91235c0c3198e7caa7d42c1093f4f89a90a5d3d2ea75",
+    "actual_SEM_inputs": 28,
+    "hyperplane_action_restrictions": 196,
+    "complete_first_multisets_per_action": 462,
+    "first_point_failures": 90216,
+    "linear_separators": 336,
+    "dual_generator_pairings": 3696,
+    "zero_mu_other_point9_excluded": true,
+    "core_uses_SEM12_closure": false,
+    "branch_uses_analytic_SEM12_closure": true,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 2.32552534295246
+  },
+  "independent": {
+    "status": "INDEPENDENT_ACTUAL196_ACTION_RANK6_AND_ZERO_MU_POINT9_PASS",
+    "data_sha256": "c6e0b36963b2690f3770d1800c8e6ae46469f85fe28c6aab8a8bea9e8d4905bb",
+    "primary_source_sha256": "26ef0eef2ced5f0ccdae91235c0c3198e7caa7d42c1093f4f89a90a5d3d2ea75",
+    "independent_source_sha256": "b740198a3d29f8bacd0e9688cfe6795b8ac4a90a751f8eefd0c19258f17b5ce3",
+    "independent_actual_source_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "complete_first_profiles_per_action": 462,
+    "counters": {
+      "actual_action_coefficients": 9408,
+      "point_failures": 90216,
+      "complete_full_slot_domains": 1680,
+      "generator_dual_pairings": 3696,
+      "linear_leaves": 336,
+      "actual_action_cases": 196
+    },
+    "literal_rank_census": {
+      "five_rank2_two_rank4": 84,
+      "three_rank2_four_rank4": 112
+    },
+    "complete_full_factor_domains": true,
+    "all_first_repeats_and_opposite_zeros_retained": true,
+    "core_lower_bound_uses_SEM12_or_FLAG": false,
+    "application_inherits_large_support_analytic_chain": true,
+    "solver_calls": 0,
+    "primary_files_and_receipt_unchanged": true,
+    "formal_pending": true,
+    "whole_zero_mu_branch_excluded": false,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 8.171131134964526
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

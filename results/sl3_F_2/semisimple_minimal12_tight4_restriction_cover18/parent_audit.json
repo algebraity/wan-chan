@@ -1,0 +1,326 @@
+{
+  "status": "ANALYTIC_COMPLETE_SIX_CORE_COVER_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T13:54:21.499101+00:00",
+  "stopped_utc": "2026-10-15T13:54:37.570470+00:00",
+  "elapsed_s": 16.0714,
+  "pins": {
+    "data.json": "f174cf3f3ec2fcb7e0904041cbe704e936bf9652ceed0c9b0748496c887d06bd",
+    "verify.py": "d93b0423701f147cf83d58b54813d73c08f39269fec28364aa92e13d47a3c895",
+    "independent_audit.py": "1d3c229b9c8f59418d6c0a1f8ca63b496a1c033193056ad19b976f3b8f679476"
+  },
+  "primary": {
+    "status": "SEM12_TIGHT4_SIX_CORE_COVER_PASS",
+    "data_sha256": "f174cf3f3ec2fcb7e0904041cbe704e936bf9652ceed0c9b0748496c887d06bd",
+    "source_sha256": "d93b0423701f147cf83d58b54813d73c08f39269fec28364aa92e13d47a3c895",
+    "frame_pencils": 241664,
+    "rank4_minor_certificates": 241625,
+    "lowrank_pencils": 39,
+    "patterns": 4284,
+    "exact_local_algorithms": 18,
+    "six_outside_pencil_exclusions": 12,
+    "remaining_genuine_local_cores": 6,
+    "selected_J_extension_bits_free": 48,
+    "outside_terms_maximum": 6,
+    "requires_noFLAG5": false,
+    "global_minimum_six_assumed": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 8.298994386801496
+  },
+  "independent": {
+    "status": "INDEPENDENT_SEM12_TIGHT4_SIX_LOCAL_CORE_COVER_PASS",
+    "data_sha256": "f174cf3f3ec2fcb7e0904041cbe704e936bf9652ceed0c9b0748496c887d06bd",
+    "primary_source_sha256": "d93b0423701f147cf83d58b54813d73c08f39269fec28364aa92e13d47a3c895",
+    "audit_sha256": "1d3c229b9c8f59418d6c0a1f8ca63b496a1c033193056ad19b976f3b8f679476",
+    "actual_helper_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "frame_unordered_basis_cover": 840,
+    "frame_representatives": 59,
+    "distinct_actual_transport_maps_checked": 39,
+    "actual_transport_coefficient_checks": 19968,
+    "all_frame_pencils": 241664,
+    "static_rank4_minor_certificates": 241625,
+    "remaining_pencils": 39,
+    "remaining_stacked_ranks_all_3_3": true,
+    "full_remainder_rank_exactly6_derived": true,
+    "independently_complete_projected_patterns": 4284,
+    "all49_m_pair_counts": [
+      [
+        1,
+        1,
+        42
+      ],
+      [
+        1,
+        2,
+        95
+      ],
+      [
+        1,
+        3,
+        95
+      ],
+      [
+        1,
+        4,
+        95
+      ],
+      [
+        1,
+        5,
+        95
+      ],
+      [
+        1,
+        6,
+        95
+      ],
+      [
+        1,
+        7,
+        95
+      ],
+      [
+        2,
+        1,
+        95
+      ],
+      [
+        2,
+        2,
+        42
+      ],
+      [
+        2,
+        3,
+        95
+      ],
+      [
+        2,
+        4,
+        95
+      ],
+      [
+        2,
+        5,
+        95
+      ],
+      [
+        2,
+        6,
+        95
+      ],
+      [
+        2,
+        7,
+        95
+      ],
+      [
+        3,
+        1,
+        95
+      ],
+      [
+        3,
+        2,
+        95
+      ],
+      [
+        3,
+        3,
+        42
+      ],
+      [
+        3,
+        4,
+        95
+      ],
+      [
+        3,
+        5,
+        95
+      ],
+      [
+        3,
+        6,
+        95
+      ],
+      [
+        3,
+        7,
+        95
+      ],
+      [
+        4,
+        1,
+        95
+      ],
+      [
+        4,
+        2,
+        95
+      ],
+      [
+        4,
+        3,
+        95
+      ],
+      [
+        4,
+        4,
+        42
+      ],
+      [
+        4,
+        5,
+        95
+      ],
+      [
+        4,
+        6,
+        95
+      ],
+      [
+        4,
+        7,
+        95
+      ],
+      [
+        5,
+        1,
+        95
+      ],
+      [
+        5,
+        2,
+        95
+      ],
+      [
+        5,
+        3,
+        95
+      ],
+      [
+        5,
+        4,
+        95
+      ],
+      [
+        5,
+        5,
+        42
+      ],
+      [
+        5,
+        6,
+        95
+      ],
+      [
+        5,
+        7,
+        95
+      ],
+      [
+        6,
+        1,
+        95
+      ],
+      [
+        6,
+        2,
+        95
+      ],
+      [
+        6,
+        3,
+        95
+      ],
+      [
+        6,
+        4,
+        95
+      ],
+      [
+        6,
+        5,
+        95
+      ],
+      [
+        6,
+        6,
+        42
+      ],
+      [
+        6,
+        7,
+        95
+      ],
+      [
+        7,
+        1,
+        95
+      ],
+      [
+        7,
+        2,
+        95
+      ],
+      [
+        7,
+        3,
+        95
+      ],
+      [
+        7,
+        4,
+        95
+      ],
+      [
+        7,
+        5,
+        95
+      ],
+      [
+        7,
+        6,
+        95
+      ],
+      [
+        7,
+        7,
+        42
+      ]
+    ],
+    "projected_zero_factors_retained": true,
+    "profile_matching_pairs": 66,
+    "selected_W_pencil_exclusions": 48,
+    "exact_unique_full_lifts": 18,
+    "actual_local_coefficients_checked": 4608,
+    "six_outside_pencil_failures": 12,
+    "remaining_genuine_local_core_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "all48_selected_full_extension_bits_free": true,
+    "all6_outside_full_factors_retained": true,
+    "global_min6_used": false,
+    "noFLAG5_used": false,
+    "solver_calls": 0,
+    "full_branch_excluded": false,
+    "formal_pending": true,
+    "global_rank19_claim": false,
+    "seconds": 7.631042330060154
+  },
+  "mathematical_necessity_and_completeness_read_and_reviewed": true,
+  "parent_auditor_sha256": "4147be7182820bc74c2329182cba5d7675bbeeb69e3f961cdd1803f66f5870f6",
+  "all48_selected_extension_bits_retained": true,
+  "all_six_outside_full_factors_retained": true,
+  "original_frozen_receipts_preserved": true,
+  "formal_composition_pending": true,
+  "full_branch_exclusion": false,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

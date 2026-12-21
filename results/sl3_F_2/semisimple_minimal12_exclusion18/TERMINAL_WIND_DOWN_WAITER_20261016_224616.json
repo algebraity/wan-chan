@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-10-16T22:53:07.630340+00:00",
+  "status": "EXISTING_REDUCTION_WAITER_TERMINAL_WITHOUT_PROOF_ACCEPTANCE",
+  "metadata_only": true,
+  "source": ".work/agent3/sem12_tight4_reduction_completion_20261016/progress.json",
+  "source_progress_sha256": "5c706c02c19cf0ac49e618505e857333e89411fbd70040b4ecd9248fc5644a86",
+  "source_progress": {
+    "started_utc": "2026-10-16T20:26:33.233453+00:00",
+    "status": "REJECTED_OR_FAILED_NO_TIGHT4_REDUCTION_ACCEPTANCE",
+    "pins": {
+      "lean/sl3_F_2/semisimple_minimal12_tight4_remainder_ranks18/ActualLive12Reduction.lean": "d22ebf623710a8d6fe67030dbca142656ee2c87219cf95bcf35214d948e304c0",
+      "code/sl3_F_2/verify_sem12_actual_live12_tight4_reduction_lean.py": "94b781cc68759c5f545ba49292de3ade54f3755494c3df4266403bec7dbc8993"
+    },
+    "production_changed": false,
+    "whole_sem12_proved": false,
+    "new_native_premises": 0,
+    "updated_utc": "2026-10-16T22:46:16.087770+00:00",
+    "waiting_for": [
+      {
+        "receipt": "lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/actual_upper_six_verification.json",
+        "upstream_status": "WAITING_EXISTING_ACTUAL_SEVEN_EIGHT_CLOSURE"
+      },
+      {
+        "receipt": "lean/sl3_F_2/semisimple_minimal12_point6_actual_family_key_adapters18/complete_point6_verification.json",
+        "upstream_status": "WAITING_EXISTING_GENUINE2240_METADATA_ONLY_NO_RESTART"
+      }
+    ],
+    "stopped_utc": "2026-10-16T22:46:16.087712+00:00",
+    "failure": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+  },
+  "pid": 1047450,
+  "expected_start_ticks": 197440613,
+  "process_missing_in_direct_proc_observation": "2026-10-16T22:52:28.851374+00:00",
+  "no_restart_performed": true,
+  "no_signal_sent": true,
+  "protected_RAM_body_bytes_read": 0,
+  "source_object_closure_reauthenticated": false,
+  "global_rank_interval": [
+    18,
+    19
+  ]
+}

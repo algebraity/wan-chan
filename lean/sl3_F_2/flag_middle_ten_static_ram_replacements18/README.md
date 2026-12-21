@@ -1,0 +1,11 @@
+# Representative14 product leaves: formal milestone
+
+`Sl3Rank.BinaryMinor.Rep14Products.all_coefficient_leaves_impossible` proves all64 frozen representative14 product leaves. Each theorem quantifies an arbitrary vector of original slot-matrix coefficients. Its explicit196 binary coefficient equations imply, through four checked source-row XORs, affine formulas for the entries of a selected two-by-two slot minor. Every actual source solution supplies its own free-coordinate values. The checked substituted minor is identically one, contradicting the zero minor necessary for an ordinary rank-one slot.
+
+This milestone uses the [generic certificate engine](../flag_near5_exclusion18/README.md). It assumes neither a Gaussian completeness theorem nor an affine-image/surjectivity premise. The original196 equations are the hypotheses, and their exact source-XOR combinations are kernel checked. F2 square reduction is explicit. Zero slot factors and repeated factors remain allowed.
+
+`product_leaf_mapping.json` fixes the correspondence between the64 leaves, U/V line choices, original source dimensions and selected slot/minor coordinates. `ProductData` stores the exact source equations and readout certificates. Eight check files verify all64 records in the kernel; `Products` applies the generic soundness theorem. `Leaf14_0_0` is the independently compiled first calibration leaf.
+
+The exporter reconstructs these records from the frozen primary mathematical data and original196 coefficient generator equations. The reproducer regenerates eleven export files byte for byte, then freshly compiles all17 local/generic sources in an isolated library overlay. The final theorem and generic soundness aliases use exactly the three standard axioms. No native premise, solver history or free-assignment enumeration is used. `product_verification.json` records hashes, times and scope.
+
+This is not yet an actual representative14 decomposition exclusion. Instantiating the actual full-factor domains and coefficient equations, interpreting the192 separate linear-separator leaves, proving complete line/case coverage, and composing the64 first-code cover remain pending. The other representative packages and full no-FLAG-five theorem are also pending Lean composition. Nothing is added to production by this milestone.

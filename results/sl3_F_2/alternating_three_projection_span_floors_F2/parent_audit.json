@@ -1,0 +1,51 @@
+{
+  "status": "PROJECTED_ALT3_MATRIX_SPAN_FLOORS_FRESH_STANDARD3_PARENT_PASS",
+  "started_utc": "2026-10-14T21:40:51.886889+00:00",
+  "global_rank_claim": null,
+  "formal_verification_sha256": "006b3077349e495733e48e374785a447b646cf51d1e9d56f5793350dee8608e5",
+  "parent_source_sha256": "e8083e5c66013b6b9f99f247e936e336ac5475c24a04c34d488ce9a214f7a609",
+  "parent_auditor_sha256": "56e58c1e3dfcd8d8f114299ab64a3ac658b5f70a64f7449bd0645a26ed76bf2e",
+  "ram_directory": "/dev/shm/sl3-alt3-span-parent-qavf5ad9",
+  "fresh_source_compilations": [
+    {
+      "name": "Two",
+      "Lean_exit_code": 0,
+      "source_sha256": "2177f768021abf3798da48ee3099b61234a6875940a363bdabe30172d531a678",
+      "Lean_output": "'Sl3Rank.AltThree.ProjectedSpanFloors.two_of_record' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "Maps",
+      "Lean_exit_code": 0,
+      "source_sha256": "7424b0258be7c1ae548c8f187edb6a5784171860623ffd518a2866a3ff6938d3",
+      "Lean_output": "'Sl3Rank.AltThree.ProjectedSpanFloors.twoRowMap_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.AltThree.ProjectedSpanFloors.two_slices_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "Main",
+      "Lean_exit_code": 0,
+      "source_sha256": "9b645375a1f27567bed2890ec65795b132c3d248f41d453886bdbae1b1df193f",
+      "Lean_output": "'Sl3Rank.AltThree.ProjectedSpanFloors.two_row_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.AltThree.ProjectedSpanFloors.one_row_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "ParentProjectedSpanFloors",
+      "Lean_exit_code": 0,
+      "source_sha256": "e8083e5c66013b6b9f99f247e936e336ac5475c24a04c34d488ce9a214f7a609",
+      "Lean_output": "'Sl3Rank.ParentProjectedSpanFloors.all_two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.ParentProjectedSpanFloors.all_one_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ],
+  "independent_two_row_maps": 42,
+  "nonzero_one_row_maps": 7,
+  "arbitrary_generator_count": true,
+  "zero_and_repeated_generators_allowed": true,
+  "two_row_rank_one_generation_required": true,
+  "one_row_arbitrary_containing_space": true,
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_native_premises": 0,
+  "full_actual_FLAG_completion_pending": true,
+  "production_admitted": false,
+  "stopped_utc": "2026-10-14T21:41:42.303030+00:00",
+  "elapsed_s": 50.416086
+}

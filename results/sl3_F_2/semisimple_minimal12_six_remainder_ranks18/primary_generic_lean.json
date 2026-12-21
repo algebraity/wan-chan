@@ -1,0 +1,65 @@
+{
+  "status": "GENERIC_ORIGINAL_REMAINDER_DEPENDENCE_AND_FULL_SIX_SLOT_UPPER_FIVE_LEAN_PASS",
+  "started_utc": "2026-10-16T07:48:19.536890+00:00",
+  "stopped_utc": "2026-10-16T07:48:22.273367+00:00",
+  "elapsed_seconds": 2.7364897469524294,
+  "source": "lean/sl3_F_2/semisimple_minimal12_six_remainder_ranks18/Generic.lean",
+  "rebuilt_olean_path": ".work/agent3/sem12_remainder_generic_fresh/lib/sl3_F_2/semisimple_minimal12_six_remainder_ranks18/Generic.olean",
+  "rebuilt_olean_sha256": "b5c6f31282e6ff658bdffc22704372cdf361d12a9c58102b9688af387834ab1f",
+  "compile_log_path": ".work/agent3/sem12_remainder_generic_fresh/Generic.log",
+  "compile_log_sha256": "56ab42b5697af62663a68938ef2cfda3c303ca9b2b51d67b5373001a633f0a9c",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_minimal12_six_remainder_ranks18/Generic.lean": "8b55303b362b2dd92fd063ae6bd1e235072f50f4d9cf4e984eb01766b90945bb",
+    "lean/Sl3Rank/Tensor.lean": "5e5c336a3826b50429c91af006c7cd2c115d4df985ff87e3feabe85bf857799c",
+    "lean/Sl3Rank/Basic.lean": "d704d04858566f85129f91be4dc6178f43f919126432401946a8d3e614e89e65"
+  },
+  "reproducer_source_hashes": {
+    "code/sl3_F_2/verify_sem12_remainder_generic_lean.py": "e6564f2d530fe1c8791e501d67b28125a3db3e6372b0af3b4f68ae77443001d1",
+    "code/sl3_F_2/verify_cartan_graph_lean.py": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c"
+  },
+  "reviewed_input_hashes": {
+    "proofs/sl3_F_2/semisimple_minimal12_six_remainder_ranks18/data.json": "5358642e4368f366489c2c7a556addfeb9d3e4881116331e3759877280263b2e",
+    "proofs/sl3_F_2/semisimple_minimal12_six_remainder_ranks18/verify.py": "01c792ffd90890514bffad146e23520cac824ef0f2bb95df24207f738c9dc729"
+  },
+  "inherited_cached_dependency_olean_hashes": {
+    "lean/.lake/build/lib/lean/Sl3Rank/Tensor.olean": "acc074f9a9f78b812abe417503b3d3db337875c84b9309337dabe7554a326b05",
+    "lean/.lake/build/lib/lean/Sl3Rank/Basic.olean": "caa76dddef23c609b9a37dd23a68a77ad6121764fd1d67378cf1a61cfa6fb687"
+  },
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "exact_public_axiom_gates": {
+    "Sl3Rank.Sem12Remainder.linear_forms_zero_product_on_subspace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sem12Remainder.original_remainder_columns_dependent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sem12Remainder.original_six_remainder_span_le_five": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "new_native_premises": 0,
+  "pointwise_product_zero_linear_forms_core_valid_over_every_field": true,
+  "original_full_remainder_columns_not_replaced_by_projected_factors": true,
+  "zero_or_repeated_original_factors_allowed": true,
+  "actual_original_outside_and_active_annihilation_remain_explicit_inputs": true,
+  "actual_nonzero_subrestriction_witness_remains_explicit_input": true,
+  "uses_no_formal_polynomial_or_binary_square_linearization": true,
+  "actual_SEM_hyperplane_witness_coverage_formalized": false,
+  "complete_actual_SEM12_remainder_upper_five_proved": false,
+  "actual_whole_SEM12_point6_exclusion_proved": false,
+  "intrinsic_SEM_rank13_claim": false,
+  "solver_calls": 0,
+  "production_changed": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": false
+}

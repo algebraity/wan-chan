@@ -1,0 +1,56 @@
+{
+  "observed_utc": "2026-10-13T18:28:10.114489+00:00",
+  "algebra": "sl3_F_2",
+  "bilinear_map": "Lie bracket",
+  "ordinary_rank": {
+    "lower": 17,
+    "upper": 19,
+    "exact": false
+  },
+  "process_path": "/hdd/math/wan-chan-ranks/PROCESS.md",
+  "team": {
+    "agent1": "/root (CDCL)",
+    "agent2": "/root/analytic",
+    "agent3": "/root/formal",
+    "agent4": "/root/literature"
+  },
+  "baseline_reproduction": {
+    "command": "./code/verify_all.sh",
+    "result": "PASS",
+    "elapsed_s_reported": 9,
+    "upper_checks": "all 512 tensor coefficients and 65536 matrix pairs for D19 and D20",
+    "centralizer_checks": [
+      {
+        "representative": "E12",
+        "terms": 11,
+        "variables": 23632,
+        "clauses": 68040,
+        "status": "UNSAT_VERIFIED",
+        "elapsed_s_reported": 2
+      },
+      {
+        "representative": "H1",
+        "terms": 11,
+        "variables": 23377,
+        "clauses": 67310,
+        "status": "UNSAT_VERIFIED",
+        "elapsed_s_reported": 2
+      }
+    ],
+    "proof_storage": "anonymous pipes, no LRAT proof file"
+  },
+  "source_sha256": {
+    "data/D19_F2.json": "9341aeae7d6b3d84d57bec194f2c70d053c7b39224b699c21d8e147d58291fc6",
+    "data/D20_F2.json": "8b6f247e9eebc0fc201a4226f95408966ec5d248388b3a1276a4bc77562389c1",
+    "code/verification/sl3.py": "4eb1af0f8a26daec4d2cd15d607b8a6d2180212371b5d54fd3521b46baf515c7",
+    "code/verification/check_upper.py": "e65c8e71e17ebf880be2ed7dbc22587a9a39e6f9c584d6bcaa237848a65c9c58",
+    "code/verification/check_lower.py": "97e9153a27411d3968898a4fbbd6d3be8f9b99943487ff94ec9c160b281c305d",
+    "code/sat/check_centralizer.py": "c87be223795d3141136a27b055bd24dc63af1922ea2851770a4c92d86124c49d",
+    "code/sat/cadical/build/cadical": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+    "code/sat/drat-trim/lrat-check": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b"
+  },
+  "prior_search_processes": "No matching live CaDiCaL, LRAT, cube-runner, or flipgraph process found at startup. Old status running lists are stale.",
+  "new_rank_claim": null,
+  "wan_chan_transfer": "pending exact rank; no destination writes made",
+  "canonical_code_and_lean_access": "write denied as of current removable write probes"
+}

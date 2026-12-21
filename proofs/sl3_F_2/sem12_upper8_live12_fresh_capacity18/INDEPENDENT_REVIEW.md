@@ -1,0 +1,19 @@
+# Separate raw Upper8 emitter preparation review
+
+PASS for the Python emitter preparation only. The appended guard says, for each actual semisimple center and each original factor family, `own point ≤8 OR radical live ≤11 OR radical live ≥13`. Under live twelve it enforces the separately proved actual Upper8 conclusion. This review does not establish a full Lean-model/CNF byte bridge, approve admission, exclude all SEM12 completions or change the global rank interval.
+
+The frozen emitter source is `2439a562b7371cee4f94a8f2ca29eb566551b9e1205c3f6a45f32242f82d6ceb`; the preparation receipt is `719f92996ffe2599d12ae9d0ccfa9056557d9a9c437ea6d72c6676d0c2a3c905`. `independent_audit.py` is `0854f526d08806813b6828add5ad601c175f012c8b478aac72dd10ed1a345c83` and its full receipt is `185ed40f774536d683c69e0caf6ff65b3e1d20b74405df4dd9ff9738729f9ea5`. The separate run passed in **27.553657 seconds**; complete stdout equals the receipt JSON.
+
+The code and the signed primitive/counter interfaces were read. The audit runs the emitter's `build` to inspect the actual generated gates and intended extensions, but does not call its semantic helper, extension checker, synthetic controls or D19 helper. An independent explicit 3×3 trace implementation reconstructs all 28 actual idempotents, all full radicals, matrix ranks and the D19 trace coefficients. The guard-address arithmetic and semantics are checked separately from the emitter's claims.
+
+All 84 mode/center guards are distinct and complete. They read only raw variables 1–432 or the 46,926 new variables after start 1,235,953. Every new identifier is accounted for; no preceding auxiliary identifier or additional mathematical witness occurs. Independent allocation arithmetic reconstructs every signed XOR evaluation, threshold gate and four-coordinate radical-zero conjunction. The three positive threshold outputs use inactive-point count at least ten, inactive-radical count at least seven and live-radical count at least thirteen respectively. These are exactly own≤8, live≤11 and live≥13 at eighteen slots.
+
+The actual generated suffix has 112,104 circuit clauses plus 84 guards, 112,188 clauses total, and final variable count 1,282,879. Its exact DIMACS-body hash is `d36a7d8ad2f77246c55baa0af15c6a57a39f186ff0c2eefbf64ad8e54f185993`. The body was hashed in memory; no CNF or proof history was written.
+
+The 64 signed AND/XOR truth cases check their literal clauses. The 11,180 local positive-counter recurrence cases prove soundness even when earlier counters underestimate the count, and prove that exact prefix counts supply a satisfying extension. Counter literals are used positively in the guards; no unjustified equivalence for a one-direction counter is assumed.
+
+The audit independently checks all threshold truths at all guards on 27 boundary controls (point 7/8/9, live 11/12/13, three modes), all 84 forbidden point-nine/live-twelve targets, and the all-zero intended extension. There are 28,224 direct guard-threshold truth checks. The all-zero control satisfies all 84 guards and every circuit clause. Synthetic controls are semantic probes, not complete algorithms for the tensor.
+
+The genuine nineteen-term positive control is converted with an independently reconstructed trace Gram matrix, and all 512 actual tensor cells are checked. Its gates are separately allocated for nineteen slots, using inactive thresholds eleven and eight, not production eighteen-slot counter literals. All 252 threshold truths agree with direct weights and all guards are true. No eighteen-term theorem is applied to the nineteen-term control.
+
+The production manifest and frozen preparation/source bytes are authenticated before and after the run and remain unchanged. No solver, search process, RAM holder, keeper, admission tool or Lean compiler was used. A later actual Lean-model/full-byte gate and root review remain separate requirements.

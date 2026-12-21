@@ -1,0 +1,109 @@
+{
+  "status": "INDEPENDENT_AND_ROOT_PREPARED_COMMON_LINE_PACKET_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-14T22:53:58.543537+00:00",
+  "global_rank_claim": null,
+  "mathematical_argument_read_and_reviewed": true,
+  "parent_auditor_sha256": "ddf08e6822be42e9e0d93f878ed478a87c2490b0085de7ef2be8ff3fb86a62d2",
+  "prepared_formula_metadata_sha256": "072b20c9843d5796f8821502975221da957b1f3e9c17fcf694c642de1934dea5",
+  "manifest_sha256": "1d5289582d049b2b32fbc1f3e128193f9f21ea8c2871aebfbe37e21d982c004a",
+  "independent": {
+    "status": "INDEPENDENT_WEIGHT6_FREE_LINES_POSITIVE_COUNTER_AND_PACKET_PASS",
+    "source_sha256": "0eb0800a723adb581bd2d5de234ee551ab02fb66a86de143ba1e6ba0ebc53c7d",
+    "packet_sha256": "89193e090ee613b226e1b964a942b436016c27128d7a1c2c9ecd0e03e59b59a4",
+    "audit_sha256": "b2a4c44b074dc782313f4b6c62e983cdb1d7b8ae9735fc58faabbcebb8324b7d",
+    "new_variables": 34470,
+    "clauses_reconstructed": 104679,
+    "guard_clauses": 27531,
+    "raw_bits": 432,
+    "free_line_bits": 504,
+    "free_marker_bits": 2268,
+    "actual_flag_inputs": 21,
+    "actual_matrix_cells": 1344,
+    "local_truth_cases": 94,
+    "exact_trigger_weight_cases": 19,
+    "one_direction_counters": 252,
+    "all_counter_guard_uses_positive": true,
+    "controls": [
+      {
+        "point1_weights": [
+          6,
+          6,
+          6
+        ],
+        "all_flag_mode_weight6_events": 24,
+        "all_104679_clauses_checked": true
+      },
+      {
+        "point1_weights": [
+          6,
+          7,
+          8
+        ],
+        "all_flag_mode_weight6_events": 8,
+        "all_104679_clauses_checked": true
+      },
+      {
+        "point1_weights": [
+          5,
+          7,
+          8
+        ],
+        "all_flag_mode_weight6_events": 0,
+        "all_104679_clauses_checked": true
+      }
+    ],
+    "synthetic_control_clauses_checked": 314037,
+    "odd_intersection_negative_control_rejected": true,
+    "full_existential_lines_and_markers_retained": true,
+    "nontrigger_intended_bypass_available": true,
+    "weight7_not_constrained_by_trigger": true,
+    "formal_bridge_pending": true,
+    "production_admitted": false,
+    "solver_calls": 0,
+    "global_rank_claim": null,
+    "seconds": 1.6178960280958563
+  },
+  "prospective_full_formula": {
+    "status": "PREPARED_FULL_CNF_RECONSTRUCTION_PASS_NOT_ADMITTED",
+    "started_utc": "2026-10-14T22:52:51.937977+00:00",
+    "stopped_utc": "2026-10-14T22:52:58.685797+00:00",
+    "elapsed_s": 6.747827,
+    "manifest_sha256": "1d5289582d049b2b32fbc1f3e128193f9f21ea8c2871aebfbe37e21d982c004a",
+    "prefix_stages": 14,
+    "variables": 1085998,
+    "clauses": 3056947,
+    "cnf_sha256": "5b4c6e695e6678cfd7e66009dcedace3cc8e335f7b0f9f3b019529f4ab129123",
+    "formula_bytes": 66962283,
+    "ram_formula": "/dev/shm/sl3rank18-unconditional-iu39_n4t/prepared-flag-six-common-lines-capacity.cnf",
+    "new_tail_uses_only_raw_and_fresh_variables": true,
+    "counts": {
+      "flag_inputs": 21,
+      "selected_mode_triggers": 63,
+      "free_line_bits": 504,
+      "free_marker_bits": 2268,
+      "preliminary_circuit_clauses": 56106,
+      "circuit_clauses": 77148,
+      "guard_clauses": 27531,
+      "new_variables": 34470,
+      "appended_clauses": 104679,
+      "line_nonzero_guards": 126,
+      "guarded_projection_clauses": 27216,
+      "support_at_least_two_guards": 126,
+      "even_intersection_guards": 63
+    },
+    "actual_Lean_bridge_pending": true,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "packet_sha256": "89193e090ee613b226e1b964a942b436016c27128d7a1c2c9ecd0e03e59b59a4",
+  "source_sha256": "0eb0800a723adb581bd2d5de234ee551ab02fb66a86de143ba1e6ba0ebc53c7d",
+  "new_variables": 34470,
+  "new_clauses": 104679,
+  "guard_clauses": 27531,
+  "production_stages": 14,
+  "production_admitted": false,
+  "actual_Lean_bridge_pending": true,
+  "exact_full_CNF_Lean_bridge_pending": true,
+  "stopped_utc": "2026-10-14T22:54:00.293546+00:00",
+  "elapsed_s": 1.749828
+}

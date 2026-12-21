@@ -1,0 +1,460 @@
+{
+  "scope": "FLAG (5,9,5) impossible at r<=18; k>=10 minimal13 middle requires both opposite active radical ranks3.",
+  "dependencies": {
+    "flag_near5_live_profile18": {
+      "data_sha256": "cddf743cd135e897bd610af81cd663e3592e7b3752138de8395f3915275d2b50",
+      "source_sha256": "77e2302b4ef28d9a87c626b7a542ccfc79c997246e03f38bc7eed90fed724449"
+    },
+    "flag_near5_tight_four_obstruction18": {
+      "data_sha256": "d60e3ef00388f58cc18dcbc6cffe3858121e768928cc564107f2faf15f15f2ed",
+      "source_sha256": "ca6b6abe7df373d876b86eb0a18b7f544d35810cc2651f26c3d9eb54f0079b8e"
+    },
+    "flag_near5_line_block18": {
+      "data_sha256": "097b7f4dd0d7f15ce9e7be3ae1ea5318fa9d2d1d3ddd32ebb690a1f1e5138e8a",
+      "source_sha256": "995f844b0f4962d3cf6e91a6871994c256629384aebebb4e0d9cc99a5320ce6d"
+    },
+    "cross_mode_rank4_pairs19": {
+      "data_sha256": "11dca339a5a054bc2a14dc6d76ad922cb00197cc911798215a6c49afd312231e",
+      "source_sha256": "7778c730809c908cbd86e15db96ffd719bd7b3c931196ec7da0fcb78e0d5c9bf"
+    }
+  },
+  "canonical_x": 1,
+  "W_basis": [
+    1,
+    2,
+    32,
+    64
+  ],
+  "U_basis": [
+    2,
+    32,
+    64
+  ],
+  "alternating_slice_basis": [
+    10,
+    68,
+    160
+  ],
+  "plane_alternating_intersections": [
+    {
+      "plane": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "annihilator": 4,
+      "alternating_intersection": [
+        0,
+        10
+      ]
+    },
+    {
+      "plane": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "annihilator": 2,
+      "alternating_intersection": [
+        0,
+        68
+      ]
+    },
+    {
+      "plane": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "annihilator": 6,
+      "alternating_intersection": [
+        0,
+        78
+      ]
+    },
+    {
+      "plane": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "annihilator": 1,
+      "alternating_intersection": [
+        0,
+        160
+      ]
+    },
+    {
+      "plane": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "annihilator": 5,
+      "alternating_intersection": [
+        0,
+        170
+      ]
+    },
+    {
+      "plane": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "annihilator": 3,
+      "alternating_intersection": [
+        0,
+        228
+      ]
+    },
+    {
+      "plane": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "annihilator": 7,
+      "alternating_intersection": [
+        0,
+        238
+      ]
+    }
+  ],
+  "actual_point_pairs": [
+    {
+      "quotient_input": 1,
+      "zero_shift": {
+        "physical_input": 2,
+        "contraction_rank": 4,
+        "type": "FLAG"
+      },
+      "x_shift": {
+        "physical_input": 3,
+        "contraction_rank": 4,
+        "type": "FLAG"
+      }
+    },
+    {
+      "quotient_input": 2,
+      "zero_shift": {
+        "physical_input": 32,
+        "contraction_rank": 4,
+        "type": "FLAG"
+      },
+      "x_shift": {
+        "physical_input": 33,
+        "contraction_rank": 4,
+        "type": "FLAG"
+      }
+    },
+    {
+      "quotient_input": 3,
+      "zero_shift": {
+        "physical_input": 34,
+        "contraction_rank": 6,
+        "type": "REG"
+      },
+      "x_shift": {
+        "physical_input": 35,
+        "contraction_rank": 6,
+        "type": "REG"
+      }
+    },
+    {
+      "quotient_input": 4,
+      "zero_shift": {
+        "physical_input": 64,
+        "contraction_rank": 4,
+        "type": "SEM"
+      },
+      "x_shift": {
+        "physical_input": 65,
+        "contraction_rank": 6,
+        "type": "REG"
+      }
+    },
+    {
+      "quotient_input": 5,
+      "zero_shift": {
+        "physical_input": 66,
+        "contraction_rank": 4,
+        "type": "SEM"
+      },
+      "x_shift": {
+        "physical_input": 67,
+        "contraction_rank": 6,
+        "type": "REG"
+      }
+    },
+    {
+      "quotient_input": 6,
+      "zero_shift": {
+        "physical_input": 96,
+        "contraction_rank": 4,
+        "type": "SEM"
+      },
+      "x_shift": {
+        "physical_input": 97,
+        "contraction_rank": 6,
+        "type": "REG"
+      }
+    },
+    {
+      "quotient_input": 7,
+      "zero_shift": {
+        "physical_input": 98,
+        "contraction_rank": 6,
+        "type": "REG"
+      },
+      "x_shift": {
+        "physical_input": 99,
+        "contraction_rank": 4,
+        "type": "SEM"
+      }
+    }
+  ],
+  "flag_records": [
+    {
+      "x": 1,
+      "radical_basis": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 2,
+      "radical_basis": [
+        1,
+        2,
+        8,
+        192
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 3,
+      "radical_basis": [
+        1,
+        2,
+        72,
+        168
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 4,
+      "radical_basis": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 8,
+      "radical_basis": [
+        2,
+        4,
+        8,
+        128
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 10,
+      "radical_basis": [
+        2,
+        8,
+        69,
+        129
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 12,
+      "radical_basis": [
+        4,
+        8,
+        66,
+        144
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 16,
+      "radical_basis": [
+        4,
+        16,
+        32,
+        192
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 20,
+      "radical_basis": [
+        4,
+        16,
+        96,
+        168
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 32,
+      "radical_basis": [
+        1,
+        16,
+        32,
+        128
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 33,
+      "radical_basis": [
+        1,
+        32,
+        80,
+        130
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 48,
+      "radical_basis": [
+        16,
+        32,
+        69,
+        132
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 69,
+      "radical_basis": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 79,
+      "radical_basis": [
+        7,
+        10,
+        66,
+        177
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 117,
+      "radical_basis": [
+        21,
+        37,
+        69,
+        142
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 168,
+      "radical_basis": [
+        3,
+        20,
+        40,
+        128
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 171,
+      "radical_basis": [
+        3,
+        41,
+        92,
+        129
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 188,
+      "radical_basis": [
+        20,
+        44,
+        79,
+        132
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 210,
+      "radical_basis": [
+        12,
+        18,
+        33,
+        192
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 222,
+      "radical_basis": [
+        12,
+        22,
+        99,
+        167
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    },
+    {
+      "x": 243,
+      "radical_basis": [
+        19,
+        33,
+        79,
+        142
+      ],
+      "slice_rank": 4,
+      "restriction_rank_lower": 13
+    }
+  ],
+  "global_rank19_claim": false,
+  "formal_pending": true,
+  "production_admitted": false
+}

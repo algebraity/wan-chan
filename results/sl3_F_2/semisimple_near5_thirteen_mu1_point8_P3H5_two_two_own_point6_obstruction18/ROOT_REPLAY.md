@@ -1,0 +1,11 @@
+# Root review and fresh replay of the selected-point-six exclusion
+
+Selected B(x)=6 is impossible in the precise SEM13 mu-one, other-C-point-eight, P3/H5 active-(2,2) branch. Together with its weight-four and weight-five predecessors, this raises the selected point bound to **B(x)>=7 in this branch**. The whole P3/H5 branch and global rank eighteen remain open.
+
+Root read the complete [proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_two_two_own_point6_obstruction18/README.md), primary verifier, [independent mathematical review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_two_two_own_point6_obstruction18/INDEPENDENT_REVIEW.md) and independent verifier. The same original six R terms have a complete 972-frame full-factor cover, including every remaining third N lift. The actual rank-two middle-x slice forces the exceptional original third columns into Q. Restricting the third input to Ann(Q) removes exactly those exceptional terms. Each full R family then gives 96 affine coefficient equations and a positive equation-XOR contradiction.
+
+Both frozen verifiers were freshly replayed in 31.376705 seconds. The [root receipt](parent_audit.json) authenticates their full unchanged semantic receipts: 972 positive certificates, 93,312 literal coefficients and 8,460 direct certificate pairings. The independent audit also changes the physical third basis and constructs its own contradiction masks. All frozen receipt bytes are preserved.
+
+The [initial reporting mismatch](initial_root_reporting_mismatch.json) is preserved. The original root harness compared compact stdout with the peer's full receipt, whose 972 extra witnesses were deliberately omitted from stdout. A separately named [receipt-aware root harness](../../../code/sl3_F_2/verify_sem_finite_parent_receipt.py) authenticates the full freshly written artifact and checks stdout as its matching projection. No mathematical proof, frozen subject source or certificate was changed.
+
+Full Lean composition and production admission remain pending. No new clauses from this result have been admitted. The certified global ordinary tensor-rank interval remains18–19; no algebraic-closure claim is made.

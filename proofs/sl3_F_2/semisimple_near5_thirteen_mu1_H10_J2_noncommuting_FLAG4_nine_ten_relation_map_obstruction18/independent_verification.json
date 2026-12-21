@@ -1,0 +1,8590 @@
+{
+  "status": "SEPARATE_PURE_FLAG_NINE_TEN_RELATION_MAP_POSITIVE_AUDIT_PASS",
+  "audit_source_sha256": "53633ad1351823fd9df4dfb048c6eb790b6f67612d5b012350a6b4832ec8401a",
+  "subject_hashes": {
+    "README.md": "f1e7a26e8254c2e7b9dad575207b62fcad56423e7e2082e7599272650259d16d",
+    "CALIBRATION_PLAN.md": "1f004bca8e4c1691b5f44319fedee43dfd49620bc7d20e9de3e64d68ef5851cf",
+    "SECOND_MATHEMATICAL_REVIEW.md": "0c86e413a20aba05416b30bb3c1ac8e442cb2f508d55a8f12b45d8ff14d82596",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "469a50df05c76f0f2002c79ac5876fa3b0512bee0f96d429d3680c3b05814f7a",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "ea0150406aeada1dc91ec3c6070de3f163a2135f2bbdcbf30a03c6f479a1fe80",
+    "PRE_FREEZE_SOURCE_REVIEW.json": "546617f162c97ab21614a5ea87982de6f4f79e334f4c118733546cf0c465711b",
+    "verify.py": "edcc8a3682ef513822893551e74bb04aa360f7de0804796cdbec029836bb3692",
+    "data.json": "88eaa18f5fd33704ce39b86fe28cb81ed57e7020d4d99c93540ea46716b412d3",
+    "verification.json": "7531d6ed2079826a343ed135af6c2fd4c8fe6ab03661670985161d6067722d89",
+    "ORDINARY_REPLAY.md": "9df1b0ec23c064b9c03f27561eb1f005c41f20ffec5b0adf84438141e42791ad"
+  },
+  "ordinary_result_sha256": "75dae8705d9b136d87a4869c5c35a04234f8269ea38c98e734d98a9e644a4dc8",
+  "custom_immutable_local_dependencies_authenticated": {
+    "README.md": "f1e7a26e8254c2e7b9dad575207b62fcad56423e7e2082e7599272650259d16d",
+    "CALIBRATION_PLAN.md": "1f004bca8e4c1691b5f44319fedee43dfd49620bc7d20e9de3e64d68ef5851cf",
+    "SECOND_MATHEMATICAL_REVIEW.md": "0c86e413a20aba05416b30bb3c1ac8e442cb2f508d55a8f12b45d8ff14d82596"
+  },
+  "exact_counts": {
+    "scalar_matrices": 32,
+    "rankone_matrices": 3,
+    "ranktwo_column_lines": 7,
+    "possible_nonzero_triple_lines": 13,
+    "original_point_supports": 11440,
+    "positive_forbidden_support_witnesses": 11204,
+    "admitted_original_B_multisets": 236,
+    "distinct_cases": 17,
+    "exceptional_double_cases": 155,
+    "exceptional_triple_cases": 64,
+    "membership_rows_per_case": 55,
+    "arbitrary_C_coordinates": 36,
+    "positive55_row_XOR_masks": 1180,
+    "scalar_image_coefficient_equalities": 42480,
+    "general_kernel_quotients": 5120,
+    "full_original_coefficient_words": 5242880,
+    "full_original_BC_coordinate_discrepancy_identities": 819200
+  },
+  "independent_support_and_positive_coefficients": {
+    "exact_distinguished_multiplicities": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "support_counts": {
+      "(1, 'tested')": 5005,
+      "(1, 'rejected')": 4988,
+      "(1, 'admitted')": 17,
+      "(2, 'tested')": 3432,
+      "(2, 'rejected')": 3277,
+      "(2, 'admitted')": 155,
+      "(3, 'tested')": 3003,
+      "(3, 'rejected')": 2939,
+      "(3, 'admitted')": 64
+    },
+    "changed_annihilator_basis": [
+      65389,
+      65385,
+      65381,
+      65357,
+      65133,
+      64813,
+      64367,
+      63341,
+      61293,
+      57197,
+      49007
+    ],
+    "explicit_domain_annihilator_basis_conversions": 12980,
+    "primary_positive55_masks_checked": 1180,
+    "primary_scalar_coefficient_checks": 42480,
+    "separate_changed_basis_positive55_masks": 1180,
+    "all236_changed_basis_certificates": [
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          509,
+          506,
+          487,
+          412,
+          351
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          8623489538,
+          8623489024,
+          8623489538,
+          8589935104,
+          8623489538
+        ],
+        "all5_positive55_row_masks": [
+          171966712,
+          172099769,
+          171966712,
+          558517715129,
+          171966712
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          10,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          506,
+          487,
+          415,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26374047234,
+          26374045760,
+          26373785154,
+          26306938434,
+          25837176320
+        ],
+        "all5_positive55_row_masks": [
+          580619683789041,
+          580619683985553,
+          138545217,
+          580550964492393,
+          580542177232896
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          9,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          506,
+          487,
+          415,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17282893314,
+          17282891840,
+          17282631234,
+          17180132930,
+          17280796160
+        ],
+        "all5_positive55_row_masks": [
+          580817017520225,
+          580817017454593,
+          33767528,
+          580885736996969,
+          580542139465737
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          509,
+          506,
+          487,
+          412,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877502978,
+          26877501504,
+          26877101634,
+          26843948544,
+          25803761218
+        ],
+        "all5_positive55_row_masks": [
+          272629793,
+          272826433,
+          306184233,
+          558618378336,
+          26080182283
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          8,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          503,
+          496,
+          493,
+          405,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18857985602,
+          18857984000,
+          18857600514,
+          18790876674,
+          17247372800
+        ],
+        "all5_positive55_row_masks": [
+          8870957090,
+          8871153730,
+          8904511530,
+          310448170,
+          158338302232617
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          8,
+          10,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          506,
+          487,
+          415,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17247380994,
+          17247379520,
+          17246979650,
+          17180272194,
+          17247372800
+        ],
+        "all5_positive55_row_masks": [
+          352187531337,
+          352187334697,
+          352221085761,
+          68719689832,
+          352489379913
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          506,
+          487,
+          415,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26409838082,
+          26409836608,
+          26409436738,
+          26307077698,
+          25870861824
+        ],
+        "all5_positive55_row_masks": [
+          352187451465,
+          352187385897,
+          352221005889,
+          283467974721,
+          352200037442
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          9,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          492,
+          491,
+          477,
+          446,
+          383
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18859697664,
+          18859696194,
+          18857600514,
+          18792588864,
+          17249084994
+        ],
+        "all5_positive55_row_masks": [
+          12590081,
+          12786785,
+          12719688,
+          12652643,
+          140737496880705
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          10,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          484,
+          483,
+          470,
+          439,
+          381
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17284728320,
+          17284726850,
+          17280534080,
+          17184065090,
+          17284736514
+        ],
+        "all5_positive55_row_masks": [
+          37767712,
+          37964352,
+          37832258,
+          68753181698,
+          17592219749387
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          510,
+          505,
+          487,
+          468,
+          437
+        ],
+        "nonzero_parameter_functional": 8,
+        "actual_matrix_functional": 64,
+        "all5_image_rows": [
+          71304256,
+          71303168,
+          71304256,
+          67109888,
+          4195328
+        ],
+        "all5_positive55_row_masks": [
+          2151696417,
+          2151759872,
+          2151696417,
+          285619537920,
+          283467909120
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          506,
+          484,
+          471,
+          438
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17284859394,
+          17284857920,
+          17284728320,
+          17280665154,
+          17184196160
+        ],
+        "all5_positive55_row_masks": [
+          73295611977,
+          73295546409,
+          73022982152,
+          68719689832,
+          140810515531777
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          506,
+          484,
+          471,
+          438
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26411664898,
+          26411663424,
+          26411533824,
+          26407470658,
+          26311001664
+        ],
+        "all5_positive55_row_masks": [
+          140810775513329,
+          140810775578769,
+          140810502883504,
+          140742056085609,
+          73018722489
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          447,
+          434,
+          425,
+          408,
+          382
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723301954,
+          17723293760,
+          17723039746,
+          17717010432,
+          17186431040
+        ],
+        "all5_positive55_row_masks": [
+          37881952,
+          37748769,
+          6209,
+          68757227560,
+          2151677985
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          446,
+          435,
+          424,
+          409,
+          383
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313236544,
+          26313228354,
+          26312974336,
+          26306945026,
+          25776365634
+        ],
+        "all5_positive55_row_masks": [
+          68755261656,
+          68755128473,
+          68721707048,
+          35653776,
+          70869057689
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          510,
+          501,
+          491,
+          408,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877510144,
+          26877493764,
+          26877116420,
+          26843955200,
+          25803768324
+        ],
+        "all5_positive55_row_masks": [
+          283509932035,
+          272826433,
+          283476377611,
+          558379370504,
+          292359981121
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          510,
+          501,
+          491,
+          408,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877510144,
+          26877493764,
+          26877116420,
+          26843955200,
+          25803768324
+        ],
+        "all5_positive55_row_masks": [
+          563508571948641,
+          563774587224105,
+          563508605503081,
+          558345748480,
+          563516889186336
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          510,
+          501,
+          491,
+          408,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877510144,
+          26877493764,
+          26877116420,
+          26843955200,
+          25803768324
+        ],
+        "all5_positive55_row_masks": [
+          563508438714400,
+          563508438646785,
+          563508472268840,
+          558484228096,
+          563516922677257
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          10
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          439,
+          398,
+          381
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          536879104,
+          536879104,
+          536870914,
+          536879104,
+          8194
+        ],
+        "all5_positive55_row_masks": [
+          8589938426,
+          8589938426,
+          8862568123,
+          8589938426,
+          272629825
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          11
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          380
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          9126813698,
+          9126813698,
+          9126805504,
+          9126813698,
+          8589942784
+        ],
+        "all5_positive55_row_masks": [
+          12583937,
+          12583937,
+          513,
+          12583937,
+          77309429769
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          446,
+          440,
+          437,
+          396,
+          380
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          8589942784,
+          8589942784,
+          8589934594,
+          8589942784,
+          8589942784
+        ],
+        "all5_positive55_row_masks": [
+          274915674873,
+          274915674873,
+          275179915960,
+          274915674873,
+          274915674873
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          10,
+          13
+        ],
+        "changed_D5_basis": [
+          428,
+          426,
+          423,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          9667896320,
+          9667895360,
+          9667871810,
+          9663702080,
+          8594154560
+        ],
+        "all5_positive55_row_masks": [
+          77347160097,
+          77347176489,
+          77582044673,
+          17418,
+          16458
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          10,
+          15
+        ],
+        "changed_D5_basis": [
+          430,
+          424,
+          421,
+          412,
+          364
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26847765568,
+          26847764480,
+          26847740930,
+          26843571200,
+          25774023680
+        ],
+        "all5_positive55_row_masks": [
+          18976,
+          2600,
+          402672192,
+          138429480,
+          138428520
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          364
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26310894594,
+          26310893634,
+          26310870080,
+          26306700354,
+          25774023680
+        ],
+        "all5_positive55_row_masks": [
+          580542181428232,
+          580542181411840,
+          580542147874040,
+          68744643576,
+          580619486625792
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          446,
+          440,
+          437,
+          396,
+          381
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          8589942784,
+          8589942784,
+          8589934594,
+          8589942784,
+          8623497218
+        ],
+        "all5_positive55_row_masks": [
+          274915674873,
+          274915674873,
+          275179915960,
+          274915674873,
+          17867370155075
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          9,
+          11,
+          12
+        ],
+        "changed_D5_basis": [
+          428,
+          426,
+          423,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1614832640,
+          1614831680,
+          1614808130,
+          1610638400,
+          37774400
+        ],
+        "all5_positive55_row_masks": [
+          77347160608,
+          77347177000,
+          77582044160,
+          77309413378,
+          17592186063393
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          9,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          430,
+          424,
+          421,
+          412,
+          364
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18794701888,
+          18794700800,
+          18794677250,
+          18790507520,
+          17217643520
+        ],
+        "all5_positive55_row_masks": [
+          16458,
+          66,
+          402669610,
+          138429480,
+          140737488371778
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          9,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          364
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17184089090,
+          17184088130,
+          17184064576,
+          17179894850,
+          17217643520
+        ],
+        "all5_positive55_row_masks": [
+          580542441474120,
+          580542441457728,
+          580542307256360,
+          69155684456,
+          1143492231315497
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          10,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26310894594,
+          26310893634,
+          26310870080,
+          26306700354,
+          25841132608
+        ],
+        "all5_positive55_row_masks": [
+          1143569435855600,
+          1143569435871992,
+          1143569402300928,
+          68744643576,
+          580619486625792
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17184089090,
+          17184088130,
+          17184064576,
+          17179894850,
+          17284752448
+        ],
+        "all5_positive55_row_masks": [
+          598134765930601,
+          598134765914209,
+          598134363277321,
+          69155684456,
+          703687441795081
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          396,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877125634,
+          26877124674,
+          26877101120,
+          26843571200,
+          25803383874
+        ],
+        "all5_positive55_row_masks": [
+          96,
+          16488,
+          402653184,
+          558345748513,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          8,
+          9,
+          10,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          412,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877125634,
+          26877124674,
+          26877101120,
+          26843571200,
+          25803383874
+        ],
+        "all5_positive55_row_masks": [
+          9345987264616,
+          9345987248224,
+          9346121482248,
+          8804821385257,
+          150083643392240
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          8,
+          9,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          412,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18824061954,
+          18824060994,
+          18824037440,
+          18790507520,
+          17213449280
+        ],
+        "all5_positive55_row_masks": [
+          9345987264616,
+          9345987248224,
+          9346121482248,
+          8804821385257,
+          149533719805984
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          8,
+          10,
+          11,
+          13
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          415,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          10267681794,
+          10267680834,
+          10267657280,
+          10200572994,
+          8657069120
+        ],
+        "all5_positive55_row_masks": [
+          57252090233041,
+          57252090216665,
+          57252224450737,
+          57183471419465,
+          4398352697528
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          8,
+          10,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          399,
+          348
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26373809154,
+          26373808194,
+          26373784640,
+          26306700354,
+          25836938240
+        ],
+        "all5_positive55_row_masks": [
+          272629856,
+          272646248,
+          138412032,
+          68891443448,
+          77586253864
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          9,
+          10,
+          11,
+          12
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          414,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1679844354,
+          1679843394,
+          1679819840,
+          1610638400,
+          67134530
+        ],
+        "all5_positive55_row_masks": [
+          910533068897,
+          910533085289,
+          910935721985,
+          85899347969,
+          283870511177
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          9,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          399,
+          348
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17282655234,
+          17282654274,
+          17282630720,
+          17179894850,
+          17280558080
+        ],
+        "all5_positive55_row_masks": [
+          272630369,
+          272646761,
+          33554432,
+          68992107113,
+          274915656201
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          396,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8694817794,
+          8694816834,
+          8694793280,
+          8589960192,
+          8690623554
+        ],
+        "all5_positive55_row_masks": [
+          9024791742794344,
+          9024791742777952,
+          9024791440802888,
+          9025350088543849,
+          9024817487429705
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          439,
+          398,
+          381
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723188224,
+          17723187264,
+          17723163714,
+          17716765760,
+          17186317314
+        ],
+        "all5_positive55_row_masks": [
+          8589938251,
+          8589954627,
+          8992591403,
+          8589953569,
+          272629856
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          9,
+          11
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          380
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313122818,
+          26313121858,
+          26313098304,
+          26306700354,
+          25776251904
+        ],
+        "all5_positive55_row_masks": [
+          272630369,
+          272646761,
+          33554432,
+          68992107113,
+          77309429800
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          446,
+          440,
+          437,
+          396,
+          380
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26849993792,
+          26849992704,
+          26849969154,
+          26843571200,
+          25776251904
+        ],
+        "all5_positive55_row_masks": [
+          558345748513,
+          558345764905,
+          558748401729,
+          549793581608,
+          558484161603
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          10,
+          12
+        ],
+        "changed_D5_basis": [
+          428,
+          426,
+          423,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1080058880,
+          1080057920,
+          1080034370,
+          1073898560,
+          6317120
+        ],
+        "all5_positive55_row_masks": [
+          77309430313,
+          77309413921,
+          77611418633,
+          8589953569,
+          77347176459
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          10,
+          14
+        ],
+        "changed_D5_basis": [
+          430,
+          424,
+          421,
+          412,
+          364
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18259928128,
+          18259927040,
+          18259903490,
+          18253767680,
+          17186186240
+        ],
+        "all5_positive55_row_masks": [
+          17418,
+          1026,
+          402670698,
+          8627686915,
+          138428520
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          431,
+          425,
+          420,
+          413,
+          364
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18796799042,
+          18796797954,
+          18796774400,
+          18790638594,
+          17186186240
+        ],
+        "all5_positive55_row_masks": [
+          272630369,
+          272646761,
+          33554432,
+          8891943016,
+          158329942852136
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          364
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17186317314,
+          17186316354,
+          17186292800,
+          17179894850,
+          17186186240
+        ],
+        "all5_positive55_row_masks": [
+          272630369,
+          272646761,
+          33554432,
+          68992107113,
+          618513040929
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          446,
+          440,
+          437,
+          396,
+          381
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26849993792,
+          26849992704,
+          26849969154,
+          26843571200,
+          25809806338
+        ],
+        "all5_positive55_row_masks": [
+          558345748513,
+          558345764905,
+          558748401729,
+          549793581608,
+          18150938641001
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13
+        ],
+        "changed_D5_basis": [
+          428,
+          426,
+          423,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          10206864384,
+          10206863424,
+          10206839874,
+          10200704064,
+          8629806144
+        ],
+        "all5_positive55_row_masks": [
+          77309429800,
+          77309413408,
+          77611419144,
+          8589953056,
+          17592223793193
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          9,
+          11,
+          15
+        ],
+        "changed_D5_basis": [
+          430,
+          424,
+          421,
+          412,
+          364
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          27386733632,
+          27386732544,
+          27386708994,
+          27380573184,
+          25809675264
+        ],
+        "all5_positive55_row_masks": [
+          2059,
+          18435,
+          402655339,
+          8627700226,
+          17592223793193
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          9,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          364
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313122818,
+          26313121858,
+          26313098304,
+          26306700354,
+          25809675264
+        ],
+        "all5_positive55_row_masks": [
+          272629856,
+          272646248,
+          138412032,
+          68992106600,
+          1143492231315497
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          431,
+          425,
+          420,
+          413,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18796799042,
+          18796797954,
+          18796774400,
+          18790638594,
+          17253295168
+        ],
+        "all5_positive55_row_masks": [
+          272630369,
+          272646761,
+          33554432,
+          8891943016,
+          1688850132894209
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          10,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17186317314,
+          17186316354,
+          17186292800,
+          17179894850,
+          17253295168
+        ],
+        "all5_positive55_row_masks": [
+          272630369,
+          272646761,
+          33554432,
+          68992107113,
+          580619448895497
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          445,
+          443,
+          438,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313122818,
+          26313121858,
+          26313098304,
+          26306700354,
+          25876784192
+        ],
+        "all5_positive55_row_masks": [
+          272629856,
+          272646248,
+          138412032,
+          68992106600,
+          175921860446209
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          396,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877125634,
+          26877124674,
+          26877101120,
+          26843571200,
+          25803383874
+        ],
+        "all5_positive55_row_masks": [
+          96,
+          16488,
+          402653184,
+          558345748513,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          8,
+          9,
+          10,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          412,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18287322114,
+          18287321154,
+          18287297600,
+          18253767680,
+          17213580354
+        ],
+        "all5_positive55_row_masks": [
+          9345987264616,
+          9345987248224,
+          9346121482248,
+          8804821385257,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          8,
+          9,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          508,
+          506,
+          503,
+          413,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18824193024,
+          18824192064,
+          18824168514,
+          18790638594,
+          17213580354
+        ],
+        "all5_positive55_row_masks": [
+          17188259939,
+          17188276331,
+          17590913027,
+          302008425,
+          140737924563048
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          8,
+          9,
+          11,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          412,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          27414127618,
+          27414126658,
+          27414103104,
+          27380573184,
+          25803514944
+        ],
+        "all5_positive55_row_masks": [
+          9345987264616,
+          9345987248224,
+          9346121482248,
+          8804821385257,
+          17600813727784
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          8,
+          10,
+          11,
+          12
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          415,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1677878274,
+          1677877314,
+          1677853760,
+          1610769474,
+          67265600
+        ],
+        "all5_positive55_row_masks": [
+          352623525961,
+          352623542337,
+          352220872745,
+          69155684456,
+          53051482196000
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          8,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          511,
+          505,
+          500,
+          413,
+          348
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18857747522,
+          18857746434,
+          18857722880,
+          18790638594,
+          17247134720
+        ],
+        "all5_positive55_row_masks": [
+          8598325344,
+          8598341736,
+          9000978432,
+          142622824,
+          175930886588416
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          8,
+          10,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          399,
+          348
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17247003650,
+          17247002690,
+          17246979136,
+          17179894850,
+          17247134720
+        ],
+        "all5_positive55_row_masks": [
+          352623525961,
+          352623542337,
+          352220872745,
+          69155684456,
+          580619448895497
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          8,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          487,
+          399,
+          349
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17280558080,
+          17280557120,
+          17280533570,
+          17179894850,
+          17280689154
+        ],
+        "all5_positive55_row_masks": [
+          8594128907,
+          8594145283,
+          8996782187,
+          69155684456,
+          17592622252129
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          9,
+          10,
+          11,
+          13
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          414,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          10269910018,
+          10269909058,
+          10269885504,
+          10200704064,
+          8657200194
+        ],
+        "all5_positive55_row_masks": [
+          292057792616,
+          292057776224,
+          292460445704,
+          343597402121,
+          17961590982761
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          9,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          510,
+          504,
+          501,
+          413,
+          348
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18859844672,
+          18859843584,
+          18859820034,
+          18790638594,
+          17247134720
+        ],
+        "all5_positive55_row_masks": [
+          17188259939,
+          17188276331,
+          17590913027,
+          17590928961,
+          140754676615275
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          9,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          399,
+          348
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26409460738,
+          26409459778,
+          26409436224,
+          26306700354,
+          25870623744
+        ],
+        "all5_positive55_row_masks": [
+          352199902728,
+          352199919104,
+          352233457400,
+          283480425984,
+          580619486625792
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          396,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8694817794,
+          8694816834,
+          8694793280,
+          8589960192,
+          8690754624
+        ],
+        "all5_positive55_row_masks": [
+          563499746984968,
+          563499747001344,
+          563499981867560,
+          562958581104649,
+          581100757843968
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          5,
+          10,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          494,
+          488,
+          485,
+          399,
+          349
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17284752448,
+          17284751360,
+          17284727810,
+          17179894850,
+          17280689154
+        ],
+        "all5_positive55_row_masks": [
+          618747920937,
+          618747937313,
+          618613703241,
+          69155684456,
+          18210795552865
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          6,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          396,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877125634,
+          26877124674,
+          26877101120,
+          26843571200,
+          25803383874
+        ],
+        "all5_positive55_row_masks": [
+          96,
+          16488,
+          402653184,
+          558345748513,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          6,
+          8,
+          9,
+          10,
+          13
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          412,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          9697518594,
+          9697517634,
+          9697494080,
+          9663964160,
+          8623776834
+        ],
+        "all5_positive55_row_masks": [
+          140763694383313,
+          140763694366937,
+          140763291730097,
+          141304860262544,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          6,
+          8,
+          9,
+          11,
+          12
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          412,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1644454914,
+          1644453954,
+          1644430400,
+          1610900480,
+          33842240
+        ],
+        "all5_positive55_row_masks": [
+          145161745090625,
+          145161745074249,
+          145161342437409,
+          145702910969856,
+          4974012549129
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          6,
+          8,
+          9,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          396,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8623514626,
+          8623513666,
+          8623490112,
+          8589960192,
+          8623776834
+        ],
+        "all5_positive55_row_masks": [
+          9024791843455080,
+          9024791843438688,
+          9024791440801800,
+          9025350189203497,
+          704245787543624
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          6,
+          8,
+          10,
+          11,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          415,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          27447813122,
+          27447812162,
+          27447788608,
+          27380704322,
+          25837200448
+        ],
+        "all5_positive55_row_masks": [
+          52845726417105,
+          52845726400729,
+          52845323763889,
+          52776570732617,
+          57243466745865
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          6,
+          8,
+          10,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26373809154,
+          26373808194,
+          26373784640,
+          26306700354,
+          25837200448
+        ],
+        "all5_positive55_row_masks": [
+          272629856,
+          272646248,
+          138412032,
+          68891443448,
+          703687479525376
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          6,
+          9,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          414,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18859975682,
+          18859974722,
+          18859951168,
+          18790769728,
+          17247265858
+        ],
+        "all5_positive55_row_masks": [
+          292057792616,
+          292057776224,
+          292460445704,
+          343597402121,
+          141029546147936
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          6,
+          9,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17282655234,
+          17282654274,
+          17282630720,
+          17179894850,
+          17280820288
+        ],
+        "all5_positive55_row_masks": [
+          272630369,
+          272646761,
+          33554432,
+          68992107113,
+          703687441795081
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          396,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877125634,
+          26877124674,
+          26877101120,
+          26843571200,
+          25803383874
+        ],
+        "all5_positive55_row_masks": [
+          96,
+          16488,
+          402653184,
+          558345748513,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          412,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1107715074,
+          1107714114,
+          1107690560,
+          1074160640,
+          33973314
+        ],
+        "all5_positive55_row_masks": [
+          145153121585224,
+          145153121601600,
+          145152718932008,
+          145711467333641,
+          140737924563048
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          7,
+          8,
+          9,
+          11,
+          13
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          412,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          10234520578,
+          10234519618,
+          10234496064,
+          10200966144,
+          8623907904
+        ],
+        "all5_positive55_row_masks": [
+          22557570910273,
+          22557570893897,
+          22557168257057,
+          22016405030912,
+          17600813727784
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          7,
+          8,
+          9,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          396,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8623514626,
+          8623513666,
+          8623490112,
+          8589960192,
+          8623907904
+        ],
+        "all5_positive55_row_masks": [
+          721288490385480,
+          721288490401856,
+          721288356167720,
+          721829656264713,
+          581100757843968
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          7,
+          8,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          415,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18858009602,
+          18858008642,
+          18857985088,
+          18790900802,
+          17247396928
+        ],
+        "all5_positive55_row_masks": [
+          352623525961,
+          352623542337,
+          352220872745,
+          69155684456,
+          158613582659592
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          7,
+          8,
+          10,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17247003650,
+          17247002690,
+          17246979136,
+          17179894850,
+          17247396928
+        ],
+        "all5_positive55_row_masks": [
+          352623525961,
+          352623542337,
+          352220872745,
+          69155684456,
+          176274051956777
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          7,
+          9,
+          10,
+          11,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          502,
+          414,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          27450041346,
+          27450040386,
+          27450016832,
+          27380835392,
+          25837331522
+        ],
+        "all5_positive55_row_masks": [
+          910533068897,
+          910533085289,
+          910935721985,
+          85899347969,
+          644647766088
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26409460738,
+          26409459778,
+          26409436224,
+          26306700354,
+          25870885952
+        ],
+        "all5_positive55_row_masks": [
+          352199902728,
+          352199919104,
+          352233457400,
+          283480425984,
+          175921860446209
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "changed_D5_basis": [
+          253,
+          251,
+          246,
+          204,
+          175
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1679844354,
+          1679843394,
+          1679819840,
+          1677747200,
+          1612735554
+        ],
+        "all5_positive55_row_masks": [
+          96,
+          16488,
+          402653184,
+          558345748513,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          13
+        ],
+        "changed_D5_basis": [
+          253,
+          251,
+          246,
+          204,
+          175
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1679844354,
+          1679843394,
+          1679819840,
+          1677747200,
+          1612735554
+        ],
+        "all5_positive55_row_masks": [
+          96,
+          16488,
+          402653184,
+          558345748513,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          253,
+          251,
+          246,
+          204,
+          175
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1679844354,
+          1679843394,
+          1679819840,
+          1677747200,
+          1612735554
+        ],
+        "all5_positive55_row_masks": [
+          96,
+          16488,
+          402653184,
+          558345748513,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          15
+        ],
+        "changed_D5_basis": [
+          253,
+          251,
+          246,
+          204,
+          175
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1679844354,
+          1679843394,
+          1679819840,
+          1677747200,
+          1612735554
+        ],
+        "all5_positive55_row_masks": [
+          96,
+          16488,
+          402653184,
+          558345748513,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          495,
+          489,
+          484,
+          478,
+          445
+        ],
+        "nonzero_parameter_functional": 8,
+        "actual_matrix_functional": 64,
+        "all5_image_rows": [
+          67126336,
+          67125248,
+          67109888,
+          67126336,
+          17408
+        ],
+        "all5_positive55_row_masks": [
+          25782404168,
+          25782387776,
+          25912427625,
+          25782404168,
+          138428457
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          487,
+          477,
+          446
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17249100800,
+          17249099840,
+          17249076290,
+          17247003650,
+          17181992000
+        ],
+        "all5_positive55_row_masks": [
+          141287550354506,
+          141287550370882,
+          141287416136746,
+          140746384475147,
+          141287680376872
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          487,
+          477,
+          446
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26375906304,
+          26375905344,
+          26375881794,
+          26373809154,
+          26308797504
+        ],
+        "all5_positive55_row_masks": [
+          558618378273,
+          558618394665,
+          558484160577,
+          272629856,
+          567350920256
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          494,
+          488,
+          485,
+          479,
+          445
+        ],
+        "nonzero_parameter_functional": 8,
+        "actual_matrix_functional": 64,
+        "all5_image_rows": [
+          67126336,
+          67125248,
+          67109888,
+          67126336,
+          17408
+        ],
+        "all5_positive55_row_masks": [
+          25782404168,
+          25782387776,
+          25912427625,
+          25782404168,
+          138428457
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          476,
+          446
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17282655234,
+          17282654274,
+          17282630720,
+          17280558080,
+          17181992000
+        ],
+        "all5_positive55_row_masks": [
+          272630369,
+          272646761,
+          33554432,
+          558618378784,
+          141287516799529
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          9,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          476,
+          446
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26409460738,
+          26409459778,
+          26409436224,
+          26407363584,
+          26308797504
+        ],
+        "all5_positive55_row_masks": [
+          140754714363032,
+          140754714379408,
+          140754680808552,
+          141313060111577,
+          566981821648
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          479,
+          446
+        ],
+        "nonzero_parameter_functional": 8,
+        "actual_matrix_functional": 64,
+        "all5_image_rows": [
+          71320576,
+          71319616,
+          71304256,
+          67126336,
+          4211776
+        ],
+        "all5_positive55_row_masks": [
+          37767721,
+          37751329,
+          17480,
+          283505609224,
+          283505610312
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          10,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          494,
+          488,
+          485,
+          476,
+          445
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17284752448,
+          17284751360,
+          17284727810,
+          17280558080,
+          17184089090
+        ],
+        "all5_positive55_row_masks": [
+          77347160608,
+          77347177000,
+          77749813824,
+          77477185090,
+          140806514017282
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          10,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          494,
+          488,
+          485,
+          476,
+          445
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26411557952,
+          26411556864,
+          26411533314,
+          26407363584,
+          26310894594
+        ],
+        "all5_positive55_row_masks": [
+          140806379799728,
+          140806379816120,
+          140806514017488,
+          140746082484882,
+          77749813762
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          486,
+          478,
+          447
+        ],
+        "nonzero_parameter_functional": 8,
+        "actual_matrix_functional": 64,
+        "all5_image_rows": [
+          71320576,
+          71319616,
+          71304256,
+          67126336,
+          4211776
+        ],
+        "all5_positive55_row_masks": [
+          37767721,
+          37751329,
+          17480,
+          283505609224,
+          283505610312
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          9,
+          10,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          494,
+          488,
+          485,
+          477,
+          444
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17284752448,
+          17284751360,
+          17284727810,
+          17280689154,
+          17184220160
+        ],
+        "all5_positive55_row_masks": [
+          77347160608,
+          77347177000,
+          77749813824,
+          69155684456,
+          140814835515944
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          3,
+          9,
+          10,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          494,
+          488,
+          485,
+          477,
+          444
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26411557952,
+          26411556864,
+          26411533314,
+          26407494658,
+          26311025664
+        ],
+        "all5_positive55_row_masks": [
+          140806379799728,
+          140806379816120,
+          140806514017488,
+          140737760986152,
+          68891444408
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          4,
+          6,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          508,
+          506,
+          486,
+          413,
+          350
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          8623489024,
+          8623489024,
+          8623489024,
+          8589934594,
+          8623489024
+        ],
+        "all5_positive55_row_masks": [
+          171966712,
+          171966712,
+          171966712,
+          558517715129,
+          171966712
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          4,
+          6,
+          8,
+          10,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          508,
+          506,
+          486,
+          414,
+          341
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26374046720,
+          26374045760,
+          26373784640,
+          26306937920,
+          25837175810
+        ],
+        "all5_positive55_row_masks": [
+          580619683776759,
+          580619683760383,
+          138412032,
+          580550964299783,
+          1143560812380408
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          4,
+          6,
+          9,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          508,
+          506,
+          486,
+          414,
+          341
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17282892800,
+          17282891840,
+          17282630720,
+          17180132416,
+          17280795650
+        ],
+        "all5_positive55_row_masks": [
+          580817017391136,
+          580817017374760,
+          33554432,
+          580885736867880,
+          1143775560745001
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          486,
+          412,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877494274,
+          26877493314,
+          26877101120,
+          26843939840,
+          25803752514
+        ],
+        "all5_positive55_row_masks": [
+          18159557937224,
+          18159557953600,
+          402653184,
+          17618392057865,
+          30333223945
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          486,
+          414,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17817797634,
+          17817796674,
+          17817404480,
+          17717134400,
+          17280926720
+        ],
+        "all5_positive55_row_masks": [
+          296528923689,
+          296528907297,
+          167790601,
+          86041970697,
+          4759004119073
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          4,
+          7,
+          9,
+          10,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          486,
+          414,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25839404034,
+          25839403074,
+          25839010880,
+          25770198080,
+          25837306880
+        ],
+        "all5_positive55_row_masks": [
+          292502392360,
+          292502375968,
+          167791112,
+          85899347969,
+          369367189536
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          486,
+          412,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877371394,
+          26877370434,
+          26877101120,
+          26843816960,
+          25803629634
+        ],
+        "all5_positive55_row_masks": [
+          140763694383169,
+          140763694366793,
+          402653184,
+          141304860262400,
+          25769820233
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          6,
+          8,
+          11,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          486,
+          414,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25870738434,
+          25870737474,
+          25870468160,
+          25770075200,
+          25870730240
+        ],
+        "all5_positive55_row_masks": [
+          292359768161,
+          292359784553,
+          41945089,
+          343739992065,
+          296658930784
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          6,
+          9,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          502,
+          496,
+          493,
+          405,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18859951168,
+          18859950080,
+          18859697154,
+          18790745090,
+          17247241216
+        ],
+        "all5_positive55_row_masks": [
+          30345805897,
+          30345789505,
+          17590913027,
+          26185042475,
+          140767834161217
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          6,
+          9,
+          10,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          486,
+          414,
+          340
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17786217474,
+          17786216514,
+          17785947200,
+          17717011520,
+          17247241216
+        ],
+        "all5_positive55_row_masks": [
+          292057792616,
+          292057776224,
+          4303372296,
+          343597402121,
+          296386301537
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          508,
+          506,
+          486,
+          413,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877502464,
+          26877501504,
+          26877101120,
+          26843948034,
+          25803760704
+        ],
+        "all5_positive55_row_masks": [
+          272629793,
+          272646185,
+          306184233,
+          558618378336,
+          140737488355328
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          7,
+          8,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          502,
+          496,
+          492,
+          404,
+          341
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18857985088,
+          18857984000,
+          18857600000,
+          18790876160,
+          17247372290
+        ],
+        "all5_positive55_row_masks": [
+          8870955041,
+          8870971433,
+          8904509481,
+          310394880,
+          1143500720572457
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          7,
+          8,
+          10,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          508,
+          506,
+          486,
+          414,
+          341
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17247380480,
+          17247379520,
+          17246979136,
+          17180271680,
+          17247372290
+        ],
+        "all5_positive55_row_masks": [
+          352187318305,
+          352187334697,
+          352220872745,
+          68719476736,
+          1143775560745001
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          508,
+          506,
+          486,
+          414,
+          341
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26409837568,
+          26409836608,
+          26409436224,
+          26307077184,
+          25870861314
+        ],
+        "all5_positive55_row_masks": [
+          352187318280,
+          352187334656,
+          352220872704,
+          283467841536,
+          1143775560745001
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          8,
+          9,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          493,
+          491,
+          476,
+          447,
+          382
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18859697154,
+          18859696194,
+          18857600000,
+          18792588354,
+          17249084480
+        ],
+        "all5_positive55_row_masks": [
+          8598325344,
+          8598341736,
+          8870955041,
+          12599369,
+          140746355116072
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          8,
+          10,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          485,
+          483,
+          471,
+          438,
+          380
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17284727810,
+          17284726850,
+          17280533570,
+          17184064576,
+          17284736000
+        ],
+        "all5_positive55_row_masks": [
+          618513039969,
+          618513056361,
+          618643063360,
+          68891443241,
+          17592358010912
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          484,
+          482,
+          471,
+          438,
+          381
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17821598720,
+          17821597760,
+          17817535554,
+          17721066560,
+          17284867074
+        ],
+        "all5_positive55_row_masks": [
+          37767208,
+          37750816,
+          272646155,
+          68757243936,
+          17592454481954
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          5,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          495,
+          489,
+          478,
+          436,
+          373
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723040834,
+          17723039746,
+          17717011520,
+          17723294720,
+          17186423810
+        ],
+        "all5_positive55_row_masks": [
+          352623544416,
+          352623528040,
+          352220891136,
+          283467859968,
+          69155684928
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          511,
+          505,
+          486,
+          469,
+          436
+        ],
+        "nonzero_parameter_functional": 8,
+        "actual_matrix_functional": 64,
+        "all5_image_rows": [
+          71304256,
+          71303168,
+          71304256,
+          67109888,
+          4195328
+        ],
+        "all5_positive55_row_masks": [
+          2151696417,
+          2151680041,
+          2151696417,
+          285619537920,
+          283467857961
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          508,
+          506,
+          485,
+          470,
+          439
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17284858880,
+          17284857920,
+          17284727810,
+          17280664640,
+          17184195650
+        ],
+        "all5_positive55_row_masks": [
+          352187318305,
+          352187334697,
+          352459948128,
+          68719476736,
+          141089944109161
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          484,
+          471,
+          438
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25874793474,
+          25874792514,
+          25874662400,
+          25870599234,
+          25774130240
+        ],
+        "all5_positive55_row_masks": [
+          343874209889,
+          343874226281,
+          343609968672,
+          77586237504,
+          4754797250569
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          509,
+          507,
+          484,
+          471,
+          438
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17821729794,
+          17821728834,
+          17821598720,
+          17817535554,
+          17721066560
+        ],
+        "all5_positive55_row_masks": [
+          77582059625,
+          77582043233,
+          77309429800,
+          12599369,
+          140814801979425
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          508,
+          506,
+          485,
+          470,
+          439
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26411664384,
+          26411663424,
+          26411533314,
+          26407470144,
+          26311001154
+        ],
+        "all5_positive55_row_masks": [
+          140810775429336,
+          140810775445712,
+          140810502799513,
+          140742055952424,
+          73018638480
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          438,
+          432,
+          431,
+          412,
+          375
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17721066560,
+          17721065472,
+          17720935490,
+          17716872192,
+          17184195650
+        ],
+        "all5_positive55_row_masks": [
+          17418,
+          1026,
+          272647243,
+          283467858987,
+          272633418
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          9,
+          10,
+          12,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          439,
+          433,
+          430,
+          413,
+          374
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26311001154,
+          26311000066,
+          26310870080,
+          26306806786,
+          25774130240
+        ],
+        "all5_positive55_row_masks": [
+          272629856,
+          272646248,
+          33,
+          68723671248,
+          18976
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          439,
+          433,
+          430,
+          412,
+          374
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723163714,
+          17723162626,
+          17723032640,
+          17716872192,
+          17186292800
+        ],
+        "all5_positive55_row_masks": [
+          12599369,
+          12582977,
+          18465,
+          68723689512,
+          544
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          9,
+          11,
+          12,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          438,
+          432,
+          431,
+          413,
+          375
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313098304,
+          26313097216,
+          26312967234,
+          26306806786,
+          25776227394
+        ],
+        "all5_positive55_row_masks": [
+          352191512585,
+          352191528961,
+          352455753800,
+          283740471361,
+          352455772745
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          436,
+          434,
+          430,
+          415,
+          373
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723294720,
+          17723293760,
+          17723032640,
+          17717003330,
+          17186423810
+        ],
+        "all5_positive55_row_masks": [
+          37767208,
+          37750816,
+          16458,
+          558345765963,
+          618513039969
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          8,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          437,
+          435,
+          431,
+          414,
+          372
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313229314,
+          26313228354,
+          26312967234,
+          26306937920,
+          25776358400
+        ],
+        "all5_positive55_row_masks": [
+          68753032345,
+          68753048721,
+          68891444408,
+          138413120,
+          77309430313
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          436,
+          434,
+          431,
+          414,
+          373
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723294720,
+          17723293760,
+          17723040834,
+          17717011520,
+          17186423810
+        ],
+        "all5_positive55_row_masks": [
+          37767208,
+          37750816,
+          272646155,
+          68757243936,
+          2415919200
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          437,
+          435,
+          430,
+          415,
+          372
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313229314,
+          26313228354,
+          26312975424,
+          26306946114,
+          25776358400
+        ],
+        "all5_positive55_row_masks": [
+          68753032345,
+          68753048721,
+          68719477865,
+          33555601,
+          71038946369
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          510,
+          509,
+          483,
+          411,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877232704,
+          26877232644,
+          26877100100,
+          26843676740,
+          25803490884
+        ],
+        "all5_positive55_row_masks": [
+          288169657376,
+          288169673768,
+          402653184,
+          563047564352,
+          30345806858
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          502,
+          501,
+          491,
+          403,
+          338
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18824169024,
+          18824168964,
+          18824036420,
+          18790613060,
+          17213554752
+        ],
+        "all5_positive55_row_masks": [
+          17179871329,
+          17179887721,
+          30068982856,
+          8627683328,
+          140737488355328
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          510,
+          509,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877232704,
+          26877232644,
+          26877100100,
+          26843676740,
+          25803490884
+        ],
+        "all5_positive55_row_masks": [
+          288031261736,
+          288031245344,
+          272646152,
+          562909168712,
+          30513581067
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          510,
+          509,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8694924864,
+          8694924804,
+          8694792260,
+          8590065732,
+          8690730564
+        ],
+        "all5_positive55_row_masks": [
+          563500015420488,
+          563500015436864,
+          563783210631272,
+          563225137513512,
+          563792073196650
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          483,
+          415,
+          347
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          8623489024,
+          8623489024,
+          8623489024,
+          8589935104,
+          8623489024
+        ],
+        "all5_positive55_row_masks": [
+          171966712,
+          171966712,
+          171966712,
+          558517715129,
+          171966712
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          10,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26374045760,
+          26374045700,
+          26373783620,
+          26306936900,
+          25837176388
+        ],
+        "all5_positive55_row_masks": [
+          598143053859057,
+          598143053875449,
+          138412032,
+          598211773335553,
+          703687479525376
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          9,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17282891840,
+          17282891780,
+          17282629700,
+          17180131396,
+          17280796228
+        ],
+        "all5_positive55_row_masks": [
+          598142915463169,
+          598142915446793,
+          33554432,
+          598211634939913,
+          703687441795081
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          483,
+          415,
+          347
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877501504,
+          26877501444,
+          26877100100,
+          26843948612,
+          25803759684
+        ],
+        "all5_positive55_row_masks": [
+          272629793,
+          272646185,
+          306184233,
+          824906350657,
+          292368171042
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          499,
+          496,
+          490,
+          402,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18857984068,
+          18857984000,
+          18857599040,
+          18790875200,
+          17247372868
+        ],
+        "all5_positive55_row_masks": [
+          8870955041,
+          8870971433,
+          8904509481,
+          310394880,
+          175930731399211
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          5,
+          7,
+          8,
+          10,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17247379520,
+          17247379460,
+          17246978116,
+          17180270660,
+          17247372868
+        ],
+        "all5_positive55_row_masks": [
+          352187318305,
+          352187334697,
+          352220872745,
+          68719476736,
+          176274051956777
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26409836608,
+          26409836548,
+          26409435204,
+          26307076164,
+          25870861892
+        ],
+        "all5_positive55_row_masks": [
+          352187318280,
+          352187334656,
+          352220872704,
+          283467841536,
+          175921860446209
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          5,
+          8,
+          9,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          495,
+          492,
+          474,
+          446,
+          379
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18859697732,
+          18859697664,
+          18857599040,
+          18792588864,
+          17249083460
+        ],
+        "all5_positive55_row_masks": [
+          12600330,
+          12583938,
+          142609962,
+          142622824,
+          140737664519722
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          5,
+          8,
+          9,
+          11,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          487,
+          484,
+          466,
+          435,
+          379
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26946307652,
+          26946307584,
+          26944208960,
+          26845642820,
+          25872572484
+        ],
+        "all5_positive55_row_masks": [
+          12600330,
+          12583938,
+          142609962,
+          68895641130,
+          17660918124138
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          5,
+          8,
+          10,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          487,
+          484,
+          470,
+          435,
+          378
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17284728388,
+          17284728320,
+          17280534080,
+          17184063556,
+          17284735040
+        ],
+        "all5_positive55_row_masks": [
+          8761901091,
+          8761917483,
+          8623489026,
+          68891443241,
+          17600813728298
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          510,
+          509,
+          483,
+          411,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877511232,
+          26877511172,
+          26877100100,
+          26843955268,
+          25803769412
+        ],
+        "all5_positive55_row_masks": [
+          81910563872,
+          81910580264,
+          402653184,
+          558484160512,
+          25782403146
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          510,
+          509,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8623900224,
+          8623900164,
+          8623489092,
+          8590344260,
+          8623883844
+        ],
+        "all5_positive55_row_masks": [
+          563023240496200,
+          563023240512576,
+          562958950221921,
+          563499843471457,
+          562963253578851
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          6,
+          7,
+          10,
+          11,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          510,
+          509,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26948814400,
+          26948814340,
+          26948403268,
+          26843955268,
+          25870861892
+        ],
+        "all5_positive55_row_masks": [
+          283467858024,
+          283467841632,
+          4299177992,
+          558345764872,
+          343597402187
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          510,
+          509,
+          483,
+          471,
+          434
+        ],
+        "nonzero_parameter_functional": 8,
+        "actual_matrix_functional": 64,
+        "all5_image_rows": [
+          71304256,
+          71304196,
+          71303236,
+          67109956,
+          4194368
+        ],
+        "all5_positive55_row_masks": [
+          2181056552,
+          2181040160,
+          2319468553,
+          285648898057,
+          283467857961
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          487,
+          467,
+          438
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17284857920,
+          17284857860,
+          17284728388,
+          17280663620,
+          17184196160
+        ],
+        "all5_positive55_row_masks": [
+          73425485857,
+          73425502249,
+          73022832705,
+          68719476736,
+          140810544742465
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          487,
+          467,
+          438
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26411663424,
+          26411663364,
+          26411533892,
+          26407469124,
+          26311001664
+        ],
+        "all5_positive55_row_masks": [
+          140810804789457,
+          140810804805849,
+          140810670571697,
+          140742085312545,
+          73148661937
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          510,
+          509,
+          483,
+          471,
+          434
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26948535872,
+          26948535812,
+          26948403268,
+          26944341572,
+          26847871040
+        ],
+        "all5_positive55_row_masks": [
+          4701831272,
+          4701814880,
+          4299177992,
+          288169672777,
+          140741821087752
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "changed_D5_basis": [
+          434,
+          433,
+          423,
+          411,
+          382
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723293760,
+          17723293700,
+          17723031620,
+          17717010500,
+          17186431040
+        ],
+        "all5_positive55_row_masks": [
+          77309430313,
+          77309413921,
+          17418,
+          8589953569,
+          68719494211
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11
+        ],
+        "changed_D5_basis": [
+          446,
+          445,
+          427,
+          407,
+          370
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313236544,
+          26313236484,
+          26312974404,
+          26306936900,
+          25776357440
+        ],
+        "all5_positive55_row_masks": [
+          580628076561409,
+          580628076577801,
+          33554432,
+          580559357084681,
+          580619448895497
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          435,
+          432,
+          422,
+          410,
+          370
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26850099268,
+          26850099200,
+          26849837120,
+          26843816000,
+          25776357440
+        ],
+        "all5_positive55_row_masks": [
+          158329712149024,
+          158329712165416,
+          575563366442,
+          158338264352321,
+          575563367529
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          435,
+          432,
+          422,
+          410,
+          382
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26850099268,
+          26850099200,
+          26849837120,
+          26843816000,
+          25809920064
+        ],
+        "all5_positive55_row_masks": [
+          158329712149024,
+          158329712165416,
+          575563366442,
+          158338264352321,
+          18167745217026
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          7,
+          12,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          434,
+          433,
+          423,
+          411,
+          382
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723293760,
+          17723293700,
+          17723031620,
+          17717010500,
+          17186431040
+        ],
+        "all5_positive55_row_masks": [
+          77309429800,
+          77309413408,
+          17418,
+          8589953056,
+          68757228106
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          7,
+          12,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          446,
+          445,
+          427,
+          407,
+          370
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313236544,
+          26313236484,
+          26312974404,
+          26306936900,
+          25776357440
+        ],
+        "all5_positive55_row_masks": [
+          9570226723094782,
+          9570226723111158,
+          138412032,
+          9570158003618038,
+          9570226517592073
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          7,
+          12,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          435,
+          432,
+          422,
+          410,
+          370
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26850099268,
+          26850099200,
+          26849837120,
+          26843816000,
+          25776357440
+        ],
+        "all5_positive55_row_masks": [
+          16457,
+          65,
+          575563370050,
+          8627685952,
+          575563368040
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          7,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          435,
+          432,
+          422,
+          410,
+          382
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26850099268,
+          26850099200,
+          26849837120,
+          26843816000,
+          25809920064
+        ],
+        "all5_positive55_row_masks": [
+          16457,
+          65,
+          575563370050,
+          8627685952,
+          581117832875562
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          502,
+          501,
+          483,
+          410,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877362240,
+          26877362180,
+          26877100100,
+          26843816000,
+          25803620420
+        ],
+        "all5_positive55_row_masks": [
+          150109140549640,
+          150109140566016,
+          33554680,
+          141304424055032,
+          9371652194552
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          502,
+          501,
+          483,
+          410,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877362240,
+          26877362180,
+          26877100100,
+          26843816000,
+          25803620420
+        ],
+        "all5_positive55_row_masks": [
+          572021092139041,
+          572021092122665,
+          704537883050528,
+          141304562450953,
+          712758580494377
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          483,
+          406,
+          347
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877501504,
+          26877501444,
+          26877100100,
+          26843938880,
+          25803759684
+        ],
+        "all5_positive55_row_masks": [
+          272629793,
+          272646185,
+          306184233,
+          8804993351746,
+          25782403146
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          5,
+          7,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          483,
+          406,
+          347
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877501504,
+          26877501444,
+          26877100100,
+          26843938880,
+          25803759684
+        ],
+        "all5_positive55_row_masks": [
+          571754669935137,
+          571754669951529,
+          571754636380713,
+          8804989158401,
+          571763532516360
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          494,
+          493,
+          483,
+          411,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877116480,
+          26877116420,
+          26877100100,
+          26843955268,
+          25803374660
+        ],
+        "all5_positive55_row_masks": [
+          18236565358601,
+          18236565374977,
+          33554680,
+          558484160512,
+          369371398384
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          4,
+          6,
+          7,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          494,
+          493,
+          483,
+          411,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877116480,
+          26877116420,
+          26877100100,
+          26843955268,
+          25803374660
+        ],
+        "all5_positive55_row_masks": [
+          580911645067296,
+          580911645083688,
+          563774754930721,
+          558345764872,
+          563594366306336
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "changed_D5_basis": [
+          502,
+          501,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877493824,
+          26877493764,
+          26877100100,
+          26843955268,
+          25803752004
+        ],
+        "all5_positive55_row_masks": [
+          272629793,
+          272646185,
+          306184233,
+          558379302953,
+          25782403146
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          5,
+          6,
+          7,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          502,
+          501,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877493824,
+          26877493764,
+          26877100100,
+          26843955268,
+          25803752004
+        ],
+        "all5_positive55_row_masks": [
+          563851896569856,
+          563851896553480,
+          563851930124296,
+          558345764872,
+          563860759119401
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          434,
+          433,
+          423,
+          411,
+          382
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723293760,
+          17723293700,
+          17723031620,
+          17717010500,
+          17186431040
+        ],
+        "all5_positive55_row_masks": [
+          37767208,
+          37750816,
+          16458,
+          68757243936,
+          8589938186
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "changed_D5_basis": [
+          446,
+          445,
+          427,
+          407,
+          370
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26313236544,
+          26313236484,
+          26312974404,
+          26306936900,
+          25776357440
+        ],
+        "all5_positive55_row_masks": [
+          352187318280,
+          352187334656,
+          352220872952,
+          283467841536,
+          354368374785
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          435,
+          432,
+          422,
+          410,
+          370
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26850099268,
+          26850099200,
+          26849837120,
+          26843816000,
+          25776357440
+        ],
+        "all5_positive55_row_masks": [
+          3592,
+          1025,
+          138415657,
+          68719480320,
+          77477185027
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          435,
+          432,
+          422,
+          410,
+          382
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26850099268,
+          26850099200,
+          26849837120,
+          26843816000,
+          25809920064
+        ],
+        "all5_positive55_row_masks": [
+          3592,
+          1025,
+          138415657,
+          68719480320,
+          580610997355625
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          502,
+          501,
+          483,
+          410,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877362240,
+          26877362180,
+          26877100100,
+          26843816000,
+          25803620420
+        ],
+        "all5_positive55_row_masks": [
+          567900075212800,
+          567900075196424,
+          567899936800801,
+          558484176937,
+          576170030530601
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          506,
+          505,
+          483,
+          406,
+          347
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877501504,
+          26877501444,
+          26877100100,
+          26843938880,
+          25803759684
+        ],
+        "all5_positive55_row_masks": [
+          563508437584392,
+          563508437600768,
+          563508471138816,
+          558484176937,
+          563516922677257
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          494,
+          493,
+          483,
+          411,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877116480,
+          26877116420,
+          26877100100,
+          26843955268,
+          25803374660
+        ],
+        "all5_positive55_row_masks": [
+          563570748164105,
+          563570748180481,
+          563570609752104,
+          826953172993,
+          563862638166057
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          502,
+          501,
+          483,
+          411,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877493824,
+          26877493764,
+          26877100100,
+          26843955268,
+          25803752004
+        ],
+        "all5_positive55_row_masks": [
+          563508437584392,
+          563508437600768,
+          563508471138816,
+          824637917737,
+          563516922677257
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13
+        ],
+        "changed_D5_basis": [
+          429,
+          427,
+          423,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          10206856194,
+          10206855234,
+          10206839874,
+          10200564800,
+          8596243520
+        ],
+        "all5_positive55_row_masks": [
+          25803374657,
+          25803358281,
+          25769820233,
+          580542173037088,
+          580542139465728
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          7,
+          8,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          430,
+          424,
+          420,
+          413,
+          365
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18796790848,
+          18796789760,
+          18796774400,
+          18790499330,
+          17186178050
+        ],
+        "all5_positive55_row_masks": [
+          8,
+          16384,
+          33554432,
+          8804716527616,
+          167134361552938
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          7,
+          8,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          438,
+          399,
+          365
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723048960,
+          17723048000,
+          17723032640,
+          17716757570,
+          17186178050
+        ],
+        "all5_positive55_row_masks": [
+          33571842,
+          33555466,
+          17418,
+          824671489032,
+          558349945355
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          7,
+          9,
+          10,
+          12
+        ],
+        "changed_D5_basis": [
+          429,
+          427,
+          423,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1080050690,
+          1080049730,
+          1080034370,
+          1073759296,
+          39863360
+        ],
+        "all5_positive55_row_masks": [
+          8804716527681,
+          8804716511305,
+          8804682973257,
+          580542173036577,
+          17669529028192
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          7,
+          9,
+          10,
+          15
+        ],
+        "changed_D5_basis": [
+          430,
+          424,
+          420,
+          413,
+          365
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26849854528,
+          26849853440,
+          26849838080,
+          26843563010,
+          25809667074
+        ],
+        "all5_positive55_row_masks": [
+          33,
+          16425,
+          33554473,
+          8804716527616,
+          19662360281706
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          7,
+          9,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          438,
+          399,
+          365
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25776112640,
+          25776111680,
+          25776096320,
+          25769821250,
+          25809667074
+        ],
+        "all5_positive55_row_masks": [
+          4196362,
+          4212738,
+          37750786,
+          824671489545,
+          18485577010688
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          7,
+          10,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          438,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25776112640,
+          25776111680,
+          25776096320,
+          25769821250,
+          25843221568
+        ],
+        "all5_positive55_row_masks": [
+          4196362,
+          4212738,
+          37750786,
+          824671489545,
+          580542139465728
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          7,
+          11,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          438,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17723048960,
+          17723048000,
+          17723032640,
+          17716757570,
+          17286841408
+        ],
+        "all5_positive55_row_masks": [
+          33571842,
+          33555466,
+          17418,
+          824671489032,
+          140737488355328
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          8,
+          11,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          399,
+          349
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17817420800,
+          17817419840,
+          17817404480,
+          17716757570,
+          17280549890
+        ],
+        "all5_positive55_row_masks": [
+          33570882,
+          33554506,
+          16458,
+          824667291682,
+          4947802325088
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          9,
+          10,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          399,
+          349
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25839027200,
+          25839026240,
+          25839010880,
+          25769821250,
+          25836930050
+        ],
+        "all5_positive55_row_masks": [
+          37767721,
+          37751329,
+          4213281,
+          824671488585,
+          558383516264
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          4,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          397,
+          350
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          8623489024,
+          8623489024,
+          8623489024,
+          8589934594,
+          8623489024
+        ],
+        "all5_positive55_row_masks": [
+          9024791440785408,
+          9024791440785408,
+          9024791440785408,
+          9025349786533953,
+          9024791440785408
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          6,
+          8,
+          11,
+          12
+        ],
+        "changed_D5_basis": [
+          429,
+          427,
+          423,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1614824450,
+          1614823490,
+          1614808130,
+          1610761280,
+          4211776
+        ],
+        "all5_positive55_row_masks": [
+          581177794625632,
+          581177794642024,
+          581177828180072,
+          68719476736,
+          580542173037665
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          6,
+          8,
+          11,
+          15
+        ],
+        "changed_D5_basis": [
+          430,
+          424,
+          420,
+          413,
+          365
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          27384628288,
+          27384627200,
+          27384611840,
+          27380564994,
+          25774015490
+        ],
+        "all5_positive55_row_masks": [
+          158329712167456,
+          158329712151080,
+          158329678613032,
+          8804716527616,
+          9070970929217
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          6,
+          8,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          438,
+          399,
+          365
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25774146560,
+          25774145600,
+          25774130240,
+          25769821250,
+          25774015490
+        ],
+        "all5_positive55_row_masks": [
+          37767721,
+          37751329,
+          4213281,
+          824637917290,
+          558383517224
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          6,
+          9,
+          10,
+          13
+        ],
+        "changed_D5_basis": [
+          429,
+          427,
+          423,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          9667888130,
+          9667887170,
+          9667871810,
+          9663824960,
+          8627700800
+        ],
+        "all5_positive55_row_masks": [
+          9371652210753,
+          9371652194377,
+          9371618656329,
+          283467841536,
+          27023934228177
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          6,
+          9,
+          10,
+          14
+        ],
+        "changed_D5_basis": [
+          430,
+          424,
+          420,
+          413,
+          365
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18257822784,
+          18257821696,
+          18257806336,
+          18253759490,
+          17217635330
+        ],
+        "all5_positive55_row_masks": [
+          158329712166945,
+          158329712150569,
+          158329678612521,
+          8804716527616,
+          26388312637992
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          6,
+          9,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          438,
+          399,
+          365
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17721082880,
+          17721081920,
+          17721066560,
+          17716757570,
+          17217635330
+        ],
+        "all5_positive55_row_masks": [
+          33570882,
+          33554506,
+          16458,
+          581366773188129,
+          563843340191330
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          6,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          431,
+          425,
+          421,
+          412,
+          366
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          536870914,
+          536870914,
+          536870914,
+          537001984,
+          0
+        ],
+        "all5_positive55_row_masks": [
+          1143492092887105,
+          1143492092887105,
+          1143492092887105,
+          1143500687019585,
+          0
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          6,
+          10,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          438,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17721082880,
+          17721081920,
+          17721066560,
+          17716757570,
+          17251189824
+        ],
+        "all5_positive55_row_masks": [
+          33570882,
+          33554506,
+          16458,
+          1144316726609474,
+          580542173036643
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          6,
+          11,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          444,
+          442,
+          438,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25774146560,
+          25774145600,
+          25774130240,
+          25769821250,
+          25874678848
+        ],
+        "all5_positive55_row_masks": [
+          37767721,
+          37751329,
+          4213281,
+          824637917290,
+          140737526123041
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          8,
+          11,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          399,
+          349
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25870484480,
+          25870483520,
+          25870468160,
+          25769821250,
+          25870615554
+        ],
+        "all5_positive55_row_masks": [
+          4196362,
+          4212738,
+          37750786,
+          824637917290,
+          18485543438435
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          9,
+          10,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          399,
+          349
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17785963520,
+          17785962560,
+          17785947200,
+          17716757570,
+          17247126530
+        ],
+        "all5_positive55_row_masks": [
+          33571842,
+          33555466,
+          17418,
+          824667292770,
+          18485539242081
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          397,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8694809600,
+          8694808640,
+          8694793280,
+          8589952002,
+          8690746434
+        ],
+        "all5_positive55_row_masks": [
+          721288251327017,
+          721288251310625,
+          721288217772577,
+          721829417207336,
+          581100485214273
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          5,
+          10,
+          11,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          494,
+          488,
+          484,
+          399,
+          348
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17821615168,
+          17821614080,
+          17821598720,
+          17716757570,
+          17280680960
+        ],
+        "all5_positive55_row_masks": [
+          158329712166945,
+          158329712150569,
+          158329678612521,
+          158888057916448,
+          140737488355328
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          6,
+          8,
+          9,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          397,
+          350
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          8623489024,
+          8623489024,
+          8623489024,
+          8589934594,
+          8623489024
+        ],
+        "all5_positive55_row_masks": [
+          9024791440785408,
+          9024791440785408,
+          9024791440785408,
+          9025349786533953,
+          9024791440785408
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          6,
+          8,
+          11,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25870484480,
+          25870483520,
+          25870468160,
+          25769821250,
+          25870746688
+        ],
+        "all5_positive55_row_masks": [
+          4196362,
+          4212738,
+          37750786,
+          824637917290,
+          703764751187968
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          6,
+          9,
+          10,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17785963520,
+          17785962560,
+          17785947200,
+          17716757570,
+          17247257664
+        ],
+        "all5_positive55_row_masks": [
+          33571842,
+          33555466,
+          17418,
+          824667292770,
+          703764788955145
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          7,
+          8,
+          9,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          397,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8623506432,
+          8623505472,
+          8623490112,
+          8589952002,
+          8623899714
+        ],
+        "all5_positive55_row_masks": [
+          721288217755657,
+          721288217772033,
+          721288221968392,
+          721829383635016,
+          581100485214273
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17817420800,
+          17817419840,
+          17817404480,
+          17716757570,
+          17280943168
+        ],
+        "all5_positive55_row_masks": [
+          33570882,
+          33554506,
+          16458,
+          824667291682,
+          140737488355328
+        ]
+      },
+      {
+        "original_B": [
+          1,
+          2,
+          2,
+          2,
+          7,
+          9,
+          10,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          492,
+          490,
+          486,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25839027200,
+          25839026240,
+          25839010880,
+          25769821250,
+          25837323328
+        ],
+        "all5_positive55_row_masks": [
+          37767721,
+          37751329,
+          4213281,
+          824671488585,
+          140737526123041
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          14
+        ],
+        "changed_D5_basis": [
+          423,
+          420,
+          418,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17718838340,
+          17718838272,
+          17718837312,
+          17716765760,
+          17181992000
+        ],
+        "all5_positive55_row_masks": [
+          8,
+          16384,
+          33554432,
+          8813306462208,
+          85903542379
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          15
+        ],
+        "changed_D5_basis": [
+          430,
+          429,
+          427,
+          407,
+          359
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26308797504,
+          26308797444,
+          26308796484,
+          26306675780,
+          25771902020
+        ],
+        "all5_positive55_row_masks": [
+          37767721,
+          37751329,
+          4213281,
+          580542173038179,
+          580542139465728
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          8,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          422,
+          421,
+          419,
+          415,
+          366
+        ],
+        "nonzero_parameter_functional": 4,
+        "actual_matrix_functional": 2,
+        "all5_image_rows": [
+          538968064,
+          538968064,
+          538968064,
+          536879104,
+          2105344
+        ],
+        "all5_positive55_row_masks": [
+          167134357356619,
+          167134357356619,
+          167134357356619,
+          158329674399753,
+          8804682956866
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          8,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          438,
+          437,
+          435,
+          399,
+          359
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26845643840,
+          26845643780,
+          26845642820,
+          26843571268,
+          25771902020
+        ],
+        "all5_positive55_row_masks": [
+          4197897,
+          4214273,
+          17417,
+          158673271783424,
+          292057777664
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          9,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          438,
+          437,
+          435,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26845643840,
+          26845643780,
+          26845642820,
+          26843571268,
+          25805481024
+        ],
+        "all5_positive55_row_masks": [
+          4197897,
+          4214273,
+          17417,
+          158613142241289,
+          17944373362697
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "changed_D5_basis": [
+          423,
+          420,
+          418,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          1612710980,
+          1612710912,
+          1612709952,
+          1610638400,
+          69231680
+        ],
+        "all5_positive55_row_masks": [
+          8,
+          16384,
+          33554432,
+          85903542272,
+          580619486644265
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          13
+        ],
+        "changed_D5_basis": [
+          430,
+          429,
+          427,
+          407,
+          359
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          10202670144,
+          10202670084,
+          10202669124,
+          10200548420,
+          8659141700
+        ],
+        "all5_positive55_row_masks": [
+          33570882,
+          33554506,
+          16458,
+          18577374232707585,
+          580542139465728
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          10,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          438,
+          437,
+          435,
+          399,
+          359
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8592032832,
+          8592032772,
+          8592031812,
+          8589960260,
+          8659141700
+        ],
+        "all5_positive55_row_masks": [
+          1143492097083402,
+          1143492097099778,
+          1143492092903435,
+          1144316726609411,
+          580542139465728
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          438,
+          437,
+          435,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8592032832,
+          8592032772,
+          8592031812,
+          8589960260,
+          8692720704
+        ],
+        "all5_positive55_row_masks": [
+          563843310816768,
+          563843310833160,
+          563843306636801,
+          563018672898057,
+          703687441776649
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          8,
+          9,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          399,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877101120,
+          26877101060,
+          26877100100,
+          26843571268,
+          25803359300
+        ],
+        "all5_positive55_row_masks": [
+          33570881,
+          33554505,
+          16457,
+          824667291681,
+          292095543368
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          399,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8694793280,
+          8694793220,
+          8694792260,
+          8589960260,
+          8690598980
+        ],
+        "all5_positive55_row_masks": [
+          9024791474357312,
+          9024791474340936,
+          9024791440802888,
+          9025616108078112,
+          9025083532133474
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          5,
+          8,
+          9,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877101120,
+          26877101060,
+          26877100100,
+          26843571268,
+          25803514944
+        ],
+        "all5_positive55_row_masks": [
+          33570881,
+          33554505,
+          16457,
+          824667291681,
+          17944373362697
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          5,
+          8,
+          11,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          487,
+          484,
+          482,
+          399,
+          351
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26944209988,
+          26944209920,
+          26944208960,
+          26843571268,
+          25870623812
+        ],
+        "all5_positive55_row_masks": [
+          158406983811105,
+          158406983827497,
+          158407017365545,
+          158355444203563,
+          17686675324971
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          5,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8694793280,
+          8694793220,
+          8694792260,
+          8589960260,
+          8690754624
+        ],
+        "all5_positive55_row_masks": [
+          563843340191241,
+          563843340174849,
+          563843306636801,
+          563018706470505,
+          581100485214273
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "changed_D5_basis": [
+          423,
+          420,
+          418,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          543163460,
+          543163392,
+          543162432,
+          537158720,
+          6317120
+        ],
+        "all5_positive55_row_masks": [
+          8,
+          16384,
+          33554432,
+          343635150889,
+          8813306462273
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          13
+        ],
+        "changed_D5_basis": [
+          430,
+          429,
+          427,
+          407,
+          359
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          9133122624,
+          9133122564,
+          9133121604,
+          9127068740,
+          8596227140
+        ],
+        "all5_positive55_row_masks": [
+          33571842,
+          33555466,
+          17418,
+          158673275980842,
+          159231655299144
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          7,
+          8,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          438,
+          437,
+          435,
+          399,
+          359
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8596489280,
+          8596489220,
+          8596488260,
+          8589960260,
+          8596227140
+        ],
+        "all5_positive55_row_masks": [
+          580834230814274,
+          580834230797898,
+          580834197259850,
+          581109075149826,
+          580542139465728
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          7,
+          9,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          438,
+          437,
+          435,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8596489280,
+          8596489220,
+          8596488260,
+          8589960260,
+          8629806144
+        ],
+        "all5_positive55_row_masks": [
+          580567909270595,
+          580567909286987,
+          580567942825035,
+          581392576562691,
+          563310730675307
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          7,
+          10,
+          11,
+          14
+        ],
+        "changed_D5_basis": [
+          423,
+          420,
+          418,
+          414,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          18796774468,
+          18796774400,
+          18796773440,
+          18790769728,
+          17253295168
+        ],
+        "all5_positive55_row_masks": [
+          8,
+          16384,
+          33554432,
+          343635150848,
+          1688849860264040
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          7,
+          10,
+          11,
+          15
+        ],
+        "changed_D5_basis": [
+          430,
+          429,
+          427,
+          407,
+          359
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          27386733632,
+          27386733572,
+          27386732612,
+          27380679748,
+          25843205188
+        ],
+        "all5_positive55_row_masks": [
+          4196362,
+          4212738,
+          37750786,
+          9148280374050850,
+          580542139465728
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          7,
+          10,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          438,
+          437,
+          435,
+          399,
+          359
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26850100288,
+          26850100228,
+          26850099268,
+          26843571268,
+          25843205188
+        ],
+        "all5_positive55_row_masks": [
+          33570881,
+          33554505,
+          16457,
+          824637918825,
+          580542139465728
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          7,
+          11,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          438,
+          437,
+          435,
+          399,
+          366
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26850100288,
+          26850100228,
+          26850099268,
+          26843571268,
+          25876784192
+        ],
+        "all5_positive55_row_masks": [
+          33570881,
+          33554505,
+          16457,
+          824637918825,
+          141630845750889
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          8,
+          9,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          399,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8623490112,
+          8623490052,
+          8623489092,
+          8589960260,
+          8623752260
+        ],
+        "all5_positive55_row_masks": [
+          9024791444981769,
+          9024791444998145,
+          9024791440801800,
+          9025616078702697,
+          704305917067329
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          6,
+          10,
+          11,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          399,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26948404288,
+          26948404228,
+          26948403268,
+          26843571268,
+          25870730308
+        ],
+        "all5_positive55_row_masks": [
+          4197897,
+          4214273,
+          17417,
+          824637918825,
+          704305921265257
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          7,
+          8,
+          9,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8623490112,
+          8623490052,
+          8623489092,
+          8589960260,
+          8623907904
+        ],
+        "all5_positive55_row_masks": [
+          721631815139361,
+          721631815155753,
+          721631819352096,
+          721906693046337,
+          581100485214273
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          3,
+          7,
+          10,
+          11,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          399,
+          350
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26948404288,
+          26948404228,
+          26948403268,
+          26843571268,
+          25870885952
+        ],
+        "all5_positive55_row_masks": [
+          4197897,
+          4214273,
+          17417,
+          824637918825,
+          141630845750889
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          4,
+          5,
+          8,
+          9,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          414,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26877101120,
+          26877101060,
+          26877100100,
+          26843677760,
+          25803359300
+        ],
+        "all5_positive55_row_masks": [
+          33570881,
+          33554505,
+          16457,
+          8804716527616,
+          149533614948361
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          4,
+          5,
+          10,
+          11,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          414,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8694793280,
+          8694793220,
+          8694792260,
+          8590066752,
+          8690598980
+        ],
+        "all5_positive55_row_masks": [
+          721554539300424,
+          721554539284032,
+          721554505745984,
+          730359222256201,
+          589613110395936
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          414,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17817404480,
+          17817404420,
+          17817403460,
+          17717134400,
+          17280926788
+        ],
+        "all5_positive55_row_masks": [
+          33570882,
+          33554506,
+          16458,
+          85932916808,
+          140737488355328
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          4,
+          7,
+          9,
+          10,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          414,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25839010880,
+          25839010820,
+          25839009860,
+          25770198080,
+          25837306948
+        ],
+        "all5_positive55_row_masks": [
+          37767721,
+          37751329,
+          4213281,
+          85903542272,
+          140737526123041
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          5,
+          6,
+          8,
+          11,
+          12,
+          15
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          414,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          25870468160,
+          25870468100,
+          25870467140,
+          25770075200,
+          25870730308
+        ],
+        "all5_positive55_row_masks": [
+          4196362,
+          4212738,
+          37750786,
+          343601580066,
+          141012370458658
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          5,
+          6,
+          9,
+          10,
+          13,
+          14
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          414,
+          343
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          17785947200,
+          17785947140,
+          17785946180,
+          17717011520,
+          17247241284
+        ],
+        "all5_positive55_row_masks": [
+          33571842,
+          33555466,
+          17418,
+          343635150848,
+          141012370459658
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          414,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          8623490112,
+          8623490052,
+          8623489092,
+          8590345280,
+          8623506500
+        ],
+        "all5_positive55_row_masks": [
+          721631815139361,
+          721631815155753,
+          721631819352096,
+          722172981018720,
+          581366773186656
+        ]
+      },
+      {
+        "original_B": [
+          2,
+          2,
+          2,
+          6,
+          7,
+          10,
+          11,
+          14,
+          15
+        ],
+        "changed_D5_basis": [
+          486,
+          485,
+          483,
+          414,
+          335
+        ],
+        "nonzero_parameter_functional": 12,
+        "actual_matrix_functional": 66,
+        "all5_image_rows": [
+          26948404288,
+          26948404228,
+          26948403268,
+          26843956288,
+          25870484548
+        ],
+        "all5_positive55_row_masks": [
+          4197897,
+          4214273,
+          17417,
+          558349945352,
+          141364557777416
+        ]
+      }
+    ]
+  },
+  "independent_general_kernel_quotients": {
+    "all_general_delta_slot_maps": 5120,
+    "all_full_original_coefficient_words": 5242880,
+    "independent_dense_bilinear_Bi_Cj_identities": 512000,
+    "primary_BC_coordinate_embeddings": 819200,
+    "coefficient_maps_reconstructed_by_input_columns": true,
+    "unit_kernel_controls_retained": true,
+    "equal_C_or_even_kernel_assumed": false,
+    "full_tensor_term_deletion_claim": false
+  },
+  "all_frozen_bytes_preserved": true,
+  "original_C_assignments_enumerated": 0,
+  "producer_child_solver_or_exploration_imported_or_executed": false,
+  "physical_sl3_or_whole_J2_H10_or_Lean_admission_global_claim": false,
+  "seconds": 29.280585906933993
+}

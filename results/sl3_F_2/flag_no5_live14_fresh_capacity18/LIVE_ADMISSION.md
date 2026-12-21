@@ -1,0 +1,9 @@
+# Verified no-FLAG-five and live-fourteen constraints admitted
+
+The raw-input packet for the completed actual no-FLAG-five and FLAG radical-live-at-least-fourteen theorem was admitted at 2026-10-16T06:30:29.817112+00:00. All ten actual representative gates and their fresh-library composition pass. The admission utility reauthenticated 7,234 independently rebuilt objects and their logs before changing the manifest.
+
+Both original rank-eighteen searches accepted packet nineteen without restarting. Seed 17 accepted it at 2026-10-16T06:30:38.421783+00:00; seed 18 accepted it at 2026-10-16T06:30:36.992158+00:00. Each now has **1,179,031 variables and 3,271,075 clauses**, with identical authenticated full-formula SHA256 7e16afb06561e57ea5ff1e2cab4c08dbd94f961148a02af610605f21d33d871c. The fresh capture audit confirms original controller, solver and checker process identities and that both checkers read the complete authenticated 72,159,511-byte formula body.
+
+The sealed packet remains in its original anonymous RAM holder with its identity, seals and hash rechecked. Formula clauses and search proof histories were not written to disk. No terminal impossibility certificate or rank-eighteen decomposition has been obtained; the global certified interval is still **18–19**.
+
+The [original admission receipt](admission.json) is preserved byte for byte, including its historical pending-confirmation field. The separate [live confirmation](admission_confirmation.json) records completed acceptance. See the [fresh actual composition](../flag_near5_exclusion18/actual_parent_audit.json), [full-CNF root review](ROOT_REPLAY.md), [fresh live capture audit](../campaign_20261016/capture_observation_0643_epoch19.json), [formal semantics](../../../lean/sl3_F_2/flag_no5_live14_fresh_capacity18/README.md), and [admission reproducer](../../../code/sl3_F_2/admit_flag_no5_live14_fresh_capacity18.py).

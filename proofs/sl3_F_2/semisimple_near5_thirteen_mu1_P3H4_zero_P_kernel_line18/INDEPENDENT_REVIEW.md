@@ -1,0 +1,15 @@
+# Independent review of the zero-P unique kernel line
+
+The zero-P strengthening passes independent full-factor semantic and finite review. If every original C_G annihilated the common selected kernel v, the original C=v slice would use only a subset of the three P first factors and the four H factors in their full plane S. Missing C_L columns are in S contained in N_v, so they are inactive at v. The provided full first span is therefore S plus the active original A_P columns and must contain the actual image N_v of dimension four.
+
+For zero or one active P column its dimension is at most three. For two active columns, dimension at most four forces equality with N_v, but their full difference is in N outside N intersect N_v=S. For all three, the exact first span is N+span(s), of dimension five since s(x)=1, and cannot contain N+N_v of dimension six. Lambda changes lie in S and do not alter any step. Every full ordinary factor and all possible original C_P(v) words remain included. Thus C_G(v) is nonzero.
+
+With this nonzero gamma, the already reviewed rank-eight-pencil absorption argument applies if all original I/H first factors vanished on T. Both required relations are supplied by the actual radical inclusions T contained in W_x and W_v. The resulting selected point word would have G weight one and H weight two or three, giving impossible full point weight three or tight four with an active C_H(x)=1. No rank assumption on full C_G or unproved local minimality is inserted.
+
+Consequently the original s=c+d has nonzero restriction to T. Its kernel there is a physical line. The original I/H first span contains N by the exact P differences and H plane; any common kernel is therefore in W. Its G-only full slice annihilates v and hence lies in rad(M_v). This proves that the common kernel is exactly that line, giving full I/H rank seven. The six physical T planes have only rank-four nonzero inputs, so all remaining P3/H4 cases have an actual rank-four original common-kernel point.
+
+The independent checker imports no primary verifier. It reconstructs all twelve zero-P contexts and all 192 surviving original frame keys, checks all 576 literal full pair-difference evaluations, all twelve positive six-minors, every one of the eight arbitrary C_P words, and all 576 allowed full s covectors with their exact common-kernel line. Frozen original-factor ancestors remain pinned. The generic h/gamma minimality core is the linked independently reviewed pencil theorem, not a solver oracle.
+
+Run `PYTHONDONTWRITEBYTECODE=1 python independent_audit.py`. Initial independent replay passed in 0.1075 seconds. Peer source SHA256 is `645278bb61dde426cbe08e64e94f89b4beef0a81e71e194bb1481b44f210cc0b`. Frozen primary data/source remain `57102630c8d9dc3306cb66ba03e373b5df5953d0992effaef8a3dd20ede91c63` and `c22ca2ced4f5c43922ba56edab653c2b2ff27b4172baf47707e6b0cdd791ea4f`.
+
+Primary source/data and receipts are unchanged. Root replay and actual Lean formalization are separate. P3/H4 and global exact rank remain open; no extension-field conclusion is asserted.

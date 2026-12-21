@@ -1,0 +1,1129 @@
+{
+  "scope": "Complete binary precise P4/H3 own B(x)=6 exclusion. Active-rank positivity proved intrinsically after precise form; no new live-floor premise.",
+  "source_sha256": "4cb140f5b16fba483d00bb3b9aad8d1084590faa53a9dae25d492f65376d5d33",
+  "immutable_dependencies": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P4H3_full_form18/data.json": "1506f85aff41277a0317f28d625e7bb1264fd1f0252f25f39c5b5e61180f93fa",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P4H3_full_form18/verify.py": "2119af083b9344b5be5c9e9b08fdddc1b3ca37f16ddff52b2df248b04d4cadc5",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point6_support_planes18/data.json": "8e3f683827327e0e2f1888480f34c31e44bb3b2b2862524f7677e35daa1be8fb",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point6_support_planes18/verify.py": "4b203273cdeacc5d2dc62c280a1c7cbb7f22222cd42f79b74fdb65ead8235a2b",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point6_pair_rank6_middle_domain18/data.json": "6eaf2f3952b5804392dc5b7d86b280eb234e4c8788c50b6dbef4b4bb9dd67bad",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point6_pair_rank6_middle_domain18/verify.py": "8c08765bbd9b3bb682150f3889d39abccbec64751a23420962391cf0cba4f3d4",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point6_nonzero_compressed_products18/data.json": "76184d3495868b9e1c25ce6a06599f46f60c1043adca271f896cc177e5f4a0fc",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point6_nonzero_compressed_products18/verify.py": "0444c2a49a2b2c9a318a38c606004f36b1696feb2e2e4342841688ed53e0d169",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point6_projected_obstruction18/data.json": "21d2a571da61998ef1d442f49f2f8ff75191c0f79fc07dcc881b4d3b70684039",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point6_projected_obstruction18/verify.py": "52eab5143778d0bb18e6997a32ed2ca1aa065e6b4af7af4476341242f40b6775",
+    "proofs/sl3_F_2/alternating_three_rank5_F2/data.json": "526ed0e0ba32ac83ddbf85d06f07528383604de687cd30cc223265286c562c52",
+    "proofs/sl3_F_2/alternating_three_rank5_F2/verify.py": "9018ec367a5b44683010e8c35774a513d4fca2d296035ca57d32d8dbc9a26a70",
+    "proofs/sl3_F_2/alternating_three_rankone_superspaces_F2/data.json": "06f195ce5d1647b766435cc6f1f870c67d5cfb2e3e4cddd7875c9dd9409e2dbc",
+    "proofs/sl3_F_2/alternating_three_rankone_superspaces_F2/verify.py": "003f473200cb8491d31675932bc64a93f75da31770924200557b1b04cab4a260",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point6_projected_obstruction18/point_witnesses.bin": "92d79cd7b34955418bb653ef405f26eb7b37a453fa7be8c935525c3c2a9b5ede",
+    "proofs/sl3_F_2/sem12_three_FLAG4_obstruction18/independent_audit.py": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef"
+  },
+  "all6_defect_rank_cases": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "disjoint_active_rank_case_partition": {
+    "p_zero": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "q_zero_with_p_positive": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "both_positive": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "all42_q_zero_P5_shared_first_contexts": [
+    {
+      "quotient_plane_basis": [
+        8,
+        52
+      ],
+      "first_alpha": 1,
+      "unique_H_third_kappa": 2,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        8,
+        52
+      ],
+      "first_alpha": 2,
+      "unique_H_third_kappa": 1,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        8,
+        52
+      ],
+      "first_alpha": 4,
+      "unique_H_third_kappa": 7,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        8,
+        52
+      ],
+      "first_alpha": 5,
+      "unique_H_third_kappa": 6,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        8,
+        52
+      ],
+      "first_alpha": 6,
+      "unique_H_third_kappa": 5,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        8,
+        52
+      ],
+      "first_alpha": 7,
+      "unique_H_third_kappa": 4,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        9,
+        36
+      ],
+      "first_alpha": 1,
+      "unique_H_third_kappa": 3,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        9,
+        36
+      ],
+      "first_alpha": 3,
+      "unique_H_third_kappa": 1,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        9,
+        36
+      ],
+      "first_alpha": 4,
+      "unique_H_third_kappa": 6,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        9,
+        36
+      ],
+      "first_alpha": 5,
+      "unique_H_third_kappa": 7,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        9,
+        36
+      ],
+      "first_alpha": 6,
+      "unique_H_third_kappa": 4,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        9,
+        36
+      ],
+      "first_alpha": 7,
+      "unique_H_third_kappa": 5,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        10,
+        20
+      ],
+      "first_alpha": 2,
+      "unique_H_third_kappa": 3,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        10,
+        20
+      ],
+      "first_alpha": 3,
+      "unique_H_third_kappa": 2,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        10,
+        20
+      ],
+      "first_alpha": 4,
+      "unique_H_third_kappa": 5,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        10,
+        20
+      ],
+      "first_alpha": 5,
+      "unique_H_third_kappa": 4,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        10,
+        20
+      ],
+      "first_alpha": 6,
+      "unique_H_third_kappa": 7,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        10,
+        20
+      ],
+      "first_alpha": 7,
+      "unique_H_third_kappa": 6,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        16,
+        42
+      ],
+      "first_alpha": 1,
+      "unique_H_third_kappa": 4,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        16,
+        42
+      ],
+      "first_alpha": 2,
+      "unique_H_third_kappa": 7,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        16,
+        42
+      ],
+      "first_alpha": 3,
+      "unique_H_third_kappa": 6,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        16,
+        42
+      ],
+      "first_alpha": 4,
+      "unique_H_third_kappa": 1,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        16,
+        42
+      ],
+      "first_alpha": 6,
+      "unique_H_third_kappa": 3,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        16,
+        42
+      ],
+      "first_alpha": 7,
+      "unique_H_third_kappa": 2,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        17,
+        34
+      ],
+      "first_alpha": 1,
+      "unique_H_third_kappa": 5,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        17,
+        34
+      ],
+      "first_alpha": 2,
+      "unique_H_third_kappa": 6,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        17,
+        34
+      ],
+      "first_alpha": 3,
+      "unique_H_third_kappa": 7,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        17,
+        34
+      ],
+      "first_alpha": 5,
+      "unique_H_third_kappa": 1,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        17,
+        34
+      ],
+      "first_alpha": 6,
+      "unique_H_third_kappa": 2,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        17,
+        34
+      ],
+      "first_alpha": 7,
+      "unique_H_third_kappa": 3,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        24,
+        40
+      ],
+      "first_alpha": 1,
+      "unique_H_third_kappa": 6,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        24,
+        40
+      ],
+      "first_alpha": 2,
+      "unique_H_third_kappa": 5,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        24,
+        40
+      ],
+      "first_alpha": 3,
+      "unique_H_third_kappa": 4,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        24,
+        40
+      ],
+      "first_alpha": 4,
+      "unique_H_third_kappa": 3,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        24,
+        40
+      ],
+      "first_alpha": 5,
+      "unique_H_third_kappa": 2,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        24,
+        40
+      ],
+      "first_alpha": 6,
+      "unique_H_third_kappa": 1,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        25,
+        32
+      ],
+      "first_alpha": 1,
+      "unique_H_third_kappa": 7,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        25,
+        32
+      ],
+      "first_alpha": 2,
+      "unique_H_third_kappa": 4,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        25,
+        32
+      ],
+      "first_alpha": 3,
+      "unique_H_third_kappa": 5,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        25,
+        32
+      ],
+      "first_alpha": 4,
+      "unique_H_third_kappa": 2,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        25,
+        32
+      ],
+      "first_alpha": 5,
+      "unique_H_third_kappa": 3,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "quotient_plane_basis": [
+        25,
+        32
+      ],
+      "first_alpha": 7,
+      "unique_H_third_kappa": 1,
+      "all3_nonzero_H_patterns": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "complete_binary_R_plane_code_count": 256,
+  "zero_first_rank_original_support_R4_plus_I0": true,
+  "zero_third_rank_P5_then_original_support_R4_plus_H0": true,
+  "positive_active_rank_pair": [
+    1,
+    1
+  ],
+  "all28_actual_SEM_inputs": [
+    63,
+    64,
+    66,
+    72,
+    74,
+    80,
+    92,
+    96,
+    99,
+    112,
+    128,
+    129,
+    130,
+    131,
+    132,
+    142,
+    144,
+    148,
+    177,
+    192,
+    193,
+    196,
+    200,
+    203,
+    204,
+    224,
+    225,
+    244
+  ],
+  "all6_ordered_roles": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "actual_role_cells": 3072,
+  "projected_contexts": 328020,
+  "first_point_leaves": 318276,
+  "third_plane_leaves": 9744,
+  "new_dependency_DAG": {
+    "precise_full_form": [],
+    "ordinary_volume5": [],
+    "P5_classification": [],
+    "zero_first_rank_negative": [
+      "precise_full_form"
+    ],
+    "zero_third_rank_negative": [
+      "precise_full_form",
+      "ordinary_volume5",
+      "P5_classification"
+    ],
+    "active_ranks_1_1": [
+      "zero_first_rank_negative",
+      "zero_third_rank_negative"
+    ],
+    "support_planes": [
+      "precise_full_form"
+    ],
+    "pair_rank6": [
+      "support_planes",
+      "ordinary_volume5",
+      "P5_classification"
+    ],
+    "nonzero_compressed_products": [
+      "support_planes",
+      "ordinary_volume5",
+      "P5_classification"
+    ],
+    "projected_negative": [
+      "active_ranks_1_1",
+      "pair_rank6",
+      "nonzero_compressed_products"
+    ],
+    "own6_master": [
+      "active_ranks_1_1",
+      "projected_negative"
+    ]
+  },
+  "new_DAG_acyclic": true,
+  "no_new_FLAG_SEM_live_optimality_minimum6_after_precise_form": true,
+  "all_original_full_factors_lifts_zeros_repeats_retained": true,
+  "individual_B_K_full_lifts_free": true,
+  "formal_pending": true,
+  "solver_calls": 0,
+  "global_rank_claim": null,
+  "global_certified_interval": [
+    18,
+    19
+  ]
+}

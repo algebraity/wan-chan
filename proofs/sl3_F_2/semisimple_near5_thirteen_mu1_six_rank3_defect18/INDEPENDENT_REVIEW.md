@@ -1,0 +1,13 @@
+# Independent review: mu-one point-six rank-three defect
+
+PASS. Independent replay took 0.406 seconds. Source `independent_audit.py` SHA256 `b2f8a129cd664e36f7801ed4190ff45a70c7a543233db08ccb26b0c92c443031`; receipt `independent_audit.json` SHA256 `b52cef44722ac5937f190720751550af727c047f037e80788b9b644d05985e82`. All primary files and the primary verification receipt remain unchanged.
+
+The full-factor two-slot absorption is valid in either new selected opposite mode. In the explicit P2/H4 branch, the two full B_P columns coincide, while the selected A_P or C_P restrictions coincide and are nonzero. Their full correction has rank at most one and its selected factor annihilates W. If that selected family were thirteen-live, absorbing the two terms produces an at-most-eighteen expression with at most twelve radical-live terms. The analytic SEM12 closure excludes this. Thus A is exactly fourteen-live because H supplies its four zeros, and C is at least fourteen-live. No preliminary global optimality is needed after the explicit support split.
+
+When beta(x)=0, K is disjoint from I and H. Every A_K restriction is nonzero; for k>=5 at least one C_K restriction is nonzero, because C has at most four zero restrictions. Both families annihilate x on K. The rank-four slice defect gives a+c<=k-4, already excluding4/5. The independent table has exactly all18 allowed ordered rank pairs for6..9. Restricting the chosen opposite mode to its line/plane kernel kills K; H vanishes in A on W and I vanishes in B on W, irrespective of the chosen kernel mode. Only9-k terms remain, fewer than the actual plane-volume rank4 or line-contraction rank2. This covers every zero-beta alternative without equating the two active ranks.
+
+When beta(x)=1, all four H slots are active. The positive C active rank contradicts k4; the additional nonzero A restriction contradicts k5. At k6 both active ranks are lines; the C line evaluates one at x through H, so the two extra slots with C(x)=0 must have zero restriction to W. Along with the three fixed I-minus-P zeros this violates C-live>=14. Therefore B(x)>=7.
+
+The audit checks both formal full-factor absorption identities, all32 scalar evaluations, the complete18+3 case sets, immutable dependency pins and all28 actual SEM inputs. The larger geometric volume lower bounds are the explicitly inherited, already-reviewed formal-polynomial statements; no new unsupported field-size or positivity premise is introduced.
+
+The beta-one branch and the separate P3/H3 branch remain open. The analytic SEM12/FLAG chain and pending Lean composition remain explicit. There is no solver, global minimum-six premise, production change, extension-field classification or global rank claim.

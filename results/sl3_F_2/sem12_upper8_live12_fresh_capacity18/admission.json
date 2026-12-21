@@ -1,0 +1,93 @@
+{
+  "status": "ADMITTED_SCOPED_SEM_UPPER8_LIVE12_AFTER_FRESH_MODEL_AND_EXACT_FULL_CNF_ROOT_PASS",
+  "started_utc": "2026-10-16T15:57:27.445407+00:00",
+  "stopped_utc": "2026-10-16T16:01:15.876949+00:00",
+  "elapsed_s": 228.43155099102296,
+  "root_audit_sha256": "da761dc88a5b9e23e0be7beec937f7a5310edd97435fcd3187c855ce1c51dde1",
+  "packet_sha256": "ef713debb81c1b6838dff2a3f5bf9997946ddaa9ba053891ce94f09a0ce0abc7",
+  "holder_record_sha256": "e62290a8a6c821455e3654025a2d173ba33bc2e4896df92911c1185b4cbf4766",
+  "packet_path": "/proc/298599/fd/3",
+  "holder_pid": 298599,
+  "holder_start_ticks": 195804443,
+  "packet_seals": 15,
+  "dependency_policy": {
+    "policy": "RAW_INPUTS_AND_FRESH_VARIABLES",
+    "cached_variables": 0
+  },
+  "variables": 1282879,
+  "clauses": 3513931,
+  "full_cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+  "manifest_before_sha256": "df596c0106f6fb96b5abbc0392ea17bf132628a891d4f708a608087a92c0d952",
+  "pinned_inputs": {
+    "code/sl3_F_2/sem12_upper8_live12_fresh_capacity18.py": "2439a562b7371cee4f94a8f2ca29eb566551b9e1205c3f6a45f32242f82d6ceb",
+    "code/sl3_F_2/verify_sem12_upper8_live12_fresh_capacity18_lean_ram.py": "a939e643bab4d2b416d96ab11901747327e872bdd9a49b894aa5e5202a1b44d3",
+    "code/sl3_F_2/verified_packet_dependencies.py": "5ee804e95d321ede6e4d5fd3853b42b05e915facd11e3a7a6009f90122b93c40",
+    "code/sl3_F_2/ram_cdcl.py": "5e9e43226e111c920b67c52d360e1973067d0af0641bc743452c64bb1a5023d9",
+    "lean/sl3_F_2/sem12_upper8_live12_fresh_capacity18/verification.json": "0ad39a626e722cfe9f6d94ba50f7b6859b3bddba995452aad3d9027a9781ce8b",
+    "proofs/sl3_F_2/sem12_upper8_live12_fresh_capacity18/independent_audit.py": "0854f526d08806813b6828add5ad601c175f012c8b478aac72dd10ed1a345c83",
+    "proofs/sl3_F_2/sem12_upper8_live12_fresh_capacity18/independent_audit.json": "185ed40f774536d683c69e0caf6ff65b3e1d20b74405df4dd9ff9738729f9ea5",
+    "proofs/sl3_F_2/sem12_upper8_live12_fresh_capacity18/independent_model_lean_audit.py": "4f5e5749e42bb3e0e807f6a9ee0b45f421793340ef87368bbd9dc8dff507b90b",
+    "proofs/sl3_F_2/sem12_upper8_live12_fresh_capacity18/independent_model_lean_audit.json": "9f496c910f82b3c7bcc5e8f75387890405fa2627d68e634dfaa7b7a20584e07d",
+    "results/sl3_F_2/sem12_upper8_live12_fresh_capacity18/root_fresh_verification.json": "4814d5c24202da406b681c26824db75a60af484eeb9214b0cf961fb1136683a4",
+    "lean/sl3_F_2/semisimple_minimal12_point_upper8_18/verification.json": "9464b4a7780781993153366065a253760204b62b57d7acd48ced5f725d629720",
+    "proofs/sl3_F_2/semisimple_minimal12_point_upper8_18/independent_actual_upper8_lean_audit.json": "929292a99f2f6a30b6ea2ff0b5b113e6b8bd3bab36a3793df40c9c63545ea8ea",
+    "results/sl3_F_2/campaign_20261016/capture_observation_1254_epoch20_new_batch.json": "0988c8322dd32b3b05afe8d30ce4adc223dc5a869dd94daeeb642cb9656fec4a"
+  },
+  "admission_script_sha256": "b7e8aee864ea543452f0ba983233f5c485dd6c6dbf0d199df5912e44a3c36655",
+  "production_admitted": true,
+  "clause_bytes_written_to_disk": false,
+  "global_rank_claim": null,
+  "admitted_utc": "2026-10-16T16:01:15.898793+00:00",
+  "epoch": 21,
+  "entry": {
+    "name": "sem12_upper8_live12_fresh_capacity18",
+    "admitted_by": "Agent1",
+    "lean_verified": true,
+    "clauses_file": "/proc/298599/fd/3",
+    "clauses_sha256": "ef713debb81c1b6838dff2a3f5bf9997946ddaa9ba053891ce94f09a0ce0abc7",
+    "formalization": "lean/sl3_F_2/sem12_upper8_live12_fresh_capacity18/Main.lean",
+    "semantic_review": "proofs/sl3_F_2/sem12_upper8_live12_fresh_capacity18/MODEL_LEAN_SEMANTICS.md",
+    "verification": "lean/sl3_F_2/sem12_upper8_live12_fresh_capacity18/verification.json",
+    "full_cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03"
+  },
+  "manifest_after_sha256": "40b4d3219fdb435531641f5e96db7571697c56f263719572fa928223ae68703b",
+  "original_live_processes": [
+    {
+      "directory": "results/sl3_F_2/tensor_cnf_tau/rank18_seed21_retained_20261016_1252",
+      "seed": 21,
+      "processes": {
+        "controller_pid": {
+          "pid": 3940504,
+          "start_ticks": 194714358
+        },
+        "solver_pid": {
+          "pid": 3940559,
+          "start_ticks": 194714587
+        },
+        "checker_pid": {
+          "pid": 3940558,
+          "start_ticks": 194714587
+        }
+      }
+    },
+    {
+      "directory": "results/sl3_F_2/tensor_cnf_tau/rank18_seed22_retained_20261016_1252",
+      "seed": 22,
+      "processes": {
+        "controller_pid": {
+          "pid": 3941815,
+          "start_ticks": 194716818
+        },
+        "solver_pid": {
+          "pid": 3941923,
+          "start_ticks": 194717040
+        },
+        "checker_pid": {
+          "pid": 3941922,
+          "start_ticks": 194717040
+        }
+      }
+    }
+  ],
+  "live_search_confirmation_pending": true
+}

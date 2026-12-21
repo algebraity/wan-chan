@@ -1,0 +1,151 @@
+{
+  "status": "INCREMENTAL_RAM_CAPTURE_NORMALIZATION_AND_TAMPER_CONTROLS_PASS",
+  "started_utc": "2026-10-14T19:19:07.401420+00:00",
+  "stopped_utc": "2026-10-14T19:19:08.634897+00:00",
+  "elapsed_s": 1.233482,
+  "sources": {
+    "code/sl3_F_2/verify_live_proof_ram.py": "4cbb4cf44862da44e3f8f07b38d7069514acb60fad5f077f22c84e3cd53466dd",
+    "code/sl3_F_2/live_proof_ram.py": "71d9ad5d1e3e20c1f9f1570963f575c339de0bedc0cad8e17e29644279c27559",
+    "code/sl3_F_2/check_positive_lrat.cpp": "5d329027ee08e8827698f3495d7f6787e4034bd46bd05f128604482d5f99137b",
+    "code/search/live_rup_check.cpp": "d678d47bb77cb4cbff880812bf9f857ccbf32a8289e9222bcb2280cd4a449866",
+    "code/search/build/live_rup_check": "e88b9066d3b8fbf3104f0ca66f26f0b5545109b261126948079f17e7195e35a4",
+    "code/sat/drat-trim/lrat-check": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+    ".work/sl3_F_2/check_positive_lrat": "3ab378b24de5f68200f4d1ae413c0bac200f1b7850523fbeb0af7a258d5ea04d"
+  },
+  "synthetic_controls": {
+    "interleaved_axiom_restoration_and_reused_id": {
+      "live_checker_pass": true,
+      "normalizer_pass": true,
+      "strict_lrat_checker_pass": true,
+      "legacy_checker_exit": 0,
+      "normalization": {
+        "final_variables": 3,
+        "final_clauses": 4,
+        "authenticated_original_events": 3,
+        "unused_final_originals": 1,
+        "events": {
+          "o": 3,
+          "a": 3,
+          "w": 2,
+          "d": 3,
+          "r": 1,
+          "s": 1,
+          "z": 1
+        },
+        "normalized_lrat_bytes": 48,
+        "normalized_lrat_sha256": "5d73c58e63b1c3d4b55fe000b3362aeb6980d53c1aadef2ec3183b2a874077a9"
+      }
+    },
+    "unauthorized_original": {
+      "live_checker_pass": false,
+      "normalizer_pass": false,
+      "strict_lrat_checker_pass": false,
+      "legacy_checker_exit": null,
+      "normalization": null
+    },
+    "altered_restoration": {
+      "live_checker_pass": false,
+      "normalizer_pass": false,
+      "strict_lrat_checker_pass": false,
+      "legacy_checker_exit": null,
+      "normalization": null
+    },
+    "missing_weakening": {
+      "live_checker_pass": false,
+      "normalizer_pass": false,
+      "strict_lrat_checker_pass": false,
+      "legacy_checker_exit": null,
+      "normalization": null
+    },
+    "future_hint": {
+      "live_checker_pass": false,
+      "normalizer_pass": false,
+      "strict_lrat_checker_pass": false,
+      "legacy_checker_exit": null,
+      "normalization": null
+    },
+    "negative_hint": {
+      "live_checker_pass": false,
+      "normalizer_pass": false,
+      "strict_lrat_checker_pass": false,
+      "legacy_checker_exit": null,
+      "normalization": null
+    },
+    "false_empty_clause_on_sat_input": {
+      "live_checker_pass": false,
+      "normalizer_pass": true,
+      "strict_lrat_checker_pass": false,
+      "legacy_checker_exit": 0,
+      "normalization": {
+        "final_variables": 3,
+        "final_clauses": 4,
+        "authenticated_original_events": 3,
+        "unused_final_originals": 1,
+        "events": {
+          "o": 3,
+          "a": 3,
+          "w": 2,
+          "d": 3,
+          "r": 1,
+          "s": 1,
+          "z": 1
+        },
+        "normalized_lrat_bytes": 48,
+        "normalized_lrat_sha256": "5d73c58e63b1c3d4b55fe000b3362aeb6980d53c1aadef2ec3183b2a874077a9"
+      }
+    }
+  },
+  "actual_solver_controls": [
+    {
+      "kind": "incremental_unsat",
+      "started_utc": "2026-10-14T19:19:08.581368+00:00",
+      "stopped_utc": "2026-10-14T19:19:08.606151+00:00",
+      "elapsed_s": 0.024777918122708797,
+      "solver_exit": 20,
+      "live_checker_exit": 0,
+      "proof_format": "gzip authenticated incremental live events",
+      "compressed_bytes": 84,
+      "compressed_sha256": "908a6a09e9999b4e6599d9e399f34c46a715c814f86c442efeb3a543a3a10fc8",
+      "stream_bytes": 66,
+      "stream_sha256": "6da508b87f5b82ef16885de1acf955816fbfaedfac08d8716327fd67f3a16279",
+      "final_variables": 2,
+      "final_clauses": 3,
+      "authenticated_original_events": 3,
+      "unused_final_originals": 0,
+      "events": {
+        "o": 3,
+        "a": 2,
+        "d": 1,
+        "z": 1
+      },
+      "normalized_lrat_bytes": 30,
+      "normalized_lrat_sha256": "05bf01411c10e1487d57beb1de96fe45ceb9498b0b0059a8b690dc41cacf626c"
+    },
+    {
+      "kind": "sat_control",
+      "started_utc": "2026-10-14T19:19:08.606326+00:00",
+      "stopped_utc": "2026-10-14T19:19:08.624593+00:00",
+      "elapsed_s": 0.018276898888871074,
+      "solver_exit": 10,
+      "live_checker_exit": 0,
+      "proof_format": "gzip authenticated incremental live events",
+      "compressed_bytes": 45,
+      "compressed_sha256": "0b4ab9677a1b5499663038598b7e50141ce0ba2ddda65fbd373694fe5eae9dca",
+      "stream_bytes": 14,
+      "stream_sha256": "bb517b2becc1259fedf012cd668d6e4ccf03389c3a3fa4ef1cd625b36d128a45"
+    },
+    {
+      "kind": "ram_limit",
+      "started_utc": "2026-10-14T19:19:08.624733+00:00",
+      "stopped_utc": "2026-10-14T19:19:08.634708+00:00",
+      "elapsed_s": 0.009987234137952328,
+      "failure_correctly_rejected": true,
+      "capture_errors": [
+        "RuntimeError('compressed RAM proof limit exceeded')"
+      ]
+    }
+  ],
+  "proof_storage": "anonymous RAM only; control histories released after verification",
+  "active_full_searches_modified": false,
+  "global_rank_claim": null
+}

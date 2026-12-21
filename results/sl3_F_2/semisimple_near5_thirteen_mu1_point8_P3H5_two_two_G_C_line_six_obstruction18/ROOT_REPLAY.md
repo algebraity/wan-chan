@@ -1,0 +1,7 @@
+# Root mathematical review and fresh replay
+
+No subset of at least six original G third restrictions can lie on one even line, including individual zero restrictions. The proof covers all 49 direction pairs, 1,813 original-subset cases and 7,840 positive actual two-by-two minors. Its original H2/G6 active-(2,2) application follows without an additional selected-point or active-first-rank premise.
+
+Root read the complete [argument](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_two_two_G_C_line_six_obstruction18/README.md), primary source, [independent review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_two_two_G_C_line_six_obstruction18/INDEPENDENT_REVIEW.md) and independent audit source. Fresh primary and independent replay passed in 32.500008 seconds. The [root receipt](parent_audit.json) records identical full semantic results and preservation of the frozen historical receipt bytes.
+
+This result concerns the precise SEM13 mu-one, other-C-point-eight, P3/H5 active-(2,2) stratum, with original source A(x)=5 and selected B thirteen-live. Other selected-point-eight families, selected weights nine through twelve, other branches, full Lean composition and production admission remain separate. The whole selected-point-eight branch is not excluded. The certified global ordinary tensor-rank interval remains 18–19; no algebraic-closure result follows.

@@ -1,0 +1,61 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T15:21:51.834127+00:00",
+  "stopped_utc": "2026-10-15T15:21:55.948140+00:00",
+  "elapsed_s": 4.114024,
+  "mathematical_scope_reviewed": "Both full SEM12 point-six remainder ranks exactly five; actual point image plus a full D covector nonvanishing on the physical kernel point, all4704cases; no cross-mode-tight premise and noFLAG5/global lower18.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "4b63a3009855d8836cdd4efa423e7b43cd9d118633a400f7d6fb135c70568b14",
+    "verify.py": "1cc26d0a2a28a7cc3b3201edd8306ba356fe648e1a5686a87f6d6ee41a9e0c52",
+    "analytic_independent_audit.py": "b1bba59e6865342a344ac2e551474b5eb5875d10b12b09f02923beadac910d81"
+  },
+  "primary": {
+    "status": "SEM12_POINT6_BOTH_FULL_REMAINDERS_EXACT_RANK5_PASS",
+    "data_sha256": "4b63a3009855d8836cdd4efa423e7b43cd9d118633a400f7d6fb135c70568b14",
+    "source_sha256": "1cc26d0a2a28a7cc3b3201edd8306ba356fe648e1a5686a87f6d6ee41a9e0c52",
+    "actual_nonzero_point_ranks": 255,
+    "actual_SEM_inputs": 28,
+    "complete_H_line_image_checks": 4704,
+    "rank4_common_kernel_cases": 3024,
+    "rank6_common_kernel_cases_rejected": 1680,
+    "opposite_full_remainder_ranks": [
+      5,
+      5
+    ],
+    "old_crossmode_tight_theorem_used": false,
+    "uses_noFLAG5": false,
+    "uses_global_lower18": false,
+    "global_minimum_six_assumed": false,
+    "solver_calls": 0,
+    "whole_point6_branch_excluded": false,
+    "formal_pending": true,
+    "seconds": 3.6747011409606785
+  },
+  "independent": {
+    "status": "AGENT2_INDEPENDENT_EXACT_FULL_REMAINDER_FIVE_PASS",
+    "primary_data_sha256": "4b63a3009855d8836cdd4efa423e7b43cd9d118633a400f7d6fb135c70568b14",
+    "primary_source_sha256": "1cc26d0a2a28a7cc3b3201edd8306ba356fe648e1a5686a87f6d6ee41a9e0c52",
+    "audit_source_sha256": "b1bba59e6865342a344ac2e551474b5eb5875d10b12b09f02923beadac910d81",
+    "actual_point_matrices": 255,
+    "complete_H_line_cases": 4704,
+    "augmented_image_rank_histogram": {
+      "5": 3024,
+      "7": 1680
+    },
+    "full_remainder_ranks": [
+      5,
+      5
+    ],
+    "solver_calls": 0,
+    "whole_point6_excluded": false,
+    "seconds": 0.3179684281349182
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

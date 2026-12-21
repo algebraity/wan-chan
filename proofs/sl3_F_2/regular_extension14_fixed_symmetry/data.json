@@ -1,0 +1,256 @@
+{
+  "scope": "Actual simultaneous-automorphism finite cover; no new rank bound",
+  "parent_input_sha256": "f9a2b53869fac1416027a1d0d20716f861754d3a900b8ecdaf8285ecc3fb4949",
+  "parent_encoder_sha256": "48f3b8103c38362c7e80aa47d731fa5702cc13c4560084d5d5896792703415a8",
+  "aut_data_sha256": "4b8a2c97494f91455313debb257f5f5662151b253600900acc33c10b0ce97279",
+  "group": [
+    {
+      "index": 0,
+      "images": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "U_coordinate_images": [
+        1,
+        2,
+        4
+      ],
+      "histogram_action": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "index": 92,
+      "images": [
+        10,
+        79,
+        20,
+        188,
+        4,
+        8,
+        204,
+        132
+      ],
+      "U_coordinate_images": [
+        3,
+        1,
+        5
+      ],
+      "histogram_action": [
+        14,
+        17,
+        15,
+        16,
+        7,
+        6,
+        12,
+        13,
+        0,
+        3,
+        1,
+        2,
+        5,
+        4,
+        8,
+        11,
+        9,
+        10
+      ]
+    },
+    {
+      "index": 322,
+      "images": [
+        243,
+        33,
+        16,
+        32,
+        20,
+        188,
+        224,
+        144
+      ],
+      "U_coordinate_images": [
+        2,
+        3,
+        6
+      ],
+      "histogram_action": [
+        8,
+        10,
+        11,
+        9,
+        13,
+        12,
+        5,
+        4,
+        14,
+        16,
+        17,
+        15,
+        6,
+        7,
+        0,
+        2,
+        3,
+        1
+      ]
+    }
+  ],
+  "histogram_orbits": [
+    [
+      0,
+      8,
+      14
+    ],
+    [
+      1,
+      10,
+      17
+    ],
+    [
+      2,
+      11,
+      15
+    ],
+    [
+      3,
+      9,
+      16
+    ],
+    [
+      4,
+      7,
+      13
+    ],
+    [
+      5,
+      6,
+      12
+    ]
+  ],
+  "representative_cases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "case_cover": [
+    {
+      "source_case": 0,
+      "representative_case": 0,
+      "pullback_aut_index": 0
+    },
+    {
+      "source_case": 1,
+      "representative_case": 1,
+      "pullback_aut_index": 0
+    },
+    {
+      "source_case": 2,
+      "representative_case": 2,
+      "pullback_aut_index": 0
+    },
+    {
+      "source_case": 3,
+      "representative_case": 3,
+      "pullback_aut_index": 0
+    },
+    {
+      "source_case": 4,
+      "representative_case": 4,
+      "pullback_aut_index": 0
+    },
+    {
+      "source_case": 5,
+      "representative_case": 5,
+      "pullback_aut_index": 0
+    },
+    {
+      "source_case": 6,
+      "representative_case": 5,
+      "pullback_aut_index": 322
+    },
+    {
+      "source_case": 7,
+      "representative_case": 4,
+      "pullback_aut_index": 322
+    },
+    {
+      "source_case": 8,
+      "representative_case": 0,
+      "pullback_aut_index": 92
+    },
+    {
+      "source_case": 9,
+      "representative_case": 3,
+      "pullback_aut_index": 92
+    },
+    {
+      "source_case": 10,
+      "representative_case": 1,
+      "pullback_aut_index": 92
+    },
+    {
+      "source_case": 11,
+      "representative_case": 2,
+      "pullback_aut_index": 92
+    },
+    {
+      "source_case": 12,
+      "representative_case": 5,
+      "pullback_aut_index": 92
+    },
+    {
+      "source_case": 13,
+      "representative_case": 4,
+      "pullback_aut_index": 92
+    },
+    {
+      "source_case": 14,
+      "representative_case": 0,
+      "pullback_aut_index": 322
+    },
+    {
+      "source_case": 15,
+      "representative_case": 2,
+      "pullback_aut_index": 322
+    },
+    {
+      "source_case": 16,
+      "representative_case": 3,
+      "pullback_aut_index": 322
+    },
+    {
+      "source_case": 17,
+      "representative_case": 1,
+      "pullback_aut_index": 322
+    }
+  ],
+  "witness_direction": "pullback of source actual decomposition along listed map produces representative first-U histogram",
+  "formal_coverage_status": "PENDING"
+}

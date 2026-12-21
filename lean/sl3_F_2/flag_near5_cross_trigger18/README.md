@@ -1,0 +1,9 @@
+# Actual commuting FLAG cross-trigger profiles and support partition
+
+`FlagCross.cross_trigger_profiles` proves the exact switched and sum profiles for any actual ordinary F2 decomposition with at most eighteen terms: if a first family is five at two distinct commuting physical FLAGs x,y and the third family is five at x, then the profiles are `(5,10,5)` at x, `(5,5,10)` at y, and `(10,5,5)` at x+y. The exact middle-ten theorem has already closed the earlier 11/12 alternatives. All full factor lifts and zero/repeated factors remain permitted.
+
+The actual commuting minimum-pair theorem forces the opposite minimum roles to switch. The common opposite restrictions on the switched frame are uniform at the other point. They cannot vanish: its five slots would fit in the first trigger's remainder of at most three. Thus the corresponding active support is contained in the ten-active support at the first trigger. Binary point-weight addition gives the cyclic sum profile. A kernel check of actual physical FLAG pairs proves the sum is FLAG.
+
+`cross_block_sets`, for exact eighteen slots, exposes three pairwise disjoint five-slot supports I,J,Z and a remainder of three. It proves the middle x-support is J union Z, middle y-support J, third x-support I and third y-support I union Z; the first x/y supports are I/J by definition. Hence all plane evaluation entries in the mathematical block table are forced from the same D.
+
+This milestone does not yet expose the separate full rank-four frame/image-projection theorem or the double-ten residual contradiction. Those are the next formal bridge, not assumptions supplied here or conclusions claimed by this verification. The actual theorems have exactly the inherited four axioms; the actual sum-FLAG table and binary set identities use only the standard three. No native premise, production guard or global rank theorem is added.

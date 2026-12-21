@@ -1,0 +1,13 @@
+# Independent analytic review: PASS
+
+The frozen data, verifier and certificate hashes are bound in `analytic_independent_audit.json`. The independently written checker is `../semisimple_near5_thirteen_balanced_ten_SEM_six_subcover18/analytic_independent_audit.py`, invoked with `63`. It imports separately reviewed actual-matrix, low-pivot affine and rectangular Boolean arithmetic; it does not import either subject verifier or its traversal.
+
+The audit reconstructs all28 actual SEM normalizations and all12 actual stabilizer actions, the exact new orbit set and disjointness from the earlier192 profiles and the other new SEM-six packet. It visits all4367 certificate nodes and all89 complete ordered49-way line splits. Every chosen domain retains the complete full-covector preimage; all intersections are checked as literal sets. The static linear/minor identities are rebuilt using separate Boolean monomials and complete affine free-coordinate converses.
+
+For a rank-four selected slice with six active terms, either opposite radical restriction being zero would leave at most twelve terms for that opposite radical restriction. The existing FLAG lower13, or the reviewed analytic SEM12 closure for a SEM input, forbids this. The active defect bound then forces two positive one-dimensional restrictions. Because the full inside factors annihilate the original SEM input, each line has exactly seven possibilities, all covered. This SEM12-to-SEM13 dependency is explicit and acyclic; the SEM12 master does not use these packets.
+
+All168 outside frames and their original fourteen shared full-coordinate parameters are checked symbolically. The root63 packet additionally rebuilds all384 full physical equations at every full-output affine round, including unreferenced equations:72 terminal contradictions,120 rounds and664 derived affine necessities. The six-profile packet needs only the necessary one-mode restriction. All original selected middle lifts, full opposite lifts, zeros and repeated factors remain covered. Boolean square reduction is used only over F2; no extension-field inference is made.
+
+The independent replay passed in9.150s. All frozen subject source/data/certificates and the original operational receipt remained byte-identical. Audit source SHA256 `6d79f1893d91a790d8846e08bd837a8a7369fbcd95535a17676e5a0fb969eabf`; receipt SHA256 `58e90809efb68a19e9e98028f77eea38c09693eb26d71f9eff7f04d1d1cff6f0`.
+
+Together these packets add69 disjoint balanced profiles to the earlier192, leaving48 profiles before subsequent odd-case packages. They do not close the entire balanced SEM13 branch. Final Lean composition remains pending and the global certified interval remains18–19.

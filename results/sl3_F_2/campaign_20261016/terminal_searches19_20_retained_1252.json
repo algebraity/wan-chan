@@ -1,0 +1,178 @@
+{
+  "status": "AUTHORITATIVE_TIMEOUTS_ORIGINAL_PROCESS_EXIT_AND_RETAINED_INODES_PASS",
+  "started_utc": "2026-10-16T12:51:55.989899+00:00",
+  "stopped_utc": "2026-10-16T12:51:56.400936+00:00",
+  "elapsed_s": 0.41103815380483866,
+  "auditor_sha256": "4d23b41028c9b73172d35b59cc0ca33efc8df2a251bbc71b1e525ce5195445d4",
+  "launch_sha256": "c70df4435954920af24091b7c70b7efe693147c0cb09380dcb25980bde12cffb",
+  "baseline_sha256": "fe233f4813a2bf33c2510d524cb3453cf513f6362a3f82dfc45369711fc0d10b",
+  "manifest_sha256": "df596c0106f6fb96b5abbc0392ea17bf132628a891d4f708a608087a92c0d952",
+  "keeper_process": {
+    "pid": 3211092,
+    "start_ticks": 193278489
+  },
+  "searches": [
+    {
+      "seed": 19,
+      "status": "UNKNOWN_TIMEOUT",
+      "started_utc": "2026-10-16T08:51:06.347325+00:00",
+      "stopped_utc": "2026-10-16T12:51:07.540259+00:00",
+      "elapsed_s": 14401.135,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "epoch": 20,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "source_status": "results/sl3_F_2/tensor_cnf_tau/rank18_seed19_retained_20261016_0852/status.json",
+      "source_status_sha256": "60edb66dca1567bfbf6283470ec2a4bb0d3435d8176f8b4e24c4f49a13927f93",
+      "events_sha256": "2ef15537b2a95165c3736186f4da601ed4d3b594d94d4f2921e16ea450c07841",
+      "original_processes_exited": {
+        "controller_pid": {
+          "original": {
+            "pid": 3206697,
+            "start_ticks": 193267698
+          },
+          "current": null
+        },
+        "solver_pid": {
+          "original": {
+            "pid": 3206779,
+            "start_ticks": 193267938
+          },
+          "current": null
+        },
+        "checker_pid": {
+          "original": {
+            "pid": 3206778,
+            "start_ticks": 193267938
+          },
+          "current": null
+        }
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "path": "/proc/3211092/fd/3",
+          "device": 1,
+          "inode": 757869,
+          "bytes": 5372563415,
+          "read_only": true,
+          "keeper_position_unchanged": 0
+        },
+        "authenticated_axioms": {
+          "path": "/proc/3211092/fd/4",
+          "device": 1,
+          "inode": 757870,
+          "bytes": 75343287,
+          "read_only": true,
+          "keeper_position_unchanged": 0,
+          "authenticated_body_bytes": 75343287,
+          "full_cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1"
+        },
+        "solver_log": {
+          "path": "/proc/3211092/fd/5",
+          "device": 1,
+          "inode": 757871,
+          "bytes": 67806,
+          "read_only": true,
+          "keeper_position_unchanged": 0
+        },
+        "checker_log": {
+          "path": "/proc/3211092/fd/6",
+          "device": 1,
+          "inode": 757872,
+          "bytes": 0,
+          "read_only": true,
+          "keeper_position_unchanged": 0
+        }
+      },
+      "completed_unsat_certificate": false,
+      "tensor_decomposition_obtained": false,
+      "global_rank_claim": null
+    },
+    {
+      "seed": 20,
+      "status": "UNKNOWN_TIMEOUT",
+      "started_utc": "2026-10-16T08:51:20.692973+00:00",
+      "stopped_utc": "2026-10-16T12:51:35.603639+00:00",
+      "elapsed_s": 14414.842,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "epoch": 20,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "source_status": "results/sl3_F_2/tensor_cnf_tau/rank18_seed20_retained_20261016_0852/status.json",
+      "source_status_sha256": "5ef821cddd8b5342e5d95670f186ab53b1533192ef23aa57b806e966db0aaa82",
+      "events_sha256": "45e8dec2bd10b616116b74d846df4c03e7909742d949d659f3412ed99937e72b",
+      "original_processes_exited": {
+        "controller_pid": {
+          "original": {
+            "pid": 3207187,
+            "start_ticks": 193269155
+          },
+          "current": null
+        },
+        "solver_pid": {
+          "original": {
+            "pid": 3207278,
+            "start_ticks": 193269372
+          },
+          "current": null
+        },
+        "checker_pid": {
+          "original": {
+            "pid": 3207277,
+            "start_ticks": 193269372
+          },
+          "current": null
+        }
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "path": "/proc/3211092/fd/7",
+          "device": 1,
+          "inode": 726983,
+          "bytes": 6083330293,
+          "read_only": true,
+          "keeper_position_unchanged": 0
+        },
+        "authenticated_axioms": {
+          "path": "/proc/3211092/fd/8",
+          "device": 1,
+          "inode": 726984,
+          "bytes": 75343287,
+          "read_only": true,
+          "keeper_position_unchanged": 0,
+          "authenticated_body_bytes": 75343287,
+          "full_cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1"
+        },
+        "solver_log": {
+          "path": "/proc/3211092/fd/9",
+          "device": 1,
+          "inode": 726985,
+          "bytes": 68360,
+          "read_only": true,
+          "keeper_position_unchanged": 0
+        },
+        "checker_log": {
+          "path": "/proc/3211092/fd/10",
+          "device": 1,
+          "inode": 726986,
+          "bytes": 0,
+          "read_only": true,
+          "keeper_position_unchanged": 0
+        }
+      },
+      "completed_unsat_certificate": false,
+      "tensor_decomposition_obtained": false,
+      "global_rank_claim": null
+    }
+  ],
+  "proof_bytes_read_or_written": false,
+  "formula_bytes_written_to_disk": false,
+  "release_markers_touched": false,
+  "signals_sent": 0,
+  "timeout_does_not_prove_rank18_impossible": true,
+  "global_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

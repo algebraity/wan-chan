@@ -1,0 +1,7 @@
+# Agent2 independent review: PASS
+
+The ordinary-decomposition argument is sound. The nine-live zero relation has at least two active coefficients because all of J has at most seven selected x-zero slots. Absorbing any supported slot changes only the selected full factor; it preserves the opposite restricted first factor and full third factor. Minimality of each resulting eight-term U restriction therefore kills the retained third evaluations at v. Varying the deleted slot covers all nine originals. The third point support is then exactly the three dead J slots and the two outside complementary slots, using the two-tight-four exclusion. The full outside basis of Ann(U), with its four tight-v columns spanning Ann(W_v), gives two independent W_v restrictions in that five-point support. This contradicts the elementary near-five radical defect. Both opposite U-live counts are at least ten.
+
+The separate audit imports no primary verifier. It reconstructs the actual tensor using direct 3x3 arithmetic, all 336 quotient geometries, every one of 2,295 packed full absorption identities, all 4,518 retained-slot witnesses, and the complete 226 marker pairs. Primary data/source hashes and dependencies match. The audit source and runtime receipt are in `analytic_independent_audit.py/json`.
+
+The theorem retains arbitrary full lifts and uses no FLAG-five exclusion, minimum-six premise, or new SEM-four result. It is a necessary count bound, not a rank-seven or global rank exclusion. Lean composition remains pending. Frozen primary files and receipts were preserved.

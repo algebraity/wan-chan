@@ -1,0 +1,61 @@
+{
+  "status": "ACTUAL_FLAG_TWO_FIVES_EXACT_MIDDLE_TEN_LEAN_VERIFIED",
+  "verified_utc": "2026-10-15T13:41:50.560551+00:00",
+  "scope": "Every actual ordinary F2 decomposition with r<=18, every physical FLAG: two point weights five force the remaining point weight exactly ten. Lower-ten implication is provided in all three modes. Minimal radical-live thirteen forces profile(5,10,5). No zeros/repetitions/full lifts excluded.",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_high_profile18/Main.lean": "5d1c9cc5881fcbd3e7387c1fbda6102b5da3cf33b723d2f3beb317fa99f33f94"
+  },
+  "compile_sources": [
+    "Main"
+  ],
+  "qualified_actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "new_native_premises": 0,
+  "theorems": [
+    "Sl3Rank.Sl3.FlagHighProfile.two_fives_middle_ge_ten",
+    "Sl3Rank.Sl3.FlagHighProfile.two_fives_middle_eq_ten",
+    "Sl3Rank.Sl3.FlagHighProfile.all_two_fives_lower",
+    "Sl3Rank.Sl3.FlagHighProfile.minimal_second_eq_ten",
+    "Sl3Rank.Sl3.FlagHighProfile.five_profile_exact_ten"
+  ],
+  "semantic_method": "Actual point floor4 and exclusion of middle weights4,5,6,7,8,9 give lower10. Independently admitted hand upper10 gives exact10. Each obstruction applies to the same actual D and physical x; no supplied catalogue or generic active-plane assumption remains.",
+  "inherited_frozen_verifications": [
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/verification.json",
+    "lean/sl3_F_2/flag_near5_six_double_quotient18/verification.json",
+    "lean/sl3_F_2/flag_near5_line_block18/verification.json",
+    "lean/sl3_F_2/flag_near5_eight_obstruction18/verification.json",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/verification.json",
+    "lean/sl3_F_2/flag_minimal_live13_middle_ten18/verification.json"
+  ],
+  "reproducer": "code/sl3_F_2/verify_flag_high_profile18_lean.py",
+  "fresh_compile_receipt": ".work/agent3/flag_highprofile_fresh_source_replay/replay.json",
+  "production_admitted": false,
+  "global_tensor_rank_claim": null,
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_ACTUAL_FLAG_EXACT_MIDDLE_TEN_REPLAY_PASS",
+    "started_utc": "2026-10-15T13:41:53.334598+00:00",
+    "stopped_utc": "2026-10-15T13:41:57.797727+00:00",
+    "elapsed_seconds": 4.463146282127127,
+    "new_sources_compiled": 1,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 1,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "3347c4bb15e46161983e1cef2d40b44ca642b301e737be51c9421ed1b145c74a"
+}

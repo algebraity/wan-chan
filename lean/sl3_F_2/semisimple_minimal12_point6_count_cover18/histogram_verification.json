@@ -1,0 +1,99 @@
+{
+  "status": "ORIGINAL_TWELVE_NONZERO_PROFILES_HISTOGRAM_AND_GLOBAL_WEIGHTS_LEAN_PASS",
+  "started_utc": "2026-10-16T10:07:59.329563+00:00",
+  "stopped_utc": "2026-10-16T10:08:01.669049+00:00",
+  "elapsed_seconds": 2.3394898760598153,
+  "fresh_sources_compiled": 1,
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/ProfileHistogram.lean": "f19e067dc4742cb5e6dfe4e8572cb8f2fe1964f6d3f2b169d0a398c9c27e3663",
+    "lean/Sl3Rank/Finite.lean": "fe496f0efdf4c35c212177b5b989641114c1bc5f490ab478e6b6eb7cc5ae9c90",
+    "lean/Sl3Rank/FiniteData.lean": "d4418151d7aa7ed4058b8bd20aad5824a0617ecf4613173d641295d7562870a7",
+    "lean/Sl3Rank/Sl3.lean": "162bb467ee328c88844f720993788a75513f6ab4347b599ebbe2882ffdfec301",
+    "lean/Sl3Rank/Restrict.lean": "9100e5517db45112b48feefdb0f1747c21e6b848fa9d5a15e4f2e1b7fb693fdd",
+    "lean/Sl3Rank/Tensor.lean": "5e5c336a3826b50429c91af006c7cd2c115d4df985ff87e3feabe85bf857799c",
+    "lean/Sl3Rank/Basic.lean": "d704d04858566f85129f91be4dc6178f43f919126432401946a8d3e614e89e65",
+    "lean/Sl3Rank/Bits.lean": "d82db683ebe642fba0785e3360c6a6f565f71f76b27fe53f8e3fdd472a8b3b5b",
+    "lean/Sl3RankComp/Bits.lean": "f750280fef84fa81c83e5e6f557d7dd0e6b1d3e443c90a55b6457bce9c191964",
+    "lean/Sl3Rank/Transport.lean": "8fb91e5b30ef904e72564d5a4c686741cf216ece4e3d7620d91197ebacfc12ad",
+    "lean/Sl3Rank/Complement.lean": "d62cf972f85bd38f401706dff83146592bed5baf296f71da0694fc03b3461fa8",
+    "lean/Sl3Rank/SliceRadical.lean": "ee743f7979ffcd5f920a1aa07380ace524b07cce9385f3e7091108d24b82c829"
+  },
+  "reproducer_source_hashes": {
+    "code/sl3_F_2/verify_sem12_profile_histogram_lean.py": "5fae6f59f696e33b8bb11cccf2a3be859e1231519431829e499553771a1c26a1",
+    "code/sl3_F_2/verify_cartan_graph_lean.py": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c"
+  },
+  "inherited_cached_dependency_olean_hashes": {
+    "lean/.lake/build/lib/lean/Sl3Rank/Finite.olean": "d141bdbf8ff9acf05924da234f8babf0c758f3f9e3b0fce575edd832a76388e8",
+    "lean/.lake/build/lib/lean/Sl3Rank/FiniteData.olean": "8f7c41df4686b3856c8c0a9b5bde37c07be7c1f6c134833a504cac9313396246",
+    "lean/.lake/build/lib/lean/Sl3Rank/Sl3.olean": "525ae42bde6a41df0ac4ff7b0851bc4115c109028e906bc8db02fe3f71ff02ed",
+    "lean/.lake/build/lib/lean/Sl3Rank/Restrict.olean": "e3243ee95e4df36c6d9b2a82f5f55a6fd6935b9af378ff0f36b95c629376f310",
+    "lean/.lake/build/lib/lean/Sl3Rank/Tensor.olean": "acc074f9a9f78b812abe417503b3d3db337875c84b9309337dabe7554a326b05",
+    "lean/.lake/build/lib/lean/Sl3Rank/Basic.olean": "caa76dddef23c609b9a37dd23a68a77ad6121764fd1d67378cf1a61cfa6fb687",
+    "lean/.lake/build/lib/lean/Sl3Rank/Bits.olean": "6f295f443519eb9c8a80455f2f29452fb8a9f338e841c02bdde67640ef6bd76c",
+    "lean/.lake/build/lib/lean/Sl3RankComp/Bits.olean": "4571dffc419f90ea93af69e8cdde31e636d583e4b92f5151b104c50672fed797",
+    "lean/.lake/build/lib/lean/Sl3Rank/Transport.olean": "ff2fe3c90049e1b0e4ac721f16a8ddfb849126c4cf8daa14f16856dfd0618079",
+    "lean/.lake/build/lib/lean/Sl3Rank/Complement.olean": "bfeafee6f22525c5e7c9fc6be48283ba6d889ae56f7cb542d714c32b05ea31d7",
+    "lean/.lake/build/lib/lean/Sl3Rank/SliceRadical.olean": "9f3500f5b15ceee014a1bf1fe58785f10a087b8636665621d1f4f9b9f748bb19"
+  },
+  "rebuilt_objects_and_logs": {
+    "lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/ProfileHistogram.lean": {
+      "olean_path": ".work/agent3/sem12_profile_histogram_fresh/lib/sl3_F_2/semisimple_minimal12_point6_count_cover18/ProfileHistogram.olean",
+      "olean_sha256": "6d3d9c92638e1bd5a3319ebf2e8dcc60d8d37f56267a0bde2ca45bd7612a1c1c",
+      "log_path": ".work/agent3/sem12_profile_histogram_fresh/ProfileHistogram.log",
+      "log_sha256": "e422b2b7884df9e5df09b641fff91ac48c007d7279ce6b03a8eef6203469283e"
+    }
+  },
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "exact_public_axiom_gates": {
+    "Sl3Rank.Sl3.Sem12ProfileCounts.exists_nonzero_profile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.Sem12ProfileCounts.fiber_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.Sem12ProfileCounts.total_multiplicity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.Sem12ProfileCounts.exists_original_profiles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.Sem12ProfileCounts.original_point_weight_eq_histogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.Sem12ProfileCounts.exists_original_histogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "new_native_premises": 0,
+  "original_selected_slots": 12,
+  "nonzero_four_bit_types": 15,
+  "all_nonzero_selected_restrictions_encoded_without_finite_oracle": true,
+  "histogram_total_twelve_and_arbitrary_type_fiber_counts_proved": true,
+  "full_original_decomposition_point_weights_equal_histogram_weights_proved": true,
+  "arbitrary_original_length_repeated_factors_and_full_middle_lifts_retained": true,
+  "nonselected_original_middle_factors_annihilating_four_space_explicit": true,
+  "actual_canonical_point_pencil_FLAG_count_conditions_supplied": false,
+  "actual_selected_profile40_normalization_proved": false,
+  "actual_physical_transport_proved": false,
+  "actual_whole_SEM12_point6_exclusion_proved": false,
+  "solver_calls": 0,
+  "production_changed": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": false
+}

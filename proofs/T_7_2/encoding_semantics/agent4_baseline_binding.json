@@ -1,0 +1,173 @@
+{
+  "status": "INDEPENDENT_T7_BASELINE_FORMAL_AND_EXECUTABLE_BINDING_PASSED",
+  "artifact_sha256": {
+    "code/C_6_2/encode.py": "cf7a91993138a5841208471be1538513a437398be78008eacabb6d9cf30394cb",
+    "code/T_7_2/audit_encoding.py": "e129539e619f4adffa298c12d4ffe628f08b41f9a599cbd499b514221340d194",
+    "code/T_7_2/encode.py": "b475373caaf26c7b66d46e6e823e6f24305c06d936965f91295ef33c2bf28a5d",
+    "lean/T_7_2/encoding_semantics/ActualForms.lean": "ad30cb7216ad1998cec2a196dabf17f26abd79288bea8308ff6dc8918654a504",
+    "lean/T_7_2/encoding_semantics/BooleanField.lean": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+    "lean/T_7_2/encoding_semantics/Circuit.lean": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+    "lean/T_7_2/encoding_semantics/Complete.lean": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+    "lean/T_7_2/encoding_semantics/Gates.lean": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+    "lean/T_7_2/encoding_semantics/LinearForms.lean": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+    "lean/T_7_2/encoding_semantics/Parity.lean": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+    "lean/T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "lean/T_7_2/encoding_semantics/ZeroPadding.lean": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+    "lean/T_7_2/encoding_semantics/emitter_audit_rank_17.json": "a53212b7f226de5b3b65e4016144ae816acbe4ddee4f788d07b12d1de73a7828",
+    "lean/T_7_2/encoding_semantics/semantics.md": "dd1f61cd4e9a8260974ab9499738d6b860730836a28b9e1620fbfd08b92d5626",
+    "lean/T_7_2/encoding_semantics/verification.json": "c887fba75bf005b19965fd25952a2de31a2354522c894d2719254256f1cbe616",
+    "proofs/T_7_2/encoding_semantics/agent4_baseline_review.md": "dace9c2257a2d680a05e086464dba15c340dd15473f8876df8db44eb3b66995e",
+    "proofs/T_7_2/encoding_semantics/proof.md": "a6393928853028ba0d2082c429e3292620df2e7f0d686e973c9c27a28175af26",
+    "proofs/T_7_2/encoding_semantics/verify_baseline_literals.py": "329ff530b31ff6622f61914bd9c7f2c09254055e3e50efca70b17b0baf4ba0bc",
+    "results/T_7_2/rank17/base_formal_verification.json": "466152ff1ad2ccf32414586e8cc90c4927982f6197b8fc6e09f913487b4e99e9"
+  },
+  "root_fresh_core_sources": 9,
+  "root_authenticated_reuse": 0,
+  "variables": 12166,
+  "primary_variables": 357,
+  "clauses": 41258,
+  "coefficient_equations": 343,
+  "ordinary_formula_term_bound": 17,
+  "core_versions": {
+    "lean/T_7_2/encoding_semantics/Gates.lean": {
+      "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+      "root_object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+      "agent3_original_object_sha256": "fe7d3c6d3c0ecbdec110c3aa26a7b692a2dabb02f6b3023c1de08a78bc9ba06a"
+    },
+    "lean/T_7_2/encoding_semantics/Parity.lean": {
+      "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+      "root_object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+      "agent3_original_object_sha256": "8d3c6b766715d7089b55ae88f3b43568523e3acf97740e614a0f2a1307dee7d9"
+    },
+    "lean/T_7_2/encoding_semantics/Quotient.lean": {
+      "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+      "root_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "agent3_original_object_sha256": "cd15c7a66f582e82809c968566be5ad6f33de937d78e58361789646ec464c54e"
+    },
+    "lean/T_7_2/encoding_semantics/BooleanField.lean": {
+      "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+      "root_object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+      "agent3_original_object_sha256": "50884b018f446965edb3e2ec35fe5703163576c6aec95172fc1a1403e9e1749f"
+    },
+    "lean/T_7_2/encoding_semantics/Circuit.lean": {
+      "source_sha256": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+      "root_object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+      "agent3_original_object_sha256": "6a836136e61a8969cbcaa84c8d3145b29409b3885d72267914fccdd51ee8f042"
+    },
+    "lean/T_7_2/encoding_semantics/ZeroPadding.lean": {
+      "source_sha256": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+      "root_object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+      "agent3_original_object_sha256": "87bf230cccb724e819122adbaa5d79222df73f49dd4690dcecfcb06efdbef688"
+    },
+    "lean/T_7_2/encoding_semantics/LinearForms.lean": {
+      "source_sha256": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+      "root_object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+      "agent3_original_object_sha256": "71aed9f0e88940b7b96a01cc022cdd02fc7b73979b565c9d57f73bd662c1ff7e"
+    },
+    "lean/T_7_2/encoding_semantics/Complete.lean": {
+      "source_sha256": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+      "root_object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+      "agent3_original_object_sha256": "32c55246d5dff41a705008f278a9b361641b9627eda05f2754a398e29e83e680"
+    },
+    "lean/T_7_2/encoding_semantics/ActualForms.lean": {
+      "source_sha256": "ad30cb7216ad1998cec2a196dabf17f26abd79288bea8308ff6dc8918654a504",
+      "root_object_sha256": "91be31c15387a104eba8e1aafdb9ce09a2c1f34240dda52b1818051513e8e115",
+      "agent3_original_object_sha256": "986a5cb793e0e61152fc3feed48b2859be9a2bf099ea3a97fb9a32708865a1d6"
+    }
+  },
+  "agent3_vs_root_object_differences": {
+    "lean/T_7_2/encoding_semantics/Gates.lean": {
+      "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+      "root_object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+      "agent3_original_object_sha256": "fe7d3c6d3c0ecbdec110c3aa26a7b692a2dabb02f6b3023c1de08a78bc9ba06a"
+    },
+    "lean/T_7_2/encoding_semantics/Parity.lean": {
+      "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+      "root_object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+      "agent3_original_object_sha256": "8d3c6b766715d7089b55ae88f3b43568523e3acf97740e614a0f2a1307dee7d9"
+    },
+    "lean/T_7_2/encoding_semantics/Quotient.lean": {
+      "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+      "root_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "agent3_original_object_sha256": "cd15c7a66f582e82809c968566be5ad6f33de937d78e58361789646ec464c54e"
+    },
+    "lean/T_7_2/encoding_semantics/BooleanField.lean": {
+      "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+      "root_object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+      "agent3_original_object_sha256": "50884b018f446965edb3e2ec35fe5703163576c6aec95172fc1a1403e9e1749f"
+    },
+    "lean/T_7_2/encoding_semantics/Circuit.lean": {
+      "source_sha256": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+      "root_object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+      "agent3_original_object_sha256": "6a836136e61a8969cbcaa84c8d3145b29409b3885d72267914fccdd51ee8f042"
+    },
+    "lean/T_7_2/encoding_semantics/ZeroPadding.lean": {
+      "source_sha256": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+      "root_object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+      "agent3_original_object_sha256": "87bf230cccb724e819122adbaa5d79222df73f49dd4690dcecfcb06efdbef688"
+    },
+    "lean/T_7_2/encoding_semantics/LinearForms.lean": {
+      "source_sha256": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+      "root_object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+      "agent3_original_object_sha256": "71aed9f0e88940b7b96a01cc022cdd02fc7b73979b565c9d57f73bd662c1ff7e"
+    },
+    "lean/T_7_2/encoding_semantics/Complete.lean": {
+      "source_sha256": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+      "root_object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+      "agent3_original_object_sha256": "32c55246d5dff41a705008f278a9b361641b9627eda05f2754a398e29e83e680"
+    },
+    "lean/T_7_2/encoding_semantics/ActualForms.lean": {
+      "source_sha256": "ad30cb7216ad1998cec2a196dabf17f26abd79288bea8308ff6dc8918654a504",
+      "root_object_sha256": "91be31c15387a104eba8e1aafdb9ce09a2c1f34240dda52b1818051513e8e115",
+      "agent3_original_object_sha256": "986a5cb793e0e61152fc3feed48b2859be9a2bf099ea3a97fb9a32708865a1d6"
+    }
+  },
+  "all_actual_root_before_import_tuples_rehashed": true,
+  "complete_recursive_public_import_closure_authenticated": true,
+  "all_ordered_literals_independently_reconstructed": true,
+  "genuine_quotient": true,
+  "arbitrary_actual_quotient_linear_functionals": true,
+  "independent_input_factors": true,
+  "zero_and_repeated_terms_permitted": true,
+  "all_natural_lengths_including_zero_padded": true,
+  "baseline_extra_sorting_or_nonzero_clauses": false,
+  "reported_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_lean_or_solver_execution_by_this_review": false,
+  "search_result_or_rank_lower_bound_claimed": false,
+  "independent_closed_index_literal_check": {
+    "status": "INDEPENDENT_T7_BASELINE_LITERAL_ALLOCATION_REVIEW_PASSED",
+    "dimacs_sha256": "d67e71b46a6c3538e5dec7675b15ee2fef21e5854252420e1f665158769ae734",
+    "dimension": [
+      7,
+      7,
+      7
+    ],
+    "rank_slots": 17,
+    "primary_variables": 357,
+    "variables": 12166,
+    "clauses": 41258,
+    "pair_and_gates": 833,
+    "triple_and_gates": 5831,
+    "xor_states": 5145,
+    "final_parity_clauses": 686,
+    "coefficient_equations": 343,
+    "nonzero_target_coefficients": 28,
+    "independent_input_factors": true,
+    "zero_and_repeated_factors_permitted": true,
+    "sorting_or_nonzero_clauses": false,
+    "all_ordered_clauses_reconstructed_by_closed_index_formulas": true,
+    "all_gate_and_final_parity_truth_cases_checked": true,
+    "auxiliaries_exactly_unique_and_topologically_ordered": true,
+    "source_sha256": {
+      "code/T_7_2/encode.py": "b475373caaf26c7b66d46e6e823e6f24305c06d936965f91295ef33c2bf28a5d",
+      "code/T_7_2/audit_encoding.py": "e129539e619f4adffa298c12d4ffe628f08b41f9a599cbd499b514221340d194",
+      "code/C_6_2/encode.py": "cf7a91993138a5841208471be1538513a437398be78008eacabb6d9cf30394cb",
+      "proofs/T_7_2/encoding_semantics/verify_baseline_literals.py": "329ff530b31ff6622f61914bd9c7f2c09254055e3e50efca70b17b0baf4ba0bc"
+    },
+    "scope": "Independent native executable binding only. Actual ordinary quotient completeness and zero padding require the separately accepted Lean core and root audit. No search result or rank conclusion."
+  }
+}

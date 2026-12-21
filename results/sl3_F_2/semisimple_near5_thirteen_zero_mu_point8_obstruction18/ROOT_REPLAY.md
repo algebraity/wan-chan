@@ -1,0 +1,9 @@
+# Complete zero-mu other-point-eight root verification
+
+The precise original SEM13 zero-mu source-A5/selected-B13/other-C8 form is impossible, raising the precise zero-mu other C lower bound to9. Remaining zero-mu weights and the global rank question stay open; the certified ordinary interval remains18–19.
+
+The full [original-factor proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point8_obstruction18/README.md), exact generic Lean original-column theorem, primary/peer sources and full [separate review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point8_obstruction18/INDEPENDENT_REVIEW.md) were read and reviewed. Primary1.890200seconds, ordinary1.887629seconds and independent2.552732seconds passed. The final fresh root replay ran both implementations in4.323605seconds, from2026-10-16T13:50:25.425556+00:00 to2026-10-16T13:50:29.749149+00:00. The [root receipt](parent_audit.json) confirms every semantic field matched and all historical JSON receipts were restored byte-for-byte.
+
+The exact old p1/q3 profile and generic original-J13/H8/remainder-G5 interface retain the same full C_G family. Dependence gives rank at most4, while its G-only E-by-W and middle-v restrictions force incompatible actual D3 and L_v images. All28 centers,196 E spaces and420 possible kernel points are retained, including28 central,252 other rank-four and140 rank-six points. The peer directly checks6384 full rows and672 positive minors. No near-B5/full-CG-rank-five, FLAG-at-v, new mu-one or transferred-point hypothesis is used.
+
+Actual Lean composition beyond the already checked generic dependence core remains pending. No new production clause, search change, solver certificate or extension-field assertion is made. CDCL variable/clause counts do not apply to this finite verification.

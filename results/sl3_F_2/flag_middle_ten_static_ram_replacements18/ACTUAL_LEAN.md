@@ -1,0 +1,9 @@
+# Actual representative14 completion is impossible
+
+The public theorem `Sl3Rank.BinaryMinor.Rep14Sources.actual_rep14_impossible (C : CompletionAt 14) : False` passed a fresh isolated root source replay from2026-10-15T17:08:02.883462 to17:14:38.622759UTC,395.739308 seconds. See the [root audit](actual_parent_audit.json) and [full formal semantics](../../../lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ACTUAL_REP14.md).
+
+The actual completion retains the original full eighteen-term tensor equality, its selected thirteen-term restriction, every ordinary full factor and its correspondence to the original terms. Full-domain membership and source coefficients are derived from those factors. The previously checked domain, single-mode and pair reductions lead to64 source leaves. All original196 coefficient equations and exact ordinary-factor minor readouts are instantiated before their static contradiction certificates apply. No extra basis, coefficient-solution, capacity or nonzero premise is added to the public theorem.
+
+The replay compiled68 new sources, checked212 source pins and reproduced65 generated exports byte for byte. Explicit public aliases report exactly the inherited actual four qualified axioms: `Classical.choice`, `Quot.sound`, `propext` and the pre-existing `Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1`. Generic ordinary-factor reasoning uses only the standard three. No new native axiom is added.
+
+Reproduce with `python -B code/sl3_F_2/verify_flag_rep14_actual_lean.py --output .work/sl3_F_2/rep14_actual_replay --jobs 4`. All primaries and frozen receipts remain unchanged. This closes representative14 of the ten-representative FLAG no-five cover. It does not close the other nine representatives, add a production clause or change the certified global rank interval18–19.

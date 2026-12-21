@@ -1,0 +1,6443 @@
+{
+  "scope": "Conditional ten-term Cartan code obstruction when residual first image Z has dim(Z intersect Ann(E)) at most2; no application or global exclusion assumed.",
+  "source_sha256": "17ee258b2fcef66c245359214eb0c899d18490dc797760103758aca1ad9c50bc",
+  "immutable_dependencies": {
+    "proofs/sl3_F_2/semisimple_Cartan_cross_kernel_obstruction_F2/data.json": "218407f0e56842c8418bf6d8cddc428ec029333b38dbc0012ae3861a4d207023",
+    "proofs/sl3_F_2/semisimple_Cartan_cross_kernel_obstruction_F2/verify.py": "342c4a7babd1c57b9ff4c2b42a8920b90e2f0c49a41233d8d042ffc894e7ada1",
+    "proofs/sl3_F_2/semisimple_Cartan_cross_kernel_weighted_obstruction_F2/data.json": "722725923339d31b575a3900be0f27ebf500c6501af1fd1372a94996e54aba0c",
+    "proofs/sl3_F_2/semisimple_Cartan_cross_kernel_weighted_obstruction_F2/verify.py": "a11400f74b96f0ea17816d7c25641b10e3095aa3e47b5b4fbef4a3d91ce45f0c",
+    "proofs/sl3_F_2/sem12_three_FLAG4_obstruction18/independent_audit.py": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef"
+  },
+  "all168_actual_effective_cross_records": [
+    {
+      "SEM_x": 63,
+      "SEM_z": 92,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        12,
+        20,
+        33,
+        69,
+        128
+      ],
+      "actual_six_offdiagonal_images": [
+        222,
+        124,
+        210,
+        243,
+        104,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        12,
+        5
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        12
+      ],
+      "control_nonzero_restriction_covector": 5
+    },
+    {
+      "SEM_x": 63,
+      "SEM_z": 99,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        12,
+        20,
+        33,
+        69,
+        128
+      ],
+      "actual_six_offdiagonal_images": [
+        107,
+        243,
+        104,
+        124,
+        210,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        12,
+        5
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        12
+      ],
+      "control_nonzero_restriction_covector": 5
+    },
+    {
+      "SEM_x": 63,
+      "SEM_z": 142,
+      "full_cross_image_Ann_E_basis": [
+        6,
+        10,
+        17,
+        33,
+        64,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        143,
+        222,
+        133,
+        181,
+        210,
+        243
+      ],
+      "control_Z_three_space_basis": [
+        6,
+        10,
+        3
+      ],
+      "control_Z_effective_intersection_basis": [
+        6,
+        10
+      ],
+      "control_nonzero_restriction_covector": 3
+    },
+    {
+      "SEM_x": 63,
+      "SEM_z": 177,
+      "full_cross_image_Ann_E_basis": [
+        6,
+        10,
+        17,
+        33,
+        64,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        181,
+        243,
+        133,
+        143,
+        210,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        6,
+        10,
+        3
+      ],
+      "control_Z_effective_intersection_basis": [
+        6,
+        10
+      ],
+      "control_nonzero_restriction_covector": 3
+    },
+    {
+      "SEM_x": 63,
+      "SEM_z": 203,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        9,
+        20,
+        36,
+        69,
+        133
+      ],
+      "actual_six_offdiagonal_images": [
+        143,
+        107,
+        133,
+        181,
+        104,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        9,
+        5
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        9
+      ],
+      "control_nonzero_restriction_covector": 5
+    },
+    {
+      "SEM_x": 63,
+      "SEM_z": 244,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        9,
+        20,
+        36,
+        69,
+        133
+      ],
+      "actual_six_offdiagonal_images": [
+        181,
+        124,
+        133,
+        143,
+        104,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        9,
+        5
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        9
+      ],
+      "control_nonzero_restriction_covector": 5
+    },
+    {
+      "SEM_x": 64,
+      "SEM_z": 128,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        4,
+        2,
+        1,
+        8,
+        32
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        128
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 128
+    },
+    {
+      "SEM_x": 64,
+      "SEM_z": 129,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        16,
+        8,
+        48,
+        10,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 64,
+      "SEM_z": 132,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        16,
+        32,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        2,
+        32,
+        10,
+        48,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 64,
+      "SEM_z": 192,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        4,
+        32,
+        1,
+        16,
+        2
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        128
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 128
+    },
+    {
+      "SEM_x": 64,
+      "SEM_z": 193,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        8,
+        16,
+        10,
+        48,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 64,
+      "SEM_z": 196,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        16,
+        32,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        32,
+        2,
+        48,
+        10,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 66,
+      "SEM_z": 130,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        194
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        4,
+        210,
+        33,
+        12,
+        32
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        66
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 66
+    },
+    {
+      "SEM_x": 66,
+      "SEM_z": 131,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        32,
+        67,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        16,
+        12,
+        48,
+        222,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 66,
+      "SEM_z": 142,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        12,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        210,
+        32,
+        222,
+        48,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        12,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        12
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 66,
+      "SEM_z": 192,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        194
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        4,
+        32,
+        33,
+        16,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        66
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 66
+    },
+    {
+      "SEM_x": 66,
+      "SEM_z": 193,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        32,
+        67,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        12,
+        16,
+        222,
+        48,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 66,
+      "SEM_z": 204,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        12,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        32,
+        210,
+        48,
+        222,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        12,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        12
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 72,
+      "SEM_z": 128,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        16,
+        32,
+        72
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        20,
+        3,
+        1,
+        104,
+        32
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        128
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 128
+    },
+    {
+      "SEM_x": 72,
+      "SEM_z": 131,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        16,
+        32,
+        72,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        16,
+        104,
+        48,
+        107,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 72,
+      "SEM_z": 132,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        16,
+        32,
+        72,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        3,
+        32,
+        107,
+        48,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 72,
+      "SEM_z": 200,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        16,
+        32,
+        72
+      ],
+      "actual_six_offdiagonal_images": [
+        104,
+        20,
+        32,
+        1,
+        16,
+        3
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        128
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 128
+    },
+    {
+      "SEM_x": 72,
+      "SEM_z": 203,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        16,
+        32,
+        72,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        104,
+        16,
+        107,
+        48,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 72,
+      "SEM_z": 204,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        16,
+        32,
+        72,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        32,
+        3,
+        48,
+        107,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 74,
+      "SEM_z": 129,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        10,
+        16,
+        32,
+        66,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        20,
+        143,
+        133,
+        124,
+        48
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        10,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        10
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 74,
+      "SEM_z": 130,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        16,
+        32,
+        72,
+        138
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        20,
+        243,
+        33,
+        124,
+        32
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        10
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 10
+    },
+    {
+      "SEM_x": 74,
+      "SEM_z": 142,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        10,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        243,
+        33,
+        48,
+        133,
+        32,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        10,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        10
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 74,
+      "SEM_z": 196,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        10,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        33,
+        143,
+        133,
+        243,
+        48
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        10,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        10
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 74,
+      "SEM_z": 200,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        16,
+        32,
+        72,
+        138
+      ],
+      "actual_six_offdiagonal_images": [
+        124,
+        20,
+        32,
+        33,
+        16,
+        243
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        10
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 10
+    },
+    {
+      "SEM_x": 74,
+      "SEM_z": 203,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        10,
+        16,
+        32,
+        66,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        124,
+        20,
+        48,
+        133,
+        16,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        10,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        10
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 80,
+      "SEM_z": 144,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        32,
+        208
+      ],
+      "actual_six_offdiagonal_images": [
+        2,
+        1,
+        210,
+        12,
+        33,
+        8
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        80
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 80
+    },
+    {
+      "SEM_x": 80,
+      "SEM_z": 148,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        32,
+        84,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        2,
+        33,
+        10,
+        243,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 80,
+      "SEM_z": 177,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        33,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        210,
+        8,
+        243,
+        10,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 80,
+      "SEM_z": 192,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        32,
+        208
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        1,
+        8,
+        12,
+        2,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        80
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 80
+    },
+    {
+      "SEM_x": 80,
+      "SEM_z": 196,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        32,
+        84,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        33,
+        2,
+        243,
+        10,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 80,
+      "SEM_z": 225,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        33,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        8,
+        210,
+        10,
+        243,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 92,
+      "SEM_z": 63,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        12,
+        20,
+        33,
+        69,
+        128
+      ],
+      "actual_six_offdiagonal_images": [
+        104,
+        210,
+        124,
+        243,
+        222,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        12,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        12
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 92,
+      "SEM_z": 99,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        12,
+        20,
+        33,
+        69,
+        128
+      ],
+      "actual_six_offdiagonal_images": [
+        107,
+        243,
+        222,
+        210,
+        124,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        12,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        12
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 92,
+      "SEM_z": 144,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        12,
+        32,
+        68,
+        148
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        3,
+        33,
+        107,
+        210,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        20
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 20
+    },
+    {
+      "SEM_x": 92,
+      "SEM_z": 148,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        20,
+        32,
+        72,
+        140
+      ],
+      "actual_six_offdiagonal_images": [
+        3,
+        1,
+        243,
+        124,
+        33,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        12
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 12
+    },
+    {
+      "SEM_x": 92,
+      "SEM_z": 200,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        20,
+        32,
+        72,
+        140
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        33,
+        3,
+        243,
+        104,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        12
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 12
+    },
+    {
+      "SEM_x": 92,
+      "SEM_z": 204,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        12,
+        32,
+        68,
+        148
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        1,
+        107,
+        222,
+        3,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        20
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 20
+    },
+    {
+      "SEM_x": 96,
+      "SEM_z": 128,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        96
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        4,
+        2,
+        3,
+        8,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        128
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 128
+    },
+    {
+      "SEM_x": 96,
+      "SEM_z": 129,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        96,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        20,
+        8,
+        124,
+        10,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 96,
+      "SEM_z": 148,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        20,
+        96,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        3,
+        2,
+        104,
+        10,
+        124,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 96,
+      "SEM_z": 224,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        96
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        4,
+        104,
+        3,
+        20,
+        2
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        128
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 128
+    },
+    {
+      "SEM_x": 96,
+      "SEM_z": 225,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        96,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        8,
+        20,
+        10,
+        124,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 96,
+      "SEM_z": 244,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        20,
+        96,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        3,
+        104,
+        2,
+        124,
+        10,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 99,
+      "SEM_z": 63,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        12,
+        20,
+        33,
+        69,
+        128
+      ],
+      "actual_six_offdiagonal_images": [
+        104,
+        210,
+        107,
+        222,
+        243,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        12,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        12
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 99,
+      "SEM_z": 92,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        12,
+        20,
+        33,
+        69,
+        128
+      ],
+      "actual_six_offdiagonal_images": [
+        124,
+        222,
+        243,
+        210,
+        107,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        12,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        12
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 99,
+      "SEM_z": 130,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        33,
+        65,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        4,
+        210,
+        243,
+        12,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        3
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 3
+    },
+    {
+      "SEM_x": 99,
+      "SEM_z": 131,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        8,
+        16,
+        96,
+        161
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        4,
+        222,
+        107,
+        12,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        33
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 33
+    },
+    {
+      "SEM_x": 99,
+      "SEM_z": 224,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        8,
+        16,
+        96,
+        161
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        4,
+        104,
+        107,
+        20,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        33
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 33
+    },
+    {
+      "SEM_x": 99,
+      "SEM_z": 225,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        33,
+        65,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        4,
+        124,
+        243,
+        20,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        3
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 3
+    },
+    {
+      "SEM_x": 112,
+      "SEM_z": 132,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        48,
+        80,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        2,
+        3,
+        181,
+        133,
+        107,
+        10
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 112,
+      "SEM_z": 144,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        96,
+        176
+      ],
+      "actual_six_offdiagonal_images": [
+        2,
+        3,
+        222,
+        12,
+        107,
+        8
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        48
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 48
+    },
+    {
+      "SEM_x": 112,
+      "SEM_z": 177,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        48,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        222,
+        12,
+        10,
+        133,
+        8,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 112,
+      "SEM_z": 193,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        48,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        12,
+        181,
+        133,
+        222,
+        10
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 112,
+      "SEM_z": 224,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        96,
+        176
+      ],
+      "actual_six_offdiagonal_images": [
+        107,
+        3,
+        8,
+        12,
+        2,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        48
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 48
+    },
+    {
+      "SEM_x": 112,
+      "SEM_z": 244,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        48,
+        80,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        107,
+        3,
+        10,
+        133,
+        2,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 128,
+      "SEM_z": 64,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        32,
+        2,
+        8,
+        1,
+        4
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 128,
+      "SEM_z": 72,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        16,
+        32,
+        72
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        16,
+        1,
+        20,
+        3,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 128,
+      "SEM_z": 96,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        96
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        2,
+        4,
+        3,
+        20,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 128,
+      "SEM_z": 192,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        32,
+        4,
+        8,
+        16,
+        2
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 128,
+      "SEM_z": 200,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        16,
+        32,
+        72
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        1,
+        16,
+        3,
+        20,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 128,
+      "SEM_z": 224,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        96
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        8,
+        3,
+        104,
+        2,
+        20
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 129,
+      "SEM_z": 64,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        48,
+        10,
+        8,
+        133,
+        4
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 129,
+      "SEM_z": 74,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        10,
+        16,
+        32,
+        66,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        16,
+        133,
+        20,
+        143,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        10,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        10
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 129,
+      "SEM_z": 96,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        96,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        10,
+        4,
+        143,
+        20,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 129,
+      "SEM_z": 193,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        133,
+        48,
+        4,
+        8,
+        16,
+        10
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 129,
+      "SEM_z": 203,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        10,
+        16,
+        32,
+        66,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        133,
+        16,
+        143,
+        20,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        10,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        10
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 129,
+      "SEM_z": 225,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        96,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        8,
+        143,
+        124,
+        10,
+        20
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 130,
+      "SEM_z": 66,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        194
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        32,
+        210,
+        12,
+        33,
+        4
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 130,
+      "SEM_z": 74,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        16,
+        32,
+        72,
+        138
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        16,
+        33,
+        20,
+        243,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 130,
+      "SEM_z": 99,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        33,
+        65,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        210,
+        4,
+        243,
+        20,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 130,
+      "SEM_z": 192,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        194
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        32,
+        4,
+        12,
+        16,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 130,
+      "SEM_z": 200,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        16,
+        32,
+        72,
+        138
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        33,
+        16,
+        243,
+        20,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 130,
+      "SEM_z": 225,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        33,
+        65,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        12,
+        243,
+        124,
+        210,
+        20
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 131,
+      "SEM_z": 66,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        32,
+        67,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        48,
+        222,
+        12,
+        181,
+        4
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        3
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 3
+    },
+    {
+      "SEM_x": 131,
+      "SEM_z": 72,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        16,
+        32,
+        72,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        16,
+        181,
+        20,
+        107,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 131,
+      "SEM_z": 99,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        8,
+        16,
+        96,
+        161
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        222,
+        4,
+        107,
+        20,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 131,
+      "SEM_z": 193,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        32,
+        67,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        181,
+        48,
+        4,
+        12,
+        16,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        3
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 3
+    },
+    {
+      "SEM_x": 131,
+      "SEM_z": 203,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        16,
+        32,
+        72,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        181,
+        16,
+        107,
+        20,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 131,
+      "SEM_z": 224,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        8,
+        16,
+        96,
+        161
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        12,
+        107,
+        104,
+        222,
+        20
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 132,
+      "SEM_z": 64,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        16,
+        32,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        32,
+        2,
+        10,
+        1,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 132,
+      "SEM_z": 72,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        16,
+        32,
+        72,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        48,
+        1,
+        181,
+        3,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 132,
+      "SEM_z": 112,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        48,
+        80,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        10,
+        2,
+        133,
+        3,
+        181,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 132,
+      "SEM_z": 196,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        16,
+        32,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        32,
+        133,
+        10,
+        48,
+        2
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 132,
+      "SEM_z": 204,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        16,
+        32,
+        72,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        1,
+        48,
+        3,
+        181,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 132,
+      "SEM_z": 244,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        48,
+        80,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        133,
+        10,
+        3,
+        107,
+        2,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 142,
+      "SEM_z": 63,
+      "full_cross_image_Ann_E_basis": [
+        6,
+        10,
+        17,
+        33,
+        64,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        143,
+        243,
+        133,
+        210,
+        181,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        6,
+        10,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        6,
+        10
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 142,
+      "SEM_z": 66,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        12,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        48,
+        33,
+        181,
+        210,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        12,
+        6
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        12
+      ],
+      "control_nonzero_restriction_covector": 6
+    },
+    {
+      "SEM_x": 142,
+      "SEM_z": 74,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        10,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        32,
+        243,
+        143,
+        33,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        10,
+        6
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        10
+      ],
+      "control_nonzero_restriction_covector": 6
+    },
+    {
+      "SEM_x": 142,
+      "SEM_z": 177,
+      "full_cross_image_Ann_E_basis": [
+        6,
+        10,
+        17,
+        33,
+        64,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        181,
+        243,
+        222,
+        210,
+        143,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        6,
+        10,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        6,
+        10
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 142,
+      "SEM_z": 196,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        10,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        33,
+        48,
+        243,
+        133,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        10,
+        6
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        10
+      ],
+      "control_nonzero_restriction_covector": 6
+    },
+    {
+      "SEM_x": 142,
+      "SEM_z": 204,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        12,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        32,
+        181,
+        222,
+        48,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        12,
+        6
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        12
+      ],
+      "control_nonzero_restriction_covector": 6
+    },
+    {
+      "SEM_x": 144,
+      "SEM_z": 80,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        32,
+        208
+      ],
+      "actual_six_offdiagonal_images": [
+        210,
+        33,
+        2,
+        8,
+        1,
+        12
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 144,
+      "SEM_z": 92,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        12,
+        32,
+        68,
+        148
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        210,
+        1,
+        222,
+        3,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 144,
+      "SEM_z": 112,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        96,
+        176
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        2,
+        12,
+        3,
+        222,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 144,
+      "SEM_z": 192,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        32,
+        208
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        33,
+        12,
+        8,
+        210,
+        2
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        64
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 64
+    },
+    {
+      "SEM_x": 144,
+      "SEM_z": 204,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        12,
+        32,
+        68,
+        148
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        1,
+        210,
+        3,
+        222,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 144,
+      "SEM_z": 224,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        96,
+        176
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        8,
+        3,
+        107,
+        2,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 148,
+      "SEM_z": 80,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        32,
+        84,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        243,
+        33,
+        2,
+        10,
+        1,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        20
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 20
+    },
+    {
+      "SEM_x": 148,
+      "SEM_z": 92,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        20,
+        32,
+        72,
+        140
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        243,
+        1,
+        124,
+        3,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 148,
+      "SEM_z": 96,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        20,
+        96,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        10,
+        2,
+        143,
+        3,
+        124,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 148,
+      "SEM_z": 196,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        32,
+        84,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        33,
+        143,
+        10,
+        243,
+        2
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        20
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 20
+    },
+    {
+      "SEM_x": 148,
+      "SEM_z": 200,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        20,
+        32,
+        72,
+        140
+      ],
+      "actual_six_offdiagonal_images": [
+        33,
+        1,
+        243,
+        3,
+        124,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        8
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 8
+    },
+    {
+      "SEM_x": 148,
+      "SEM_z": 244,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        20,
+        96,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        143,
+        10,
+        3,
+        104,
+        2,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        32
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 32
+    },
+    {
+      "SEM_x": 177,
+      "SEM_z": 63,
+      "full_cross_image_Ann_E_basis": [
+        6,
+        10,
+        17,
+        33,
+        64,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        181,
+        222,
+        133,
+        210,
+        143,
+        243
+      ],
+      "control_Z_three_space_basis": [
+        6,
+        10,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        6,
+        10
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 177,
+      "SEM_z": 80,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        33,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        10,
+        8,
+        210,
+        243,
+        12,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        17
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 17
+    },
+    {
+      "SEM_x": 177,
+      "SEM_z": 112,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        48,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        10,
+        8,
+        222,
+        181,
+        12,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        17
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 17
+    },
+    {
+      "SEM_x": 177,
+      "SEM_z": 142,
+      "full_cross_image_Ann_E_basis": [
+        6,
+        10,
+        17,
+        33,
+        64,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        222,
+        143,
+        181,
+        133,
+        243,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        6,
+        10,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        6,
+        10
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 177,
+      "SEM_z": 193,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        48,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        8,
+        133,
+        181,
+        10,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        17
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 17
+    },
+    {
+      "SEM_x": 177,
+      "SEM_z": 225,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        33,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        12,
+        8,
+        143,
+        243,
+        10,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        17
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 17
+    },
+    {
+      "SEM_x": 192,
+      "SEM_z": 64,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        16,
+        8,
+        2,
+        4,
+        1
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        192
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 192
+    },
+    {
+      "SEM_x": 192,
+      "SEM_z": 66,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        194
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        32,
+        4,
+        33,
+        12,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 192,
+      "SEM_z": 80,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        32,
+        208
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        2,
+        33,
+        210,
+        1,
+        12
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 192,
+      "SEM_z": 128,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        16,
+        1,
+        2,
+        32,
+        8
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        192
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 192
+    },
+    {
+      "SEM_x": 192,
+      "SEM_z": 130,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        194
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        4,
+        32,
+        12,
+        33,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 192,
+      "SEM_z": 144,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        32,
+        208
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        2,
+        12,
+        210,
+        8,
+        33
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 193,
+      "SEM_z": 64,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        16,
+        8,
+        10,
+        4,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        65
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 65
+    },
+    {
+      "SEM_x": 193,
+      "SEM_z": 66,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        32,
+        67,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        48,
+        4,
+        181,
+        12,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 193,
+      "SEM_z": 112,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        48,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        10,
+        181,
+        222,
+        133,
+        12
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 193,
+      "SEM_z": 129,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        16,
+        133,
+        10,
+        48,
+        8
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        65
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 65
+    },
+    {
+      "SEM_x": 193,
+      "SEM_z": 131,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        32,
+        67,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        4,
+        48,
+        12,
+        181,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 193,
+      "SEM_z": 177,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        48,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        133,
+        10,
+        12,
+        222,
+        8,
+        181
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 196,
+      "SEM_z": 64,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        16,
+        32,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        48,
+        10,
+        2,
+        133,
+        1
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        68
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 68
+    },
+    {
+      "SEM_x": 196,
+      "SEM_z": 74,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        10,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        32,
+        133,
+        33,
+        143,
+        243
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        10,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        10
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 196,
+      "SEM_z": 80,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        32,
+        84,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        10,
+        2,
+        33,
+        243,
+        1,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 196,
+      "SEM_z": 132,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        16,
+        32,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        133,
+        48,
+        1,
+        2,
+        32,
+        10
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        68
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 68
+    },
+    {
+      "SEM_x": 196,
+      "SEM_z": 142,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        10,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        133,
+        32,
+        143,
+        33,
+        243
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        10,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        10
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 196,
+      "SEM_z": 148,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        32,
+        84,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        2,
+        143,
+        243,
+        10,
+        33
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 200,
+      "SEM_z": 72,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        16,
+        32,
+        72
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        16,
+        104,
+        3,
+        20,
+        1
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        136
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 136
+    },
+    {
+      "SEM_x": 200,
+      "SEM_z": 74,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        16,
+        32,
+        72,
+        138
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        32,
+        20,
+        33,
+        124,
+        243
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 200,
+      "SEM_z": 92,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        20,
+        32,
+        72,
+        140
+      ],
+      "actual_six_offdiagonal_images": [
+        104,
+        3,
+        33,
+        243,
+        1,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 200,
+      "SEM_z": 128,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        16,
+        32,
+        72
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        16,
+        1,
+        3,
+        32,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        136
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 136
+    },
+    {
+      "SEM_x": 200,
+      "SEM_z": 130,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        4,
+        16,
+        32,
+        72,
+        138
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        20,
+        32,
+        124,
+        33,
+        243
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        4,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        4
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 200,
+      "SEM_z": 148,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        20,
+        32,
+        72,
+        140
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        3,
+        124,
+        243,
+        104,
+        33
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 203,
+      "SEM_z": 63,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        9,
+        20,
+        36,
+        69,
+        133
+      ],
+      "actual_six_offdiagonal_images": [
+        124,
+        143,
+        181,
+        107,
+        133,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        9,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        9
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 203,
+      "SEM_z": 72,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        16,
+        32,
+        72,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        48,
+        20,
+        181,
+        104,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        9
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 9
+    },
+    {
+      "SEM_x": 203,
+      "SEM_z": 74,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        10,
+        16,
+        32,
+        66,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        16,
+        124,
+        143,
+        20,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        10,
+        3
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        10
+      ],
+      "control_nonzero_restriction_covector": 3
+    },
+    {
+      "SEM_x": 203,
+      "SEM_z": 129,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        10,
+        16,
+        32,
+        66,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        16,
+        20,
+        48,
+        124,
+        133,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        10,
+        3
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        10
+      ],
+      "control_nonzero_restriction_covector": 3
+    },
+    {
+      "SEM_x": 203,
+      "SEM_z": 131,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        16,
+        32,
+        72,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        16,
+        181,
+        107,
+        48,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        9
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 9
+    },
+    {
+      "SEM_x": 203,
+      "SEM_z": 244,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        9,
+        20,
+        36,
+        69,
+        133
+      ],
+      "actual_six_offdiagonal_images": [
+        181,
+        124,
+        107,
+        104,
+        143,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        9,
+        4
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        9
+      ],
+      "control_nonzero_restriction_covector": 4
+    },
+    {
+      "SEM_x": 204,
+      "SEM_z": 66,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        12,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        32,
+        181,
+        33,
+        222,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        12,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        12
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 204,
+      "SEM_z": 72,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        16,
+        32,
+        72,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        32,
+        48,
+        107,
+        3,
+        181,
+        1
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        12
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 12
+    },
+    {
+      "SEM_x": 204,
+      "SEM_z": 92,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        12,
+        32,
+        68,
+        148
+      ],
+      "actual_six_offdiagonal_images": [
+        107,
+        3,
+        33,
+        210,
+        1,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 204,
+      "SEM_z": 132,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        16,
+        32,
+        72,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        181,
+        48,
+        1,
+        3,
+        32,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        12
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 12
+    },
+    {
+      "SEM_x": 204,
+      "SEM_z": 142,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        12,
+        16,
+        32,
+        70,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        48,
+        181,
+        32,
+        222,
+        33,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        12,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        12
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 204,
+      "SEM_z": 144,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        12,
+        32,
+        68,
+        148
+      ],
+      "actual_six_offdiagonal_images": [
+        1,
+        3,
+        222,
+        210,
+        107,
+        33
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 224,
+      "SEM_z": 96,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        96
+      ],
+      "actual_six_offdiagonal_images": [
+        104,
+        20,
+        8,
+        2,
+        4,
+        3
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        160
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 160
+    },
+    {
+      "SEM_x": 224,
+      "SEM_z": 99,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        8,
+        16,
+        96,
+        161
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        104,
+        4,
+        107,
+        12,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 224,
+      "SEM_z": 112,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        96,
+        176
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        2,
+        107,
+        222,
+        3,
+        12
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 224,
+      "SEM_z": 128,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        96
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        20,
+        3,
+        2,
+        104,
+        8
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        160
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 160
+    },
+    {
+      "SEM_x": 224,
+      "SEM_z": 131,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        4,
+        8,
+        16,
+        96,
+        161
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        4,
+        104,
+        12,
+        107,
+        222
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        4,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        4
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 224,
+      "SEM_z": 144,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        4,
+        8,
+        96,
+        176
+      ],
+      "actual_six_offdiagonal_images": [
+        3,
+        2,
+        12,
+        222,
+        8,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 225,
+      "SEM_z": 80,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        33,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        8,
+        10,
+        243,
+        210,
+        143,
+        12
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 225,
+      "SEM_z": 96,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        96,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        124,
+        20,
+        8,
+        10,
+        4,
+        143
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        33
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 33
+    },
+    {
+      "SEM_x": 225,
+      "SEM_z": 99,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        33,
+        65,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        20,
+        124,
+        4,
+        243,
+        12,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 225,
+      "SEM_z": 129,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        16,
+        96,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        20,
+        143,
+        10,
+        124,
+        8
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        33
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 33
+    },
+    {
+      "SEM_x": 225,
+      "SEM_z": 130,
+      "full_cross_image_Ann_E_basis": [
+        4,
+        8,
+        16,
+        33,
+        65,
+        131
+      ],
+      "actual_six_offdiagonal_images": [
+        4,
+        20,
+        243,
+        210,
+        124,
+        12
+      ],
+      "control_Z_three_space_basis": [
+        4,
+        8,
+        2
+      ],
+      "control_Z_effective_intersection_basis": [
+        4,
+        8
+      ],
+      "control_nonzero_restriction_covector": 2
+    },
+    {
+      "SEM_x": 225,
+      "SEM_z": 177,
+      "full_cross_image_Ann_E_basis": [
+        2,
+        4,
+        8,
+        33,
+        81,
+        129
+      ],
+      "actual_six_offdiagonal_images": [
+        10,
+        143,
+        8,
+        243,
+        12,
+        210
+      ],
+      "control_Z_three_space_basis": [
+        2,
+        4,
+        16
+      ],
+      "control_Z_effective_intersection_basis": [
+        2,
+        4
+      ],
+      "control_nonzero_restriction_covector": 16
+    },
+    {
+      "SEM_x": 244,
+      "SEM_z": 63,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        9,
+        20,
+        36,
+        69,
+        133
+      ],
+      "actual_six_offdiagonal_images": [
+        107,
+        181,
+        143,
+        124,
+        133,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        9,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        9
+      ],
+      "control_nonzero_restriction_covector": 1
+    },
+    {
+      "SEM_x": 244,
+      "SEM_z": 96,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        20,
+        96,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        2,
+        10,
+        3,
+        143,
+        104,
+        124
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        36
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 36
+    },
+    {
+      "SEM_x": 244,
+      "SEM_z": 112,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        48,
+        80,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        10,
+        2,
+        107,
+        181,
+        3,
+        133
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        20
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 20
+    },
+    {
+      "SEM_x": 244,
+      "SEM_z": 132,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        48,
+        80,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        3,
+        2,
+        133,
+        181,
+        10,
+        107
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        20
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 20
+    },
+    {
+      "SEM_x": 244,
+      "SEM_z": 148,
+      "full_cross_image_Ann_E_basis": [
+        1,
+        2,
+        8,
+        20,
+        96,
+        132
+      ],
+      "actual_six_offdiagonal_images": [
+        3,
+        2,
+        143,
+        124,
+        10,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        1,
+        2,
+        36
+      ],
+      "control_Z_effective_intersection_basis": [
+        1,
+        2
+      ],
+      "control_nonzero_restriction_covector": 36
+    },
+    {
+      "SEM_x": 244,
+      "SEM_z": 203,
+      "full_cross_image_Ann_E_basis": [
+        3,
+        9,
+        20,
+        36,
+        69,
+        133
+      ],
+      "actual_six_offdiagonal_images": [
+        107,
+        143,
+        181,
+        133,
+        124,
+        104
+      ],
+      "control_Z_three_space_basis": [
+        3,
+        9,
+        1
+      ],
+      "control_Z_effective_intersection_basis": [
+        3,
+        9
+      ],
+      "control_nonzero_restriction_covector": 1
+    }
+  ],
+  "actual_cross_basis_pairs_checked": 2688,
+  "all168_invertible_quotient_graphs": [
+    {
+      "quotient_graph_images3": [
+        1,
+        2,
+        4
+      ],
+      "cross_image_span_rank": 3
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        2,
+        5
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        2,
+        6
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        2,
+        7
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        3,
+        4
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        3,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        3,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        3,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        4,
+        2
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        4,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        4,
+        6
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        4,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        5,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        5,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        5,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        5,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        6,
+        2
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        6,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        6,
+        4
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        6,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        7,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        7,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        7,
+        4
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        1,
+        7,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        1,
+        4
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        1,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        1,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        1,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        3,
+        4
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        3,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        3,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        3,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        4,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        4,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        4,
+        5
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        4,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        5,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        5,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        5,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        5,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        6,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        6,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        6,
+        5
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        6,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        7,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        7,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        7,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        2,
+        7,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        1,
+        4
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        1,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        1,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        1,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        2,
+        4
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        2,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        2,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        2,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        4,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        4,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        4,
+        5
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        4,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        5,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        5,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        5,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        5,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        6,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        6,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        6,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        6,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        7,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        7,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        7,
+        5
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        3,
+        7,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        1,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        1,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        1,
+        6
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        1,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        2,
+        1
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        2,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        2,
+        5
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        2,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        3,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        3,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        3,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        3,
+        6
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        5,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        5,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        5,
+        6
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        5,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        6,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        6,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        6,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        6,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        7,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        7,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        7,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        4,
+        7,
+        6
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        1,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        1,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        1,
+        6
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        1,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        2,
+        1
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        2,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        2,
+        4
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        2,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        3,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        3,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        3,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        3,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        4,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        4,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        4,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        4,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        6,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        6,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        6,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        6,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        7,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        7,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        7,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        5,
+        7,
+        6
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        1,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        1,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        1,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        1,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        2,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        2,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        2,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        2,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        3,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        3,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        3,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        3,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        4,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        4,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        4,
+        5
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        4,
+        7
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        5,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        5,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        5,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        5,
+        7
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        7,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        7,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        7,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        6,
+        7,
+        5
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        1,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        1,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        1,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        1,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        2,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        2,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        2,
+        4
+      ],
+      "cross_image_span_rank": 4
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        2,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        3,
+        1
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        3,
+        2
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        3,
+        5
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        3,
+        6
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        4,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        4,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        4,
+        5
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        4,
+        6
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        5,
+        1
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        5,
+        3
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        5,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        5,
+        6
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        6,
+        2
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        6,
+        3
+      ],
+      "cross_image_span_rank": 6
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        6,
+        4
+      ],
+      "cross_image_span_rank": 5
+    },
+    {
+      "quotient_graph_images3": [
+        7,
+        6,
+        5
+      ],
+      "cross_image_span_rank": 6
+    }
+  ],
+  "cross_image_rank_census": {
+    "3": 1,
+    "4": 18,
+    "5": 87,
+    "6": 62
+  },
+  "ten_original_H_terms": 10,
+  "full_A_H_rank": 6,
+  "radical_code_ranks": [
+    4,
+    4
+  ],
+  "common_kernel_dimension": 4,
+  "effective_residual_first_image_upper": 2,
+  "actual_graph_cross_image_lower": 3,
+  "same_nonzero_restriction_rank_nullity_cases": [
+    {
+      "full_Z_rank": 1,
+      "restriction_rank": 1,
+      "effective_image_rank": 0
+    },
+    {
+      "full_Z_rank": 2,
+      "restriction_rank": 1,
+      "effective_image_rank": 1
+    },
+    {
+      "full_Z_rank": 3,
+      "restriction_rank": 1,
+      "effective_image_rank": 2
+    }
+  ],
+  "all_original_full_factors_and_lifts_retained": true,
+  "binary_square_identity_explicit": true,
+  "no_application_hypotheses_assumed": true,
+  "solver_calls": 0,
+  "formal_pending": true,
+  "extension_field_claim": false,
+  "global_rank_claim": null,
+  "global_certified_interval": [
+    18,
+    19
+  ]
+}

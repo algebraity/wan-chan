@@ -1,0 +1,3 @@
+Complete original canonical coupled witnesses pass Lean in24.080714 seconds: one fresh source, two exact gates, final five inherited axioms, new native0. Receipt `lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/complete_layout_verification.json`, SHA256 `391fe2656254eb8f07928258fdf5453e5acc9fd6c46f4f1c6f1543f24461ed94`.
+
+[Full semantic scope](../../../proofs/sl3_F_2/semisimple_minimal12_point6_count_cover18/COMPLETE_LAYOUT_LEAN_SEMANTICS.md). Both original outside/active annihilation and active positive witnesses are retained. This is an interface theorem; whole-case closure and global exact rank remain pending.

@@ -1,0 +1,9 @@
+# Static middle-ten exclusions: representatives 4 and 14
+
+The [full mathematical proof](../../../proofs/sl3_F_2/flag_middle_ten_static_ram_replacements18/README.md) gives conditional completion obstructions over F2, retaining all full opposite covectors, zero products and common outside covectors. Case 4 retains all sixty-four near-slice orientations and all seven common-line choices in each needed mode; its thirty-two final pairs have explicit linear separators. Case 14 retains all 343 line choices per mode; its 256 final pairs have 192 separators and 64 product-minor contradictions. The checkers verify 24,428 generator/separator pairings and 64 complete affine converses. Actual symmetries cover sixteen first lists. These static certificates replace any need to use the earlier RAM query negatives as premises; their histories remain retained unchanged.
+
+The independent checker uses a separate monomial-set representation. Complete certified affine preimages retain every possible product solution; minor XORs explicitly use the binary square identity. This gives no extension-field consequence.
+
+Independent review and [root complete replay](parent_audit.json) passed from 2026-10-14T23:17:44.033334+00:00 to 2026-10-14T23:17:49.029080+00:00 (4.995664 seconds). Reproduce with the [root auditor](../../../code/sl3_F_2/verify_flag_ten_near_lines_parent.py), selecting `static`. Fresh replay output is stored separately and the original frozen review receipts are preserved byte for byte. No solver is invoked and previous bounded-query outcomes are unchanged.
+
+These classes are included in the [complete analytic no-FLAG-five composition](../flag_near5_exclusion18/REPORT.md). Lean composition and production admission remain pending. No new global rank endpoint is asserted; the interval remains **18–19**.

@@ -1,0 +1,90 @@
+"""Discharge all seven original families of the actual point6 completion branch."""
+import argparse,fcntl,json,os,re,subprocess,time
+from pathlib import Path
+from verify_cartan_graph_lean import ROOT,LEAN,MATHLIB,STD,closure,sha,utc
+
+NAME='semisimple_minimal12_point6_actual_family_key_adapters18'
+REL=Path('lean/sl3_F_2')/NAME/'CompletePoint6.lean'
+SOURCE_SHA='138a6bd034c8d635219c7b5fe92293f3719678ced6244b62bb335e69f797d827'
+PRE='Sl3Rank.Sl3.Sem12FamilyCover.'
+PUBLIC={PRE+n for n in ['all_seven_actual_original_raw_families','actual_sem_live12_point6_impossible','actual_sem_own_point6_live_ge_thirteen','actual_sem_all_modes_point6_live_ge_thirteen']}
+
+def main():
+ ap=argparse.ArgumentParser();ap.add_argument('--output',type=Path,required=True)
+ ap.add_argument('--result',type=Path,required=True);ap.add_argument('--cpu',type=int,default=55)
+ ap.add_argument('--adapter-receipt-sha',required=True)
+ a=ap.parse_args();out,destination=ROOT/a.output,ROOT/a.result
+ assert not out.exists()and not destination.exists()and sha(ROOT/REL)==SOURCE_SHA
+ first_path=Path('lean/sl3_F_2')/NAME/'family4_verification.json'
+ second_path=Path('lean/sl3_F_2')/NAME/'one_remaining_verification.json'
+ priors=[(first_path,a.adapter_receipt_sha),(second_path,'d87c482754716f49c48c4ce95775d55fc9ff7e16e56b5bf1c290b915bd23b2e1')];inventories=[]
+ for path,digest in priors:
+  assert sha(ROOT/path)==digest
+  inventory=json.loads((ROOT/path).read_text());assert inventory['status'].endswith('LEAN_PASS')and inventory['new_native_premises']==0
+  inventories.append(inventory)
+ support={};object_by_source={}
+ for inventory in inventories:
+  for key,table in inventory.items():
+   if key.endswith('hashes')and isinstance(table,dict):
+    for p,h in table.items():
+     if isinstance(h,str):
+      if p in support:assert support[p]==h
+      support[p]=h
+  for source,item in inventory['rebuilt_objects_and_logs'].items():
+   support[item['olean_path']]=item['olean_sha256'];support[item['log_path']]=item['log_sha256'];object_by_source[source]=item['olean_path']
+ pins=closure(ROOT/REL);cache=ROOT/'lean/.lake/build/lib/lean';objects={};inherited={}
+ for source,digest in pins.items():
+  if source==str(REL):continue
+  assert support.get(source)==digest,source
+  suffix=str(Path(source).relative_to('lean').with_suffix('.olean'))
+  candidates=([object_by_source[source]]if source in object_by_source else[])+[str((cache/suffix).relative_to(ROOT))]+[p for p in support if p.endswith('/'+suffix)]
+  obj=next(p for p in candidates if p in support and(ROOT/p).is_file())
+  assert sha(ROOT/obj)==support[obj],obj
+  objects[source]=obj;inherited[obj]=support[obj]
+ out.mkdir(parents=True);lib=out/'lib';lib.mkdir()
+ for source,obj in objects.items():
+  target=lib/Path(source).relative_to('lean').with_suffix('.olean')
+  target.parent.mkdir(parents=True,exist_ok=True);target.symlink_to(ROOT/obj)
+ target=lib/REL.relative_to('lean').with_suffix('.olean');target.parent.mkdir(parents=True,exist_ok=True)
+ paths=[lib,cache,MATHLIB/'.lake/build/lib/lean']+sorted((MATHLIB/'.lake/packages').glob('*/.lake/build/lib/lean'))
+ tools={str(p.relative_to(ROOT)):sha(p)for p in[Path(__file__),ROOT/'code/sl3_F_2/verify_cartan_graph_lean.py']}
+ engines={str(LEAN):sha(LEAN),str(MATHLIB/'lake-manifest.json'):sha(MATHLIB/'lake-manifest.json')}
+ lock=(ROOT/'.work/agent3/sem12_short_metadata_serial.lock').open('a+');fcntl.flock(lock.fileno(),fcntl.LOCK_EX)
+ while True:
+  available=int(next(x.split()[1]for x in Path('/proc/meminfo').read_text().splitlines()if x.startswith('MemAvailable:')))/1024**2
+  conflicts=[]
+  for proc in Path('/proc').iterdir():
+   if not proc.name.isdigit():continue
+   try:
+    args=(proc/'cmdline').read_bytes().split(b'\0')
+    if args[0].endswith(b'/bin/lean')and os.sched_getaffinity(int(proc.name))=={a.cpu}:conflicts.append(proc.name)
+   except(FileNotFoundError,ProcessLookupError,PermissionError):pass
+  if available>=26 and not conflicts:break
+  print('WAIT_HEADROOM_OR_CPU',available,conflicts,flush=True);time.sleep(10)
+ start,tick=utc(),time.monotonic()
+ cp=subprocess.run(['taskset','-c',str(a.cpu),str(LEAN),'-j1','--memory=6000','-o',str(target),str(ROOT/REL)],cwd=ROOT,
+  env=dict(os.environ,LEAN_PATH=':'.join(map(str,paths))),text=True,capture_output=True)
+ lock.close();text=cp.stdout+cp.stderr;log=out/'CompletePoint6.log';log.write_text(text)
+ assert cp.returncode==0 and'error:'not in text and'sorryAx'not in text,text[-14000:]
+ gates={n:({x.strip()for x in raw.split(',')}if raw.strip()else set())for n,raw in re.findall(r"'([^']+)' depends on axioms:\s*\[([^]]*)\]",text,re.S)}
+ for n in re.findall(r"'([^']+)' does not depend on any axioms",text):assert n not in gates;gates[n]=set()
+ baseline=ROOT/'lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/base_live_capacity_verification.json'
+ assert sha(baseline)=='284529e60cb994f27eb460d7d8c9135b6a6b2aa8e3c0cede273b6b8fff615f7e'
+ old=set(json.loads(baseline.read_text())['qualified_axioms'])
+ assert set(gates)==PUBLIC,gates
+ for n,v in gates.items():
+  expected=STD|{'Sl3Rank.Sat.verify_E12._native.native_decide.ax_1_1','Sl3Rank.Sat.verify_H1._native.native_decide.ax_1_1'}if n==PRE+'all_seven_actual_original_raw_families'else old
+  assert v==expected,(n,v,expected)
+ for table in[pins,tools,engines,inherited,{str(p):h for p,h in priors}]:
+  for p,h in table.items():assert sha(ROOT/p)==h,p
+ item=dict(source_sha256=SOURCE_SHA,olean_path=str(target.relative_to(ROOT)),olean_sha256=sha(target),log_path=str(log.relative_to(ROOT)),log_sha256=sha(log))
+ result=dict(status='ACTUAL_ALL28_SEM_LIVE12_OWN_POINT6_COMPLETION_EXCLUDED_WITH_ALL_SEVEN_ORIGINAL_FAMILIES_DISCHARGED_LEAN_PASS',started_utc=start,stopped_utc=utc(),elapsed_seconds=time.monotonic()-tick,
+  formal_source_hashes=pins,reproducer_source_hashes=tools,compiler_and_mathlib_manifest_hashes=engines,
+  authenticated_prior_receipt_hashes={str(p):h for p,h in priors},inherited_dependency_olean_hashes=inherited,
+  rebuilt_objects_and_logs={str(REL):item},exact_public_axiom_gates={n:sorted(v)for n,v in gates.items()},new_native_premises=0,
+  fresh_sources_compiled=1,same_full_original_vector_retained=True,compiled_ordinary_certificate_full_profile_and_basis_matches_discharged=True,all_finite_row_controls_and_viable_pairs_discharged=True,
+  whole_point6_proved=True,whole_sem12_proved=False,point4_and_point7_8_remain_separate=True,production_changed=False,solver_calls=0,global_rank_claim=None,extension_field_tensor_rank_claim=False)
+ destination.parent.mkdir(parents=True,exist_ok=True);destination.write_text(json.dumps(result,indent=2)+'\n')
+ print(json.dumps({k:v for k,v in result.items()if not k.endswith('hashes')and k not in ['rebuilt_objects_and_logs','exact_public_axiom_gates']},indent=2))
+
+if __name__=='__main__':main()

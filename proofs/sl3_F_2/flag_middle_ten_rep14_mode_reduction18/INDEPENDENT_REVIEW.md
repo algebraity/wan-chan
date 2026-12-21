@@ -1,0 +1,11 @@
+# Independent review
+
+The mode reduction and the separate residual-floor lemma pass independent semantic and finite review. The audit reconstructs the actual 3×3 trace tensor, the selected first family, every tight radical and all seven nonzero line choices at each of the three active FLAG-six inputs. It checks the complete 343-choice set and all 4,459 full slot-domain sets, preserving every Ann(x) lift and zero factor.
+
+For the 315 linear leaves, the supplied 196-bit separator annihilates every chosen-mode basis product with a completely unrestricted other mode in Ann(x), and pairs to one with the actual target. All 65,863 literal generator pairings pass. Tight or line assumptions on that other mode are unnecessary for these separators. This is an arbitrary-slot-matrix obstruction, so no product/minor or activity-capacity premise is introduced.
+
+The twelve remaining excluded choices each permit at most five chosen-mode inside factors to evaluate nontrivially at physical input two. Inputs two and three are actual commuting FLAG neighbors of the original FLAG input one. The reviewed strict-commuting theorem gives their full weights at least five, and the separately reviewed commuting-any-five theorem excludes five there. The original common outside five-slot frame has complementary evaluations on those neighbors; inside factors annihilate input one and have the same inside count at both. The neighbor where the outside frame vanishes therefore has full weight equal to that inside count, which must be at least six. The independent audit checks every one of the 28 inside-count/common-bit scalar cases; it uses no stronger radical-live or other point bound.
+
+The sixteen retained choices agree exactly with the unchanged parent packet. They are not excluded by this supplement; their parent pair/minor leaves remain necessary. Thus this package is a formal simplification and does not itself exclude representative fourteen.
+
+Both primary ordinary JSON round trips pass without rewriting either primary receipt. The independent source is `2a7a5d43a7ff654c056a93e141cbc4b029fd404b76d10b9639cdab90f809409c`. Full primary pins appear in `independent_audit.json`. No solver was called and no global rank conclusion is asserted.

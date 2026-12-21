@@ -1,0 +1,194 @@
+{
+  "status": "SEED21_22_TERMINAL_TIMEOUTS_AND_ORIGINAL_RAM_METADATA_PASS",
+  "observed_utc": "2026-10-16T16:54:00.381640+00:00",
+  "source_sha256": "a6e3b2f1bbf6214760465d8586d95ab21572e4eba98c7ca40d4b29b302b9047b",
+  "keeper_process": {
+    "pid": 3946349,
+    "start_ticks": 194724950
+  },
+  "original_keeper_launch_sha256": "eca694a623cbddd6121237480776e339cc3f13d7b2c09dfc94656a180e54b931",
+  "current_manifest_sha256": "40b4d3219fdb435531641f5e96db7571697c56f263719572fa928223ae68703b",
+  "searches": [
+    {
+      "seed": 21,
+      "status": "UNKNOWN_TIMEOUT",
+      "started_utc": "2026-10-16T12:52:12.839990+00:00",
+      "stopped_utc": "2026-10-16T16:52:19.757001+00:00",
+      "elapsed_s": 14406.859,
+      "epoch": 21,
+      "variables": 1282879,
+      "clauses": 3513931,
+      "cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+      "source_status": "results/sl3_F_2/tensor_cnf_tau/rank18_seed21_retained_20261016_1252/status.json",
+      "source_status_sha256": "3ebcbe14d2cf18eb2a508e04150393f1aa12926771808d8812ce58cabd8ad6c2",
+      "source_events_sha256": "6ab6905cf534eacefaefaa53860fb1c2610ce747ec18a6450496ebe09bd9a948",
+      "original_processes": {
+        "controller_pid": {
+          "expected": {
+            "pid": 3940504,
+            "start_ticks": 194714358
+          },
+          "current": null,
+          "original_identity_exited": true
+        },
+        "solver_pid": {
+          "expected": {
+            "pid": 3940559,
+            "start_ticks": 194714587
+          },
+          "current": null,
+          "original_identity_exited": true
+        },
+        "checker_pid": {
+          "expected": {
+            "pid": 3940558,
+            "start_ticks": 194714587
+          },
+          "current": null,
+          "original_identity_exited": true
+        }
+      },
+      "original_retained_files": {
+        "compressed_proof": {
+          "keeper_path": "/proc/3946349/fd/3",
+          "descriptor": 3,
+          "device": 1,
+          "inode": 778340,
+          "bytes": 6246399532,
+          "read_only": true,
+          "keeper_position": 0,
+          "original_inode_retained": true
+        },
+        "authenticated_axioms": {
+          "keeper_path": "/proc/3946349/fd/4",
+          "descriptor": 4,
+          "device": 1,
+          "inode": 778341,
+          "bytes": 78040933,
+          "read_only": true,
+          "keeper_position": 0,
+          "original_inode_retained": true
+        },
+        "solver_log": {
+          "keeper_path": "/proc/3946349/fd/5",
+          "descriptor": 5,
+          "device": 1,
+          "inode": 778342,
+          "bytes": 69752,
+          "read_only": true,
+          "keeper_position": 0,
+          "original_inode_retained": true
+        },
+        "checker_log": {
+          "keeper_path": "/proc/3946349/fd/6",
+          "descriptor": 6,
+          "device": 1,
+          "inode": 778343,
+          "bytes": 0,
+          "read_only": true,
+          "keeper_position": 0,
+          "original_inode_retained": true
+        }
+      },
+      "SAT_witness_obtained": false,
+      "complete_UNSAT_certificate_obtained": false,
+      "global_rank_claim": null
+    },
+    {
+      "seed": 22,
+      "status": "UNKNOWN_TIMEOUT",
+      "started_utc": "2026-10-16T12:52:37.368553+00:00",
+      "stopped_utc": "2026-10-16T16:52:45.546460+00:00",
+      "elapsed_s": 14408.115,
+      "epoch": 21,
+      "variables": 1282879,
+      "clauses": 3513931,
+      "cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+      "source_status": "results/sl3_F_2/tensor_cnf_tau/rank18_seed22_retained_20261016_1252/status.json",
+      "source_status_sha256": "a17216f10467f41b9b43912d931f958a14cbad5337e6d6c48a67078618282537",
+      "source_events_sha256": "e74ddacb4e9a58013e452ebc6d81c55e71d049b9cc99acbd7ddb225243452308",
+      "original_processes": {
+        "controller_pid": {
+          "expected": {
+            "pid": 3941815,
+            "start_ticks": 194716818
+          },
+          "current": null,
+          "original_identity_exited": true
+        },
+        "solver_pid": {
+          "expected": {
+            "pid": 3941923,
+            "start_ticks": 194717040
+          },
+          "current": null,
+          "original_identity_exited": true
+        },
+        "checker_pid": {
+          "expected": {
+            "pid": 3941922,
+            "start_ticks": 194717040
+          },
+          "current": null,
+          "original_identity_exited": true
+        }
+      },
+      "original_retained_files": {
+        "compressed_proof": {
+          "keeper_path": "/proc/3946349/fd/7",
+          "descriptor": 7,
+          "device": 1,
+          "inode": 755061,
+          "bytes": 5601499790,
+          "read_only": true,
+          "keeper_position": 0,
+          "original_inode_retained": true
+        },
+        "authenticated_axioms": {
+          "keeper_path": "/proc/3946349/fd/8",
+          "descriptor": 8,
+          "device": 1,
+          "inode": 755062,
+          "bytes": 78040933,
+          "read_only": true,
+          "keeper_position": 0,
+          "original_inode_retained": true
+        },
+        "solver_log": {
+          "keeper_path": "/proc/3946349/fd/9",
+          "descriptor": 9,
+          "device": 1,
+          "inode": 755063,
+          "bytes": 66612,
+          "read_only": true,
+          "keeper_position": 0,
+          "original_inode_retained": true
+        },
+        "checker_log": {
+          "keeper_path": "/proc/3946349/fd/10",
+          "descriptor": 10,
+          "device": 1,
+          "inode": 755064,
+          "bytes": 0,
+          "read_only": true,
+          "keeper_position": 0,
+          "original_inode_retained": true
+        }
+      },
+      "SAT_witness_obtained": false,
+      "complete_UNSAT_certificate_obtained": false,
+      "global_rank_claim": null
+    }
+  ],
+  "proof_axiom_and_log_bodies_read_or_hashed": false,
+  "proof_or_clause_bytes_written_to_disk": false,
+  "no_original_process_commands_signals_restarts_or_release_markers": true,
+  "formula_hash_inherited_from_last_authenticated_live_admission": true,
+  "terminal_proof_verification_performed": false,
+  "timeout_does_not_exclude_rank18": true,
+  "global_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

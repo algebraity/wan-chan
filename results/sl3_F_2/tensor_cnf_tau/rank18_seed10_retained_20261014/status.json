@@ -1,0 +1,27 @@
+{
+  "rank": 18,
+  "started_utc": "2026-10-14T21:09:20.867297+00:00",
+  "variables": 1051528,
+  "clauses": 2952268,
+  "cnf_sha256": "55b1904172ffbb91debd9b8572741dbdd3283e45dc64f49377d71de3c49bbaa8",
+  "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+  "status": "RAM_PROOF_CAPTURE_FAILED",
+  "epoch": 14,
+  "proof_storage": "compressed anonymous RAM; strict LRAT replay on negative result",
+  "new_rank_claim": null,
+  "seed": 10,
+  "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+  "controller_pid": 1446027,
+  "solver_pid": 1446212,
+  "checker_pid": 1446211,
+  "observed_utc": "2026-10-14T23:32:57.924485+00:00",
+  "elapsed_s": 8624.627,
+  "solver_tail": "4 19245393 30280173 868081\nstats 14 19245393 30280173 868081\nresult 0 14 19262470 30306610 883905\nstats 14 19262470 30306610 883905\nresult 0 14 19295539 30356507 915984\nstats 14 19295539 30356507 915984\nresult 0 14 19309387 30375775 715440\nstats 14 19309387 30375775 715440\nresult 0 14 19334011 30408254 739029\nstats 14 19334011 30408254 739029\nresult 0 14 19355075 30441289 759303\nstats 14 19355075 30441289 759303\nresult 0 14 19395641 30503610 798419\nstats 14 19395641 30503610 798419\nresult 0 14 19426791 30548513 827542\nstats 14 19426791 30548513 827542\nresult 0 14 19441316 30571202 841496\nstats 14 19441316 30571202 841496\nresult 0 14 19473038 30617441 872430\nstats 14 19473038 30617441 872430\n",
+  "solver_exit": -13,
+  "checker_exit": 1,
+  "checker_output": "c REJECTED: expected integer\n",
+  "stopped_utc": "2026-10-14T23:33:05.553642+00:00",
+  "capture_errors": [
+    "RuntimeError('compressed RAM proof limit exceeded')"
+  ]
+}

@@ -1,0 +1,13 @@
+# Independent analytic review of FLAG (5,8,5)
+
+**PASS.** Agent 2 audited the classifier-free dimension argument and independently replayed its finite supports on 2026-10-14. Data `1608ab70557b0324f41e9b9359af9015e2bc21708b7fd92b798da772126f596e` and primary verifier `03ee07da53086db5067c336b2b6f0f9c6cafdfd49ae049669a624450550fb18a` are unchanged. Formal composition and admission remain separate; global rank stays 18–19.
+
+The line-block theorem excludes active opposite ranks one. Defect at middle weight eight therefore gives two rank-two planes P,Q. The B span H on the five remaining slots has dimension at least two: otherwise two independent inputs annihilate it, forcing two distinct rank-two alternating images inside one fixed plane. If H has dimension two, evaluation at its annihilator gives P=Q=H.
+
+If H has dimension three, the compressed K-plus-R map has three independent kernel rows. For D the K AC span, its full pair space has dimension at most d+2. Distinct P,Q have zero alternating intersection, requiring at least d+3, contradiction. Equal planes have intersection at most one, forcing the pair space to equal S+D inside S+P tensor P. Its formal quadratic images involve only that plane's two variables, so every rank-one generator has both factors in P. Such generators cannot span S. This establishes P=Q=H of dimension two without classifying any full factor extension.
+
+At H's annihilator the middle family's point weights sum to eight. Actual rank floors require both weights four and both actual contractions rank four. The complete canonical rank/type table and its 21 FLAG transports show both points are FLAG. Reviewed binary two-tight plus near-five/four-weight obstruction implies that a FLAG weight-four family has both other weights at least six. Yet an opposite family's paired weights are (j,j+5), j at most five, since its K restrictions vanish and only R contributes inside weight. This is impossible. The proof permits zero opposite R restrictions and arbitrary full factor lifts.
+
+The independent packed-matrix replay checks all 49 ordered plane intersections, seven shared-plane formal preimage covers, all 147 actual FLAG radical pairs and twelve paired-weight scalar cases. Runtime was 0.082 seconds; `analytic_independent_audit.json` records the pins. Run `PYTHONDONTWRITEBYTECODE=1 python proofs/sl3_F_2/flag_near5_eight_obstruction18/analytic_independent_audit.py`.
+
+Only the full local profile (5,8,5) is excluded here. The sharp bare FLAG restriction rank thirteen and the higher middle-weight branches are preserved. No global minimum-six or algebraic-closure conclusion is used.

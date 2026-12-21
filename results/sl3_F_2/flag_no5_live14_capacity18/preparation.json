@@ -1,0 +1,1701 @@
+{
+  "status": "IN_RAM_NO_FLAG_FIVE_LIVE14_SUFFIX_PREPARATION_PASS_ADMISSION_PENDING",
+  "counts": {
+    "start_var": 1143112,
+    "variables": 1160923,
+    "new_variables": 17811,
+    "circuit_clauses": 46422,
+    "point_clauses": 63,
+    "live_clauses": 63,
+    "appended_clauses": 46548,
+    "new_mathematical_witness_variables": 0
+  },
+  "suffix_DIMACS_sha256": "622809bbb206a22f0cadf3d126971ad53193ef3b964e326c9cc8b3df43906035",
+  "source_sha256": {
+    "code/sl3_F_2/flag_no5_live14_capacity18.py": "e07855f83cad6b00814309f6c43ecf9d1011c2a10b0c0dbf4ddba5209055fa46",
+    "code/sl3_F_2/flag_near5_live16_capacity18.py": "eb90c0c451a9616d96cdd86db88caa4a1d58e80da0380e3d5a62183387fc6cc4",
+    "code/sl3_F_2/pencil_capacity18.py": "8ea7fcc381b47eb76d9c3c4349ec14828fd611b722d6f31707849d1a46896806",
+    "code/sl3_F_2/flag_six_common_lines_capacity18.py": "0eb0800a723adb581bd2d5de234ee551ab02fb66a86de143ba1e6ba0ebc53c7d",
+    "proofs/sl3_F_2/flag_slack_lines18/data.json": "7a84c28af4a3175eedd43e7726a033eb34b8b25355233931f0f612aebb9a6a29"
+  },
+  "cached_counter_origins": [
+    {
+      "mode": 0,
+      "flag": 1,
+      "radical_basis": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "point_guard": [
+        1107006,
+        1106845
+      ],
+      "live_guard": [
+        1143327
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 2,
+      "radical_basis": [
+        1,
+        2,
+        8,
+        192
+      ],
+      "point_guard": [
+        1107482,
+        1107321
+      ],
+      "live_guard": [
+        1143560
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 3,
+      "radical_basis": [
+        1,
+        2,
+        72,
+        168
+      ],
+      "point_guard": [
+        1107994,
+        1107833
+      ],
+      "live_guard": [
+        1143829
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 4,
+      "radical_basis": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "point_guard": [
+        1108524,
+        1108363
+      ],
+      "live_guard": [
+        1144044
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 8,
+      "radical_basis": [
+        2,
+        4,
+        8,
+        128
+      ],
+      "point_guard": [
+        1109000,
+        1108839
+      ],
+      "live_guard": [
+        1144259
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 10,
+      "radical_basis": [
+        2,
+        8,
+        69,
+        129
+      ],
+      "point_guard": [
+        1109494,
+        1109333
+      ],
+      "live_guard": [
+        1144528
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 12,
+      "radical_basis": [
+        4,
+        8,
+        66,
+        144
+      ],
+      "point_guard": [
+        1110042,
+        1109881
+      ],
+      "live_guard": [
+        1144779
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 16,
+      "radical_basis": [
+        4,
+        16,
+        32,
+        192
+      ],
+      "point_guard": [
+        1110554,
+        1110393
+      ],
+      "live_guard": [
+        1145012
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 20,
+      "radical_basis": [
+        4,
+        16,
+        96,
+        168
+      ],
+      "point_guard": [
+        1111066,
+        1110905
+      ],
+      "live_guard": [
+        1145281
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 32,
+      "radical_basis": [
+        1,
+        16,
+        32,
+        128
+      ],
+      "point_guard": [
+        1111596,
+        1111435
+      ],
+      "live_guard": [
+        1145496
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 33,
+      "radical_basis": [
+        1,
+        32,
+        80,
+        130
+      ],
+      "point_guard": [
+        1112090,
+        1111929
+      ],
+      "live_guard": [
+        1145747
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 48,
+      "radical_basis": [
+        16,
+        32,
+        69,
+        132
+      ],
+      "point_guard": [
+        1112620,
+        1112459
+      ],
+      "live_guard": [
+        1146016
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 69,
+      "radical_basis": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "point_guard": [
+        1113186,
+        1113025
+      ],
+      "live_guard": [
+        1146285
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 79,
+      "radical_basis": [
+        7,
+        10,
+        66,
+        177
+      ],
+      "point_guard": [
+        1113788,
+        1113627
+      ],
+      "live_guard": [
+        1146626
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 117,
+      "radical_basis": [
+        21,
+        37,
+        69,
+        142
+      ],
+      "point_guard": [
+        1114462,
+        1114301
+      ],
+      "live_guard": [
+        1147003
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 168,
+      "radical_basis": [
+        3,
+        20,
+        40,
+        128
+      ],
+      "point_guard": [
+        1115136,
+        1114975
+      ],
+      "live_guard": [
+        1147272
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 171,
+      "radical_basis": [
+        3,
+        41,
+        92,
+        129
+      ],
+      "point_guard": [
+        1115738,
+        1115577
+      ],
+      "live_guard": [
+        1147613
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 188,
+      "radical_basis": [
+        20,
+        44,
+        79,
+        132
+      ],
+      "point_guard": [
+        1116412,
+        1116251
+      ],
+      "live_guard": [
+        1147972
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 210,
+      "radical_basis": [
+        12,
+        18,
+        33,
+        192
+      ],
+      "point_guard": [
+        1117086,
+        1116925
+      ],
+      "live_guard": [
+        1148259
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 222,
+      "radical_basis": [
+        12,
+        22,
+        99,
+        167
+      ],
+      "point_guard": [
+        1117724,
+        1117563
+      ],
+      "live_guard": [
+        1148654
+      ]
+    },
+    {
+      "mode": 0,
+      "flag": 243,
+      "radical_basis": [
+        19,
+        33,
+        79,
+        142
+      ],
+      "point_guard": [
+        1118470,
+        1118309
+      ],
+      "live_guard": [
+        1149049
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 1,
+      "radical_basis": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "point_guard": [
+        1119126,
+        1118965
+      ],
+      "live_guard": [
+        1149264
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 2,
+      "radical_basis": [
+        1,
+        2,
+        8,
+        192
+      ],
+      "point_guard": [
+        1119602,
+        1119441
+      ],
+      "live_guard": [
+        1149497
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 3,
+      "radical_basis": [
+        1,
+        2,
+        72,
+        168
+      ],
+      "point_guard": [
+        1120114,
+        1119953
+      ],
+      "live_guard": [
+        1149766
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 4,
+      "radical_basis": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "point_guard": [
+        1120644,
+        1120483
+      ],
+      "live_guard": [
+        1149981
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 8,
+      "radical_basis": [
+        2,
+        4,
+        8,
+        128
+      ],
+      "point_guard": [
+        1121120,
+        1120959
+      ],
+      "live_guard": [
+        1150196
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 10,
+      "radical_basis": [
+        2,
+        8,
+        69,
+        129
+      ],
+      "point_guard": [
+        1121614,
+        1121453
+      ],
+      "live_guard": [
+        1150465
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 12,
+      "radical_basis": [
+        4,
+        8,
+        66,
+        144
+      ],
+      "point_guard": [
+        1122162,
+        1122001
+      ],
+      "live_guard": [
+        1150716
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 16,
+      "radical_basis": [
+        4,
+        16,
+        32,
+        192
+      ],
+      "point_guard": [
+        1122674,
+        1122513
+      ],
+      "live_guard": [
+        1150949
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 20,
+      "radical_basis": [
+        4,
+        16,
+        96,
+        168
+      ],
+      "point_guard": [
+        1123186,
+        1123025
+      ],
+      "live_guard": [
+        1151218
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 32,
+      "radical_basis": [
+        1,
+        16,
+        32,
+        128
+      ],
+      "point_guard": [
+        1123716,
+        1123555
+      ],
+      "live_guard": [
+        1151433
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 33,
+      "radical_basis": [
+        1,
+        32,
+        80,
+        130
+      ],
+      "point_guard": [
+        1124210,
+        1124049
+      ],
+      "live_guard": [
+        1151684
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 48,
+      "radical_basis": [
+        16,
+        32,
+        69,
+        132
+      ],
+      "point_guard": [
+        1124740,
+        1124579
+      ],
+      "live_guard": [
+        1151953
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 69,
+      "radical_basis": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "point_guard": [
+        1125306,
+        1125145
+      ],
+      "live_guard": [
+        1152222
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 79,
+      "radical_basis": [
+        7,
+        10,
+        66,
+        177
+      ],
+      "point_guard": [
+        1125908,
+        1125747
+      ],
+      "live_guard": [
+        1152563
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 117,
+      "radical_basis": [
+        21,
+        37,
+        69,
+        142
+      ],
+      "point_guard": [
+        1126582,
+        1126421
+      ],
+      "live_guard": [
+        1152940
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 168,
+      "radical_basis": [
+        3,
+        20,
+        40,
+        128
+      ],
+      "point_guard": [
+        1127256,
+        1127095
+      ],
+      "live_guard": [
+        1153209
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 171,
+      "radical_basis": [
+        3,
+        41,
+        92,
+        129
+      ],
+      "point_guard": [
+        1127858,
+        1127697
+      ],
+      "live_guard": [
+        1153550
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 188,
+      "radical_basis": [
+        20,
+        44,
+        79,
+        132
+      ],
+      "point_guard": [
+        1128532,
+        1128371
+      ],
+      "live_guard": [
+        1153909
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 210,
+      "radical_basis": [
+        12,
+        18,
+        33,
+        192
+      ],
+      "point_guard": [
+        1129206,
+        1129045
+      ],
+      "live_guard": [
+        1154196
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 222,
+      "radical_basis": [
+        12,
+        22,
+        99,
+        167
+      ],
+      "point_guard": [
+        1129844,
+        1129683
+      ],
+      "live_guard": [
+        1154591
+      ]
+    },
+    {
+      "mode": 1,
+      "flag": 243,
+      "radical_basis": [
+        19,
+        33,
+        79,
+        142
+      ],
+      "point_guard": [
+        1130590,
+        1130429
+      ],
+      "live_guard": [
+        1154986
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 1,
+      "radical_basis": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "point_guard": [
+        1131246,
+        1131085
+      ],
+      "live_guard": [
+        1155201
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 2,
+      "radical_basis": [
+        1,
+        2,
+        8,
+        192
+      ],
+      "point_guard": [
+        1131722,
+        1131561
+      ],
+      "live_guard": [
+        1155434
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 3,
+      "radical_basis": [
+        1,
+        2,
+        72,
+        168
+      ],
+      "point_guard": [
+        1132234,
+        1132073
+      ],
+      "live_guard": [
+        1155703
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 4,
+      "radical_basis": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "point_guard": [
+        1132764,
+        1132603
+      ],
+      "live_guard": [
+        1155918
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 8,
+      "radical_basis": [
+        2,
+        4,
+        8,
+        128
+      ],
+      "point_guard": [
+        1133240,
+        1133079
+      ],
+      "live_guard": [
+        1156133
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 10,
+      "radical_basis": [
+        2,
+        8,
+        69,
+        129
+      ],
+      "point_guard": [
+        1133734,
+        1133573
+      ],
+      "live_guard": [
+        1156402
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 12,
+      "radical_basis": [
+        4,
+        8,
+        66,
+        144
+      ],
+      "point_guard": [
+        1134282,
+        1134121
+      ],
+      "live_guard": [
+        1156653
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 16,
+      "radical_basis": [
+        4,
+        16,
+        32,
+        192
+      ],
+      "point_guard": [
+        1134794,
+        1134633
+      ],
+      "live_guard": [
+        1156886
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 20,
+      "radical_basis": [
+        4,
+        16,
+        96,
+        168
+      ],
+      "point_guard": [
+        1135306,
+        1135145
+      ],
+      "live_guard": [
+        1157155
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 32,
+      "radical_basis": [
+        1,
+        16,
+        32,
+        128
+      ],
+      "point_guard": [
+        1135836,
+        1135675
+      ],
+      "live_guard": [
+        1157370
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 33,
+      "radical_basis": [
+        1,
+        32,
+        80,
+        130
+      ],
+      "point_guard": [
+        1136330,
+        1136169
+      ],
+      "live_guard": [
+        1157621
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 48,
+      "radical_basis": [
+        16,
+        32,
+        69,
+        132
+      ],
+      "point_guard": [
+        1136860,
+        1136699
+      ],
+      "live_guard": [
+        1157890
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 69,
+      "radical_basis": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "point_guard": [
+        1137426,
+        1137265
+      ],
+      "live_guard": [
+        1158159
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 79,
+      "radical_basis": [
+        7,
+        10,
+        66,
+        177
+      ],
+      "point_guard": [
+        1138028,
+        1137867
+      ],
+      "live_guard": [
+        1158500
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 117,
+      "radical_basis": [
+        21,
+        37,
+        69,
+        142
+      ],
+      "point_guard": [
+        1138702,
+        1138541
+      ],
+      "live_guard": [
+        1158877
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 168,
+      "radical_basis": [
+        3,
+        20,
+        40,
+        128
+      ],
+      "point_guard": [
+        1139376,
+        1139215
+      ],
+      "live_guard": [
+        1159146
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 171,
+      "radical_basis": [
+        3,
+        41,
+        92,
+        129
+      ],
+      "point_guard": [
+        1139978,
+        1139817
+      ],
+      "live_guard": [
+        1159487
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 188,
+      "radical_basis": [
+        20,
+        44,
+        79,
+        132
+      ],
+      "point_guard": [
+        1140652,
+        1140491
+      ],
+      "live_guard": [
+        1159846
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 210,
+      "radical_basis": [
+        12,
+        18,
+        33,
+        192
+      ],
+      "point_guard": [
+        1141326,
+        1141165
+      ],
+      "live_guard": [
+        1160133
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 222,
+      "radical_basis": [
+        12,
+        22,
+        99,
+        167
+      ],
+      "point_guard": [
+        1141964,
+        1141803
+      ],
+      "live_guard": [
+        1160528
+      ]
+    },
+    {
+      "mode": 2,
+      "flag": 243,
+      "radical_basis": [
+        19,
+        33,
+        79,
+        142
+      ],
+      "point_guard": [
+        1142710,
+        1142549
+      ],
+      "live_guard": [
+        1160923
+      ]
+    }
+  ],
+  "synthetic_controls": [
+    {
+      "selected_mode": 0,
+      "repeated_column_weight": 0,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 63,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 0,
+      "repeated_column_weight": 4,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 63,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 0,
+      "repeated_column_weight": 5,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 71,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 0,
+      "repeated_column_weight": 6,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 63,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 0,
+      "repeated_column_weight": 14,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 47,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 0,
+      "repeated_column_weight": 18,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 47,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 1,
+      "repeated_column_weight": 0,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 63,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 1,
+      "repeated_column_weight": 4,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 63,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 1,
+      "repeated_column_weight": 5,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 71,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 1,
+      "repeated_column_weight": 6,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 63,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 1,
+      "repeated_column_weight": 14,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 47,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 1,
+      "repeated_column_weight": 18,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 47,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 2,
+      "repeated_column_weight": 0,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 63,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 2,
+      "repeated_column_weight": 4,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 63,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 2,
+      "repeated_column_weight": 5,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 71,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 2,
+      "repeated_column_weight": 6,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 63,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 2,
+      "repeated_column_weight": 14,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 47,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "selected_mode": 2,
+      "repeated_column_weight": 18,
+      "circuit_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 47,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    },
+    {
+      "example": "all126guards positive intended extension",
+      "columns": [
+        250,
+        32,
+        201,
+        221,
+        20,
+        158,
+        214,
+        43,
+        244,
+        206,
+        206,
+        160,
+        100,
+        13,
+        124,
+        104,
+        189,
+        179
+      ],
+      "all_suffix_clauses_satisfied": true,
+      "direct_guard_truths_checked": 126,
+      "false_guards": 0,
+      "full_tensor_witness_claim": false,
+      "solver_calls": 0,
+      "CNF_UNSAT_claim": false
+    }
+  ],
+  "actual_D19_control": {
+    "actual_trace_tensor_coefficients_checked": 512,
+    "slots": 19,
+    "separate_19_slot_gate_allocation": true,
+    "production_18_slot_counter_literals_reused": false,
+    "all_gate_clauses_satisfied": true,
+    "direct_guard_truths_checked": 126,
+    "false_point_guards": 2,
+    "false_live_guards": 0,
+    "rank18_theorem_applied_to_rank19": false,
+    "truth_table": [
+      {
+        "mode": 0,
+        "flag": 1,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 2,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 3,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 4,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 8,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 10,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 12,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 16,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 20,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 32,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 33,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 48,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 69,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 79,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 117,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 168,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 171,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 188,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 210,
+        "no_five": false,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 222,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 0,
+        "flag": 243,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 1,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 2,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 3,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 4,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 8,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 10,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 12,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 16,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 20,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 32,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 33,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 48,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 69,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 79,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 117,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 168,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 171,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 188,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 210,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 222,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 1,
+        "flag": 243,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 1,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 2,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 3,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 4,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 8,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 10,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 12,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 16,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 20,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 32,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 33,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 48,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 69,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 79,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 117,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 168,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 171,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 188,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 210,
+        "no_five": false,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 222,
+        "no_five": true,
+        "live_fourteen": true
+      },
+      {
+        "mode": 2,
+        "flag": 243,
+        "no_five": true,
+        "live_fourteen": true
+      }
+    ],
+    "solver_calls": 0,
+    "CNF_UNSAT_claim": false
+  },
+  "CNF_or_proof_history_written_to_disk": false,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

@@ -1,0 +1,179 @@
+{
+  "status": "PASS",
+  "scope": "Conditional orbit14 two-tight profiles only; Lean pending",
+  "source_hashes": {
+    "proofs/sl3_F_2/orbit14_two_tight_rank_obstruction/data.json": "98bf41447490619a645f0c9c7d2c9c1ecc64272814aab3c1c9265edb69946f1a",
+    "proofs/sl3_F_2/orbit14_two_tight_rank_obstruction/independent_audit.py": "a1df0fdee7e34a1eb6b1284a24abceb825f2e95c3700e76fec3149d176083509",
+    "proofs/sl3_F_2/orbit14_two_tight_rank_obstruction/independent_audit.cpp": "64bc40b7fde47503e8196baddc1afe484b07b21fb2145ce71d92d9fa7b2f5823",
+    "proofs/sl3_F_2/regular_extension14_bare_query/input.json": "b9f8bbd86ecd195d8d6a236dd732060b3c40c68301edfc3d18eec1ebde108bf2",
+    "code/verification/sl3.py": "4eb1af0f8a26daec4d2cd15d607b8a6d2180212371b5d54fd3521b46baf515c7"
+  },
+  "projection_matrices_tested": 65536,
+  "rank_two_projections": 560,
+  "cases": [
+    {
+      "case": 4,
+      "actual_matrices_rebuilt": true,
+      "shared_frames": 192,
+      "shared_matrices": 32,
+      "frames_per_shared": 6,
+      "radical_dimensions": [
+        2,
+        2
+      ],
+      "common_annihilator_dimension": 4,
+      "different_factor_bases": 56,
+      "split_sets_rebuilt": 64,
+      "split_count_per_set": 560,
+      "edge_multiplicities": [
+        {
+          "inputs": [
+            5,
+            30
+          ],
+          "terms": 2
+        },
+        {
+          "inputs": [
+            5,
+            227
+          ],
+          "terms": 2
+        },
+        {
+          "inputs": [
+            5,
+            248
+          ],
+          "terms": 2
+        },
+        {
+          "inputs": [
+            30,
+            227
+          ],
+          "terms": 3
+        },
+        {
+          "inputs": [
+            30,
+            248
+          ],
+          "terms": 2
+        },
+        {
+          "inputs": [
+            227,
+            248
+          ],
+          "terms": 2
+        }
+      ],
+      "recorded_minimum_example_passed": true
+    },
+    {
+      "case": 5,
+      "actual_matrices_rebuilt": true,
+      "shared_frames": 192,
+      "shared_matrices": 32,
+      "frames_per_shared": 6,
+      "radical_dimensions": [
+        2,
+        2
+      ],
+      "common_annihilator_dimension": 4,
+      "different_factor_bases": 53,
+      "split_sets_rebuilt": 64,
+      "split_count_per_set": 560,
+      "edge_multiplicities": [
+        {
+          "inputs": [
+            5,
+            30
+          ],
+          "terms": 2
+        },
+        {
+          "inputs": [
+            5,
+            227
+          ],
+          "terms": 2
+        },
+        {
+          "inputs": [
+            5,
+            248
+          ],
+          "terms": 3
+        },
+        {
+          "inputs": [
+            30,
+            227
+          ],
+          "terms": 2
+        },
+        {
+          "inputs": [
+            30,
+            248
+          ],
+          "terms": 2
+        },
+        {
+          "inputs": [
+            227,
+            248
+          ],
+          "terms": 2
+        }
+      ],
+      "recorded_minimum_example_passed": true
+    }
+  ],
+  "rank_replay": [
+    {
+      "case": 4,
+      "minimum_residual_rank": 4,
+      "rank_histogram": [
+        0,
+        0,
+        0,
+        0,
+        5376,
+        273664,
+        2622464,
+        5471744,
+        1661952
+      ],
+      "minimum_example_packed": [
+        144117387099284738,
+        529173130,
+        20910516448854273
+      ]
+    },
+    {
+      "case": 5,
+      "minimum_residual_rank": 4,
+      "rank_histogram": [
+        0,
+        0,
+        0,
+        0,
+        5376,
+        273664,
+        2622464,
+        5471744,
+        1661952
+      ],
+      "minimum_example_packed": [
+        864704325407673356,
+        94289909825940,
+        534304984
+      ]
+    }
+  ],
+  "total_remainder_ranks_checked": 20070400,
+  "seconds": 8.432050228118896
+}

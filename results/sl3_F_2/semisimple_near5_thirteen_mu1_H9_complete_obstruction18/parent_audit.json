@@ -1,0 +1,85 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T17:37:25.768000+00:00",
+  "stopped_utc": "2026-10-16T17:44:36.948323+00:00",
+  "elapsed_s": 431.18032960710116,
+  "frozen_pins": {
+    "verify.py": "5333cef795f77bea23ae3955adebf66b7f24ba7c83b673b30772049eb7d3d24f",
+    "README.md": "3ed0151911642c53e0b3d70d14e02cb995f56781af7ab9f3d75615c4794130ee",
+    "data.json": "1e8a2bde5ee8d4ab9687174d33587fd4b0905b6567e22dbed4079262c892256e",
+    "verification.json": "744464cc8a6e1681e1c18405b83e062c7905b205268a5441023eae75279d3f6d",
+    "independent_audit.py": "01c8ec8eff2944117296f9fdae019deae7a768adb8b886acd985d1f1a9df50e9",
+    "independent_audit.json": "49e23dc423aa1086e968bac83eb41c061dcc886d9a4f423bc76ee8f069c4e173",
+    "INDEPENDENT_REVIEW.md": "ffe7eaadb9695f05037e7414a8a8e05add1b9313a538e799ee24cce596c6ced5",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_WHOLE_H9_SAME_ORIGINAL_FACTOR_COMPOSITION_PASS",
+      "elapsed_s": 144.60170909785666,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "fab64f005ec5e77f0306534292d10c9e1e0f662ea9e25fdf459f6bedc067420d"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "INDEPENDENT_COMPLETE_PRECISE_WHOLE_H9_SAME_ORIGINAL_COMPOSITION_PASS",
+      "elapsed_s": 286.4700675380882,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "c5213c1ecac99c6b851fe73ac3eb8c6b84de1cead9742c9bfab2523450c59a4e"
+    }
+  ],
+  "root_replay_helper_sha256": "339a5ba49223a2970b8f2a4b65ce6ae96dc45b83d6fd421640e8ab39bd7b67d3",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Complete precise ordinary binary near-five mu1 H9/G4 same-original-factor composition. Derives H>=10, G<=3 and fixed-other C(x)>=11 from nonzero P only. Does not set selected-own/both-opposite/MAX11 or general/global bounds.",
+  "finite_census": {
+    "original_nine_column_rank_controls": 40,
+    "exact_rank_pairs": [
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "S5_domains": 2667,
+    "S5_actual_coefficients": 170688,
+    "AH5_full_C_kernel_interfaces": 66,
+    "AH5_full_readouts": 378,
+    "AH5_original_parity_applications": 7,
+    "S6_domains": 127,
+    "tight_H_middle_points": 10,
+    "AH6_exact_controls": 1270,
+    "separate_CG_kernel_R3_domains": 2667,
+    "capacity_actual_coefficients": 256032,
+    "original_supports": 22165,
+    "exact_role_joins": 66495,
+    "scalar_frontiers": 70
+  },
+  "scope_flags": {
+    "whole_H9_excluded": true,
+    "precise_mu1_inside_H_lower_bound": 10,
+    "precise_mu1_original_G_upper_bound": 3,
+    "precise_mu1_fixed_other_C_point_lower_bound": 11
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "whole_H9_excluded": true,
+  "precise_mu1_inside_H_lower_bound": 10,
+  "precise_mu1_original_G_upper_bound": 3,
+  "precise_mu1_fixed_other_C_point_lower_bound": 11
+}

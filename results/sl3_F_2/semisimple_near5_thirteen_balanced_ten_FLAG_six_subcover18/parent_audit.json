@@ -1,0 +1,179 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T17:55:27.385937+00:00",
+  "stopped_utc": "2026-10-15T17:56:36.737790+00:00",
+  "elapsed_s": 69.351867,
+  "mathematical_scope_reviewed": "Complete49line-domain trees exclude78additional balancedSEM13 selected10 profiles, all4074nodes/3991static leaves and full actualtransports; disjoint84prior gives162excluded147open, no globalrankclaim",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "1b89e5707e251f6f59770574559b347dca88f744244fd1544ec1d86c41f75e24",
+    "verify.py": "89638c28d1839c5e9cd17a2d70156a537cc79188236ea0074f5ba7a6247d7971",
+    "independent_audit.py": "13b38a2eb0da4d50b1951f4cb5d070a85dbab9f95b96728b80b26f4b1b6a628a"
+  },
+  "primary": {
+    "status": "COMPLETE_FLAG_SIX_LINE_TREES78_BALANCED_SEM13_PROFILES_PASS_LEAN_PENDING",
+    "geometry": {
+      "actual_tensor_coefficients": 512,
+      "actual_tight_slice_images": 15,
+      "actual_SEM_transports": 28,
+      "transport_coefficients": 14336,
+      "actual_stabilizer_maps": 12,
+      "stabilizer_tensor_cells": 6144,
+      "additional_profiles": 24,
+      "additional_FLAG_six_profiles": 78,
+      "prior_disjoint_profiles": 84
+    },
+    "representative_profiles": [
+      10,
+      11,
+      13,
+      27,
+      29,
+      35,
+      46
+    ],
+    "additional_profiles_excluded": 78,
+    "all_disjoint_profiles_excluded": 162,
+    "remaining_profiles_open": 147,
+    "additional_full_frame_cases_excluded": 13104,
+    "counters": {
+      "tree_nodes": 4074,
+      "complete_forty_nine_way_splits": 83,
+      "LINEAR_TARGET": 1689,
+      "MINOR_CONSTANT_ONE": 2302
+    },
+    "all_full_factor_lifts_and_zero_products_retained": true,
+    "exact_affine_preimage_converses": true,
+    "uses_existing_FLAG_six_line_theorem": true,
+    "uses_new_global_minimum_six": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "complete_balanced_case_excluded": false,
+    "global_rank_claim": null,
+    "data_sha256": "1b89e5707e251f6f59770574559b347dca88f744244fd1544ec1d86c41f75e24",
+    "verifier_sha256": "89638c28d1839c5e9cd17a2d70156a537cc79188236ea0074f5ba7a6247d7971",
+    "certificates_sha256": "7dbd81b94e5ae9a605793ac6d1ddfd9500e9c72c0ae9e15cb776f6bf61ca556e",
+    "seconds": 62.85217382386327
+  },
+  "independent": {
+    "status": "INDEPENDENT_COMPLETE_FLAG6_78_BALANCED_SEM13_PROFILE_SUBCOVER_PASS",
+    "data_sha256": "1b89e5707e251f6f59770574559b347dca88f744244fd1544ec1d86c41f75e24",
+    "primary_source_sha256": "89638c28d1839c5e9cd17a2d70156a537cc79188236ea0074f5ba7a6247d7971",
+    "certificates_sha256": "7dbd81b94e5ae9a605793ac6d1ddfd9500e9c72c0ae9e15cb776f6bf61ca556e",
+    "independent_source_sha256": "13b38a2eb0da4d50b1951f4cb5d070a85dbab9f95b96728b80b26f4b1b6a628a",
+    "reused_independent_rectangular_source_sha256": "7f19c4807a799057518838cc1f93421f9ad85d4f1cd3674789e1636894d1d4a4",
+    "actual_SEM_normalizations": 28,
+    "SEM_transport_tensor_cells": 14336,
+    "actual_stabilizer_maps": 12,
+    "stabilizer_tensor_cells": 6144,
+    "profile_permutations_rebuilt": 12,
+    "exact_new_profiles": 78,
+    "new_profiles_disjoint_old84": true,
+    "remaining_profiles_open": 147,
+    "roots": [
+      {
+        "profile": 10,
+        "all_selected_FLAG_six_points": [
+          1
+        ],
+        "starting_domains": "only full tight plus Annx"
+      },
+      {
+        "profile": 11,
+        "all_selected_FLAG_six_points": [
+          1,
+          2
+        ],
+        "starting_domains": "only full tight plus Annx"
+      },
+      {
+        "profile": 13,
+        "all_selected_FLAG_six_points": [
+          1,
+          2
+        ],
+        "starting_domains": "only full tight plus Annx"
+      },
+      {
+        "profile": 27,
+        "all_selected_FLAG_six_points": [
+          1,
+          2
+        ],
+        "starting_domains": "only full tight plus Annx"
+      },
+      {
+        "profile": 29,
+        "all_selected_FLAG_six_points": [
+          1,
+          2,
+          7
+        ],
+        "starting_domains": "only full tight plus Annx"
+      },
+      {
+        "profile": 35,
+        "all_selected_FLAG_six_points": [
+          1,
+          2,
+          7
+        ],
+        "starting_domains": "only full tight plus Annx"
+      },
+      {
+        "profile": 46,
+        "all_selected_FLAG_six_points": [
+          1,
+          7
+        ],
+        "starting_domains": "only full tight plus Annx"
+      }
+    ],
+    "complete_tree_counts": {
+      "tree_nodes": 4074,
+      "complete_forty_nine_way_splits": 83,
+      "LINEAR_TARGET": 1689,
+      "bounded_XOR_hints": 27788,
+      "MINOR_CONSTANT_ONE": 2302,
+      "affine_preimages": 3121,
+      "derived_pivot_rows_checked": 253315,
+      "all_original_affine_rows_checked": 613109,
+      "raw_rectangular_minors_rebuilt": 139617,
+      "derived_affine_minor_equations": 23797
+    },
+    "minor_round_histogram": {
+      "1": 1635,
+      "2": 585,
+      "3": 40,
+      "5": 4,
+      "6": 6,
+      "4": 28,
+      "7": 4
+    },
+    "full_rectangular_variable_range": [
+      141,
+      322
+    ],
+    "all_full_lifts_zero_restrictions_repeats_retained": true,
+    "all_affine_preimages_have_free_coordinate_converse": true,
+    "only_existing_bare_FLAG13_plus_defect_used_for_lines": true,
+    "no_new_FLAG14_marker_or_capacity_assumption": true,
+    "Boolean_minor_scope": "F2 only",
+    "primary_files_and_receipt_unchanged": true,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "complete_balanced_case_excluded": false,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 6.302339125191793
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

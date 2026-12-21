@@ -1,0 +1,259 @@
+{
+  "status": "INDEPENDENT_ACYCLIC_FLAG_NEAR5_COMPOSITION_AND_EXACT64_UNION_PASS",
+  "data_sha256": "a4e1d00f8f50ad2153c04d8d8a98f7b5010d235378aa936757ec51939eb3061d",
+  "primary_manifest_sha256": "7e17a1c657777074abfc4ec056ca75b584d6ff1dad62fee16c6f05a4b70a30ad",
+  "audit_sha256": "27966ef72d12e98c256b2e74c7066922353e17fb11250edff1fa538076b784a8",
+  "case_packages": [
+    {
+      "directory": "flag_middle_ten_minor_obstruction18",
+      "representatives": [
+        3,
+        27
+      ],
+      "first_lists": [
+        3,
+        15,
+        16,
+        18,
+        20,
+        27,
+        32,
+        45,
+        53,
+        54,
+        62,
+        63
+      ],
+      "independent_audit_sha256": "00b40af389a31cd12810a029dad75322b9d2a09eceb1195b1c0f0983d4ac9449"
+    },
+    {
+      "directory": "flag_middle_ten_six_line_obstruction18",
+      "representatives": [
+        5
+      ],
+      "first_lists": [
+        5,
+        9,
+        25,
+        35
+      ],
+      "independent_audit_sha256": "252ecf6c20070632ea850766e2158fe5edb5364766e9e6e7537e0c42979839dd"
+    },
+    {
+      "directory": "flag_middle_ten_more_six_line_obstructions18",
+      "representatives": [
+        1,
+        2,
+        26
+      ],
+      "first_lists": [
+        1,
+        2,
+        7,
+        8,
+        12,
+        13,
+        21,
+        23,
+        26,
+        33,
+        36,
+        37,
+        39,
+        43,
+        44,
+        50,
+        55,
+        56,
+        57,
+        58
+      ],
+      "independent_audit_sha256": "c227f8fe5affde0a86f1d800f9899d6559cb2ae546e9709837c6e3996082cc46"
+    },
+    {
+      "directory": "flag_middle_ten_final_near_lines18",
+      "representatives": [
+        0,
+        10
+      ],
+      "first_lists": [
+        0,
+        6,
+        10,
+        11,
+        24,
+        29,
+        34,
+        40,
+        41,
+        46,
+        51,
+        52
+      ],
+      "independent_audit_sha256": "ef1ccfc54849bf9bc591c21a5408e0b6f2d10b7257ca5950738d0e6d74148306"
+    },
+    {
+      "directory": "flag_middle_ten_static_ram_replacements18",
+      "representatives": [
+        4,
+        14
+      ],
+      "first_lists": [
+        4,
+        14,
+        17,
+        19,
+        22,
+        28,
+        30,
+        31,
+        38,
+        42,
+        47,
+        48,
+        49,
+        59,
+        60,
+        61
+      ],
+      "independent_audit_sha256": "929b5a92e2ca9dd634cccc6ec8cd00fd4dd991577b7c48fa0ec823d8ac2b4f6f"
+    }
+  ],
+  "distinct_representatives": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    14,
+    26,
+    27
+  ],
+  "distinct_first_lists": 64,
+  "existing_actual_transports_attached": 64,
+  "semantic_dependency_DAG": {
+    "actual_FLAG_ranks_and_restriction13": [],
+    "generic_minimal_live_pair_and_defect_lemmas": [],
+    "certified_pencil_floors": [],
+    "near5_profile": [
+      "actual_FLAG_ranks_and_restriction13",
+      "generic_minimal_live_pair_and_defect_lemmas"
+    ],
+    "earlier_local_lower_ten_obstructions": [
+      "near5_profile",
+      "certified_pencil_floors"
+    ],
+    "lower_ten": [
+      "near5_profile",
+      "earlier_local_lower_ten_obstructions"
+    ],
+    "hand_upper_ten": [
+      "near5_profile"
+    ],
+    "exact_ten": [
+      "lower_ten",
+      "hand_upper_ten"
+    ],
+    "strict_commuting_live16": [
+      "near5_profile",
+      "lower_ten"
+    ],
+    "cross_trigger": [
+      "near5_profile",
+      "lower_ten"
+    ],
+    "double_ten": [
+      "near5_profile",
+      "cross_trigger",
+      "exact_ten"
+    ],
+    "neighbor_no5": [
+      "near5_profile",
+      "exact_ten",
+      "double_ten"
+    ],
+    "inside_capacity_floors": [
+      "strict_commuting_live16",
+      "neighbor_no5"
+    ],
+    "first_code_cover": [
+      "near5_profile",
+      "exact_ten",
+      "neighbor_no5"
+    ],
+    "FLAG6_lines": [
+      "actual_FLAG_ranks_and_restriction13",
+      "generic_minimal_live_pair_and_defect_lemmas"
+    ],
+    "five_static_case_packages": [
+      "near5_profile",
+      "first_code_cover",
+      "inside_capacity_floors",
+      "FLAG6_lines"
+    ],
+    "no_FLAG5": [
+      "near5_profile",
+      "first_code_cover",
+      "five_static_case_packages"
+    ],
+    "FLAG_radical_live14": [
+      "actual_FLAG_ranks_and_restriction13",
+      "near5_profile",
+      "no_FLAG5"
+    ]
+  },
+  "topological_order": [
+    "actual_FLAG_ranks_and_restriction13",
+    "certified_pencil_floors",
+    "generic_minimal_live_pair_and_defect_lemmas",
+    "FLAG6_lines",
+    "near5_profile",
+    "earlier_local_lower_ten_obstructions",
+    "hand_upper_ten",
+    "lower_ten",
+    "cross_trigger",
+    "exact_ten",
+    "strict_commuting_live16",
+    "double_ten",
+    "neighbor_no5",
+    "first_code_cover",
+    "inside_capacity_floors",
+    "five_static_case_packages",
+    "no_FLAG5",
+    "FLAG_radical_live14"
+  ],
+  "older_dependency_pins_checked": {
+    "flag_near5_high_profile18": {
+      "data_sha256": "fb7d70ecf565c57f8382162e45ed2fc50f57eeccb5f7f8de5c2b063ffcd53bd9",
+      "source_sha256": "82d1b487f6f92b3eed722978479e36537045cd388456c4987bae7536e0af0f22"
+    },
+    "flag_near5_commuting_strict_live16_18": {
+      "data_sha256": "a1dc73a559a05982e1db4feff471b7e2dec1e96d430c027c59ed41f0ec283d0f",
+      "source_sha256": "4e09e234f3096f8ec0d930e29d4d184d04ddd2b335f057eb7d8d85d5f7608492"
+    },
+    "flag_near5_double_ten_residual18": {
+      "data_sha256": "baf71943c0eba81b3018d3b7eeb87e8e1993a0ff7902fe22e03b155c6cf4ff31",
+      "source_sha256": "a644d3882e4b8737d97bbf44bd42f0629054c5e3b9eb782c9d5d5ac1d6401a0f"
+    },
+    "flag_minimal_live13_middle_ten18": {
+      "data_sha256": "ef958372f5c7c78f8abb2e3ee78687cf3d4da003c669570087acd60b621a21c9",
+      "source_sha256": "7ab057ac7b50fea029ade78fc1ea932c9d854659485ae51b357b3aad25326d8a"
+    }
+  },
+  "minimal13_opposite_profile": [
+    18,
+    5,
+    5
+  ],
+  "no_new_full_leaf_replay_claim": true,
+  "all_five_existing_independent_static_receipts_checked": true,
+  "solver_result_used_as_premise": false,
+  "preserves_sharp_ordinary_C13": true,
+  "binary_only": true,
+  "formal_composition_pending": true,
+  "production_admission_claim": false,
+  "global_rank19_claim": false,
+  "seconds": 0.5932248060125858
+}

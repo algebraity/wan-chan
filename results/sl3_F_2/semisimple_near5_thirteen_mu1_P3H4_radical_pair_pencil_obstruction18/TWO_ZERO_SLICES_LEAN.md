@@ -1,0 +1,7 @@
+# Complete generic two-zero-slice minimality core
+
+Fresh three-module kernel verification passed from 2026-10-16T05:27:03.133500+00:00 to 2026-10-16T05:27:14.330211+00:00 (11.196711 seconds). Let an arbitrary ordinary binary expression D have r terms and tensor rank at least r−1. If its middle and third contractions at x,z are zero but both original B(x),C(z) words are nonzero, then both words have the same unique support slot k and the original A_k is zero.
+
+The proof constructs the full absorbed expression on the original remaining indices, keeps its original A and C factors exactly, and proves the entire tensor identity. Minimal pair-product independence then proves the common unit-word conclusion. All public gates use exactly the standard three axioms, with no native premise. [The primary receipt](two_zero_slices_primary_verification.json) records all transitive source and reproducer pins.
+
+The actual physical P3/H4 pencil embedding, rank-eight bound, nonzero-word coefficient witnesses and final full point contraction contradiction remain separate Lean obligations. This is the complete reusable generic core, not the complete actual geometric obstruction. [The semantic explanation](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18/TWO_ZERO_SLICES_LEAN_SEMANTICS.md) gives the exact intended actual instantiation. No CNF, production or global rank change occurs.

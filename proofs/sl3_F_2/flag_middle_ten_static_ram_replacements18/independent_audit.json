@@ -1,0 +1,130 @@
+{
+  "status": "INDEPENDENT_COMPLETE_CLASSES4_14_STATIC_NEAR_LINE_AND_MINOR_PASS",
+  "data_sha256": "668ef6a86dcc755cf425c54b6b0fc5e6fe2b37335ed2a4316ea952b4ec08ace9",
+  "primary_verifier_sha256": "095bb9be57d634f5a5ff97301347bc81930da7de803d3f21506d89a61b2898a2",
+  "audit_sha256": "929b5a92e2ca9dd634cccc6ec8cd00fd4dd991577b7c48fa0ec823d8ac2b4f6f",
+  "cases": [
+    {
+      "index": 4,
+      "near_inputs": [
+        8,
+        9,
+        10,
+        11,
+        13,
+        15
+      ],
+      "complete_near_orientations": 64,
+      "line_inputs": [
+        2
+      ],
+      "base_capacity_orientations": 58,
+      "base_all_commonline_failures": 160,
+      "mode_line_tables": 10,
+      "line_all_commonline_failures": 64,
+      "full_line_slot_domains": 910,
+      "complete_zero_survivor_mode_orientations": 2,
+      "pair_orientations": 4,
+      "ordered_pair_leaves": 32,
+      "separator_generator_pairings": 4160,
+      "linear_negative_pairs": 32,
+      "line_mode_capacity_histogram": {
+        "ALL_LINES_FAIL": 8,
+        "LIVE_CAPACITY": 38,
+        "SURVIVES": 24
+      },
+      "minor_round_histogram": {},
+      "affine_systems": 0,
+      "certified_pivot_rows": 0,
+      "original_affine_rows": 0,
+      "free_coordinate_units": 0,
+      "minor_rounds": 0,
+      "minor_xors": 0,
+      "minor_mask_terms": 0,
+      "distinct_minor_polynomials_rebuilt": 0,
+      "actual_orbit_first_lists": [
+        4,
+        19,
+        22,
+        28,
+        30,
+        42,
+        47,
+        59
+      ]
+    },
+    {
+      "index": 14,
+      "near_inputs": [],
+      "complete_near_orientations": 1,
+      "line_inputs": [
+        2,
+        3,
+        5
+      ],
+      "mode_line_tables": 2,
+      "line_all_commonline_failures": 320,
+      "full_line_slot_domains": 8918,
+      "pair_orientations": 1,
+      "ordered_pair_leaves": 256,
+      "product_leaves": 64,
+      "separator_generator_pairings": 20268,
+      "linear_negative_pairs": 192,
+      "line_mode_capacity_histogram": {
+        "SURVIVES": 32,
+        "LIVE_CAPACITY": 614,
+        "ALL_LINES_FAIL": 40
+      },
+      "minor_round_histogram": {
+        "1": 64
+      },
+      "affine_systems": 64,
+      "certified_pivot_rows": 2880,
+      "original_affine_rows": 12544,
+      "free_coordinate_units": 3876,
+      "minor_rounds": 64,
+      "minor_xors": 64,
+      "minor_mask_terms": 64,
+      "distinct_minor_polynomials_rebuilt": 64,
+      "actual_orbit_first_lists": [
+        14,
+        17,
+        31,
+        38,
+        48,
+        49,
+        60,
+        61
+      ]
+    }
+  ],
+  "actual_target_coefficients": 196,
+  "complete_actual_first_lists": [
+    4,
+    14,
+    17,
+    19,
+    22,
+    28,
+    30,
+    31,
+    38,
+    42,
+    47,
+    48,
+    49,
+    59,
+    60,
+    61
+  ],
+  "full_covector_extensions_and_affine_preimages_retained": true,
+  "all_common_outside_lines_retained": true,
+  "no_internal_pair_symmetry_reduction_used": true,
+  "separate_boolean_monomial_representation": true,
+  "field_scope": "F2 only; Boolean squares explicit",
+  "primary_verifier_imported": false,
+  "formal_pending": true,
+  "solver_calls": 0,
+  "global_rank19_claim": false,
+  "seconds": 2.7525165900588036
+}

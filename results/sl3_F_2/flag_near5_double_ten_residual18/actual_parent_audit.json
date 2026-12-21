@@ -1,0 +1,117 @@
+{
+  "status": "ACTUAL_ALL_COMMUTING_FLAG_TRIGGER_PAIRS_FRESH_SOURCE_ROOT_EXACT4_PASS",
+  "started_utc": "2026-10-15T14:46:28.382159+00:00",
+  "stopped_utc": "2026-10-15T14:48:31.263106+00:00",
+  "elapsed_s": 122.88094645994715,
+  "fresh_source_replay": {
+    "status": "FRESH_SOURCE_ACTUAL_COMMUTING_FLAG_FIVES_IMPOSSIBLE_REPLAY_PASS",
+    "started_utc": "2026-10-15T14:46:28.382159+00:00",
+    "stopped_utc": "2026-10-15T14:48:31.263106+00:00",
+    "elapsed_seconds": 122.88094645994715,
+    "new_sources_compiled": 14,
+    "source_hashes_checked": 14,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "records": [
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/FrameLifts.lean",
+        "elapsed_seconds": 3.2774563159327954,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/Flatten.lean",
+        "elapsed_seconds": 2.648639991879463,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/Residual.lean",
+        "elapsed_seconds": 14.214647417189553,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/Family.lean",
+        "elapsed_seconds": 15.318814486963674,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/PlaneCubes.lean",
+        "elapsed_seconds": 2.326982110971585,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/RestrictFrame.lean",
+        "elapsed_seconds": 3.0373452350031585,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/ActualFrame.lean",
+        "elapsed_seconds": 3.0118865680415183,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/CanonicalGeometry.lean",
+        "elapsed_seconds": 24.656609978992492,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/MappedPlane.lean",
+        "elapsed_seconds": 5.186392823932692,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/ActualCube.lean",
+        "elapsed_seconds": 10.80198614182882,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/Canonical.lean",
+        "elapsed_seconds": 8.395784814143553,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/PairTransport.lean",
+        "elapsed_seconds": 22.775484069949016,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/Main.lean",
+        "elapsed_seconds": 2.43402560101822,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/CrossMode.lean",
+        "elapsed_seconds": 2.4403448668308556,
+        "returncode": 0
+      },
+      {
+        "source": ".work/root_double_ten_actual_replay/PublicAlias.lean",
+        "elapsed_seconds": 2.3535026819445193,
+        "returncode": 0
+      }
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "formal_verification_sha256": "46c527cb9691cfd1823bd4d97d2cd86086095798d9ff6a4d2f47a63b7daa0d39",
+  "reproducer": "code/sl3_F_2/verify_double_ten_actual_lean.py",
+  "reproducer_sha256": "1df94fe80f9dce7576b8806c525754788aafaadc0ce6a1ecb3dead3ec5339cf4",
+  "explicit_actual_public_alias_sha256": "74ed5d130a8d0ffd6c8ede212d35cdfd4711cbce83d6031baf3083c7b78950e6",
+  "new_native_premises": 0,
+  "actual_ordinary_r_le18": true,
+  "all84_ordered_commuting_FLAG_pairs": true,
+  "arbitrary_trigger_modes": true,
+  "all_full_factor_lifts_retained": true,
+  "caller_supplied_frame_or_residual_assumptions": false,
+  "final_noFLAG5_Lean_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

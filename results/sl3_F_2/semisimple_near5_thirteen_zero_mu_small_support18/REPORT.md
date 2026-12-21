@@ -1,0 +1,5 @@
+In the precise zero-mu SEM13 near-five orientation, the opposite point support has size at least eight. Complete support-five, six and seven exclusions use the analytic SEM12 closure, actual pencil floors and coefficientwise alternating-pencil determinants. The distinct orientation cycle remains open; no arbitrary two-point-five balancing theorem is claimed.
+
+Root read the full necessity proof and freshly replayed the primary and independent checks from 2026-10-15T16:53:30.248063+00:00 to 2026-10-15T16:53:34.382919+00:00, in 4.134864 seconds. Frozen receipt bytes were preserved. No solver was used; CDCL variable and clause counts do not apply. Lean composition and any production admission remain pending. The global certified rank interval remains18–19.
+
+See the [written proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_small_support18/README.md), [independent review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_small_support18/INDEPENDENT_REVIEW.md), and [parent audit](parent_audit.json).

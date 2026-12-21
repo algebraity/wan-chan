@@ -1,0 +1,13 @@
+# Accepted point-eight frontier after the active-(2,2) composition
+
+This composition has primary, complete ordinary replay, separate independent composition review and final fresh root PASS. The final root replay took54.452916 seconds and restored every historical receipt. Its scope is the precise SEM13 mu-one form with original source A point five, selected B thirteen-live, and other C point eight. The global ordinary rank interval remains18–19.
+
+The accepted all-precise-mu-one first-rank lower bound and this complete active-(2,2) obstruction leave only ordered active radical ranks (A,B)=(2,1) or(3,1) at that original C=x contraction. The [universal common-selected-H-line form](../semisimple_near5_thirteen_mu1_common_H_line_point8_form18/README.md) applies to both and forces original P5/H3/G10, beta(x)=0 and a full rank-two A_H circuit. Selected own B values remain governed by the exact inherited center-class sets {4,5,6,7,8}, {4}, or{4,5,6}; no selected lower bound eight is asserted.
+
+The [next common-H full frame](../semisimple_near5_thirteen_mu1_point8_P5H3_common_H_line_frame18/README.md) derives the exact identity a=1+dim(S|W), with S=span(full A_H). Thus active first rank two has dim(S intersect N)=1 and belongs to the840-space domain of the accepted [rank-ten restriction lemma](../semisimple_AnnS2_radical_restriction_rank10_F2/README.md); active first rank three has S intersect N=0 and consists of1792 full planes. These domain statements do not identify the two different restrictions' full images without a proof.
+
+The new [bounded first-rank-two common-H obstruction](../semisimple_near5_thirteen_mu1_point8_P5H3_first_two_obstruction18/README.md) is in clean primary curation. Its exploratory cover finds no original G10 basis surviving the actual two-block constraints and completion-live counts/basic paired floors. This is pending the complete frozen primary, ordinary replay, separate review and root gates; it is not an additional accepted leaf in this checkpoint.
+
+For first-rank-three planes,1785 have actual Ann(S) by W by V third-image rank seven and seven planes contained in the canonical D3 have rank-six images. Root's bounded seven-plane compatibility proof is separately being curated. The canonical840 rank-ten theorem does not cover those seven planes, which have explicit ordinary rank-nine restricted controls. No global tensor decomposition follows from these local controls.
+
+The other-point-at-least-nine mu-one forms, remaining zero-mu supports, actual Lean composition and production admission remain separate. No transfer to the algebraic closure is made.

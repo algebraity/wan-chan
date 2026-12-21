@@ -1,0 +1,13 @@
+# Agent4 independent review
+
+PASS for the stated binary, full ordinary at-most-eighteen-term FLAG profile `(5,6,5)` obstruction. The frozen data and primary verifier remain unchanged. This review does not read or rerun the earlier 57,071-list separator leaf.
+
+The seven-slot reduction is the previously reviewed one: K products have opposite lines alpha,gamma; R has seven nonzero B restrictions spanning three dimensions; the augmented AC span contains Alt3, has dimension five, and is rank-one spanned. The complete five-dimensional classifier gives six types with their sole all-ones relation and distinct alpha,gamma. If a sixth type were absent, four non-e groups would each require at least two R slots. With all types present their five non-e B sums agree, and a zero common sum would require ten R slots. Hence the common sum h is nonzero. These arguments allow repeated group factors, zero AC products on R, and arbitrary K aggregate coefficients.
+
+In the AB double quotient, K dies modulo alpha and the e group dies for the same reason. A non-e group of size n has one fixed binary A factor and B sum h, so its projected span is at most n−1. Every zero AC slot is retained with the conservative bound one. The total is `7−5−n_e<=2`. No claim about individual B independence or omitted zero types is needed. The projected actual alternating space has dimension three for distinct quotient lines and one for equal lines, forcing h=alpha. The BC version forces h=gamma, contradicting their distinctness. The reasoning uses common physical coordinates; it does not normalize the modes separately.
+
+`independent_audit.py` reconstructs the 651 superspaces by literal nine-bit matrix cosets modulo the alternating space, without importing the primary verifier or its six-bit quadratic-image map. It finds precisely seven rank-one-generated spaces, checks all 448 relation masks and every five-point basis, directly projects all forty-nine line pairs as bilinear forms, and independently distributes the two excess R slots to reconstruct all twenty-eight count patterns. Quotient-row lengths, bounds, independence and exact coverage are checked explicitly.
+
+Replay with `PYTHONDONTWRITEBYTECODE=1 python proofs/sl3_F_2/flag_near5_six_double_quotient18/independent_audit.py`. Data pin: `00d9d517c8058a7f98eff97da646364157927e44ce9b074a0751b0ccf5d48eb2`. Primary verifier pin: `0cf184fbe88b32c8a3bc539cd412d38a76811df12fc34f2d160b5592e2fa8113`.
+
+Formal composition remains pending. The proof uses the binary six-point classifier and binary factor uniqueness; this review supplies no extension-field classification, restriction-rank-fourteen claim, or global rank-nineteen conclusion.

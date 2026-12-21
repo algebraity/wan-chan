@@ -1,0 +1,18 @@
+{
+  "status": "FINITE_ROOT_REPLAY_RUNTIME_BUDGET_AND_CPU_EXTENSION_PASS",
+  "observed_utc": "2026-10-16T09:50:52.542269+00:00",
+  "original_source": "code/sl3_F_2/verify_sem_finite_parent_durations.py",
+  "original_sha256": "48de6d0a67e1b37e67542d61c1d9eb564773d8bd828d3c39ee51dd44b68e4497",
+  "replacement_source": "code/sl3_F_2/verify_sem_finite_parent_budget.py",
+  "replacement_sha256": "41903ecc385eff07bcf35833ae220d36e45293a46a3951e56ff8fc5be30f033d",
+  "changes": [
+    "explicitCPUparameter",
+    "explicitpergatetimeout",
+    "runtimeparametersrecorded"
+  ],
+  "mathematical_comparison_unchanged": true,
+  "frozen_sources_and_receipts_preserved": true,
+  "preceding_H4_domain_root_replay": "primary gate completed; independent subprocess was killed by subprocess.run after120seconds; root report not issued",
+  "preceding_processes_authoritatively_terminal": true,
+  "unrestricted_search_processes_untouched": true
+}

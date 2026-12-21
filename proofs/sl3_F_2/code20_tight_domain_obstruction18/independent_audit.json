@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "source_data_sha256": "d248da0c61574fea6af9a4ffc2e8f4992807b88821edceb789d733d3c553651b",
+  "independent_verifier_sha256": "5f4110611af781cb4a3498a61f19836cdeec4e916110f9b3a8a6835759801fce",
+  "independent_array_core_sha256": "e73ac42125fc56243691f6227d2fe4f1706b7f24b71c3672b3ad00c1b4ca9325",
+  "low_six_inputs": 20,
+  "regular_domains_dimension2": 16,
+  "exceptional_domains_dimension4": 2,
+  "exceptional_ordered_independent_pairs": 210,
+  "parity_pair_planes": 7,
+  "zero_wedge_pairs": 42,
+  "nonzero_wedge_pairs": 168,
+  "full_first_input_isolators": [
+    8,
+    9
+  ],
+  "regular_column_coefficient_masks_checked": 65536,
+  "diagonal_cases": 196,
+  "diagonal_case_status_counts": {
+    "ALL_ZERO": 49,
+    "INCONSISTENT": 146,
+    "NONZERO": 1
+  },
+  "epsilon_row_certificates": 17,
+  "epsilon_candidates": [
+    82262,
+    179881
+  ],
+  "same_tensor_cells": 512,
+  "same_tensor_as_code19": true,
+  "rank_two_input": 31,
+  "rank_two_contraction": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    192,
+    160,
+    96
+  ],
+  "scope": "selected high-rank4 code20, all orientations",
+  "new_necessary_constraint": "each family has some rank4 input of weight<=6",
+  "global_rank18_excluded": false,
+  "lean_composition_pending": true,
+  "solver_calls": 0,
+  "seconds": 0.050054
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASSED_NATIVE_ACTUAL_FIELD_WITNESS_CHECKS",
+  "command": [
+    "python3",
+    "proofs/T_7_2/bilateral_socle_normalization/verify_units.py"
+  ],
+  "exitcode": 0,
+  "certificate_sha256": "1d7633bfd9eaae2548f0b9471fd97bb4fca2ea7aeb9e4851e2908967632c1768",
+  "verifier_sha256": "a720e77b54b6ca7aca0ff6edff9a88bd859871c88ca6f7ab1bd1efd3c6ddfff8",
+  "counts": {
+    "unit_rows": 64,
+    "evaluation_cases": 8192,
+    "ordered_isotopy_cases": 1048576
+  },
+  "scope": "Actual saved field identities only. Kernel support, quotient normalization and exact Boolean extension require their separate formal verification."
+}

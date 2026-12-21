@@ -1,0 +1,2700 @@
+{
+  "format": "T72_RESIDUAL_CONSTANT_SLICE_EXPLICIT_ISOTOPIES_V1",
+  "field": "F2",
+  "dimension": 6,
+  "source_certificate": "proofs/T_7_2/residual_constant_slice_extraction/certificate.json",
+  "source_certificate_sha256": "c55e94f5d739515c91a95767c5133000a4b3eac82114e4e6773cdea7399b550d",
+  "tensor_definition": "[i+j=k+1] XOR bit(parameter,k)*[i=0]*[j=0]",
+  "matrix_encoding": "Six packed binary columns; bit i is row i.",
+  "transport_identity": "D_z(a,b) = transpose(C) D_rep(Aa,Ab)",
+  "representatives": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    30
+  ],
+  "groups": [
+    {
+      "representative": 0,
+      "parameters": [
+        0,
+        2,
+        32,
+        34
+      ]
+    },
+    {
+      "representative": 1,
+      "parameters": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41,
+        45,
+        49,
+        53,
+        57,
+        61
+      ]
+    },
+    {
+      "representative": 3,
+      "parameters": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27,
+        31,
+        35,
+        39,
+        43,
+        47,
+        51,
+        55,
+        59,
+        63
+      ]
+    },
+    {
+      "representative": 4,
+      "parameters": [
+        4,
+        14,
+        20,
+        62
+      ]
+    },
+    {
+      "representative": 6,
+      "parameters": [
+        6,
+        44,
+        54,
+        60
+      ]
+    },
+    {
+      "representative": 8,
+      "parameters": [
+        8,
+        10,
+        40,
+        42
+      ]
+    },
+    {
+      "representative": 12,
+      "parameters": [
+        12,
+        22,
+        28,
+        38
+      ]
+    },
+    {
+      "representative": 16,
+      "parameters": [
+        16,
+        18,
+        48,
+        50
+      ]
+    },
+    {
+      "representative": 24,
+      "parameters": [
+        24,
+        26,
+        56,
+        58
+      ]
+    },
+    {
+      "representative": 30,
+      "parameters": [
+        30,
+        36,
+        46,
+        52
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "parameter": 0,
+      "representative": 0,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 1,
+      "representative": 1,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 2,
+      "representative": 0,
+      "automorphism": 5,
+      "substitution_word": 22,
+      "frobenius_unit_word": 3,
+      "frobenius_unit_inverse_word": 127,
+      "first_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ]
+    },
+    {
+      "parameter": 3,
+      "representative": 3,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 4,
+      "representative": 4,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 5,
+      "representative": 1,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 6,
+      "representative": 6,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 7,
+      "representative": 3,
+      "automorphism": 17,
+      "substitution_word": 70,
+      "frobenius_unit_word": 43,
+      "frobenius_unit_inverse_word": 55,
+      "first_columns": [
+        35,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        43,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        62
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        59
+      ]
+    },
+    {
+      "parameter": 8,
+      "representative": 8,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 9,
+      "representative": 1,
+      "automorphism": 11,
+      "substitution_word": 46,
+      "frobenius_unit_word": 27,
+      "frobenius_unit_inverse_word": 71,
+      "first_columns": [
+        59,
+        34,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        27,
+        34,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        20,
+        57
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        20,
+        56
+      ]
+    },
+    {
+      "parameter": 10,
+      "representative": 8,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 11,
+      "representative": 3,
+      "automorphism": 11,
+      "substitution_word": 46,
+      "frobenius_unit_word": 27,
+      "frobenius_unit_inverse_word": 71,
+      "first_columns": [
+        59,
+        34,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        27,
+        34,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        20,
+        57
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        20,
+        56
+      ]
+    },
+    {
+      "parameter": 12,
+      "representative": 12,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 13,
+      "representative": 1,
+      "automorphism": 5,
+      "substitution_word": 22,
+      "frobenius_unit_word": 3,
+      "frobenius_unit_inverse_word": 127,
+      "first_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ]
+    },
+    {
+      "parameter": 14,
+      "representative": 4,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 15,
+      "representative": 3,
+      "automorphism": 21,
+      "substitution_word": 86,
+      "frobenius_unit_word": 35,
+      "frobenius_unit_inverse_word": 95,
+      "first_columns": [
+        43,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        35,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        59
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        62
+      ]
+    },
+    {
+      "parameter": 16,
+      "representative": 16,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 17,
+      "representative": 1,
+      "automorphism": 7,
+      "substitution_word": 30,
+      "frobenius_unit_word": 19,
+      "frobenius_unit_inverse_word": 47,
+      "first_columns": [
+        51,
+        2,
+        60,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        19,
+        2,
+        60,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        12,
+        21,
+        60
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        12,
+        21,
+        61
+      ]
+    },
+    {
+      "parameter": 18,
+      "representative": 16,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 19,
+      "representative": 3,
+      "automorphism": 7,
+      "substitution_word": 30,
+      "frobenius_unit_word": 19,
+      "frobenius_unit_inverse_word": 47,
+      "first_columns": [
+        51,
+        2,
+        60,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        19,
+        2,
+        60,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        12,
+        21,
+        60
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        12,
+        21,
+        61
+      ]
+    },
+    {
+      "parameter": 20,
+      "representative": 4,
+      "automorphism": 2,
+      "substitution_word": 10,
+      "frobenius_unit_word": 17,
+      "frobenius_unit_inverse_word": 17,
+      "first_columns": [
+        17,
+        42,
+        4,
+        40,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        17,
+        10,
+        4,
+        40,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        5,
+        8,
+        21,
+        34
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        5,
+        8,
+        20,
+        34
+      ]
+    },
+    {
+      "parameter": 21,
+      "representative": 1,
+      "automorphism": 2,
+      "substitution_word": 10,
+      "frobenius_unit_word": 17,
+      "frobenius_unit_inverse_word": 17,
+      "first_columns": [
+        17,
+        42,
+        4,
+        40,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        17,
+        10,
+        4,
+        40,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        5,
+        8,
+        21,
+        34
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        5,
+        8,
+        20,
+        34
+      ]
+    },
+    {
+      "parameter": 22,
+      "representative": 12,
+      "automorphism": 3,
+      "substitution_word": 14,
+      "frobenius_unit_word": 27,
+      "frobenius_unit_inverse_word": 71,
+      "first_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ]
+    },
+    {
+      "parameter": 23,
+      "representative": 3,
+      "automorphism": 9,
+      "substitution_word": 38,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        35,
+        42,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        42,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        17,
+        62
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        17,
+        58
+      ]
+    },
+    {
+      "parameter": 24,
+      "representative": 24,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 25,
+      "representative": 1,
+      "automorphism": 19,
+      "substitution_word": 78,
+      "frobenius_unit_word": 59,
+      "frobenius_unit_inverse_word": 103,
+      "first_columns": [
+        59,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        59,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        57
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        57
+      ]
+    },
+    {
+      "parameter": 26,
+      "representative": 24,
+      "automorphism": 5,
+      "substitution_word": 22,
+      "frobenius_unit_word": 3,
+      "frobenius_unit_inverse_word": 127,
+      "first_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ]
+    },
+    {
+      "parameter": 27,
+      "representative": 3,
+      "automorphism": 19,
+      "substitution_word": 78,
+      "frobenius_unit_word": 59,
+      "frobenius_unit_inverse_word": 103,
+      "first_columns": [
+        59,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        59,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        57
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        57
+      ]
+    },
+    {
+      "parameter": 28,
+      "representative": 12,
+      "automorphism": 2,
+      "substitution_word": 10,
+      "frobenius_unit_word": 17,
+      "frobenius_unit_inverse_word": 17,
+      "first_columns": [
+        17,
+        42,
+        4,
+        40,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        17,
+        10,
+        4,
+        40,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        5,
+        8,
+        21,
+        34
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        5,
+        8,
+        20,
+        34
+      ]
+    },
+    {
+      "parameter": 29,
+      "representative": 1,
+      "automorphism": 6,
+      "substitution_word": 26,
+      "frobenius_unit_word": 25,
+      "frobenius_unit_inverse_word": 89,
+      "first_columns": [
+        57,
+        42,
+        36,
+        40,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        25,
+        10,
+        36,
+        40,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        5,
+        9,
+        21,
+        39
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        5,
+        9,
+        20,
+        38
+      ]
+    },
+    {
+      "parameter": 30,
+      "representative": 30,
+      "automorphism": 0,
+      "substitution_word": 2,
+      "frobenius_unit_word": 1,
+      "frobenius_unit_inverse_word": 1,
+      "first_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "parameter": 31,
+      "representative": 3,
+      "automorphism": 13,
+      "substitution_word": 54,
+      "frobenius_unit_word": 3,
+      "frobenius_unit_inverse_word": 127,
+      "first_columns": [
+        43,
+        42,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        3,
+        42,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        17,
+        59
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        17,
+        63
+      ]
+    },
+    {
+      "parameter": 32,
+      "representative": 0,
+      "automorphism": 4,
+      "substitution_word": 18,
+      "frobenius_unit_word": 9,
+      "frobenius_unit_inverse_word": 73,
+      "first_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ]
+    },
+    {
+      "parameter": 33,
+      "representative": 1,
+      "automorphism": 15,
+      "substitution_word": 62,
+      "frobenius_unit_word": 19,
+      "frobenius_unit_inverse_word": 47,
+      "first_columns": [
+        19,
+        34,
+        60,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        19,
+        34,
+        60,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        12,
+        20,
+        61
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        12,
+        20,
+        61
+      ]
+    },
+    {
+      "parameter": 34,
+      "representative": 0,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 35,
+      "representative": 3,
+      "automorphism": 15,
+      "substitution_word": 62,
+      "frobenius_unit_word": 19,
+      "frobenius_unit_inverse_word": 47,
+      "first_columns": [
+        19,
+        34,
+        60,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        19,
+        34,
+        60,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        12,
+        20,
+        61
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        12,
+        20,
+        61
+      ]
+    },
+    {
+      "parameter": 36,
+      "representative": 30,
+      "automorphism": 3,
+      "substitution_word": 14,
+      "frobenius_unit_word": 27,
+      "frobenius_unit_inverse_word": 71,
+      "first_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ]
+    },
+    {
+      "parameter": 37,
+      "representative": 1,
+      "automorphism": 17,
+      "substitution_word": 70,
+      "frobenius_unit_word": 43,
+      "frobenius_unit_inverse_word": 55,
+      "first_columns": [
+        35,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        43,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        62
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        59
+      ]
+    },
+    {
+      "parameter": 38,
+      "representative": 12,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 39,
+      "representative": 3,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 40,
+      "representative": 8,
+      "automorphism": 4,
+      "substitution_word": 18,
+      "frobenius_unit_word": 9,
+      "frobenius_unit_inverse_word": 73,
+      "first_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ]
+    },
+    {
+      "parameter": 41,
+      "representative": 1,
+      "automorphism": 4,
+      "substitution_word": 18,
+      "frobenius_unit_word": 9,
+      "frobenius_unit_inverse_word": 73,
+      "first_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ]
+    },
+    {
+      "parameter": 42,
+      "representative": 8,
+      "automorphism": 5,
+      "substitution_word": 22,
+      "frobenius_unit_word": 3,
+      "frobenius_unit_inverse_word": 127,
+      "first_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ]
+    },
+    {
+      "parameter": 43,
+      "representative": 3,
+      "automorphism": 4,
+      "substitution_word": 18,
+      "frobenius_unit_word": 9,
+      "frobenius_unit_inverse_word": 73,
+      "first_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ]
+    },
+    {
+      "parameter": 44,
+      "representative": 6,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 45,
+      "representative": 1,
+      "automorphism": 21,
+      "substitution_word": 86,
+      "frobenius_unit_word": 35,
+      "frobenius_unit_inverse_word": 95,
+      "first_columns": [
+        43,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        35,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        59
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        62
+      ]
+    },
+    {
+      "parameter": 46,
+      "representative": 30,
+      "automorphism": 2,
+      "substitution_word": 10,
+      "frobenius_unit_word": 17,
+      "frobenius_unit_inverse_word": 17,
+      "first_columns": [
+        17,
+        42,
+        4,
+        40,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        17,
+        10,
+        4,
+        40,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        5,
+        8,
+        21,
+        34
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        5,
+        8,
+        20,
+        34
+      ]
+    },
+    {
+      "parameter": 47,
+      "representative": 3,
+      "automorphism": 5,
+      "substitution_word": 22,
+      "frobenius_unit_word": 3,
+      "frobenius_unit_inverse_word": 127,
+      "first_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ]
+    },
+    {
+      "parameter": 48,
+      "representative": 16,
+      "automorphism": 4,
+      "substitution_word": 18,
+      "frobenius_unit_word": 9,
+      "frobenius_unit_inverse_word": 73,
+      "first_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ]
+    },
+    {
+      "parameter": 49,
+      "representative": 1,
+      "automorphism": 23,
+      "substitution_word": 94,
+      "frobenius_unit_word": 51,
+      "frobenius_unit_inverse_word": 15,
+      "first_columns": [
+        19,
+        2,
+        60,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        51,
+        2,
+        60,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        12,
+        21,
+        61
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        12,
+        21,
+        60
+      ]
+    },
+    {
+      "parameter": 50,
+      "representative": 16,
+      "automorphism": 5,
+      "substitution_word": 22,
+      "frobenius_unit_word": 3,
+      "frobenius_unit_inverse_word": 127,
+      "first_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ]
+    },
+    {
+      "parameter": 51,
+      "representative": 3,
+      "automorphism": 23,
+      "substitution_word": 94,
+      "frobenius_unit_word": 51,
+      "frobenius_unit_inverse_word": 15,
+      "first_columns": [
+        19,
+        2,
+        60,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        51,
+        2,
+        60,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        12,
+        21,
+        61
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        12,
+        21,
+        60
+      ]
+    },
+    {
+      "parameter": 52,
+      "representative": 30,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 53,
+      "representative": 1,
+      "automorphism": 9,
+      "substitution_word": 38,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        35,
+        42,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        42,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        17,
+        62
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        17,
+        58
+      ]
+    },
+    {
+      "parameter": 54,
+      "representative": 6,
+      "automorphism": 2,
+      "substitution_word": 10,
+      "frobenius_unit_word": 17,
+      "frobenius_unit_inverse_word": 17,
+      "first_columns": [
+        17,
+        42,
+        4,
+        40,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        17,
+        10,
+        4,
+        40,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        5,
+        8,
+        21,
+        34
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        5,
+        8,
+        20,
+        34
+      ]
+    },
+    {
+      "parameter": 55,
+      "representative": 3,
+      "automorphism": 2,
+      "substitution_word": 10,
+      "frobenius_unit_word": 17,
+      "frobenius_unit_inverse_word": 17,
+      "first_columns": [
+        17,
+        42,
+        4,
+        40,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        17,
+        10,
+        4,
+        40,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        5,
+        8,
+        21,
+        34
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        5,
+        8,
+        20,
+        34
+      ]
+    },
+    {
+      "parameter": 56,
+      "representative": 24,
+      "automorphism": 4,
+      "substitution_word": 18,
+      "frobenius_unit_word": 9,
+      "frobenius_unit_inverse_word": 73,
+      "first_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        9,
+        2,
+        36,
+        8,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        4,
+        9,
+        16,
+        36
+      ]
+    },
+    {
+      "parameter": 57,
+      "representative": 1,
+      "automorphism": 3,
+      "substitution_word": 14,
+      "frobenius_unit_word": 27,
+      "frobenius_unit_inverse_word": 71,
+      "first_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ]
+    },
+    {
+      "parameter": 58,
+      "representative": 24,
+      "automorphism": 1,
+      "substitution_word": 6,
+      "frobenius_unit_word": 11,
+      "frobenius_unit_inverse_word": 23,
+      "first_columns": [
+        3,
+        10,
+        60,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        11,
+        10,
+        28,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        12,
+        16,
+        63
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        13,
+        16,
+        58
+      ]
+    },
+    {
+      "parameter": 59,
+      "representative": 3,
+      "automorphism": 3,
+      "substitution_word": 14,
+      "frobenius_unit_word": 27,
+      "frobenius_unit_inverse_word": 71,
+      "first_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ]
+    },
+    {
+      "parameter": 60,
+      "representative": 6,
+      "automorphism": 3,
+      "substitution_word": 14,
+      "frobenius_unit_word": 27,
+      "frobenius_unit_inverse_word": 71,
+      "first_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ]
+    },
+    {
+      "parameter": 61,
+      "representative": 1,
+      "automorphism": 13,
+      "substitution_word": 54,
+      "frobenius_unit_word": 3,
+      "frobenius_unit_inverse_word": 127,
+      "first_columns": [
+        43,
+        42,
+        28,
+        8,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        3,
+        42,
+        60,
+        8,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        5,
+        13,
+        17,
+        59
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        5,
+        12,
+        17,
+        63
+      ]
+    },
+    {
+      "parameter": 62,
+      "representative": 4,
+      "automorphism": 3,
+      "substitution_word": 14,
+      "frobenius_unit_word": 27,
+      "frobenius_unit_inverse_word": 71,
+      "first_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "first_inverse_columns": [
+        27,
+        2,
+        28,
+        40,
+        48,
+        32
+      ],
+      "third_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ],
+      "third_inverse_columns": [
+        1,
+        3,
+        4,
+        13,
+        21,
+        56
+      ]
+    },
+    {
+      "parameter": 63,
+      "representative": 3,
+      "automorphism": 6,
+      "substitution_word": 26,
+      "frobenius_unit_word": 25,
+      "frobenius_unit_inverse_word": 89,
+      "first_columns": [
+        57,
+        42,
+        36,
+        40,
+        16,
+        32
+      ],
+      "first_inverse_columns": [
+        25,
+        10,
+        36,
+        40,
+        16,
+        32
+      ],
+      "third_columns": [
+        1,
+        2,
+        5,
+        9,
+        21,
+        39
+      ],
+      "third_inverse_columns": [
+        1,
+        2,
+        5,
+        9,
+        20,
+        38
+      ]
+    }
+  ]
+}

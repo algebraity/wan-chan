@@ -1,0 +1,78 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T19:02:14.965121+00:00",
+  "stopped_utc": "2026-10-15T19:02:16.810616+00:00",
+  "elapsed_s": 1.845507,
+  "mathematical_scope_reviewed": "Precise mu1 SEM13 active opposite radical ranks(1,1) impossible for all P; complete H3/4/5 and55rank cases, oriented mu0 transfer, common beta cores with all-P cancellation; leaves Cx7 ordered ranks(1,2)/(2,1); no global rank claim",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "6595a02c0cb2576e1db6d056afceffe0ca2919c7b60fd9cfcf90975bcbff8358",
+    "verify.py": "713b1f5902c190a45a24e46d9b9a61e2667063ccc16cc595eb3a5ee3b01ca65c",
+    "independent_audit.py": "8e88e34b822f27daa4f10c139099bd6ef9c268a5d7e66f207c9754372d9ea847"
+  },
+  "primary": {
+    "status": "MU1_DOUBLE_ACTIVE_LINE_OBSTRUCTION_PASS",
+    "data_sha256": "6595a02c0cb2576e1db6d056afceffe0ca2919c7b60fd9cfcf90975bcbff8358",
+    "source_sha256": "713b1f5902c190a45a24e46d9b9a61e2667063ccc16cc595eb3a5ee3b01ca65c",
+    "physical_line_forcings": 224,
+    "physical_repetition_bounds": 224,
+    "complete_beta_zero_rank_cases": 55,
+    "only_point7_rank_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "seconds": 0.7149141759146005
+  },
+  "independent": {
+    "status": "INDEPENDENT_MU1_DOUBLE_LINE_PASS",
+    "data_sha256": "6595a02c0cb2576e1db6d056afceffe0ca2919c7b60fd9cfcf90975bcbff8358",
+    "subject_source_sha256": "713b1f5902c190a45a24e46d9b9a61e2667063ccc16cc595eb3a5ee3b01ca65c",
+    "independent_source_sha256": "8e88e34b822f27daa4f10c139099bd6ef9c268a5d7e66f207c9754372d9ea847",
+    "actual_helper_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "actual_SEM_inputs": 28,
+    "actual_line_marker_cases": 224,
+    "actual_avoiding_hyperplanes": 224,
+    "complete_H_support_cases": 13,
+    "selected_small_weight_cases": 6,
+    "oriented_mu0_relabelings": 3,
+    "complete_positive_beta_zero_rank_cases": 55,
+    "rank_case_reasons": {
+      "minimal_five_double_W_full_D_then_first_kernel_action6": 1,
+      "kernel_volume_lower": 52,
+      "Alt3_two_plane_block_requires_three_outside_terms": 1,
+      "local_H3_merge_then_exact23_times7_first_count_negative": 1
+    },
+    "all_P_weight_cancellation_checks": 1984,
+    "weighted_full_middle_coefficient_checks": 24576,
+    "all_point7_remaining_active_rank_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "subject_verifier_imported": false,
+    "subject_receipt_unchanged": true,
+    "old_static_leaf_replays_repeated": false,
+    "old_core_support_size_removal_semantically_reviewed": true,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "seconds": 0.9476321469992399
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

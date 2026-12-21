@@ -1,0 +1,87 @@
+{
+  "status": "CONDITIONAL_PENCIL_COUNTS_FORCE_ALL15_SMALL_MULTIPLICITIES_LEAN_PASS",
+  "started_utc": "2026-10-16T09:46:39.511230+00:00",
+  "stopped_utc": "2026-10-16T09:46:44.870918+00:00",
+  "elapsed_seconds": 5.3596896410454065,
+  "fresh_sources_compiled": 1,
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/NatBounds.lean": "2168664c6249d4e5ee245380dc7e3ceaba7b65573667cf91075352190564a97c"
+  },
+  "reproducer_source_hashes": {
+    "code/sl3_F_2/verify_sem12_count_bounds_lean.py": "495fb74cd9d827f7458877f80babd3e200d5fc9d4fdefa7c0d307a0910c471d8",
+    "code/sl3_F_2/generate_sem12_count_bounds_lean.py": "4c9a841a524a0c6e89b1745a11bf4575451104a1ae867f01e2963969f06fa4b3",
+    "code/sl3_F_2/verify_cartan_graph_lean.py": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c"
+  },
+  "reviewed_input_hashes": {
+    "proofs/sl3_F_2/semisimple_minimal12_rank7_count_diagnostic18/data.json": "959685faf8bc07b68ae683a45513329dddfc07777834ebfa4f433bb19c8bf7a7",
+    "proofs/sl3_F_2/pencil_capacity18/data.json": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788",
+    "proofs/sl3_F_2/minimal_restriction_live18/data.json": "d75ef3d7ddc71e3e4bb907d574323cb3b58ce861449105fe154fba7b61ed9482",
+    "proofs/sl3_F_2/flag_near5_exclusion18/data.json": "a4e1d00f8f50ad2153c04d8d8a98f7b5010d235378aa936757ec51939eb3061d",
+    "proofs/sl3_F_2/rank4_tight_frames18/frames.json": "fbae69afeda593997e169f80e08682e7b3b01ca962ab4e4030efd82003316867",
+    "proofs/sl3_F_2/semisimple_minimal12_rank7_Ulive18/data.json": "b3a89ee2088cc5652370fe6153e2b4be753a78e037eb500c18bf48982486dfca",
+    "proofs/sl3_F_2/semisimple_minimal12_rank7_selected_Ulive10_18/data.json": "01397d392775d9eca6d57136c85e3d428e092b3185f352001bd81e276172197b",
+    "proofs/sl3_F_2/sem12_three_FLAG4_obstruction18/independent_audit.py": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "proofs/sl3_F_2/semisimple_minimal12_rank7_count_diagnostic18/count.cpp": "b6e5764d2f5390b8c182f76cf3fe3b73ff60efb13e157bfad4c600027473341e"
+  },
+  "byte_checked_generated_export_hashes": {
+    "lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/NatBounds.lean": "2168664c6249d4e5ee245380dc7e3ceaba7b65573667cf91075352190564a97c"
+  },
+  "rebuilt_objects_and_logs": {
+    "lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/NatBounds.lean": {
+      "olean_path": ".work/agent3/sem12_count_bounds_fresh/lib/sl3_F_2/semisimple_minimal12_point6_count_cover18/NatBounds.olean",
+      "olean_sha256": "ea64d5cfa82916a26fcb2ffafb7d6c3f5b114dc81051979d4da06c105c698052",
+      "log_path": ".work/agent3/sem12_count_bounds_fresh/NatBounds.log",
+      "log_sha256": "cdaec9fe68921295c439e7db52ffd5644b46103e25fe384c6a6b35691237a961"
+    }
+  },
+  "qualified_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "exact_public_axiom_gates": {
+    "Sl3Rank.Sem12CountCover.pencil_counts_small": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sem12CountCover.necessary_counts_small": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "new_native_premises": 0,
+  "multiplicity_caps_by_nonzero_covector_1_to15": [
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+  ],
+  "own6_and_other6_totals_and_35_exact_pencil_inequalities_are_explicit_premises": true,
+  "point_floors_and_FLAG_five_premise_not_needed_for_caps": true,
+  "no_multiplicity_bound_assumed": true,
+  "LP_oracle_or_numerical_certificate_premise": false,
+  "conditional_bounded_composition_counts_python_calibration": [
+    483,
+    131,
+    63273
+  ],
+  "finite_composition_cover_proved_in_Lean": false,
+  "actual_decomposition_to_count_premises_proved": false,
+  "actual_count853_or268_cover_proved": false,
+  "actual_selected_profile_normalization_proved": false,
+  "actual_whole_SEM12_point6_exclusion_proved": false,
+  "solver_calls": 0,
+  "production_changed": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": false
+}

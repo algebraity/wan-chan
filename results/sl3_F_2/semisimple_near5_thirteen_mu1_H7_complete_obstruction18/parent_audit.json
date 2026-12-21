@@ -1,0 +1,59 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T16:36:53.441187+00:00",
+  "stopped_utc": "2026-10-16T16:38:50.705552+00:00",
+  "elapsed_s": 117.26436885795556,
+  "frozen_pins": {
+    "verify.py": "4a45aa5c4e5ed5e88e66ec83cb439586dcb201d0ca62f48fd68297fe2f072045",
+    "data.json": "625357c027bb374c9d45b86dcfbaa59ebb32797b8a8b2034752a670f2714b9fa",
+    "README.md": "0a842aba5f49d364f7fa5083860c2a36e8a560a045e1535da01c77c716a57341",
+    "verification.json": "3a7a61e046934b8f50a60b03f3a933b855407d7624cb3d35b206db4dbf33e538",
+    "independent_audit.py": "b7c311565e3568c3a8f0f8a7fbb8658b669e3ba5d8dda2af518bd040a8984eef",
+    "independent_audit.json": "424b187c5b4a04acdb577d7259063ce8ad2294602114df3eca000f35c9c3dc97",
+    "INDEPENDENT_REVIEW.md": "3fe55ab8381118bb234079950f2f4d5d78264318e250a00d6886dfc6d9c80123",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_WHOLE_H7_SAME_ORIGINAL_FACTOR_COMPOSITION_PASS",
+      "elapsed_s": 48.889740808168426,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "6f1ad9ef084a8d2571e28127a10d73eadae2212752b0f29915b9a626b2e83bb2"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "SEPARATE_COMPLETE_PRECISE_MU1_WHOLE_H7_SAME_ORIGINAL_FACTOR_COMPOSITION_REVIEW_PASS",
+      "elapsed_s": 68.23154971795157,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "aba3ca9250c56c463d898c689397b4b768822e9018fb4225e78f58c0361f177b"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Complete precise semisimple near-five mu-one H7/G6 original-factor branch, all original P and full lifts, with only the H>=8/G<=5 frontier; no whole mu-one, actual Lean, production or global rank claim.",
+  "finite_census": {
+    "same_H7_rank_controls": 40,
+    "exact_original_leaf_rank_pairs": 3,
+    "actual_AH4_domains": 11811,
+    "actual_B3_interface_coefficients": 1133856,
+    "actual_B2_Cartan_interface_coefficients": 864,
+    "exact_B2_C5_role_maps": 546,
+    "original_P_H7_support_maps": 53196,
+    "exact_rank_pair_leaf_role_matches": 159588,
+    "lower_H_frontier_cases": 70,
+    "actual_semisimple_centers": 28
+  },
+  "review_contribution_disclosure": "Root authored the rank-three constituent and reviewed both constituent proofs. The whole-H7 primary and separate composition implementations have distinct provenance; the separate reviewer disclosed earlier rank-two and same-H contributions. Final root replay is an additional gate and does not replace those separate constituent and composition reviews.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "whole_H7_excluded": true,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

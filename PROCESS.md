@@ -42,7 +42,7 @@ verified in Lean before being used.
 There is a list of rules that must be followed by all agents throughout the process.
 
 * Do not commit or push with `git`. Only the human user can do this.
-* Only keep the files that were stated above in parts of the directory that can be added to the `git` repository. This means keeping scratch work in `.work`, which will not be committed.
+* Write intermediate case tables, compiler logs and progress snapshots under the ignored `.work` directory. Use a scratch checkout for generators that write beside their scripts. For a public result, keep the proof and verifier accessible and archive the large generated inputs required for replay. [Verification pack guide](lean/README.md).
 * Stream all CaDiCaL proofs through verification in RAM: do not store the proofs themselves to disk and instead provide verification scripts in `code` for each proof.
 * All new rank results must be recored in the `results` directory, including the time that the search started, when it stopped, the number of variables and clauses in CDCL, the state of the verification, and local links to the in-repository location of any proofs, references, or Lean formalization code (the subdirector{y, ies} of `lean`) used in the new rank result or bound.
 * Organize each directory as follows: one subdirectory of each per algebra studied, e.g. `lean/C_6_2/...` and `results/C_6_2/...` etc. to keep things organized. All subdirectories corresponding to specific results must be placed in these algebra-specific subdirectories.

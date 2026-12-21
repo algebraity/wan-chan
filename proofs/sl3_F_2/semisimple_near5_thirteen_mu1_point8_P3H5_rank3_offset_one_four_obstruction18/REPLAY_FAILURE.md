@@ -1,0 +1,3 @@
+# Initial packet failed ordinary JSON replay
+
+The initial freeze assertions passed, but ordinary replay failed when comparing a Python dictionary with integer census keys to JSON loaded with string keys. Fresh diagnosis verifies that JSON normalization of the complete computed packet equals the complete frozen data. This initial packet is not an accepted replay certificate. Its original source, data and freeze receipt remain byte-identical. The corrected replacement is [the tight-four packet](../semisimple_near5_thirteen_mu1_point8_P3H5_rank3_offset_one_tight4_obstruction18/README.md). The exact global rank remains unresolved.

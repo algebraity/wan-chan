@@ -1,0 +1,60 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T16:23:47.395539+00:00",
+  "stopped_utc": "2026-10-16T16:24:20.247092+00:00",
+  "elapsed_s": 32.85155374906026,
+  "frozen_pins": {
+    "verify.py": "8e7006b688d589ff5ca425873b35e92eabe774894dcc2a1111a0b059746abcbe",
+    "README.md": "7ab2d126991d49576c7775145324129830000ab5ef505f33f0dfe65c91bd56a4",
+    "data.json": "61c55d6b7539eccdc15ab48911aae8213294d31a7ff0de71730962deac6b8a93",
+    "verification.json": "813eceec5e407823506790e28f224e17e5b872b093730632caa55275e89b63a1",
+    "independent_audit.py": "c03ce3823a2ddae1bf53fb56af2a571331bd8602348bb1f9ea713693cea4dbce",
+    "independent_audit.json": "e8adaf07c085ddeedce78d4284304f87ecb07d3bf4da566fd5a1f7e2ee1174ce",
+    "INDEPENDENT_REVIEW.md": "4963373668512c1082f0f63c96676e453182aa60df39147bca937e295d5b45af",
+    "SECOND_MATHEMATICAL_REVIEW.md": "ce01f4413247c8da90a1562d153bdfb51eb18331c69ed10fba756f745e2d3cf8",
+    "ORDINARY_REPLAY.md": "994ab451bb1481af2299259aaa77452c6bfa40606c85c347ca99e705d8dcc42e"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_H7_FULL_AH4_MIDDLE_RANK3_ORIGINAL_FACTOR_OBSTRUCTION_PASS",
+      "elapsed_s": 6.64674081094563,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "434fc7773753179930e14bfe5364296ec599de435b30fb5242cb221f457bf1f8"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "SEPARATE_COMPLETE_PRECISE_MU1_H7_AH4_BHW3_ORIGINAL_FACTOR_REVIEW_PASS",
+      "elapsed_s": 26.020754660945386,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "f98b5a33e1d1643900b0ddcb29c7b0101a0a63dbb336a212159e6544d9962dcb"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Complete precise binary mu1 H7/G6 fullAH4/restrictedBH3 exclusion for every original P. All dependent original G cases covered before independence is derived, all full lifts retained, 90 universal and3099 actual original-basis fullN separators; no H5/H6 count-negative input. WholeH7composition remainsseparate.",
+  "finite_census": {
+    "S4": 11811,
+    "provided_prefix_negatives": 11577,
+    "independent_common_kernel_four_minors": 134,
+    "hidden_low_J_R4_four_minors": 15,
+    "universal_fullN_negatives": 90,
+    "residual_J6": 9,
+    "six_subsets": 10692,
+    "dependent_subsets": 7593,
+    "independent_fullN_negatives": 3099,
+    "centers": 28
+  },
+  "review_contribution_disclosure": "Root authored the full mathematical proof and clean primary after exploratory finite work. Agent2 independently reviewed the original-factor proof before freezing, then wrote a self-contained packed3x3 trace/reversed-domain/low-pivot audit importing no primary geometry. It rederived the arbitrary112-variable outside identity in free characteristic-two polynomials and directly checks all positive equations on separately chosen full first lifts. Root read all complete primary specification/source/helpers and separate review/audit before this fresh replay. Earlier general same-H discussion is disclosed, with no H5/H6 tensor negative used.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "whole_H7_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

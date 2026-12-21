@@ -1,0 +1,135 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T17:39:42.344986+00:00",
+  "stopped_utc": "2026-10-15T17:40:09.652341+00:00",
+  "elapsed_s": 27.307375,
+  "mathematical_scope_reviewed": "Complete near-tight domain trees exclude24 additional balancedSEM13 selected10 profiles via12actual automorphisms, all1574nodes/112complete14way splits/1462static leaves; disjoint60prior,225profilesopen; no global rank claim",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "dffbc2a1aefc1b31ac2abb47cad46b9d5cab1b2c8ffc1f004d80fd5b2fba4aa6",
+    "verify.py": "fe678594c9178b9e996854015fcdf3aa58d033cf91f98f6474fdd04937dfc5e9",
+    "independent_audit.py": "7f19c4807a799057518838cc1f93421f9ad85d4f1cd3674789e1636894d1d4a4"
+  },
+  "primary": {
+    "status": "STATIC_COMPLETE_NEAR_DOMAIN_TREES24_PROFILES_PASS_LEAN_PENDING",
+    "geometry": {
+      "actual_tensor_coefficients": 512,
+      "actual_tight_slice_images": 15,
+      "actual_SEM_transports": 28,
+      "transport_coefficients": 14336,
+      "actual_stabilizer_maps": 12,
+      "stabilizer_tensor_cells": 6144,
+      "additional_profiles": 24
+    },
+    "representative_profiles": [
+      17,
+      20
+    ],
+    "excluded_profiles": 24,
+    "additional_frame_cases_excluded": 4032,
+    "previous_disjoint_profiles_excluded": 60,
+    "remaining_profiles_open": 225,
+    "counters": {
+      "tree_nodes": 1574,
+      "LINEAR_TARGET": 786,
+      "complete_fourteen_way_splits": 112,
+      "MINOR_CONSTANT_ONE": 676
+    },
+    "full_lifts_and_zero_products_retained": true,
+    "exact_affine_preimage_converses_retained": true,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "complete_balanced_case_excluded": false,
+    "global_rank_claim": null,
+    "data_sha256": "dffbc2a1aefc1b31ac2abb47cad46b9d5cab1b2c8ffc1f004d80fd5b2fba4aa6",
+    "verifier_sha256": "fe678594c9178b9e996854015fcdf3aa58d033cf91f98f6474fdd04937dfc5e9",
+    "certificates_sha256": "791e883c473f0bea2a0600b6d52b9f4ed56a79c1320f8092d2bdc1d0d5d937a3",
+    "seconds": 24.54329144116491
+  },
+  "independent": {
+    "status": "INDEPENDENT_COMPLETE24_NEAR_DOMAIN_STATIC_SUBCOVER_PASS",
+    "data_sha256": "dffbc2a1aefc1b31ac2abb47cad46b9d5cab1b2c8ffc1f004d80fd5b2fba4aa6",
+    "primary_source_sha256": "fe678594c9178b9e996854015fcdf3aa58d033cf91f98f6474fdd04937dfc5e9",
+    "certificates_sha256": "791e883c473f0bea2a0600b6d52b9f4ed56a79c1320f8092d2bdc1d0d5d937a3",
+    "independent_source_sha256": "7f19c4807a799057518838cc1f93421f9ad85d4f1cd3674789e1636894d1d4a4",
+    "reused_independent_full_domain_source_sha256": "968b2073affa3b101d09dc52a2a2f0eb91639cd636408a2e388b2067c1128c75",
+    "actual_SEM_normalizations": 28,
+    "SEM_normalization_tensor_cells": 14336,
+    "actual_stabilizer_maps": 12,
+    "stabilizer_tensor_cells": 6144,
+    "all309_profile_permutations": 12,
+    "transported_profiles": 24,
+    "all_outside_frames_per_profile": 168,
+    "roots": [
+      {
+        "profile": 17,
+        "regular_near_points": [
+          5,
+          6
+        ],
+        "SEM_near_points": [
+          9,
+          10,
+          13
+        ],
+        "all_zero_side_root_orientations": 4
+      },
+      {
+        "profile": 20,
+        "regular_near_points": [
+          5
+        ],
+        "SEM_near_points": [
+          9,
+          13,
+          14
+        ],
+        "all_zero_side_root_orientations": 2
+      }
+    ],
+    "complete_tree_counts": {
+      "tree_nodes": 1574,
+      "LINEAR_TARGET": 786,
+      "bounded_XOR_hints": 4184,
+      "complete_fourteen_way_splits": 112,
+      "MINOR_CONSTANT_ONE": 676,
+      "affine_preimages": 834,
+      "derived_pivot_rows_checked": 72722,
+      "all_original_affine_rows_checked": 175778,
+      "raw_rectangular_minors_rebuilt": 13758,
+      "derived_affine_minor_equations": 2722
+    },
+    "minor_round_histogram": {
+      "1": 600,
+      "3": 70,
+      "4": 6
+    },
+    "rectangular_matrix_variable_range": [
+      166,
+      467
+    ],
+    "remaining_profiles225_parity": {
+      "even": 195,
+      "odd": 30
+    },
+    "all_full_affine_preimages_have_converse": true,
+    "all_full_lifts_zeros_repeats_retained": true,
+    "Boolean_minor_scope": "F2 only",
+    "primary_files_and_receipt_unchanged": true,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "complete_balanced_case_excluded": false,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 2.607274801004678
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

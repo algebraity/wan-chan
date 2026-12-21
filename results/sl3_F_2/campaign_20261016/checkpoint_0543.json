@@ -1,0 +1,221 @@
+{
+  "observed_utc": "2026-10-16T05:43:18.717997+00:00",
+  "certified_interval": [
+    18,
+    19
+  ],
+  "exact_rank_resolved": false,
+  "independently_reviewed_new_P4H3_point_exclusions": [
+    4,
+    7,
+    8
+  ],
+  "P4H3_point6_primary_pass_independent_review_pending": false,
+  "actual_FLAG_representatives_primary_compiled": 10,
+  "actual_FLAG_representatives_fresh_root_replayed": 9,
+  "new_formal_inventories": [
+    {
+      "package": "flag_middle_ten_rep26_mode_reduction18",
+      "primary_status": "ACTUAL_REP26_ORDINARY_COMPLETION_IMPOSSIBLE_LEAN_VERIFIED",
+      "pins_checked": 1742,
+      "fresh_source_replay_pending": false
+    },
+    {
+      "package": "flag_middle_ten_rep1_mode_reduction18",
+      "primary_status": "ACTUAL_REP1_ORDINARY_COMPLETION_IMPOSSIBLE_LEAN_VERIFIED",
+      "pins_checked": 2774,
+      "fresh_source_replay_pending": false
+    },
+    {
+      "package": "flag_middle_ten_rep5_mode_reduction18",
+      "primary_status": "ACTUAL_REP5_ORDINARY_COMPLETION_IMPOSSIBLE_LEAN_VERIFIED",
+      "pins_checked": 6789,
+      "fresh_source_replay_pending": true
+    }
+  ],
+  "searches": [
+    {
+      "rank": 18,
+      "status": "RUNNING",
+      "started_utc": "2026-10-16T04:48:55.030834+00:00",
+      "observed_utc": "2026-10-16T05:43:15.734626+00:00",
+      "epoch": 18,
+      "variables": 1143112,
+      "clauses": 3186367,
+      "cnf_sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+      "controller_pid": 2473334,
+      "solver_pid": 2473431,
+      "checker_pid": 2473430,
+      "elapsed_s": 3260.6,
+      "seed": 17,
+      "new_rank_claim": null
+    },
+    {
+      "rank": 18,
+      "status": "RUNNING",
+      "started_utc": "2026-10-16T04:49:20.211627+00:00",
+      "observed_utc": "2026-10-16T05:43:14.072713+00:00",
+      "epoch": 18,
+      "variables": 1143112,
+      "clauses": 3186367,
+      "cnf_sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+      "controller_pid": 2474452,
+      "solver_pid": 2474610,
+      "checker_pid": 2474609,
+      "elapsed_s": 3233.8,
+      "seed": 18,
+      "new_rank_claim": null
+    }
+  ],
+  "active_unrestricted_searches": 2,
+  "document_links_checked": 9,
+  "production_changed": false,
+  "global_rank_claim": null,
+  "full_P4H3_analytic_exclusion": true,
+  "P4H3_Lean_pending": true,
+  "P4H3_point6_independent_and_fresh_finite_replay_pass": true,
+  "all23_new_P4H3_static_leaf_replays_pass": true,
+  "P4H3_root_master": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_obstruction18/parent_audit.json",
+  "static_leaf_batch": "results/sl3_F_2/campaign_20261016/P4H3_static_root_batch.json",
+  "actual_FLAG_complete_primary_Lean": true,
+  "actual_FLAG_complete_primary_axioms": 74,
+  "actual_FLAG_new_fresh_leaf_replays_pending": true,
+  "holder_retention": "results/sl3_F_2/campaign_20261016/holder_retention_current.json",
+  "original_RAM_holders_currently_alive": 4,
+  "original_RAM_holders_missing": 9,
+  "latest_capture": "results/sl3_F_2/campaign_20261016/capture_observation_0523.json",
+  "process_file": "/hdd/math/wan-chan-ranks/PROCESS.md",
+  "process_requested_path_missing": "/hdd/math/wan-chan/PROCESS.md",
+  "semisimple_near5_thirteen_mu1_P3H4_G_kernel_domains18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_G_kernel_domains18/parent_audit.json",
+    "elapsed_s": 7.810892,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_mu1_P3H4_G_rank7_18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_G_rank7_18/parent_audit.json",
+    "elapsed_s": 0.332045,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_zero_mu_point10_G_middle_pair_transfer18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_G_middle_pair_transfer18/parent_audit.json",
+    "elapsed_s": 10.136157,
+    "global_rank_claim": null
+  },
+  "necessary_profile_query": {
+    "status": "UNKNOWN_TIMEOUT",
+    "status_file": "results/sl3_F_2/factor_profile_no5_live14_query18/first180_20261016/status.json",
+    "variables": 1160923,
+    "clauses": 3166483,
+    "negative_certificate": false,
+    "positive_tensor_witness": false
+  },
+  "cached_no5_live14_bridge_root": {
+    "path": "results/sl3_F_2/flag_no5_live14_capacity18/parent_audit.json",
+    "status": "UNCONDITIONAL_NO_FLAG_FIVE_AND_FLAG_LIVE14_MODEL_EXACT_FULL_CNF_LEAN_PASS",
+    "axioms": 127,
+    "new_native": 0,
+    "production_admitted": false,
+    "raw_only_variant_in_preparation": false
+  },
+  "semisimple_near5_thirteen_mu1_P3H4_kernel_IH_form18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_kernel_IH_form18/parent_audit.json",
+    "elapsed_s": 1.383753,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_mu1_P3H4_G_P5_group_form18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_G_P5_group_form18/parent_audit.json",
+    "elapsed_s": 9.539766,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18/parent_audit.json",
+    "elapsed_s": 0.939854,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_mu1_P3H4_zero_P_kernel_line18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_zero_P_kernel_line18/parent_audit.json",
+    "elapsed_s": 0.431915,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_zero_mu_point10_middle_rank2_first_rank3_18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_middle_rank2_first_rank3_18/parent_audit.json",
+    "elapsed_s": 1.032137,
+    "global_rank_claim": null
+  },
+  "P3H4_nonzeroP_two_L_frame_cases_excluded": 1728,
+  "P3H4_remaining_original_frame_kernel_cases": 2208,
+  "P3H4_all_remaining_IH_first_rank": 7,
+  "P3H4_all_remaining_unique_actual_rank4_IH_kernel_point": true,
+  "P3H4_complete_exclusion": false,
+  "raw_no5_live14_bridge_root": {
+    "path": "results/sl3_F_2/flag_no5_live14_fresh_capacity18/parent_audit.json",
+    "status": "UNCONDITIONAL_RAW_ONLY_NO_FLAG_FIVE_AND_FLAG_LIVE14_MODEL_EXACT_FULL_CNF_LEAN_PASS",
+    "axioms": 127,
+    "new_native": 0,
+    "production_admitted": false,
+    "sealed_RAM_packet": "results/sl3_F_2/flag_no5_live14_fresh_capacity18/packet_holder.json",
+    "admission_readiness": "results/sl3_F_2/flag_no5_live14_fresh_capacity18/admission_readiness.json",
+    "pending_actual_gates": [
+      "rep5 fresh actual audit",
+      "composition importing three independently rebuilt leaf libraries"
+    ]
+  },
+  "previous_goal_turn_classification": "progress",
+  "current_goal_turn_progress": "Verified five further root primary/peer analytic replays, wrote and audited fail-closed RAM packet admission utility, froze two new Cartan results and the complete remaining offset-one frontier; exact rank not resolved.",
+  "semisimple_near5_thirteen_mu1_P3H4_P5_common_point_ranks18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_P5_common_point_ranks18/parent_audit.json",
+    "elapsed_s": 0.978705,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_mu1_P3H4_offset_one_tight4_obstruction18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_one_tight4_obstruction18/parent_audit.json",
+    "elapsed_s": 0.93706,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_mu1_P3H4_sem_point5_obstruction18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_sem_point5_obstruction18/parent_audit.json",
+    "elapsed_s": 6.352501,
+    "global_rank_claim": null
+  },
+  "semisimple_Cartan_cross_kernel_effective_residual_F2": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_Cartan_cross_kernel_effective_residual_F2/parent_audit.json",
+    "elapsed_s": 1.276827,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_zero_mu_point10_C_zero_Cartan_transfer18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_C_zero_Cartan_transfer18/parent_audit.json",
+    "elapsed_s": 0.896171,
+    "global_rank_claim": null
+  },
+  "P3H4_offset_one_nonzero_P_strata_excluded": true,
+  "P3H4_offset_one_SEM_commonpoint_weight5_excluded": true,
+  "P3H4_remaining_offset_one_necessary_form": {
+    "old_G_kernel_P_word": 0,
+    "t_type": "SEM",
+    "A_t": 4,
+    "c_t": 1,
+    "d_t": 1,
+    "both_B_C_live_on_Wt": 13,
+    "complete_frontier_composition_independent_review_pending": true,
+    "proof": "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_one_frontier18/README.md"
+  },
+  "P3H4_offset_zero_high_point_new_primary": {
+    "proof": "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_high_point_obstruction18/README.md",
+    "independent_review_pending": true,
+    "global_rank_claim": null
+  },
+  "new_sealed_packet_RAM_holders_alive": 1
+}

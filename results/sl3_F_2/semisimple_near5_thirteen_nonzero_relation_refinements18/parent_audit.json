@@ -1,0 +1,81 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T17:27:15.788748+00:00",
+  "stopped_utc": "2026-10-15T17:27:16.460835+00:00",
+  "elapsed_s": 0.672107,
+  "mathematical_scope_reviewed": "Full nonzero-relation inside spans7/8/8, defects2\u20134 and support at least3; mu-one opposite6 support splits2+4 or3+3 with complementary full N-blocks and positive matrix controls; no branch/global exclusion beyond displayed reductions",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "849d51bd0d340850e8a3424f32ce26584c448018f248af87f22b5d184a8c5861",
+    "verify.py": "6b63e2261aaf0c04f87b8a291a85e5f3895de40603702bc48411ccc603ea8317",
+    "independent_audit.py": "fcf3d74857766f39482c9e85de5108a03dc6e90c838c6f7d1ecd46d613edf49d"
+  },
+  "primary": {
+    "status": "SEM13_NONZERO_RELATION_FULL_SPANS_DEFECT_LOWER2_AND_MU1_POINT6_SPLITS_PASS",
+    "data_sha256": "849d51bd0d340850e8a3424f32ce26584c448018f248af87f22b5d184a8c5861",
+    "source_sha256": "6b63e2261aaf0c04f87b8a291a85e5f3895de40603702bc48411ccc603ea8317",
+    "actual_SEM_unique_radicals": 28,
+    "full_J_spans": [
+      7,
+      8,
+      8
+    ],
+    "full_defect_rank_lower": 2,
+    "inside_relation_weight_lower": 3,
+    "mu1_point6_remaining_splits": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "partial_matrix_positive_controls": 4,
+    "whole_mu1_branch_excluded": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 0.06535614398308098
+  },
+  "independent": {
+    "status": "INDEPENDENT_SEM13_NONZERO_RELATION_REFINEMENTS_PASS",
+    "data_sha256": "849d51bd0d340850e8a3424f32ce26584c448018f248af87f22b5d184a8c5861",
+    "primary_source_sha256": "6b63e2261aaf0c04f87b8a291a85e5f3895de40603702bc48411ccc603ea8317",
+    "independent_source_sha256": "fcf3d74857766f39482c9e85de5108a03dc6e90c838c6f7d1ecd46d613edf49d",
+    "actual_slices": 255,
+    "SEM_unique_radical_checks": 7140,
+    "formal_full13_absorptions": 8191,
+    "complementary_first_support_cases": 6,
+    "small_relation_rank_bounds": 3,
+    "remaining_mu1_point6_splits": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "full_partial_matrix_controls": 4,
+    "optimality_used_only_for_P_weight_lower2_in_point6": true,
+    "all_original_factors_lifts_zeros_retained": true,
+    "primary_files_and_receipt_unchanged": true,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "whole_mu1_branch_excluded": false,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 0.4844250420574099
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

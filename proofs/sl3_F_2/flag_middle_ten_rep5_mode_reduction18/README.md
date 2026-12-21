@@ -1,0 +1,7 @@
+# Actual representative 5: primary kernel composition
+
+This directory records the actual-factor formal export of the independently reviewed [representative-five obstruction](../flag_middle_ten_six_line_obstruction18/README.md). The sole-premise actual theorem and exact public alias have compiled; matching Lean verification.json records the frozen source inventory. Independent parent fresh-source replay remains separate, and no global no-FLAG-five or production conclusion follows from this case alone.
+
+The extraction retains all seven coordinates of both thirteen-slot opposite families. Tight slices supply full radical annihilators, and three actual FLAG-six slices supply independent complete seven-line choices in each opposite mode. The exact 343 choices reduce to 91 point/live failures, four one-mode coefficient separators and 248 retained modes. The latter still contain all original 6,356 matrix-positive ordered pairs and their 846 canonical ordinary-product certificates. Every simultaneous map reindexes whole terms and optionally exchanges the two opposite families.
+
+The original coefficient source vector is constructed from the ordinary factors. Each polynomial step is a necessary source-equation XOR and a necessary rank-one minor identity, with explicit binary square reduction. No arbitrary matrices are assumed to be products, and no Gaussian converse, solver outcome, new native axiom or production change is used. The inherited actual-four/standard-three axiom gate has passed at the final public theorem.

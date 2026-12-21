@@ -1,0 +1,64 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T15:22:19.290739+00:00",
+  "stopped_utc": "2026-10-16T15:22:49.014058+00:00",
+  "elapsed_s": 29.723319600103423,
+  "frozen_pins": {
+    "verify.py": "c448997e751c85685dd048b0af40b777a00ee8197a340d968390103aa6c60e83",
+    "data.json": "64eee880491d3ff2dde4028d69b96bc53b4827ddbd6482b928e3f9454d9ecb24",
+    "README.md": "8ab3d1a665c304288a922a6cb21438ce078ef1663b254a92d299f59f83d64919",
+    "independent_audit.py": "ba34988ef99a337c37d289a882618a95860803cfc3b55861c6f4a9334c7f9c2d",
+    "independent_audit.json": "002de7aa9b357f2664e21cfa3488d5b208afac4fbc83da4e74863887cc2e6063",
+    "geometry.py": "9757fcc3cfd178a0bfee72e68b2f03d04a0585596aea9da5741c03fc33af7937",
+    "original_basis_cover.cpp": "1622f3e3c9614ed06fb2faad52feee9e3957323edc1e02b6b29f347d559928db",
+    "input_pins.json": "fd71509ea2893f2bd02035318476b55ec55be4cd9deba8a79960072a469a5520",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "verification.json": "3ce40b7b9347a5662f676ca991d9790c853e69040b46394b25bc614dae3d2bbd",
+    "INDEPENDENT_REVIEW.md": "822f27d577da83f9270911847e890d5d5a2f20a258aae31789954610527915e7",
+    "independent_geometry.py": "202c12aaaf38c5a5fef6184dc190785d452b943d577b321225d1872cd354da90",
+    "independent_basis_cover.cpp": "758360f2aa9d7d35c94b93e31564ecadad63cf93f4be64e16a4916bbc5a085ab"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_H6_FULL_AH4_J7_ORIGINAL_FACTOR_OBSTRUCTION_PASS",
+      "elapsed_s": 12.16836037603207,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "ca2a91d8b637452a67f309ef97b8be646dbe51429c9f71cb562d08c9cbdc0c31"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "SEPARATE_COMPLETE_PRECISE_MU1_H6_FULL_AH4_J7_ORIGINAL_FACTOR_REVIEW_PASS",
+      "elapsed_s": 17.467216349905357,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "95a1507aa05bea9d70a135d71b2657de6d1802483f633580a861043a0a4a5892"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Precise mu-one H6/G7 with full original AH rank4 and actual AnnS_W_V third-image dimension7 is impossible, every original outside kernel support P; lower-image H6 and dependent provided-product cases remain separate.",
+  "finite_census": {
+    "all_S4": 11811,
+    "actual_J7": 9990,
+    "positive_proper_span_J7": 9351,
+    "generated_J7": 639,
+    "uniform_fullN": 58,
+    "all_seven_subsets": 4804464,
+    "dependent_subsets": 3892989,
+    "positive_fullN_bases": 910071,
+    "remaining_W_basis_controls": 1404,
+    "all_middle_plane_obstructions": 49140,
+    "centers": 28
+  },
+  "review_contribution_disclosure": "Root authored the complete original-factor proof and clean implementations; Agent2 independently checked the shared middle-plane necessity. Agent4 separately rebuilt all actual domains with explicit matrix trace, changed physical coordinates and rank-one orders, low-pivot independent basis cover, full original readouts, all sequential controls and middle-plane certificates. Prior reviewer contribution to the general shared-H capacity idea is disclosed. Root read the full new peer report, audit and helper sources before this final replay. No H4/H5 negative is transported to H6.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

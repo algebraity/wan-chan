@@ -1,0 +1,80 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T18:40:03.177701+00:00",
+  "stopped_utc": "2026-10-16T18:40:07.945500+00:00",
+  "elapsed_s": 4.767811207100749,
+  "frozen_pins": {
+    "README.md": "67d38ddbd59ccba87473ae74670f695738f76f5fda53667c02993eb1aa01eba0",
+    "verify.py": "2fd5f68ca3926c4022d5075ec55f8dca36a945edd76056a5b83f5abedb2bb891",
+    "data.json": "e0b368310ab50ea98c6d8cf034241d38f442b8caa4290674a6fadb0208ac0248",
+    "verification.json": "6747b8d638627180c71f56bf261d829da7ec6746a955284d2157940d5bd317df",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "835cb43c2de83b3612e9b17871b79b1faae8ae0d67108737c56bf4b99368b848",
+    "independent_audit.py": "3750ad759caf515360ad4d5526152f16e169ffc0bb7da61da11c16ff0970d46e",
+    "independent_geometry.py": "58cfba30786bf17e566070c538d5c0657db0d8ae420c60ae760f153feb8bf205",
+    "independent_verification.json": "8f251e4cf327f018e89460bc7b8c1b8d085af94bb3f59e8245ddf3ec959d0d19",
+    "INDEPENDENT_REVIEW.md": "3f2bfac302a7212e954bfbbd3bd570d3c6b97f06ac921bba0da07e3a7b23084b",
+    "root_replay_protocol.py": "1018987d331d4a8b575fde3f189130cbe93e4c3943102e3bd8179d0e89440afe",
+    "ROOT_PROTOCOL_READ_ONLY_REVIEW.json": "b17039c314b245476b3cfb45163dc848023a12dfb209d2950fe50d3f82385d0d"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "COMPLETE_SAME_ORIGINAL_H10_J3_TWO_LEAF_PHYSICAL_COMPOSITION_PASS",
+      "elapsed_s": 1.8988941449206322,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "1b178dcd741c9edd996ac0bc427bff5ab51f119f692d6262567564bb9fca4a09"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "INDEPENDENT_COMPLETE_SAME_ORIGINAL_H10_J3_PHYSICAL_TWO_LEAF_COMPOSITION_PASS",
+      "elapsed_s": 2.8615321998950094,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "875334cb00ba24d5aa7a18f2b1123ff03368f29258678ad515524b809a03b2c9"
+    }
+  ],
+  "root_replay_helper_sha256": "1018987d331d4a8b575fde3f189130cbe93e4c3943102e3bd8179d0e89440afe",
+  "peer_receipt_filename": "independent_verification.json",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Complete binary precise original I5/H10/G3 J3 exclusion with full AH rank6, BH_Wx rank4 and every BH_Wx nonzero. Exact same S6/E/Q original-role partition36=27mixed+9regular and1008=756+252physicalplanes. All31 outsideP/all6familyroles retained; J2, J4prefix, wholeH10/wholemu1/global remain separate.",
+  "finite_census": {
+    "immutable_leaf_dependency_files": 24,
+    "canonical_S6_domains": 127,
+    "canonical_J3": 36,
+    "canonical_mixed": 27,
+    "canonical_regular_regular": 9,
+    "source_normalizations": 28,
+    "physical_J3_planes": 1008,
+    "physical_mixed": 756,
+    "physical_regular_regular": 252,
+    "original_nonempty_circuit_words": 31,
+    "whole_original_family_role_permutations": 6,
+    "full_tensor_transport_coefficients": 14336,
+    "full_covector_pairings": 57344,
+    "whole_mode_symmetry_coefficients": 3072,
+    "negative_leaf_verifier_calls": 0
+  },
+  "scope_flags": {
+    "complete_precise_H10_J3_excluded": true,
+    "J2_excluded": false,
+    "J4_prefix_reproved": false,
+    "whole_H10_excluded": false,
+    "whole_mu1_excluded": false,
+    "no_selected_own_point_floor_inferred": true
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "complete_precise_H10_J3_excluded": true,
+  "J2_excluded": false,
+  "J4_prefix_reproved": false,
+  "whole_H10_excluded": false,
+  "whole_mu1_excluded": false,
+  "no_selected_own_point_floor_inferred": true
+}

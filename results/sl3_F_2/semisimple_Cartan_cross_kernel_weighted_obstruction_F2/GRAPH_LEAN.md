@@ -1,0 +1,7 @@
+# Standalone Cartan graph-image bound: Lean verification
+
+For every arbitrary full-rank three-by-three binary matrix, its six off-diagonal graph coordinate outputs span dimension at least three. They cannot all lie in any subspace of dimension at most two. The exact weighted-coordinate product identity, including either single zero-weight case, also passes.
+
+Fresh verification ran from 2026-10-16T05:09:05.063283+00:00 to 2026-10-16T05:10:14.480185+00:00 (69.416900 seconds), checked all 512 binary matrices and all eight inputs, and independently calibrated all 168 invertible maps against the reviewed analytic coordinate order. Every public theorem has exactly the standard three axioms, with no new native premise. [The primary receipt](graph_primary_verification.json) and [semantic bridge](../../../proofs/sl3_F_2/semisimple_Cartan_cross_kernel_weighted_obstruction_F2/GRAPH_LEAN_SEMANTICS.md) record the exact scope and source pins.
+
+This is a standalone formal foundation. The physical sl3 quotient-axis identification, independent physical cross images and complete original-factor code contradiction still need Lean composition. The isolated graph statement also has a [general-field analytic proof](../../../proofs/sl3_F_2/semisimple_Cartan_cross_kernel_weighted_obstruction_F2/UNIVERSAL_GRAPH_OBSERVATION.md); that general-field proof has not been formalized. No production formula, search state or global tensor-rank bound changed.

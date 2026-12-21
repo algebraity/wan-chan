@@ -1,0 +1,63 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T17:26:42.590731+00:00",
+  "stopped_utc": "2026-10-16T17:26:55.494169+00:00",
+  "elapsed_s": 12.903435654938221,
+  "frozen_pins": {
+    "verify.py": "37df212ca2f3f276627aa188c26999796f5b0ef304a06c55ddcdc3ddf7062d51",
+    "README.md": "2c40af3397275ac23bf4438074dfe36c51884bc71777c32eb4aaa06c35792be9",
+    "data.json": "6c61e92e0730e9d62f11ad4f670e17debe2197aee0b7ffb12ece61a05d56d19c",
+    "verification.json": "ff23c82b58cbf7b2807f36571a03a18266db87b4ed900f4b7d54685a36a667e0",
+    "independent_audit.py": "271ee403bb5ed45e6e006497fe9e023295fcb18c525e9a6727fdf8857ba05cfc",
+    "independent_audit.json": "9d91aea888d10a83898da5c5adc71b3e8eabbe7ea901d43d5fcfdf7df7e38262",
+    "INDEPENDENT_REVIEW.md": "162cdfd2af59008fdfc5536fe513a7f540aafad88b176052966ff094e25987cc",
+    "SECOND_MATHEMATICAL_REVIEW.md": "aa5be023cc9778a8cbfa16c1459fcc37c195fd7997480630f9605ee719fed7a1",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "f36e8129e391c2e3a0c76766dbe3871b2909f5c47ca2c12ba929a0aff5ce8106"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "PRECISE_H9_FULL_AH_RANK5_ALL_ORIGINAL_LIFTS_PARITY_OBSTRUCTION_PASS",
+      "elapsed_s": 7.434258471010253,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "7c842082136097da0d85e5fac3de64719e49ea07b3539a8d7a385cada55fbdaf"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "SEPARATE_PRECISE_H9_FULL_AH_RANK5_ALL_ORIGINAL_LIFTS_PARITY_OBSTRUCTION_REVIEW_PASS",
+      "elapsed_s": 5.4102226491086185,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "511966caf9fcf993489a6c1fafb112756a2fb9bfd5f30cd99e1c0cfe35c0e18f"
+    }
+  ],
+  "root_replay_helper_sha256": "339a5ba49223a2970b8f2a4b65ce6ae96dc45b83d6fd421640e8ab39bd7b67d3",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Precise ordinary binary H9/G4 mu1 original frame with full AH rank5, all H middle ranks, all31P, zero/repeated projected products and all full original lifts. Includes exactly matched completed five-all-x-active parity applications.",
+  "finite_census": {
+    "S5_domains": 2667,
+    "provided_rank_lower_exceeds4": 2601,
+    "full_CG_kernel_controls": 66,
+    "universal_fullN_positive_controls": 41,
+    "J4_domains": 18,
+    "J4_subsets": 630,
+    "J4_unique_full_readouts": 378,
+    "exact_original_parity_applications": 7,
+    "original_support_maps": 22165
+  },
+  "scope_flags": {
+    "scoped_H9_full_AH_rank5_excluded": true,
+    "whole_H9_excluded": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "scoped_H9_full_AH_rank5_excluded": true,
+  "whole_H9_excluded": false
+}

@@ -1,0 +1,246 @@
+{
+  "status": "REJECTED_RESOURCE_FAILURES_ONLY_SEPARATE_RETRY_RECEIPTS_REQUIRED",
+  "sampled_utc": "2026-10-16T15:09:33.953059+00:00",
+  "records": {
+    "lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_7_22.lean": {
+      "olean_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/lib/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_7_22.olean",
+      "log_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/MultiRoundMinor4_7_22.log",
+      "log_sha256": "1dc2be8035d7b665f0c6d290f9e3db69e34f76f54137c29aa923d147dcfb1eec",
+      "elapsed_seconds": 336.1115308648441,
+      "cpu": 29,
+      "returncode": 1,
+      "exact_public_axiom_gates": {
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_22_good": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_22_ordinary_impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_22_literalSourceRows_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_22_literalSourceRhs_eq": [
+          "propext"
+        ]
+      },
+      "failure_excerpt": "/hdd/math/sl3_tensor_rank/lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_7_22.lean:604:105: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:\n\n  (kernel) excessive memory consumption detected\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_22_good' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_22_ordinary_impossible' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_22_literalSourceRows_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_22_literalSourceRhs_eq' depends on axioms: [propext]\n",
+      "family": "genuine2240",
+      "source_sha256": "2ff33a9073609f995ff4e86420c407424a57e9f4b5b5557863f61036e289a265",
+      "olean_present": false
+    },
+    "lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_10_24.lean": {
+      "olean_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/lib/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_10_24.olean",
+      "log_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/MultiRoundMinor4_10_24.log",
+      "log_sha256": "273d3e8ba6999c66c4e32354305db2177fd5ccda712684e12dfd6824f0d61327",
+      "elapsed_seconds": 357.0406336658634,
+      "cpu": 51,
+      "returncode": 1,
+      "exact_public_axiom_gates": {
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_10_24_good": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_10_24_ordinary_impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_10_24_literalSourceRows_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_10_24_literalSourceRhs_eq": [
+          "propext"
+        ]
+      },
+      "failure_excerpt": "/hdd/math/sl3_tensor_rank/lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_10_24.lean:592:105: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:\n\n  (kernel) excessive memory consumption detected\n/hdd/math/sl3_tensor_rank/lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_10_24.lean:604:107: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:\n\n  (kernel) excessive memory consumption detected\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_10_24_good' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_10_24_ordinary_impossible' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_10_24_literalSourceRows_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_10_24_literalSourceRhs_eq' depends on axioms: [propext]\n",
+      "family": "genuine2240",
+      "source_sha256": "b29682e01eab403634021d5d30e25bffd5d8c7dfa1ea621cc441fc4377c6e28c",
+      "olean_present": false
+    },
+    "lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_7_10.lean": {
+      "olean_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/lib/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_7_10.olean",
+      "log_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/MultiRoundMinor4_7_10.log",
+      "log_sha256": "e72bccc7278d8a72bee28cb2f403696308d4996c92d6b3a9875ebfc70f5506ee",
+      "elapsed_seconds": 316.3003042549826,
+      "cpu": 58,
+      "returncode": 1,
+      "exact_public_axiom_gates": {
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_10_good": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_10_ordinary_impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_10_literalSourceRows_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_10_literalSourceRhs_eq": [
+          "propext"
+        ]
+      },
+      "failure_excerpt": "/hdd/math/sl3_tensor_rank/lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_7_10.lean:604:105: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:\n\n  (kernel) excessive memory consumption detected\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_10_good' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_10_ordinary_impossible' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_10_literalSourceRows_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_10_literalSourceRhs_eq' depends on axioms: [propext]\n",
+      "family": "genuine2240",
+      "source_sha256": "daadbac1d232a91d59ea11c317da45797cb5fc5d1269f894307425681331d39d",
+      "olean_present": false
+    },
+    "lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_7_15.lean": {
+      "olean_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/lib/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_7_15.olean",
+      "log_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/MultiRoundMinor4_7_15.log",
+      "log_sha256": "c769a3f9dc94d1f73559f35ce9fec3b5044bae144c6992126166451a5b96bcf5",
+      "elapsed_seconds": 331.44377552182414,
+      "cpu": 31,
+      "returncode": 1,
+      "exact_public_axiom_gates": {
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_15_good": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_15_ordinary_impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_15_literalSourceRows_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_15_literalSourceRhs_eq": [
+          "propext"
+        ]
+      },
+      "failure_excerpt": "/hdd/math/sl3_tensor_rank/lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor4_7_15.lean:571:105: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:\n\n  (kernel) excessive memory consumption detected\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_15_good' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_15_ordinary_impossible' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_15_literalSourceRows_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_4_7_15_literalSourceRhs_eq' depends on axioms: [propext]\n",
+      "family": "genuine2240",
+      "source_sha256": "6b4d4a9d0f3e2906d8d03e8f5bab7c3687f922c43466605c43adf71d3b17bf06",
+      "olean_present": false
+    },
+    "lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor0_17_22.lean": {
+      "olean_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/lib/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor0_17_22.olean",
+      "log_path": ".work/agent3/sem12_genuine2240_eight_worker_continue/MultiRoundMinor0_17_22.log",
+      "log_sha256": "3c32741eea6f4fb328a4235a034e39d87076ca37f575d31e48aa715905997947",
+      "elapsed_seconds": 348.015959297074,
+      "cpu": 50,
+      "returncode": 1,
+      "exact_public_axiom_gates": {
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_0_17_22_good": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_0_17_22_ordinary_impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_0_17_22_literalSourceRows_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_0_17_22_literalSourceRhs_eq": [
+          "propext"
+        ]
+      },
+      "failure_excerpt": "/hdd/math/sl3_tensor_rank/lean/sl3_F_2/semisimple_minimal12_point6_multi_round_direct_stage_targets18/MultiRoundMinor0_17_22.lean:454:105: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:\n\n  (kernel) excessive memory consumption detected\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_0_17_22_good' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_0_17_22_ordinary_impossible' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_0_17_22_literalSourceRows_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.multiRoundMinor_0_17_22_literalSourceRhs_eq' depends on axioms: [propext]\n",
+      "family": "genuine2240",
+      "source_sha256": "3faa773906d6e0b7f4c930797d901268221728be4269ed38feddba5bb7a6ed45",
+      "olean_present": false
+    },
+    "lean/sl3_F_2/semisimple_minimal12_point6_augmented_direct_stage_targets18/AugmentedMinor33_10_10.lean": {
+      "olean_path": ".work/agent3/sem12_all_augmented_direct_fresh2/lib/sl3_F_2/semisimple_minimal12_point6_augmented_direct_stage_targets18/AugmentedMinor33_10_10.olean",
+      "log_path": ".work/agent3/sem12_all_augmented_direct_fresh2/AugmentedMinor33_10_10.log",
+      "log_sha256": "e31a2749457780a8b04517ed279c13a746c3f744d8c5b4e90717ac883128c0a2",
+      "elapsed_seconds": 199.78080081287771,
+      "cpu": 56,
+      "returncode": 1,
+      "exact_public_axiom_gates": {
+        "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_10_good": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_10_ordinary_impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_10_literalSourceRows_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_10_literalSourceRhs_eq": [
+          "propext"
+        ]
+      },
+      "failure_excerpt": "/hdd/math/sl3_tensor_rank/lean/sl3_F_2/semisimple_minimal12_point6_augmented_direct_stage_targets18/AugmentedMinor33_10_10.lean:43:105: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:\n\n  (kernel) excessive memory consumption detected\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_10_good' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_10_ordinary_impossible' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_10_literalSourceRows_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_10_literalSourceRhs_eq' depends on axioms: [propext]\n",
+      "family": "augmented384",
+      "source_sha256": "8029852bc989640e30d873a917b1f1ccfd6fb7a8f171360ec7a7bb5352e33e3a",
+      "olean_present": false
+    },
+    "lean/sl3_F_2/semisimple_minimal12_point6_augmented_direct_stage_targets18/AugmentedMinor33_10_15.lean": {
+      "olean_path": ".work/agent3/sem12_all_augmented_direct_fresh2/lib/sl3_F_2/semisimple_minimal12_point6_augmented_direct_stage_targets18/AugmentedMinor33_10_15.olean",
+      "log_path": ".work/agent3/sem12_all_augmented_direct_fresh2/AugmentedMinor33_10_15.log",
+      "log_sha256": "2136e049b99e6b2a762de9970721d257215bdc71b414ab6dda010fae22093f1f",
+      "elapsed_seconds": 133.72078779502772,
+      "cpu": 55,
+      "returncode": 1,
+      "exact_public_axiom_gates": {
+        "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_15_good": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_15_ordinary_impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_15_literalSourceRows_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_15_literalSourceRhs_eq": [
+          "propext"
+        ]
+      },
+      "failure_excerpt": "/hdd/math/sl3_tensor_rank/lean/sl3_F_2/semisimple_minimal12_point6_augmented_direct_stage_targets18/AugmentedMinor33_10_15.lean:43:105: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:\n\n  (kernel) excessive memory consumption detected\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_15_good' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_15_ordinary_impossible' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_15_literalSourceRows_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_33_10_15_literalSourceRhs_eq' depends on axioms: [propext]\n",
+      "family": "augmented384",
+      "source_sha256": "656e062cd418e4cd9fbe34f9ec666ebbbb8ffe5a316eeef103ca45df0aa313b1",
+      "olean_present": false
+    }
+  },
+  "accepted_proof_claim": false,
+  "production_changed": false
+}

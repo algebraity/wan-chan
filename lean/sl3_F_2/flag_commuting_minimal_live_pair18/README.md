@@ -1,0 +1,7 @@
+# Actual commuting FLAG minimum-live pair obstruction
+
+`FlagMinimalPair.two_minima_impossible` proves for any actual ordinary F2 decomposition with at most eighteen terms and any distinct physical FLAGs x,y with y in W_x: the same second family cannot be thirteen-live on both radicals. Tensor permutations give the first/third versions. `second_pair_live_fourteen` exposes the positive disjunction. No supplied frame, radical-intersection dimension, point catalogue, nonzero/distinct-factor or minimum-six premise remains.
+
+Both minima force opposite point weights five. The actual common-frame restriction is uniform at the commuting second input. If one, its two five-slot supports coincide and the selected family vanishes at the nonzero sum input, contradicting conciseness. If zero, the supports are disjoint. The middle family vanishes at x on both five-slot blocks, hence has weight at most eight. The newly proved lower-ten actual profile contradicts this. At-most-eighteen is reduced to exact eighteen by the existing shared-five/minimum-live argument.
+
+The theorem quantifies over arbitrary specified commuting physical FLAGs rather than relying on an external forty-two-pair table. Pair enumeration for a prospective packet must be audited separately. The exact actual axiom set is the inherited four; no native premise is added. See verification and its fresh-source replay. This preserves the single thirteen-live escape and makes no universal fourteen-live or global rank-nineteen claim.

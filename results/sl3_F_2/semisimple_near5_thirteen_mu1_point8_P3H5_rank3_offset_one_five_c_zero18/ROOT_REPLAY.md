@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The complete written necessity argument, primary checker, separate independent checker and independent semantic review were read and reviewed. Fresh primary and independent replays pass. All frozen mathematical data, sources and receipt bytes are preserved. This is an analytic and finite-certificate result; actual full Lean composition and production admission remain pending. The global certified ordinary tensor-rank interval remains **18–19**.
+
+Full original P3/H5 rank-three offset-one A(t)=5 branch with semisimple t and c(t)=0; includes both near-tight orientations, original zero-product slots and exact h8 transfer. FLAG t excluded only by separately verified no-FLAG-five theorem.
+
+The replay began at 2026-10-16T06:41:01.011281+00:00 and finished at 2026-10-16T06:41:04.681055+00:00, taking 3.669792 seconds. No solver was called; variable and clause counts do not apply. This result was not added to either production search and does not determine global rank or rank over the algebraic closure.
+
+See the [complete proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_offset_one_five_c_zero18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_offset_one_five_c_zero18/INDEPENDENT_REVIEW.md), [primary checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_offset_one_five_c_zero18/verify.py), [independent checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_offset_one_five_c_zero18/independent_audit.py), and [root machine receipt](parent_audit.json). The [replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py) authenticates all subject pins and compares the frozen receipts apart from timing.

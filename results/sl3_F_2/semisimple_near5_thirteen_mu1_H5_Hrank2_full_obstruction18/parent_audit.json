@@ -1,0 +1,58 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T14:44:23.620794+00:00",
+  "stopped_utc": "2026-10-16T14:44:47.750891+00:00",
+  "elapsed_s": 24.13010056805797,
+  "frozen_pins": {
+    "verify.py": "de5820186f94c1d6438080f619a44c9a34a6f5f3a11e48b9b2dc8c99000cfae2",
+    "data.json": "22bc05a1c5a4765f07122c497101801850542f77c6acde796e228e29043f1a59",
+    "README.md": "f663af513d0bbcc3a50627e13badaf70d07152ca0ab3629e2db9715a13b498e8",
+    "independent_audit.py": "10841101fb54b9ba42926f86b30af66535e771ddb6c3d051d6e4c969d74da015",
+    "independent_audit.json": "75840b918ad9f74d7999b49040e9351a58dd956ef6c60c2f115b52d968b5285d",
+    "verification.json": "6a88c6b26392962749a7e70b5e06b2c2bd6f46a69486d70efe72acd0797a615b",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_REVIEW.md": "ef62553eddebcabe6dcfe7fdda97d096c43ba89acd90fb8bf4598ca2289f5a14"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_H5_FULL_AH_RANK2_ORIGINAL_FACTOR_OBSTRUCTION_PASS",
+      "elapsed_s": 11.465655765961856,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "a5241dfad3a050caec984f87adb702d53e91fbb68ec4326d1071fa78db875bef"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "SEPARATE_COMPLETE_PRECISE_MU1_H5_FULL_AH_RANK2_ORIGINAL_FACTOR_REVIEW_PASS",
+      "elapsed_s": 12.64527515694499,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "d77401cb660169600a9094379dbab5767c22ba6f31d1ce6d35502648d20cb72b"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Complete precise mu1 H5/G8 full original AHrank2 impossibility for everyP:35 actual firstline cases plus840+1785 unconditional restriction rank10 and7 unconditional rank9 cases.",
+  "finite_census": {
+    "all_S2": 2667,
+    "firstline": 35,
+    "line_rank10": 840,
+    "nonD_rank10": 1785,
+    "D_rank9": 7,
+    "actual_coefficients": 421120,
+    "originalPcircuits": 31,
+    "oddPtuples": 59048,
+    "originalHsupportmaps": 39897,
+    "centers": 28
+  },
+  "review_contribution_disclosure": "Agent2 supplied the complete primary proof and implementation. Agent4 separately reviewed the mathematics and rebuilt the finite physical-domain, coefficient, circuit, support and transport cover. Root read the complete primary and separate specifications, sources and literal helpers before final replay; only the seven-D2 unconditional rank-nine sublemma is used, with no H3/H4 count-specific negative transfer.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

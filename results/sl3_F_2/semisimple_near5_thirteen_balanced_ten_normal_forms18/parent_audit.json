@@ -1,0 +1,59 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T16:38:27.019225+00:00",
+  "stopped_utc": "2026-10-15T16:39:11.291785+00:00",
+  "elapsed_s": 44.272567,
+  "mathematical_scope_reviewed": "Complete full outside14bit frame parameterization at balancedSEM13, formal unreduced diagonal independent of frame and a, both REGpair insidecounts>=9 at selectedweight10; branch remains open.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "c256879e382fc70242e52741e416f65147050a0ce5bf1d74b18c66eaed45032c",
+    "verify.py": "03f90aec8a5c16c4da45723cc16ec2b555f8b06087394d726d56f59df3ecc482",
+    "independent_audit.py": "cbea4a2ee57b62519eab0ae1665fe3e7a92796fc75ab3c89d33efd291f9146c9"
+  },
+  "primary": {
+    "status": "BALANCED_SEM13_FULL_OUTSIDE_FRAME_AND_K10_INSIDE9_PASS",
+    "data_sha256": "c256879e382fc70242e52741e416f65147050a0ce5bf1d74b18c66eaed45032c",
+    "source_sha256": "03f90aec8a5c16c4da45723cc16ec2b555f8b06087394d726d56f59df3ecc482",
+    "actual_SEM_inputs": 28,
+    "fiveframes_per_input": 168,
+    "full_binary_frame_records": 4704,
+    "independent_full_a_d_parameter_bits": 14,
+    "full_tensor_affine_controls": 498624,
+    "complete_eight_slot_masks": 1287,
+    "inside_REG_pair_lower": 9,
+    "formal_Z_squares_reduced": false,
+    "whole_k10_excluded": false,
+    "solver_calls": 0,
+    "seconds": 20.631313073914498
+  },
+  "independent": {
+    "status": "INDEPENDENT_BALANCED_SEM13_FULL_OUTSIDE_AFFINE_PREIMAGE_FORMAL_SQUARES_AND_REG_INSIDE9_PASS",
+    "data_sha256": "c256879e382fc70242e52741e416f65147050a0ce5bf1d74b18c66eaed45032c",
+    "primary_source_sha256": "03f90aec8a5c16c4da45723cc16ec2b555f8b06087394d726d56f59df3ecc482",
+    "independent_source_sha256": "cbea4a2ee57b62519eab0ae1665fe3e7a92796fc75ab3c89d33efd291f9146c9",
+    "actual_SEM_inputs": 28,
+    "all_binary_five_frames": 4704,
+    "independent_full512_origin_unit_controls": 70560,
+    "formal_square_positions_checked": 37632,
+    "complete_selected_eight_supports": 1287,
+    "complete_seven_supports": 1716,
+    "outside_full_free_bits": 14,
+    "inside_REG_lower": 9,
+    "formal_squares_reduced": false,
+    "primary_normal_roundtrip_pass": true,
+    "primary_receipt_unchanged": true,
+    "whole_balanced_k10_excluded": false,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 23.527505435980856
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

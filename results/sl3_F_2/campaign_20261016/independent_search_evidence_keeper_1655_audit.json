@@ -1,0 +1,549 @@
+{
+  "status": "INDEPENDENT_SUPPLEMENTARY_SEEDS23_24_AND_KEEPER_METADATA_ONLY_PASS",
+  "observed_utc": "2026-10-16T17:02:15.116756+00:00",
+  "audit_source_sha256": "a08db96a47ed74a96ee8682ce1327a42a60eae058a9bc3f9afbcfc3f9d592d05",
+  "authenticated_source_and_metadata_pins": {
+    "results/sl3_F_2/campaign_20261016/search_evidence_keeper_launch_1655.json": "4fe37759ed0b7f0b58dd30cc9e7ce5691d11a4408171203b852947707e6f02ef",
+    "results/sl3_F_2/campaign_20261016/live_seed23_24_authenticated_baseline_20261016.json": "d980f640a0c6515fce7f5c3c3683e605c352c3f98ad0b3c8ef6a746e25c78b99",
+    "results/sl3_F_2/campaign_20261016/terminal_seed21_22_metadata_20261016.json": "f8e3b5540d8ccb8ff4fee0fcdcf80493179a79c559a736b81ee2861e7e7454bf",
+    ".work/sl3_F_2/admitted_tau18.json": "40b4d3219fdb435531641f5e96db7571697c56f263719572fa928223ae68703b",
+    ".work/sl3_F_2/launch_retained_epoch21_next_20261016.py": "3b716d7e8e13706e31f6cfa9dcfb708aa630b7e5b2613dc0a09528ba9773975e",
+    "code/sl3_F_2/retain_search_memfds_next.py": "fbaffab712f440729268f280a2c31d2d5269d9e87005c9d58845a0194bd6f0c1",
+    "code/sl3_F_2/audit_seed21_22_terminal_metadata_20261016.py": "a6e3b2f1bbf6214760465d8586d95ab21572e4eba98c7ca40d4b29b302b9047b",
+    "code/sl3_F_2/audit_retained_full_search.py": "010bd3404f7541174b6d765f31491058c01fec83accda5ff1334a6f9bb0edd98",
+    "results/sl3_F_2/tensor_cnf_tau/rank18_seed21_retained_20261016_1252/status.json": "3ebcbe14d2cf18eb2a508e04150393f1aa12926771808d8812ce58cabd8ad6c2",
+    "results/sl3_F_2/tensor_cnf_tau/rank18_seed21_retained_20261016_1252/events.jsonl": "6ab6905cf534eacefaefaa53860fb1c2610ce747ec18a6450496ebe09bd9a948",
+    "results/sl3_F_2/tensor_cnf_tau/rank18_seed22_retained_20261016_1252/status.json": "a17216f10467f41b9b43912d931f958a14cbad5337e6d6c48a67078618282537",
+    "results/sl3_F_2/tensor_cnf_tau/rank18_seed22_retained_20261016_1252/events.jsonl": "e74ddacb4e9a58013e452ebc6d81c55e71d049b9cc99acbd7ddb225243452308",
+    "results/sl3_F_2/campaign_20261016/search_evidence_keeper_launch.json": "c617d631fad1bf39084999b1c271ac4039cc9d60fad94cad319a0db557f32d14",
+    "results/sl3_F_2/campaign_20261016/search_evidence_keeper_launch_0853.json": "c70df4435954920af24091b7c70b7efe693147c0cb09380dcb25980bde12cffb",
+    "results/sl3_F_2/campaign_20261016/search_evidence_keeper_launch_1254.json": "eca694a623cbddd6121237480776e339cc3f13d7b2c09dfc94656a180e54b931",
+    "results/sl3_F_2/tensor_cnf_tau/rank18_seed23_retained_20261016_1655/launch.json": "52e04a9a843b3a37158bb970056d11ec8732e55cd800e261bb35b5a1f15ebdcd",
+    "code/sl3_F_2/tensor_rank_search_cached_ram.py": "fec0791a23eaae604f45d4625c701d208eff13e355a8c32ce8fb05af2b006295",
+    "code/sl3_F_2/tensor_rank_search_cached.py": "f398b59418a7e402ae11a7e4ac7aba0ba3feffa5857e25f69e08dfe09bdbc296",
+    "code/sl3_F_2/live_proof_ram.py": "71d9ad5d1e3e20c1f9f1570963f575c339de0bedc0cad8e17e29644279c27559",
+    "code/sl3_F_2/verified_packet_dependencies.py": "5ee804e95d321ede6e4d5fd3853b42b05e915facd11e3a7a6009f90122b93c40",
+    "code/sl3_F_2/check_positive_lrat.cpp": "5d329027ee08e8827698f3495d7f6787e4034bd46bd05f128604482d5f99137b",
+    "results/sl3_F_2/tensor_cnf_tau/rank18_seed24_retained_20261016_1655/launch.json": "af71f859ca5eb5da9c2ad5e469ed13fa8ad8edf99e488c6400ade6c58b6eeab5"
+  },
+  "old_seed21_22_original_processes": [
+    {
+      "seed": 21,
+      "role": "controller_pid",
+      "expected": {
+        "pid": 3940504,
+        "start_ticks": 194714358
+      },
+      "original_identity_exited": true,
+      "current": null
+    },
+    {
+      "seed": 21,
+      "role": "solver_pid",
+      "expected": {
+        "pid": 3940559,
+        "start_ticks": 194714587
+      },
+      "original_identity_exited": true,
+      "current": null
+    },
+    {
+      "seed": 21,
+      "role": "checker_pid",
+      "expected": {
+        "pid": 3940558,
+        "start_ticks": 194714587
+      },
+      "original_identity_exited": true,
+      "current": null
+    },
+    {
+      "seed": 22,
+      "role": "controller_pid",
+      "expected": {
+        "pid": 3941815,
+        "start_ticks": 194716818
+      },
+      "original_identity_exited": true,
+      "current": null
+    },
+    {
+      "seed": 22,
+      "role": "solver_pid",
+      "expected": {
+        "pid": 3941923,
+        "start_ticks": 194717040
+      },
+      "original_identity_exited": true,
+      "current": null
+    },
+    {
+      "seed": 22,
+      "role": "checker_pid",
+      "expected": {
+        "pid": 3941922,
+        "start_ticks": 194717040
+      },
+      "original_identity_exited": true,
+      "current": null
+    }
+  ],
+  "old_seed21_22_status": "UNKNOWN_TIMEOUT",
+  "all3_older_evidence_keepers": [
+    {
+      "process": {
+        "pid": 3058159,
+        "start_ticks": 192950819,
+        "state": "S"
+      },
+      "release_marker_absent": true,
+      "retained_descriptors": [
+        {
+          "role": "compressed_proof",
+          "device": 1,
+          "inode": 733828,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "authenticated_axioms",
+          "device": 1,
+          "inode": 733829,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "solver_log",
+          "device": 1,
+          "inode": 733830,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "checker_log",
+          "device": 1,
+          "inode": 733831,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "compressed_proof",
+          "device": 1,
+          "inode": 61158,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "authenticated_axioms",
+          "device": 1,
+          "inode": 61159,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "solver_log",
+          "device": 1,
+          "inode": 61160,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "checker_log",
+          "device": 1,
+          "inode": 61161,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        }
+      ]
+    },
+    {
+      "process": {
+        "pid": 3211092,
+        "start_ticks": 193278489,
+        "state": "S"
+      },
+      "release_marker_absent": true,
+      "retained_descriptors": [
+        {
+          "role": "compressed_proof",
+          "device": 1,
+          "inode": 757869,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "authenticated_axioms",
+          "device": 1,
+          "inode": 757870,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "solver_log",
+          "device": 1,
+          "inode": 757871,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "checker_log",
+          "device": 1,
+          "inode": 757872,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "compressed_proof",
+          "device": 1,
+          "inode": 726983,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "authenticated_axioms",
+          "device": 1,
+          "inode": 726984,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "solver_log",
+          "device": 1,
+          "inode": 726985,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "checker_log",
+          "device": 1,
+          "inode": 726986,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        }
+      ]
+    },
+    {
+      "process": {
+        "pid": 3946349,
+        "start_ticks": 194724950,
+        "state": "S"
+      },
+      "release_marker_absent": true,
+      "retained_descriptors": [
+        {
+          "role": "compressed_proof",
+          "device": 1,
+          "inode": 778340,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "authenticated_axioms",
+          "device": 1,
+          "inode": 778341,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "solver_log",
+          "device": 1,
+          "inode": 778342,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "checker_log",
+          "device": 1,
+          "inode": 778343,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "compressed_proof",
+          "device": 1,
+          "inode": 755061,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "authenticated_axioms",
+          "device": 1,
+          "inode": 755062,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "solver_log",
+          "device": 1,
+          "inode": 755063,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        },
+        {
+          "role": "checker_log",
+          "device": 1,
+          "inode": 755064,
+          "read_only": true,
+          "position": 0,
+          "original_inode_retained": true
+        }
+      ]
+    }
+  ],
+  "all3_admitted_guard_RAM_holders": [
+    {
+      "process": {
+        "pid": 2606401,
+        "start_ticks": 192008523,
+        "state": "S"
+      },
+      "descriptor": 3,
+      "device": 1,
+      "inode": 595727,
+      "bytes": 2033342,
+      "anonymous_ram_reference_present": true
+    },
+    {
+      "process": {
+        "pid": 3019015,
+        "start_ticks": 192857810,
+        "state": "S"
+      },
+      "descriptor": 3,
+      "device": 1,
+      "inode": 734792,
+      "bytes": 3183840,
+      "anonymous_ram_reference_present": true
+    },
+    {
+      "process": {
+        "pid": 298599,
+        "start_ticks": 195804443,
+        "state": "S"
+      },
+      "descriptor": 3,
+      "device": 1,
+      "inode": 755932,
+      "bytes": 2697710,
+      "anonymous_ram_reference_present": true
+    }
+  ],
+  "new_keeper_process": {
+    "pid": 476313,
+    "start_ticks": 196194329
+  },
+  "new_keeper_unchanged_source_sha256": "fbaffab712f440729268f280a2c31d2d5269d9e87005c9d58845a0194bd6f0c1",
+  "keeper_command": [
+    "python",
+    "-B",
+    "code/sl3_F_2/retain_search_memfds_next.py",
+    "--baseline",
+    "results/sl3_F_2/campaign_20261016/live_seed23_24_authenticated_baseline_20261016.json",
+    "--out",
+    "results/sl3_F_2/campaign_20261016/search_evidence_keeper_launch_1655.json",
+    "--status",
+    "results/sl3_F_2/campaign_20261016/search_evidence_keeper_status_1655.json",
+    "--release",
+    ".work/sl3_F_2/release_search_evidence_keeper_20261016_1655",
+    "--seeds",
+    "23",
+    "24"
+  ],
+  "searches": [
+    {
+      "seed": 23,
+      "observed_status_utc": "2026-10-16T17:02:14.554836+00:00",
+      "status": "RUNNING",
+      "epoch": 21,
+      "original_processes": {
+        "controller_pid": {
+          "pid": 465796,
+          "start_ticks": 196172282,
+          "state": "S",
+          "command": [
+            "python",
+            "-B",
+            ".work/sl3_F_2/launch_retained_epoch21_next_20261016.py",
+            "--seed",
+            "23"
+          ]
+        },
+        "solver_pid": {
+          "pid": 466088,
+          "start_ticks": 196172577,
+          "state": "R",
+          "command": [
+            "/hdd/math/sl3_tensor_rank/code/search/build/live_cadical",
+            "8",
+            "23"
+          ]
+        },
+        "checker_pid": {
+          "pid": 466087,
+          "start_ticks": 196172577,
+          "state": "S",
+          "command": [
+            "/hdd/math/sl3_tensor_rank/code/search/build/live_rup_check",
+            "/proc/self/fd/11"
+          ]
+        }
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "device": 1,
+          "inode": 769406,
+          "bytes_at_launch": 42266996,
+          "bytes_observed": 142722660,
+          "read_only": true,
+          "keeper_position": 0,
+          "unchanged_original_inode": true
+        },
+        "authenticated_axioms": {
+          "device": 1,
+          "inode": 769407,
+          "bytes_at_launch": 78040933,
+          "bytes_observed": 78040933,
+          "read_only": true,
+          "keeper_position": 0,
+          "unchanged_original_inode": true
+        },
+        "solver_log": {
+          "device": 1,
+          "inode": 769408,
+          "bytes_at_launch": 1735,
+          "bytes_observed": 2597,
+          "read_only": true,
+          "keeper_position": 0,
+          "unchanged_original_inode": true
+        },
+        "checker_log": {
+          "device": 1,
+          "inode": 769409,
+          "bytes_at_launch": 0,
+          "bytes_observed": 0,
+          "read_only": true,
+          "keeper_position": 0,
+          "unchanged_original_inode": true
+        }
+      }
+    },
+    {
+      "seed": 24,
+      "observed_status_utc": "2026-10-16T17:02:13.188907+00:00",
+      "status": "RUNNING",
+      "epoch": 21,
+      "original_processes": {
+        "controller_pid": {
+          "pid": 466638,
+          "start_ticks": 196173881,
+          "state": "S",
+          "command": [
+            "python",
+            "-B",
+            ".work/sl3_F_2/launch_retained_epoch21_next_20261016.py",
+            "--seed",
+            "24"
+          ]
+        },
+        "solver_pid": {
+          "pid": 466753,
+          "start_ticks": 196174107,
+          "state": "R",
+          "command": [
+            "/hdd/math/sl3_tensor_rank/code/search/build/live_cadical",
+            "8",
+            "24"
+          ]
+        },
+        "checker_pid": {
+          "pid": 466752,
+          "start_ticks": 196174107,
+          "state": "S",
+          "command": [
+            "/hdd/math/sl3_tensor_rank/code/search/build/live_rup_check",
+            "/proc/self/fd/11"
+          ]
+        }
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "device": 1,
+          "inode": 757263,
+          "bytes_at_launch": 79456594,
+          "bytes_observed": 141077397,
+          "read_only": true,
+          "keeper_position": 0,
+          "unchanged_original_inode": true
+        },
+        "authenticated_axioms": {
+          "device": 1,
+          "inode": 757264,
+          "bytes_at_launch": 78040933,
+          "bytes_observed": 78040933,
+          "read_only": true,
+          "keeper_position": 0,
+          "unchanged_original_inode": true
+        },
+        "solver_log": {
+          "device": 1,
+          "inode": 757265,
+          "bytes_at_launch": 1670,
+          "bytes_observed": 2524,
+          "read_only": true,
+          "keeper_position": 0,
+          "unchanged_original_inode": true
+        },
+        "checker_log": {
+          "device": 1,
+          "inode": 757266,
+          "bytes_at_launch": 0,
+          "bytes_observed": 0,
+          "read_only": true,
+          "keeper_position": 0,
+          "unchanged_original_inode": true
+        }
+      }
+    }
+  ],
+  "current_manifest_sha256": "40b4d3219fdb435531641f5e96db7571697c56f263719572fa928223ae68703b",
+  "epoch": 21,
+  "variables": 1282879,
+  "clauses": 3513931,
+  "formula_sha256_inherited_from_authenticated_baseline": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+  "full_formula_or_axioms_not_rehashed_by_this_metadata_audit": true,
+  "all8_new_retained_descriptors_read_only_and_position_zero": true,
+  "distinct_new_strict_executable_paths_and_unchanged_cached_driver_sources": true,
+  "fresh_supplementary_searches_not_restarts_of_old_original_identities": true,
+  "no_proof_axiom_clause_or_solver_checker_log_body_opened_read_hashed_copied_or_written": true,
+  "no_compile_process_signal_command_restart_release_or_descriptor_mutation": true,
+  "terminal_UNSAT_proof_validation_performed": false,
+  "global_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "seconds": 0.15137117286212742
+}

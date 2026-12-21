@@ -1,0 +1,45 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T18:02:51.108099+00:00",
+  "stopped_utc": "2026-10-15T18:03:00.025829+00:00",
+  "elapsed_s": 8.917737,
+  "mathematical_scope_reviewed": "Zero-mu weight11 activeA rank2 necessary Cartan4/5 pair, exact fullCG image and conditional transfer to mu-one; all168ordered physical pairs and70markers, no complete weight11 exclusion/global bound",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "7498ea1270178266fc823544d5acfd149907add010333c5c85db667113dd6db0",
+    "verify.py": "db341ff90dbdc8253cfdbf8c786b5ee8451fc97782ec1131a74d484fe2660ce6",
+    "independent_audit.py": "d0fdee902c8713dac45f9b6911f1a92bcc56fa5051e260adb16386516ba28b81"
+  },
+  "primary": {
+    "status": "ZERO_MU_H11_RANK2_CARTAN4_5_AND_CONDITIONAL_MU1_TRANSFER_PASS",
+    "data_sha256": "7498ea1270178266fc823544d5acfd149907add010333c5c85db667113dd6db0",
+    "source_sha256": "db341ff90dbdc8253cfdbf8c786b5ee8451fc97782ec1131a74d484fe2660ce6",
+    "ordered_actual_Cartan_pairs": 168,
+    "paired_support_cases": 2,
+    "outside_marker_cases_if_cu_one": 70,
+    "whole_h11_excluded": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 0.26400723098777235
+  },
+  "independent": {
+    "status": "INDEPENDENT_H11_RANK2_CARTAN_FORM_PASS",
+    "data_sha256": "7498ea1270178266fc823544d5acfd149907add010333c5c85db667113dd6db0",
+    "primary_source_sha256": "db341ff90dbdc8253cfdbf8c786b5ee8451fc97782ec1131a74d484fe2660ce6",
+    "audit_source_sha256": "d0fdee902c8713dac45f9b6911f1a92bcc56fa5051e260adb16386516ba28b81",
+    "complete_ordered_Cartan_pairs": 168,
+    "physical_output_checks": 1344,
+    "paired_support_cases": 2,
+    "outside_kernel_markers": 70,
+    "full_factor_and_conditional_transfer_proof_reviewed": true,
+    "whole_h11_excluded": false,
+    "seconds": 8.54489285312593
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

@@ -1,0 +1,99 @@
+{
+  "status": "INDEPENDENT_AND_ROOT_COMMUTING_NO5_CACHED_COUNTER_PACKET_PASS",
+  "started_utc": "2026-10-15T14:51:42.398789+00:00",
+  "stopped_utc": "2026-10-15T14:51:43.401058+00:00",
+  "elapsed_s": 1.002288,
+  "independent": {
+    "status": "INDEPENDENT_COMMUTING_FLAG_NO5_POSITIVE_CACHED_COUNTER_PACKET_PASS",
+    "source_sha256": "6f0ea4c3bbe7a5363f9e4c4c418e818cc7f1e8b9dcb9c4b86511f23b4566dcde",
+    "packet_sha256": "2e2058756a27fd482a120ce7c0b5fc69e22c17639594af3d211ef2e9b86dbe3d",
+    "audit_source_sha256": "5e896911dbb302b8bc71b2981c9623305961e9155605acd23849f9fb49b68e12",
+    "stage17_independent_audit_sha256": "f21cc42bf300a23673046ea60ae2b8bc2f279dba8901af776969453e69258ffb",
+    "stage17_packet_sha256": "bd730420adf7b1ed232aebfebd669ba2b5e9828cb13aa6a381955d9b55a3cb6a",
+    "mathematical_dependency_data_sha256": "c2dc05f8471262def6e3e195e4729bf5ccaf33d6c0f017191aef1bb675b5630d",
+    "actual_FLAG_inputs": 21,
+    "complete_commuting_actual_pairs": 42,
+    "mode_pair_instances": 378,
+    "new_variables": 0,
+    "new_clauses": 378,
+    "positive_cached_counter_literals": true,
+    "exact_stage17_allocation_bound": 1143112,
+    "weight_guard_truth_cases": 361,
+    "controls": [
+      {
+        "selected_mode": 0,
+        "example": "single trigger",
+        "positive_expected": true,
+        "stage17_clauses_checked": 85527,
+        "new_pair_guards_checked": 378,
+        "failed_pair_guards": [],
+        "actual_tensor_witness_claim": false
+      },
+      {
+        "selected_mode": 0,
+        "example": "commuting double trigger",
+        "positive_expected": false,
+        "stage17_clauses_checked": 85527,
+        "new_pair_guards_checked": 378,
+        "failed_pair_guards": [
+          0
+        ],
+        "actual_tensor_witness_claim": false
+      },
+      {
+        "selected_mode": 1,
+        "example": "single trigger",
+        "positive_expected": true,
+        "stage17_clauses_checked": 85527,
+        "new_pair_guards_checked": 378,
+        "failed_pair_guards": [],
+        "actual_tensor_witness_claim": false
+      },
+      {
+        "selected_mode": 1,
+        "example": "commuting double trigger",
+        "positive_expected": false,
+        "stage17_clauses_checked": 85527,
+        "new_pair_guards_checked": 378,
+        "failed_pair_guards": [
+          4
+        ],
+        "actual_tensor_witness_claim": false
+      },
+      {
+        "selected_mode": 2,
+        "example": "single trigger",
+        "positive_expected": true,
+        "stage17_clauses_checked": 85527,
+        "new_pair_guards_checked": 378,
+        "failed_pair_guards": [],
+        "actual_tensor_witness_claim": false
+      },
+      {
+        "selected_mode": 2,
+        "example": "commuting double trigger",
+        "positive_expected": false,
+        "stage17_clauses_checked": 85527,
+        "new_pair_guards_checked": 378,
+        "failed_pair_guards": [
+          8
+        ],
+        "actual_tensor_witness_claim": false
+      }
+    ],
+    "intended_control_clause_checks": 515430,
+    "all_full_factor_bits_remain_free": true,
+    "actual_tensor_witness_claim": false,
+    "negative_intended_controls_not_CNF_UNSAT_claim": true,
+    "solver_calls": 0,
+    "production_admitted": false,
+    "full_CNF_Lean_bridge_pending": true,
+    "global_rank_claim": null,
+    "seconds": 0.9199906920548528
+  },
+  "cached_point_counter_semantics_read_and_reviewed": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "frozen_independent_receipt_preserved": true,
+  "parent_auditor_sha256": "93ac316812918ffc0cc7014a422da384fa253faa8448d01a622cc2506e22a39e"
+}

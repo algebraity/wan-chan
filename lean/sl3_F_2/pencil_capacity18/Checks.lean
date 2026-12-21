@@ -1,0 +1,50 @@
+import sl3_F_2.pencil_capacity18.Check00
+import sl3_F_2.pencil_capacity18.Check01
+import sl3_F_2.pencil_capacity18.Check02
+import sl3_F_2.pencil_capacity18.Check03
+import sl3_F_2.pencil_capacity18.Check04
+import sl3_F_2.pencil_capacity18.Check05
+import sl3_F_2.pencil_capacity18.Check06
+import sl3_F_2.pencil_capacity18.Check07
+import sl3_F_2.pencil_capacity18.Check08
+import sl3_F_2.pencil_capacity18.Check09
+import sl3_F_2.pencil_capacity18.Check10
+import sl3_F_2.pencil_capacity18.Check11
+import sl3_F_2.pencil_capacity18.Check12
+import sl3_F_2.pencil_capacity18.Check13
+import sl3_F_2.pencil_capacity18.Check14
+import sl3_F_2.pencil_capacity18.Check15
+import sl3_F_2.pencil_capacity18.Check16
+import sl3_F_2.pencil_capacity18.Check17
+import sl3_F_2.pencil_capacity18.Check18
+import sl3_F_2.pencil_capacity18.Check19
+import sl3_F_2.pencil_capacity18.Check20
+import sl3_F_2.pencil_capacity18.Check21
+import sl3_F_2.pencil_capacity18.Check22
+import sl3_F_2.pencil_capacity18.Check23
+import sl3_F_2.pencil_capacity18.Check24
+import sl3_F_2.pencil_capacity18.Check25
+import sl3_F_2.pencil_capacity18.Check26
+import sl3_F_2.pencil_capacity18.Check27
+import sl3_F_2.pencil_capacity18.Check28
+import sl3_F_2.pencil_capacity18.Check29
+import sl3_F_2.pencil_capacity18.Check30
+import sl3_F_2.pencil_capacity18.Check31
+import sl3_F_2.pencil_capacity18.Check32
+import sl3_F_2.pencil_capacity18.Check33
+import sl3_F_2.pencil_capacity18.Check34
+import sl3_F_2.pencil_capacity18.Check35
+import sl3_F_2.pencil_capacity18.Check36
+import sl3_F_2.pencil_capacity18.Check37
+import sl3_F_2.pencil_capacity18.Check38
+import sl3_F_2.pencil_capacity18.Check39
+import sl3_F_2.pencil_capacity18.Check40
+import sl3_F_2.pencil_capacity18.Check41
+import sl3_F_2.pencil_capacity18.Check42
+namespace Sl3Rank.Sat.SharedCounters
+set_option maxRecDepth 100000
+theorem pencils18_ready : pencils18.all PencilRec.ready = true := by
+  simp only [pencils18,List.all_flatten,List.all_cons,List.all_nil,pencil_chunk_0_checked,pencil_chunk_1_checked,pencil_chunk_2_checked,pencil_chunk_3_checked,pencil_chunk_4_checked,pencil_chunk_5_checked,pencil_chunk_6_checked,pencil_chunk_7_checked,pencil_chunk_8_checked,pencil_chunk_9_checked,pencil_chunk_10_checked,pencil_chunk_11_checked,pencil_chunk_12_checked,pencil_chunk_13_checked,pencil_chunk_14_checked,pencil_chunk_15_checked,pencil_chunk_16_checked,pencil_chunk_17_checked,pencil_chunk_18_checked,pencil_chunk_19_checked,pencil_chunk_20_checked,pencil_chunk_21_checked,pencil_chunk_22_checked,pencil_chunk_23_checked,pencil_chunk_24_checked,pencil_chunk_25_checked,pencil_chunk_26_checked,pencil_chunk_27_checked,pencil_chunk_28_checked,pencil_chunk_29_checked,pencil_chunk_30_checked,pencil_chunk_31_checked,pencil_chunk_32_checked,pencil_chunk_33_checked,pencil_chunk_34_checked,pencil_chunk_35_checked,pencil_chunk_36_checked,pencil_chunk_37_checked,pencil_chunk_38_checked,pencil_chunk_39_checked,pencil_chunk_40_checked,pencil_chunk_41_checked,pencil_chunk_42_checked,Bool.true_and]
+
+end Sl3Rank.Sat.SharedCounters
+#print axioms Sl3Rank.Sat.SharedCounters.pencils18_ready

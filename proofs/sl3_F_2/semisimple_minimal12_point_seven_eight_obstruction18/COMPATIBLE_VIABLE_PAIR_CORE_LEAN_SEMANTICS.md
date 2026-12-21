@@ -1,0 +1,5 @@
+# Generic compatible viable-pair certificate recovery
+
+The theorem has three explicit finite inputs: every kind2 mode has its same-label viable side-table address; every valid compatible pair dispatches to the recorded case and two side modes; and each application has a verified full ordinary certificate. From these it recovers a certificate with exactly the original supplied case and side labels and with all full metadata matches. The proof keeps the chosen viable positions, reconstructs each Fin5670 side address exactly, and rewrites only proved label equalities. No re-extraction of a different domain or normalization is used.
+
+This is the generic glue for the separate bounded finite tables, not their completion. Its accepted source now supplies the candidate Main's generic last step, so the successful generic proof is reused. Primary receipt `viable_pair_core_verification.json`, SHA256 `30cc08b237258ef5906b0b0b78b9c94e526c9771b00c17ccb3adb7b9b0c8df93`, elapsed `15.457066` seconds; one exact STD3 gate, new native premises0. All whole actual branch, SEM12, global and extension-field conclusions remain separate. No production change.

@@ -1,0 +1,7 @@
+# Actual canonical count cover Lean result
+
+Fresh one-source composition PASS15.083746s, three exact public gates,74 inherited axioms and zero new native premises. The same original twelve selected middle-factor multiplicities of an actual at-most18-term completion with own weight6 on the canonical physical four-space belong to the literal268-row cover. No point/pencil/no-FLAG count premise is externally assumed.
+
+[Full semantic proof](../../../proofs/sl3_F_2/semisimple_minimal12_point6_count_cover18/ACTUAL_COUNT_COVER_LEAN_SEMANTICS.md), [frozen receipt](../../../lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/actual_count_verification.json). Profile normalization and arbitrary frame/whole-slot transport remain separate. The global rank interval remains18–19; production is unchanged.
+
+The original selected-support correspondence and all28 actual SEM-frame normalizations are now complete as well:38.038501s/ten STD3 gates and46.178545s/eight exact gates/final74 old axioms, respectively. [Complete all-frame semantic proof](../../../proofs/sl3_F_2/semisimple_minimal12_point6_count_cover18/SEM_FRAME_NORMALIZATION_LEAN_SEMANTICS.md). Any own6/live12 actual SEM completion yields one of40 exact ordered original profile forms after explicit full tensor automorphisms and one whole-original-slot permutation. Remaining pair/static certificate gluing and nonlinear leaves still prevent a whole point-six exclusion claim.

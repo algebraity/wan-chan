@@ -1,0 +1,3612 @@
+{
+  "status": "REGULAR_TWO_SLACK18_FINITE_CONTROLS_PASSED",
+  "positions": 72,
+  "trigger_counts": {
+    "8": 31,
+    "9": 202
+  },
+  "known19_all_mode_controls": 18,
+  "controls": [
+    {
+      "path": "data/D19_F2.json",
+      "sha256": "9341aeae7d6b3d84d57bec194f2c70d053c7b39224b699c21d8e147d58291fc6",
+      "actual512_verified": true,
+      "triggers": [
+        {
+          "direction": 27,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              27
+            ]
+          }
+        },
+        {
+          "direction": 27,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              27
+            ]
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              230
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              230
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              253
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              253
+            ]
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 1,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              29
+            ],
+            "2": [
+              29
+            ]
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              102
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              102
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 123,
+          "mode": 2,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              123
+            ],
+            "1": [
+              123
+            ]
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              39
+            ]
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              39
+            ]
+          }
+        },
+        {
+          "direction": 89,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              89
+            ],
+            "2": [
+              89
+            ]
+          }
+        },
+        {
+          "direction": 126,
+          "mode": 1,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              126
+            ],
+            "2": [
+              126
+            ]
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 1,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              46
+            ],
+            "2": [
+              46
+            ]
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              153
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              153
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 2,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              183
+            ],
+            "1": [
+              183
+            ]
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              217
+            ],
+            "2": [
+              217
+            ]
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              57
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              57
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              166
+            ],
+            "2": [
+              166
+            ]
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              87
+            ]
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              87
+            ]
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              173
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              173
+            ]
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 1,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              109
+            ],
+            "2": [
+              109
+            ]
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              186
+            ],
+            "2": [
+              186
+            ]
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              215
+            ]
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              215
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "sha256": "e07003a2eeb7f1f441a073b0f20166c328aecf0fdfa4d7549235672d9f39a620",
+      "actual512_verified": true,
+      "triggers": [
+        {
+          "direction": 27,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              27
+            ]
+          }
+        },
+        {
+          "direction": 27,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              27
+            ]
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              230
+            ],
+            "2": [
+              230
+            ]
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 1,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              253
+            ],
+            "2": [
+              253
+            ]
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              29
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              29
+            ]
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              102
+            ],
+            "2": [
+              102
+            ]
+          }
+        },
+        {
+          "direction": 123,
+          "mode": 2,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              123
+            ],
+            "1": [
+              123
+            ]
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 2,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              39
+            ],
+            "1": [
+              39
+            ]
+          }
+        },
+        {
+          "direction": 89,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              89
+            ],
+            "2": [
+              89
+            ]
+          }
+        },
+        {
+          "direction": 126,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              126
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 126,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              126
+            ]
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 1,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              46
+            ],
+            "2": [
+              46
+            ]
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              153
+            ],
+            "2": [
+              153
+            ]
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              183
+            ]
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              183
+            ]
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              217
+            ],
+            "2": [
+              217
+            ]
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              57
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              57
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              166
+            ],
+            "2": [
+              166
+            ]
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 2,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              87
+            ],
+            "1": [
+              87
+            ]
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              173
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              173
+            ]
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              250
+            ],
+            "2": [
+              250
+            ]
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              109
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              109
+            ]
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              186
+            ],
+            "2": [
+              186
+            ]
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 2,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              215
+            ],
+            "1": [
+              215
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "sha256": "ee0b99718e0cc6497370a40213093f758219cba1afbe7468a5faa015bb6e632d",
+      "actual512_verified": true,
+      "triggers": [
+        {
+          "direction": 27,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              27
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 27,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              27
+            ]
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              230
+            ]
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              230
+            ]
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              253
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              253
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              29
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              29
+            ]
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              102
+            ]
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              102
+            ]
+          }
+        },
+        {
+          "direction": 123,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              123
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 123,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              123
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              39
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              39
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 89,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              89
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 89,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              89
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              46
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              46
+            ]
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              153
+            ]
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              153
+            ]
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              183
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              183
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              217
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              217
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              57
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              57
+            ]
+          }
+        },
+        {
+          "direction": 159,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              159
+            ]
+          }
+        },
+        {
+          "direction": 159,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              159
+            ]
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              166
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              166
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              87
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              87
+            ]
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              173
+            ]
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              173
+            ]
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              109
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              109
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              186
+            ]
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              186
+            ]
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              215
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              215
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "sha256": "0297d01f353bef8313e5602dc9b0dee5165f719d9c9323be06214241440b95fa",
+      "actual512_verified": true,
+      "triggers": [
+        {
+          "direction": 27,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              27
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 27,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              27
+            ]
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              230
+            ]
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              230
+            ]
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              253
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              253
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              29
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              29
+            ]
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              102
+            ]
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              102
+            ]
+          }
+        },
+        {
+          "direction": 123,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              123
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 123,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              123
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              39
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              39
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 89,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              89
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 89,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              89
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              46
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              46
+            ]
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              153
+            ]
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              153
+            ]
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              183
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              183
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              217
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              217
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              57
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              57
+            ]
+          }
+        },
+        {
+          "direction": 159,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              159
+            ]
+          }
+        },
+        {
+          "direction": 159,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              159
+            ]
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              166
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              166
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              87
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              87
+            ]
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              173
+            ]
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              173
+            ]
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              109
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              109
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              186
+            ]
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              186
+            ]
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              215
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              215
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "sha256": "baad804b8bd28d4d8747f6db6f9e9e602d711e852e7b208bb45c5c05585e6208",
+      "actual512_verified": true,
+      "triggers": [
+        {
+          "direction": 27,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              27
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 27,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              27
+            ]
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              230
+            ]
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              230
+            ]
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              253
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              253
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              29
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              29
+            ]
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              102
+            ]
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              102
+            ]
+          }
+        },
+        {
+          "direction": 123,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              123
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 123,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              123
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              39
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              39
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 89,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              89
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 89,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              89
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              46
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              46
+            ]
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              153
+            ]
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              153
+            ]
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              183
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              183
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              54
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              217
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              217
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              57
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              57
+            ]
+          }
+        },
+        {
+          "direction": 159,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              159
+            ]
+          }
+        },
+        {
+          "direction": 159,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              159
+            ]
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              166
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              166
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              87
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              87
+            ]
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              173
+            ]
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              173
+            ]
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              109
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              109
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              186
+            ]
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              186
+            ]
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              215
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              215
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "sha256": "d1070b28cd28b9781cf0f572975cb997632366299399aedf4b80233d82157094",
+      "actual512_verified": true,
+      "triggers": [
+        {
+          "direction": 27,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              27
+            ]
+          }
+        },
+        {
+          "direction": 27,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              27
+            ]
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              230
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 230,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              230
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              253
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 253,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              253
+            ]
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              29
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 29,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              29
+            ]
+          }
+        },
+        {
+          "direction": 102,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              102
+            ],
+            "2": [
+              102
+            ]
+          }
+        },
+        {
+          "direction": 123,
+          "mode": 2,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              123
+            ],
+            "1": [
+              123
+            ]
+          }
+        },
+        {
+          "direction": 39,
+          "mode": 2,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              39
+            ],
+            "1": [
+              39
+            ]
+          }
+        },
+        {
+          "direction": 89,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              89
+            ],
+            "2": [
+              89
+            ]
+          }
+        },
+        {
+          "direction": 126,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              126
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 126,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              126
+            ]
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              46
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 46,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              46
+            ]
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              153
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 153,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              153
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              183
+            ]
+          }
+        },
+        {
+          "direction": 183,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              183
+            ]
+          }
+        },
+        {
+          "direction": 54,
+          "mode": 0,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "1": [
+              54
+            ],
+            "2": [
+              54
+            ]
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              217
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 217,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              217
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              57
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 57,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              57
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              166
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 166,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              166
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "1": [],
+            "2": [
+              87
+            ]
+          }
+        },
+        {
+          "direction": 87,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "2": [
+              87
+            ]
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 0,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "1": [
+              173
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 173,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            2,
+            1
+          ],
+          "kernel_choices": {
+            "0": [],
+            "1": [
+              173
+            ]
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 250,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              250
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 109,
+          "mode": 1,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              109
+            ],
+            "2": [
+              109
+            ]
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 1,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              186
+            ],
+            "2": []
+          }
+        },
+        {
+          "direction": 186,
+          "mode": 2,
+          "weight": 9,
+          "opposite_ranks": [
+            1,
+            2
+          ],
+          "kernel_choices": {
+            "0": [
+              186
+            ],
+            "1": []
+          }
+        },
+        {
+          "direction": 215,
+          "mode": 2,
+          "weight": 8,
+          "opposite_ranks": [
+            1,
+            1
+          ],
+          "kernel_choices": {
+            "0": [
+              215
+            ],
+            "1": [
+              215
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "data_sha256": "886557510babcf2fc38561a43bfa1f8b56c32de0487102739152fc056af5cb51",
+  "global_lower19_claimed": false
+}

@@ -1,0 +1,1087 @@
+{
+  "first_cnf_utc": "2026-10-13T18:27:54.263808+00:00",
+  "stop_record": {
+    "state": "stopped_for_fixed_family_stage",
+    "stopped_utc": "2026-10-13T18:33:37.956788+00:00",
+    "parent_pid": 795949,
+    "stopped_child_pids": [
+      818110,
+      818824,
+      820892,
+      823948
+    ],
+    "reason": "Reprioritize from repeated local walks to globally resynthesized fixed-factor rank18 ansatz after obtaining five independently checked new19-term witnesses. No global rank result inferred."
+  },
+  "completed_attempts": 26,
+  "negative_statuses_unverified": true,
+  "attempts": [
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.411,
+      "dims": [
+        6,
+        6,
+        5
+      ],
+      "r": 8,
+      "variables": 5797,
+      "clauses": 28166,
+      "tag": "job002_reduce",
+      "cnf_sha256": "542a31989e53a8279769d6c2e74e2f73dfb9e87af5b3da2a61dd713d66e3a2bc",
+      "start": "D19_F2.json",
+      "k": 9,
+      "indices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        13,
+        14,
+        17,
+        18
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 4.882,
+        "dims": [
+          6,
+          6,
+          5
+        ],
+        "r": 9,
+        "variables": 6548,
+        "clauses": 34579,
+        "tag": "job002_walk",
+        "cnf_sha256": "3d30d52f992f7bc509d58f1ab2d97a0ce2c827499df10b7d4311c1b90cfbd56f"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.205,
+      "dims": [
+        5,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 27884,
+      "tag": "job004_reduce",
+      "cnf_sha256": "40ed34b27cd52e25edaf61ec2776c033cf7a714654712c3b5ff847245f6d03c8",
+      "start": "best_D20_s13_r19.txt",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        9,
+        11,
+        16
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 69.541,
+        "dims": [
+          5,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 34177,
+        "tag": "job004_walk",
+        "cnf_sha256": "bf01462bf8624d031cda4d4b37261d4475bfeb0f5b2c80eb53c3c00a5122c927"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.474,
+      "dims": [
+        6,
+        6,
+        5
+      ],
+      "r": 8,
+      "variables": 5797,
+      "clauses": 27746,
+      "tag": "job003_reduce",
+      "cnf_sha256": "69dd0c266b836bd8010c81c7678a89f129a3cead881300e94914c0504ecd0b4d",
+      "start": "D19_F2.json",
+      "k": 9,
+      "indices": [
+        0,
+        4,
+        5,
+        6,
+        11,
+        12,
+        13,
+        14,
+        17
+      ],
+      "walk": {
+        "status": "SAT",
+        "seconds": 77.048,
+        "dims": [
+          6,
+          6,
+          5
+        ],
+        "r": 9,
+        "variables": 6548,
+        "clauses": 33741,
+        "tag": "job003_walk",
+        "cnf_sha256": "2a15e8e3b75a99192c5f758f521371c36fa5cd0da6087544ee1208091ee2a82a"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.135,
+      "dims": [
+        5,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 28022,
+      "tag": "job006_reduce",
+      "cnf_sha256": "07a2bf69cf48c30c73281ad1d8a5ea3f2d895fbb40a4b842e709962133b6fa80",
+      "start": "best_D20_s13_r19.txt",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        11,
+        15,
+        16
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 21.917,
+        "dims": [
+          5,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 34417,
+        "tag": "job006_walk",
+        "cnf_sha256": "7a8576299ce30146e740eba15bd7d3ac4ad9933abaa232479e41e2023143b00a"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.335,
+      "dims": [
+        5,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 28262,
+      "tag": "job007_reduce",
+      "cnf_sha256": "06985e4b85060e5b56e447a045f374a6a96cafec330a13fb76964039fda741ca",
+      "start": "best_D20_s13_r19.txt",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        10,
+        11,
+        13,
+        16
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 13.58,
+        "dims": [
+          5,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 34792,
+        "tag": "job007_walk",
+        "cnf_sha256": "0d717721929d8bbac9aa5d39173b8e8f1f58d0620927c5e751005ed8bad742b3"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.404,
+      "dims": [
+        5,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 27602,
+      "tag": "job001_reduce",
+      "cnf_sha256": "3553e173f322f4b52e2ab94f33a7baf91b7711985a14c5ed66a5a6e9d553f19c",
+      "start": "D19_F2.json",
+      "k": 9,
+      "indices": [
+        1,
+        4,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "walk": {
+        "status": "SAT",
+        "seconds": 135.856,
+        "dims": [
+          5,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 33579,
+        "tag": "job001_walk",
+        "cnf_sha256": "a00eff89fd19070c929580299163c3c39440d302bf336cca83adaac8465e8f93"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.249,
+      "dims": [
+        5,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 28022,
+      "tag": "job000_reduce",
+      "cnf_sha256": "81f4efbd824e61428a6751937e973e2300bd86ca87f8b64a76ecaa375a6f8816",
+      "start": "D19_F2.json",
+      "k": 9,
+      "indices": [
+        1,
+        2,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 137.34,
+        "dims": [
+          5,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 34417,
+        "tag": "job000_walk",
+        "cnf_sha256": "d27ba8b87c4eb23e6085bed2fe313d2dd6f5790b41dea7af893ca15f0df5eece"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.259,
+      "dims": [
+        5,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 27884,
+      "tag": "job005_reduce",
+      "cnf_sha256": "86953afd7c05224b6bf8198a06a5c6ab8f1fca87e75cd26390c8555282a4e895",
+      "start": "best_D20_s13_r19.txt",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        11,
+        16
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 64.975,
+        "dims": [
+          5,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 34177,
+        "tag": "job005_walk",
+        "cnf_sha256": "0f434677a96f37f6b2e4def7ea86ee7b2865110b3a1a4af1922c9f42db1820f7"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.756,
+      "dims": [
+        6,
+        6,
+        5
+      ],
+      "r": 8,
+      "variables": 5797,
+      "clauses": 28166,
+      "tag": "job010_reduce",
+      "cnf_sha256": "fd338061221bb0b93b0cc8da48d7aa52ef39ec2df46f76a56c555271b693e379",
+      "start": "best_D20_s13_r19.txt",
+      "k": 9,
+      "indices": [
+        2,
+        4,
+        7,
+        8,
+        9,
+        10,
+        14,
+        16,
+        17
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 4.939,
+        "dims": [
+          6,
+          6,
+          5
+        ],
+        "r": 9,
+        "variables": 6548,
+        "clauses": 34579,
+        "tag": "job010_walk",
+        "cnf_sha256": "d0ab58d87752d56a4e7d2290249e458ec79a15b8fde17d05d9b45d768ca154d8"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.535,
+      "dims": [
+        6,
+        6,
+        5
+      ],
+      "r": 8,
+      "variables": 5797,
+      "clauses": 28166,
+      "tag": "job009_reduce",
+      "cnf_sha256": "90160be0ac48c6550d2172bc4b83a989db9af2808ecb12fdffe24c2cc9b7e538",
+      "start": "best_D20_s13_r19.txt",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        3,
+        6,
+        10,
+        11,
+        12,
+        14,
+        16
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 8.117,
+        "dims": [
+          6,
+          6,
+          5
+        ],
+        "r": 9,
+        "variables": 6548,
+        "clauses": 34579,
+        "tag": "job009_walk",
+        "cnf_sha256": "a29a8cf72b848c2560a2fa36d3c93fac4d2d72d28fd312208a625c40b82dd14f"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.188,
+      "dims": [
+        5,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 28022,
+      "tag": "job008_reduce",
+      "cnf_sha256": "9c530e8ab9d9bf731e6b86084208578d8fa33b3dfd6c99fb3351eee302d1629d",
+      "start": "best_D20_s13_r19.txt",
+      "k": 9,
+      "indices": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9,
+        15,
+        16,
+        18
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 33.037,
+        "dims": [
+          5,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 34417,
+        "tag": "job008_walk",
+        "cnf_sha256": "91aaa08c7688893999adea9682612cc5f9c626c90b9c56d4ca179150ce5ef72c"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.387,
+      "dims": [
+        6,
+        5,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 27884,
+      "tag": "job012_reduce",
+      "cnf_sha256": "43440ef0d0ef5181a39c4a7541317fb88ec39a9fd6779e47c883b65cc7a8f00f",
+      "start": "best_D20_s24_r19.txt",
+      "k": 9,
+      "indices": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        18
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 6.701,
+        "dims": [
+          6,
+          5,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 34177,
+        "tag": "job012_walk",
+        "cnf_sha256": "b68d6501fa608decff4ca8765c43c72a28bc802cf7236b8825c9fdf6e36167de"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.536,
+      "dims": [
+        6,
+        5,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 28022,
+      "tag": "job014_reduce",
+      "cnf_sha256": "024499f3f076076f8290bf63a1bf5191ae3c193bd38d30d0e0965fc4d57c8004",
+      "start": "best_D20_s24_r19.txt",
+      "k": 9,
+      "indices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        18
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 7.027,
+        "dims": [
+          6,
+          5,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 34417,
+        "tag": "job014_walk",
+        "cnf_sha256": "f8b407733105eb2973183b50290dd2a246622ae316b457dca3f2bbad157bab3d"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.406,
+      "dims": [
+        6,
+        6,
+        5
+      ],
+      "r": 8,
+      "variables": 5797,
+      "clauses": 28028,
+      "tag": "job015_reduce",
+      "cnf_sha256": "92c6dde4dbc178ac48ffd0eb757baf9eccb1245f8f25c29d95abd99fc981fb07",
+      "start": "best_D20_s24_r19.txt",
+      "k": 9,
+      "indices": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        14,
+        16
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 5.152,
+        "dims": [
+          6,
+          6,
+          5
+        ],
+        "r": 9,
+        "variables": 6548,
+        "clauses": 34339,
+        "tag": "job015_walk",
+        "cnf_sha256": "1917c9dcc46f50d8e5a7e758d3973229127ff0c614fc4b40e6225917afd51777"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.536,
+      "dims": [
+        6,
+        6,
+        5
+      ],
+      "r": 8,
+      "variables": 5797,
+      "clauses": 28166,
+      "tag": "job017_reduce",
+      "cnf_sha256": "d8ae322f09c4941deb2789c6a67fe2a3b132bea4acf60c0afdbeef90cce1a21e",
+      "start": "best_D20_s24_r19.txt",
+      "k": 9,
+      "indices": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 4.453,
+        "dims": [
+          6,
+          6,
+          5
+        ],
+        "r": 9,
+        "variables": 6548,
+        "clauses": 34579,
+        "tag": "job017_walk",
+        "cnf_sha256": "fe711f63bbb8b2291d3e0f4ada5f6fad879d827340293d4aeb716e8aff0edf50"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.341,
+      "dims": [
+        6,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 6999,
+      "clauses": 35186,
+      "tag": "job018_reduce",
+      "cnf_sha256": "b981353f9a4ff0733d2ca3274c9e07046897f8c64dcf1592f129df53703e6747",
+      "start": "D19_F2.json",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        10,
+        12
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 1.101,
+        "dims": [
+          6,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 7905,
+        "clauses": 44050,
+        "tag": "job018_walk",
+        "cnf_sha256": "cb4f8af509067b3d38b7e8fe8208e9c090c167687c726b962c0c906fed37c824"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.341,
+      "dims": [
+        6,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 6999,
+      "clauses": 35282,
+      "tag": "job019_reduce",
+      "cnf_sha256": "9a4760c53a94431d2ba4d4a440666d5ebcbe81cdfd0e7f007346904d6537271b",
+      "start": "D19_F2.json",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        13,
+        15,
+        17,
+        18
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 1.452,
+        "dims": [
+          6,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 7905,
+        "clauses": 44236,
+        "tag": "job019_walk",
+        "cnf_sha256": "6f1c606a49ef8ced6be85ecc1b458f96596d4cfcf53faf984ab1cf210608420b"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.34,
+      "dims": [
+        6,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 6999,
+      "clauses": 34556,
+      "tag": "job020_reduce",
+      "cnf_sha256": "ff360eb0a1afcc0a922fbe461cd6dea500d4f90ee48ef10a2b797bf828d12a20",
+      "start": "D19_F2.json",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        13,
+        14,
+        17,
+        18
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 4.21,
+        "dims": [
+          6,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 7905,
+        "clauses": 42905,
+        "tag": "job020_walk",
+        "cnf_sha256": "9c67a247b184011a696186e77eddffd62900d4a56f2180029338a1b3c2195eb7"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 1.398,
+      "dims": [
+        6,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 6999,
+      "clauses": 35114,
+      "tag": "job021_reduce",
+      "cnf_sha256": "3ac42d4b64ab14e08830181cd54db98a8da60fccc1a1fcc48f46d9cddd7d6e0f",
+      "start": "D19_F2.json",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        12,
+        13,
+        17,
+        18
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 1.752,
+        "dims": [
+          6,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 7905,
+        "clauses": 43850,
+        "tag": "job021_walk",
+        "cnf_sha256": "304e94222c898a563fbe8fe375ff08c04d37c2cb8ac2e5904c5ffe310c335e5b"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.341,
+      "dims": [
+        6,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 6999,
+      "clauses": 34556,
+      "tag": "job022_reduce",
+      "cnf_sha256": "5b523c230d82c30188057ff871ac92f41223f781c453d5a03316d8ee260bc02f",
+      "start": "best_D20_s13_r19.txt",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        11,
+        16
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 7.868,
+        "dims": [
+          6,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 7905,
+        "clauses": 42905,
+        "tag": "job022_walk",
+        "cnf_sha256": "56f90761c914e66dfa76f2a8302b94a8512bf3edfcaf4611990c7c896ff1dc1f"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.569,
+      "dims": [
+        6,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 6999,
+      "clauses": 34994,
+      "tag": "job023_reduce",
+      "cnf_sha256": "a1f4cb75978b61d5c610ce4564a9fc89f9399e5b9971ab886cf6406ff23b7252",
+      "start": "best_D20_s24_r19.txt",
+      "k": 9,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        11,
+        16,
+        17
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 0.913,
+        "dims": [
+          6,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 7905,
+        "clauses": 44390,
+        "tag": "job023_walk",
+        "cnf_sha256": "7a785c54ee47fe023405691229c9fc29a1c46943d6aea14ed5ce13f35f47155d"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.586,
+      "dims": [
+        6,
+        5,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 27602,
+      "tag": "job013_reduce",
+      "cnf_sha256": "5528a0f953a163298122ffc54287ed6574929ee2b5ae97109805db5b4650c251",
+      "start": "best_D20_s24_r19.txt",
+      "k": 9,
+      "indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        18
+      ],
+      "walk": {
+        "status": "SAT",
+        "seconds": 46.807,
+        "dims": [
+          6,
+          5,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 33579,
+        "tag": "job013_walk",
+        "cnf_sha256": "28bf0cb1a6b88aec645bdfac45049afe395a2a86fa2ee43f708c746f55a7d08d"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 34.574,
+      "dims": [
+        6,
+        6,
+        5
+      ],
+      "r": 8,
+      "variables": 5797,
+      "clauses": 27746,
+      "tag": "job016_reduce",
+      "cnf_sha256": "dd9bf058ae73dd5c08dc06b5fdee64f9293107048f45ab0edbe7665793b52f1e",
+      "start": "best_D20_s24_r19.txt",
+      "k": 9,
+      "indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14
+      ],
+      "walk": {
+        "status": "SAT",
+        "seconds": 44.001,
+        "dims": [
+          6,
+          6,
+          5
+        ],
+        "r": 9,
+        "variables": 6548,
+        "clauses": 33741,
+        "tag": "job016_walk",
+        "cnf_sha256": "79d81397eb560e3503e756fac8a5bf071575444699820527b8f2aff267c5538e"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.357,
+      "dims": [
+        5,
+        6,
+        6
+      ],
+      "r": 8,
+      "variables": 5749,
+      "clauses": 27776,
+      "tag": "job011_reduce",
+      "cnf_sha256": "945d22745147d387283157aa11f2f29e8971758283a0e87bdb1866386585dd9e",
+      "start": "best_D20_s24_r19.txt",
+      "k": 9,
+      "indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "walk": {
+        "status": "SAT",
+        "seconds": 137.98,
+        "dims": [
+          5,
+          6,
+          6
+        ],
+        "r": 9,
+        "variables": 6494,
+        "clauses": 33780,
+        "tag": "job011_walk",
+        "cnf_sha256": "8355d5f4243399409944c2461cd8a00ed220478cc2f2caa148914072f41f8c35"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 1.314,
+      "dims": [
+        6,
+        6,
+        7
+      ],
+      "r": 9,
+      "variables": 10270,
+      "clauses": 61475,
+      "tag": "job027_reduce",
+      "cnf_sha256": "d19da73ac28577d4f9f147cda55140b3f5431b679ca4e8e6dedb94689e4fa5f0",
+      "start": "D19_F2.json",
+      "k": 10,
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 7.22,
+        "dims": [
+          6,
+          6,
+          7
+        ],
+        "r": 10,
+        "variables": 11443,
+        "clauses": 79625,
+        "tag": "job027_walk",
+        "cnf_sha256": "02b8b645c6342f8ea283797c6c7e8995a36705466e76d874fb024feb3c489484"
+      }
+    },
+    {
+      "status": "unverified_UNSAT",
+      "seconds": 0.67,
+      "dims": [
+        6,
+        6,
+        7
+      ],
+      "r": 9,
+      "variables": 10270,
+      "clauses": 61247,
+      "tag": "job028_reduce",
+      "cnf_sha256": "bd45d5f05e940cb1421816602391a3bf5ca6882e2a30b6bd1e22861306babefc",
+      "start": "D19_F2.json",
+      "k": 10,
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        14,
+        15,
+        16
+      ],
+      "walk": {
+        "status": "unverified_UNSAT",
+        "seconds": 5.412,
+        "dims": [
+          6,
+          6,
+          7
+        ],
+        "r": 10,
+        "variables": 11443,
+        "clauses": 78837,
+        "tag": "job028_walk",
+        "cnf_sha256": "41e80eb14174ad75e8a172944f185e29e0bb4c5535adff7db8c31ab0d1b8ab64"
+      }
+    }
+  ]
+}

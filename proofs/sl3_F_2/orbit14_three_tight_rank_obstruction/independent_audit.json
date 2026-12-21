@@ -1,0 +1,224 @@
+{
+  "status": "PASS",
+  "scope": "Conditional orbit14 three-tight matrix theorem; Lean pending",
+  "source_hashes": {
+    "proofs/sl3_F_2/orbit14_three_tight_rank_obstruction/README.md": "ac66d27cb419f7c8b27df4a162ab7e2e6fed3760c8364f79e8f005afa2710a99",
+    "proofs/sl3_F_2/orbit14_three_tight_rank_obstruction/data.json": "3df8033809692b0a02abded5abb4271a85c2bb95c81a9395333640abb117e436",
+    "proofs/sl3_F_2/regular_extension14_bare_query/input.json": "b9f8bbd86ecd195d8d6a236dd732060b3c40c68301edfc3d18eec1ebde108bf2",
+    "proofs/sl3_F_2/orbit14_two_tight_rank_obstruction/independent_audit.py": "a1df0fdee7e34a1eb6b1284a24abceb825f2e95c3700e76fec3149d176083509"
+  },
+  "actual_matrix_cells_rebuilt": 768,
+  "cases": [
+    {
+      "case_index": 0,
+      "inputs": [
+        30,
+        5,
+        227
+      ],
+      "candidate_counts": [
+        32,
+        32,
+        48
+      ],
+      "ordered_frames": [
+        192,
+        192,
+        48
+      ],
+      "central_pair_tests": 1024,
+      "central_pairs_passing": 16,
+      "endpoint_tests": 768,
+      "first_endpoint_pass": 0,
+      "both_endpoints_pass": 0,
+      "complete_rank_tuple_histogram": [
+        {
+          "ranks": [
+            2,
+            5,
+            3,
+            4
+          ],
+          "count": 256
+        },
+        {
+          "ranks": [
+            3,
+            4,
+            2,
+            5
+          ],
+          "count": 256
+        },
+        {
+          "ranks": [
+            3,
+            5,
+            3,
+            5
+          ],
+          "count": 256
+        }
+      ]
+    },
+    {
+      "case_index": 1,
+      "inputs": [
+        248,
+        5,
+        227
+      ],
+      "candidate_counts": [
+        32,
+        32,
+        48
+      ],
+      "ordered_frames": [
+        192,
+        192,
+        48
+      ],
+      "central_pair_tests": 1024,
+      "central_pairs_passing": 16,
+      "endpoint_tests": 768,
+      "first_endpoint_pass": 0,
+      "both_endpoints_pass": 0,
+      "complete_rank_tuple_histogram": [
+        {
+          "ranks": [
+            2,
+            5,
+            3,
+            4
+          ],
+          "count": 256
+        },
+        {
+          "ranks": [
+            3,
+            4,
+            2,
+            5
+          ],
+          "count": 256
+        },
+        {
+          "ranks": [
+            3,
+            5,
+            3,
+            5
+          ],
+          "count": 256
+        }
+      ]
+    },
+    {
+      "case_index": 2,
+      "inputs": [
+        5,
+        30,
+        248
+      ],
+      "candidate_counts": [
+        32,
+        32,
+        48
+      ],
+      "ordered_frames": [
+        192,
+        192,
+        48
+      ],
+      "central_pair_tests": 1024,
+      "central_pairs_passing": 16,
+      "endpoint_tests": 768,
+      "first_endpoint_pass": 0,
+      "both_endpoints_pass": 0,
+      "complete_rank_tuple_histogram": [
+        {
+          "ranks": [
+            2,
+            5,
+            3,
+            4
+          ],
+          "count": 256
+        },
+        {
+          "ranks": [
+            3,
+            4,
+            2,
+            5
+          ],
+          "count": 256
+        },
+        {
+          "ranks": [
+            3,
+            5,
+            3,
+            5
+          ],
+          "count": 256
+        }
+      ]
+    },
+    {
+      "case_index": 3,
+      "inputs": [
+        227,
+        30,
+        248
+      ],
+      "candidate_counts": [
+        32,
+        32,
+        48
+      ],
+      "ordered_frames": [
+        192,
+        192,
+        48
+      ],
+      "central_pair_tests": 1024,
+      "central_pairs_passing": 16,
+      "endpoint_tests": 768,
+      "first_endpoint_pass": 0,
+      "both_endpoints_pass": 0,
+      "complete_rank_tuple_histogram": [
+        {
+          "ranks": [
+            2,
+            5,
+            3,
+            4
+          ],
+          "count": 256
+        },
+        {
+          "ranks": [
+            3,
+            4,
+            2,
+            5
+          ],
+          "count": 256
+        },
+        {
+          "ranks": [
+            3,
+            5,
+            3,
+            5
+          ],
+          "count": 256
+        }
+      ]
+    }
+  ],
+  "central_pair_tests": 4096,
+  "endpoint_tests": 3072,
+  "no_global_rank_claim": true
+}

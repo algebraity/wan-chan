@@ -1,0 +1,2506 @@
+{
+  "observed_utc": "2026-10-15T20:48:09.599760+00:00",
+  "certified_rank_interval": [
+    18,
+    19
+  ],
+  "exact_rank_resolved": false,
+  "global_rank_claim": null,
+  "priority": "Analytic exclusion of ordinary rank18; bounded supplementary searches",
+  "next_phase": "Universal arguments and rank over algebraic closure of F2, after exact F2",
+  "admitted_stages": [
+    "plane65_capacity18",
+    "minimal_factors18",
+    "pencil_capacity18",
+    "fresh_capacity18",
+    "plane13_capacity18",
+    "two_eights_capacity18",
+    "flag_live14_capacity18",
+    "regular_tight_live_capacity18",
+    "radical_live_pairs_capacity18",
+    "rank4_low_direction_capacity18",
+    "minimal_pair_products_capacity18",
+    "flag_near5_profile_capacity18",
+    "flag_near5_upper12_capacity18",
+    "flag_near5_upper10_capacity18",
+    "flag_six_common_lines_capacity18",
+    "flag_near5_lower10_capacity18",
+    "flag_near5_live16_capacity18",
+    "flag_commuting_no5_capacity18"
+  ],
+  "manifest_sha256": "a5ce52bc14c505a9e70712a5ef35678e4e64952b1594d2b1d2503f688fd0ac0c",
+  "searches": [
+    {
+      "rank": 18,
+      "started_utc": "2026-10-14T13:03:51.899918+00:00",
+      "variables": 831046,
+      "clauses": 2397994,
+      "cnf_sha256": "ce8ffb8e49c706c2761e49207ec620e4f19afce445bb5a399f25eccba5da11a2",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "UNKNOWN_TIMEOUT",
+      "epoch": 8,
+      "proof_storage": "anonymous RAM pipe; no proof file",
+      "new_rank_claim": null,
+      "seed": 5,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 4173728,
+      "solver_pid": 4173790,
+      "checker_pid": 4173789,
+      "observed_utc": "2026-10-14T17:03:50.284747+00:00",
+      "elapsed_s": 14413.395,
+      "stopped_utc": "2026-10-14T17:04:05.343293+00:00",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed5_20261014/status.json",
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      }
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-14T13:03:51.298292+00:00",
+      "variables": 831046,
+      "clauses": 2397994,
+      "cnf_sha256": "ce8ffb8e49c706c2761e49207ec620e4f19afce445bb5a399f25eccba5da11a2",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "UNKNOWN_TIMEOUT",
+      "epoch": 8,
+      "proof_storage": "anonymous RAM pipe; no proof file",
+      "new_rank_claim": null,
+      "seed": 6,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 4173716,
+      "solver_pid": 4173757,
+      "checker_pid": 4173756,
+      "observed_utc": "2026-10-14T17:03:49.784400+00:00",
+      "elapsed_s": 14413.493,
+      "stopped_utc": "2026-10-14T17:04:04.853022+00:00",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed6_20261014/status.json",
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      }
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-14T17:07:48.601450+00:00",
+      "variables": 1015312,
+      "clauses": 2875822,
+      "cnf_sha256": "5414c39b51ef93886b4c44fd26d0720af9c9ecc5f8b4c9a38d4bd072dad650ce",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "UNKNOWN_TIMEOUT",
+      "epoch": 12,
+      "proof_storage": "anonymous RAM pipe; no proof file",
+      "new_rank_claim": null,
+      "seed": 7,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 714619,
+      "solver_pid": 714712,
+      "checker_pid": 714711,
+      "observed_utc": "2026-10-14T21:07:42.937152+00:00",
+      "elapsed_s": 14409.326,
+      "stopped_utc": "2026-10-14T21:07:57.977895+00:00",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed7_20261014/status.json",
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      }
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-14T17:07:49.339212+00:00",
+      "variables": 1015312,
+      "clauses": 2875822,
+      "cnf_sha256": "5414c39b51ef93886b4c44fd26d0720af9c9ecc5f8b4c9a38d4bd072dad650ce",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "UNKNOWN_TIMEOUT",
+      "epoch": 12,
+      "proof_storage": "anonymous RAM pipe; no proof file",
+      "new_rank_claim": null,
+      "seed": 8,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 714710,
+      "solver_pid": 714721,
+      "checker_pid": 714720,
+      "observed_utc": "2026-10-14T21:07:44.138762+00:00",
+      "elapsed_s": 14409.79,
+      "stopped_utc": "2026-10-14T21:07:59.177775+00:00",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed8_20261014/status.json",
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      }
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-14T21:08:47.724471+00:00",
+      "variables": 1051528,
+      "clauses": 2952268,
+      "cnf_sha256": "55b1904172ffbb91debd9b8572741dbdd3283e45dc64f49377d71de3c49bbaa8",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "UNKNOWN_TIMEOUT",
+      "epoch": 14,
+      "proof_storage": "compressed anonymous RAM; strict LRAT replay on negative result",
+      "new_rank_claim": null,
+      "seed": 9,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 1444224,
+      "solver_pid": 1444425,
+      "checker_pid": 1444424,
+      "observed_utc": "2026-10-15T01:08:47.474181+00:00",
+      "elapsed_s": 14414.736,
+      "solver_tail": "4 30631113 271411558 1064883\nresult 0 14 30658939 271685197 1091284\nstats 14 30658939 271685197 1091284\nresult 0 14 30688715 271932328 1119477\nstats 14 30688715 271932328 1119477\nresult 0 14 30720345 272168570 1148704\nstats 14 30720345 272168570 1148704\nresult 0 14 30749047 272477315 1174994\nstats 14 30749047 272477315 1174994\nresult 0 14 30773527 272740688 1198245\nstats 14 30773527 272740688 1198245\nresult 0 14 30790312 272863356 947554\nstats 14 30790312 272863356 947554\nresult 0 14 30821218 273146900 976834\nstats 14 30821218 273146900 976834\nresult 0 14 30861219 273425810 1014750\nstats 14 30861219 273425810 1014750\nresult 0 14 30892401 273703224 1044179\nstats 14 30892401 273703224 1044179\n",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed9_retained_20261014/status.json",
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      },
+      "driver_status_proof_storage_label": "anonymous RAM pipe; no proof file",
+      "root_process_observed_utc": "2026-10-14T22:40:59.413777+00:00",
+      "compressed_bytes_at_observation": 2526253286,
+      "compressed_proof_bytes_at_checkpoint": 3433179312,
+      "parent_observation_utc": "2026-10-14T23:21:16.665995+00:00",
+      "stopped_utc": "2026-10-15T01:09:02.516291+00:00",
+      "completed_unsat_certificate": false
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-14T21:09:20.867297+00:00",
+      "variables": 1051528,
+      "clauses": 2952268,
+      "cnf_sha256": "55b1904172ffbb91debd9b8572741dbdd3283e45dc64f49377d71de3c49bbaa8",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "RAM_PROOF_CAPTURE_FAILED",
+      "epoch": 14,
+      "proof_storage": "compressed anonymous RAM; strict LRAT replay on negative result",
+      "new_rank_claim": null,
+      "seed": 10,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 1446027,
+      "solver_pid": 1446212,
+      "checker_pid": 1446211,
+      "observed_utc": "2026-10-14T23:32:57.924485+00:00",
+      "elapsed_s": 8624.627,
+      "solver_tail": "4 19245393 30280173 868081\nstats 14 19245393 30280173 868081\nresult 0 14 19262470 30306610 883905\nstats 14 19262470 30306610 883905\nresult 0 14 19295539 30356507 915984\nstats 14 19295539 30356507 915984\nresult 0 14 19309387 30375775 715440\nstats 14 19309387 30375775 715440\nresult 0 14 19334011 30408254 739029\nstats 14 19334011 30408254 739029\nresult 0 14 19355075 30441289 759303\nstats 14 19355075 30441289 759303\nresult 0 14 19395641 30503610 798419\nstats 14 19395641 30503610 798419\nresult 0 14 19426791 30548513 827542\nstats 14 19426791 30548513 827542\nresult 0 14 19441316 30571202 841496\nstats 14 19441316 30571202 841496\nresult 0 14 19473038 30617441 872430\nstats 14 19473038 30617441 872430\n",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed10_retained_20261014/status.json",
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      },
+      "driver_status_proof_storage_label": "anonymous RAM pipe; no proof file",
+      "root_process_observed_utc": "2026-10-14T22:40:59.413777+00:00",
+      "compressed_bytes_at_observation": 5555633144,
+      "compressed_proof_bytes_at_checkpoint": 7905935637,
+      "parent_observation_utc": "2026-10-14T23:21:16.665995+00:00",
+      "solver_exit": -13,
+      "checker_exit": 1,
+      "checker_output": "c REJECTED: expected integer\n",
+      "stopped_utc": "2026-10-14T23:33:05.553642+00:00",
+      "capture_errors": [
+        "RuntimeError('compressed RAM proof limit exceeded')"
+      ],
+      "completed_unsat_certificate": false
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-15T13:28:01.438291+00:00",
+      "variables": 1143112,
+      "clauses": 3185989,
+      "cnf_sha256": "11a72989544b889e1744c30281c8f690f32f4dd86203e2568a35d5ea0570f020",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "DRIVER_REJECTED_CACHED_COUNTER_UPDATE",
+      "epoch": 17,
+      "proof_storage": "compressed anonymous RAM; strict LRAT replay on negative result",
+      "new_rank_claim": null,
+      "seed": 11,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 55401,
+      "solver_pid": 55421,
+      "checker_pid": 55420,
+      "observed_utc": "2026-10-15T14:53:25.493660+00:00",
+      "elapsed_s": 5124.0,
+      "solver_tail": "result 0 17 5682730 34548785 572932\nstats 17 5682730 34548785 572932\nresult 0 17 5697636 34632894 586944\nstats 17 5697636 34632894 586944\nresult 0 17 5713411 34730098 601867\nstats 17 5713411 34730098 601867\nresult 0 17 5729185 34828604 616932\nstats 17 5729185 34828604 616932\nresult 0 17 5744560 34915692 631669\nstats 17 5744560 34915692 631669\nresult 0 17 5756902 34975133 1013520\nstats 17 5756902 34975133 1013520\nresult 0 17 5777260 35074486 1032468\nstats 17 5777260 35074486 1032468\nresult 0 17 5796240 35181815 1050494\nstats 17 5796240 35181815 1050494\nresult 0 17 5809278 35280048 1062785\nstats 17 5809278 35280048 1062785\nresult 0 17 5829521 35382874 1081825\nstats 17 5829521 35382874 1081825\n",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed11_retained_20261015/status.json",
+      "driver_status_proof_storage_label": "anonymous RAM pipe; no proof file",
+      "launch": "results/sl3_F_2/tensor_cnf_tau/rank18_seed11_retained_20261015/launch.json",
+      "parameters": {
+        "rank": 18,
+        "cpu": 24,
+        "checker_cpu": 25,
+        "seconds": 14400,
+        "max_proof_gib": 16,
+        "max_normalized_proof_gib": 24,
+        "updates": ".work/sl3_F_2/admitted_tau18.json",
+        "release_proof_file": ".work/sl3_F_2/release_seed11_retained"
+      },
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      },
+      "stopped_observed_utc": "2026-10-15T14:54:22+00:00",
+      "terminal_time_interval_utc": [
+        "2026-10-15T14:53:34.964042+00:00",
+        "2026-10-15T14:54:22+00:00"
+      ],
+      "error": "AssertionError at tensor_rank_search.py:97: existing auxiliary counter references rejected before leaf.add_packet; solver stopped in finally.",
+      "root_observed_utc": "2026-10-15T14:57:10.653959+00:00",
+      "completed_unsat_certificate": false,
+      "partial_capture_closed": true,
+      "global_rank_claim": null
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-15T13:28:23.897616+00:00",
+      "variables": 1143112,
+      "clauses": 3185989,
+      "cnf_sha256": "11a72989544b889e1744c30281c8f690f32f4dd86203e2568a35d5ea0570f020",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "DRIVER_REJECTED_CACHED_COUNTER_UPDATE",
+      "epoch": 17,
+      "proof_storage": "compressed anonymous RAM; strict LRAT replay on negative result",
+      "new_rank_claim": null,
+      "seed": 12,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 56264,
+      "solver_pid": 56376,
+      "checker_pid": 56375,
+      "observed_utc": "2026-10-15T14:53:33.955474+00:00",
+      "elapsed_s": 5110.0,
+      "solver_tail": "50 816621\nresult 0 17 8873513 50786155 841709\nstats 17 8873513 50786155 841709\nresult 0 17 8898837 50916606 865645\nstats 17 8898837 50916606 865645\nresult 0 17 8929216 51081532 893977\nstats 17 8929216 51081532 893977\nresult 0 17 8953210 51202512 916765\nstats 17 8953210 51202512 916765\nresult 0 17 8970655 51389395 560939\nstats 17 8970655 51389395 560939\nresult 0 17 9006602 51800291 592289\nstats 17 9006602 51800291 592289\nresult 0 17 9027640 51947302 612015\nstats 17 9027640 51947302 612015\nresult 0 17 9055570 52062969 637921\nstats 17 9055570 52062969 637921\nresult 0 17 9083126 52208874 664023\nstats 17 9083126 52208874 664023\nresult 0 17 9106773 52341671 686289\nstats 17 9106773 52341671 686289\n",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed12_retained_20261015/status.json",
+      "driver_status_proof_storage_label": "anonymous RAM pipe; no proof file",
+      "launch": "results/sl3_F_2/tensor_cnf_tau/rank18_seed12_retained_20261015/launch.json",
+      "parameters": {
+        "rank": 18,
+        "cpu": 16,
+        "checker_cpu": 17,
+        "seconds": 14400,
+        "max_proof_gib": 16,
+        "max_normalized_proof_gib": 24,
+        "updates": ".work/sl3_F_2/admitted_tau18.json",
+        "release_proof_file": ".work/sl3_F_2/release_seed12_retained"
+      },
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      },
+      "stopped_observed_utc": "2026-10-15T14:54:22+00:00",
+      "terminal_time_interval_utc": [
+        "2026-10-15T14:53:34.964042+00:00",
+        "2026-10-15T14:54:22+00:00"
+      ],
+      "error": "AssertionError at tensor_rank_search.py:97: existing auxiliary counter references rejected before leaf.add_packet; solver stopped in finally.",
+      "root_observed_utc": "2026-10-15T14:57:10.653959+00:00",
+      "completed_unsat_certificate": false,
+      "partial_capture_closed": true,
+      "global_rank_claim": null
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-15T15:01:41.798047+00:00",
+      "variables": 1143112,
+      "clauses": 3186367,
+      "cnf_sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "UNKNOWN_TIMEOUT",
+      "epoch": 18,
+      "proof_storage": "compressed anonymous RAM; strict LRAT replay on negative result",
+      "new_rank_claim": null,
+      "seed": 13,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 277568,
+      "solver_pid": 277692,
+      "checker_pid": 277691,
+      "observed_utc": "2026-10-15T19:01:36.628990+00:00",
+      "elapsed_s": 14409.896,
+      "solver_tail": "809764 178710964 1422646\nresult 0 18 22821642 178817120 1433843\nstats 18 22821642 178817120 1433843\nresult 0 18 22838688 178903199 1208648\nstats 18 22838688 178903199 1208648\nresult 0 18 22861209 179068232 1229312\nstats 18 22861209 179068232 1229312\nresult 0 18 22881496 179245459 1248474\nstats 18 22881496 179245459 1248474\nresult 0 18 22900789 179402626 1266717\nstats 18 22900789 179402626 1266717\nresult 0 18 22919494 179549848 1284389\nstats 18 22919494 179549848 1284389\nresult 0 18 22941856 179704682 1305469\nstats 18 22941856 179704682 1305469\nresult 0 18 22959420 179843150 1321909\nstats 18 22959420 179843150 1321909\nresult 0 18 22982270 179985822 1343335\nstats 18 22982270 179985822 1343335\n",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed13_retained_20261015/status.json",
+      "launch": "results/sl3_F_2/tensor_cnf_tau/rank18_seed13_retained_20261015/launch.json",
+      "parameters": {
+        "rank": 18,
+        "cpu": 24,
+        "checker_cpu": 25,
+        "seconds": 14400,
+        "max_proof_gib": 16,
+        "max_normalized_proof_gib": 24,
+        "updates": ".work/sl3_F_2/admitted_tau18.json",
+        "release_proof_file": ".work/sl3_F_2/release_seed13_retained"
+      },
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      },
+      "completed_unsat_certificate": false,
+      "stopped_utc": "2026-10-15T19:01:51.749417+00:00"
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-15T15:01:41.922000+00:00",
+      "variables": 1143112,
+      "clauses": 3186367,
+      "cnf_sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "UNKNOWN_TIMEOUT",
+      "epoch": 18,
+      "proof_storage": "compressed anonymous RAM; strict LRAT replay on negative result",
+      "new_rank_claim": null,
+      "seed": 14,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 277576,
+      "solver_pid": 277699,
+      "checker_pid": 277697,
+      "observed_utc": "2026-10-15T19:01:34.246251+00:00",
+      "elapsed_s": 14407.424,
+      "solver_tail": "1253203\nstats 18 23936282 38195768 1253203\nresult 0 18 23953741 38222723 1269718\nstats 18 23953741 38222723 1269718\nresult 0 18 23968288 38244889 1283612\nstats 18 23968288 38244889 1283612\nresult 0 18 23982586 38265081 1297199\nstats 18 23982586 38265081 1297199\nresult 0 18 24003539 38297841 1317172\nstats 18 24003539 38297841 1317172\nresult 0 18 24030804 38340104 1343580\nstats 18 24030804 38340104 1343580\nresult 0 18 24049960 38366595 1361993\nstats 18 24049960 38366595 1361993\nresult 0 18 24065807 38390691 1377116\nstats 18 24065807 38390691 1377116\nresult 0 18 24083576 38417172 1394252\nstats 18 24083576 38417172 1394252\nresult 0 18 24103872 38449773 1413688\nstats 18 24103872 38449773 1413688\n",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed14_retained_20261015/status.json",
+      "launch": "results/sl3_F_2/tensor_cnf_tau/rank18_seed14_retained_20261015/launch.json",
+      "parameters": {
+        "rank": 18,
+        "cpu": 16,
+        "checker_cpu": 17,
+        "seconds": 14400,
+        "max_proof_gib": 16,
+        "max_normalized_proof_gib": 24,
+        "updates": ".work/sl3_F_2/admitted_tau18.json",
+        "release_proof_file": ".work/sl3_F_2/release_seed14_retained"
+      },
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      },
+      "completed_unsat_certificate": false,
+      "stopped_utc": "2026-10-15T19:01:49.403935+00:00"
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-15T19:02:34.068586+00:00",
+      "variables": 1143112,
+      "clauses": 3186367,
+      "cnf_sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "RUNNING",
+      "epoch": 18,
+      "proof_storage": "anonymous RAM pipe; no proof file",
+      "new_rank_claim": null,
+      "seed": 15,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 869080,
+      "solver_pid": 869192,
+      "checker_pid": 869191,
+      "observed_utc": "2026-10-15T20:48:02.499888+00:00",
+      "elapsed_s": 6328.4,
+      "solver_tail": "401\nresult 0 18 6817750 41269700 738902\nstats 18 6817750 41269700 738902\nresult 0 18 6830318 41349232 750741\nstats 18 6830318 41349232 750741\nresult 0 18 6844504 41414760 764283\nstats 18 6844504 41414760 764283\nresult 0 18 6860950 41484133 779646\nstats 18 6860950 41484133 779646\nresult 0 18 6874073 41559878 792096\nstats 18 6874073 41559878 792096\nresult 0 18 6886841 41626850 804272\nstats 18 6886841 41626850 804272\nresult 0 18 6900822 41686686 817472\nstats 18 6900822 41686686 817472\nresult 0 18 6910408 41736369 1133578\nstats 18 6910408 41736369 1133578\nresult 0 18 6922559 41817601 1145030\nstats 18 6922559 41817601 1145030\nresult 0 18 6941598 41895130 1161606\nstats 18 6941598 41895130 1161606\n",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed15_retained_20261015_1902/status.json",
+      "completed_unsat_certificate": false
+    },
+    {
+      "rank": 18,
+      "started_utc": "2026-10-15T19:02:44.335060+00:00",
+      "variables": 1143112,
+      "clauses": 3186367,
+      "cnf_sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+      "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+      "status": "RUNNING",
+      "epoch": 18,
+      "proof_storage": "anonymous RAM pipe; no proof file",
+      "new_rank_claim": null,
+      "seed": 16,
+      "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+      "controller_pid": 869640,
+      "solver_pid": 869752,
+      "checker_pid": 869751,
+      "observed_utc": "2026-10-15T20:48:00.843572+00:00",
+      "elapsed_s": 6316.4,
+      "solver_tail": "45 341209\nresult 0 18 9804201 56588989 366614\nstats 18 9804201 56588989 366614\nresult 0 18 9820496 56698234 381376\nstats 18 9820496 56698234 381376\nresult 0 18 9842764 56814423 402222\nstats 18 9842764 56814423 402222\nresult 0 18 9864150 56938282 422187\nstats 18 9864150 56938282 422187\nresult 0 18 9886019 57060526 442975\nstats 18 9886019 57060526 442975\nresult 0 18 9901015 57138060 883152\nstats 18 9901015 57138060 883152\nresult 0 18 9923141 57267721 903893\nstats 18 9923141 57267721 903893\nresult 0 18 9944212 57404379 923740\nstats 18 9944212 57404379 923740\nresult 0 18 9965417 57523616 943833\nstats 18 9965417 57523616 943833\nresult 0 18 9988942 57631314 966120\nstats 18 9988942 57631314 966120\n",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed16_retained_20261015_1902/status.json",
+      "completed_unsat_certificate": false
+    }
+  ],
+  "two_eights_parent_admission": "results/sl3_F_2/two_eights_capacity18/parent_admission.json",
+  "anchored_cases": {
+    "status": "CASES_COMPLETE_WITH_UNRESOLVED_OR_POSITIVE_CASES",
+    "holder_pid": 148376,
+    "started_utc": "2026-10-14T14:00:22.104191+00:00",
+    "jobs": 12,
+    "completed": 12,
+    "seconds_per_case": 180.0,
+    "proof_storage": "anonymous RAM pipes and retained memfds; no disk histories",
+    "release_file": ".work/sl3_F_2/release_triangle_free_code_anchored6",
+    "input_sha256": "3426b8e64f368def830ee5a650117a4d8b9c48c278ad1d9a02c51f49f796620b",
+    "encoder_sha256": "cd8eaf20362adc87361d4cb1d2c3ffbe3c5a492099a3e91b8eca11c5f0571886",
+    "driver_sha256": "7c47d4c7829646d4fe7b15c75ac31f7e0225584665ad3b45db2f8a3e16f0f64c",
+    "capture_source_sha256": "2f59623f01976fc6cbae8e42494a298029b9dc58863f130f54e5def94a16eda5",
+    "admitted_stages": [
+      "plane65_capacity18",
+      "minimal_factors18",
+      "pencil_capacity18",
+      "fresh_capacity18",
+      "plane13_capacity18",
+      "two_eights_capacity18"
+    ],
+    "manifest_snapshot_sha256": "f93c52b96687bc286fa27e3e0a6220ae590de38cd2ff9f69c78ad9abbfbaa478",
+    "formal_coverage_status": "PENDING",
+    "global_rank_claim": null,
+    "observed_utc": "2026-10-14T14:06:59.651589+00:00",
+    "stopped_utc": "2026-10-14T14:06:59.653065+00:00",
+    "retained_proofs": 0,
+    "proof_bytes": 0
+  },
+  "profile_relaxation": {
+    "status": "UNKNOWN_TIMEOUT",
+    "started_utc": "2026-10-14T14:17:27.345456+00:00",
+    "stopped_utc": "2026-10-14T14:20:27.425024+00:00",
+    "variables": 552517,
+    "clauses": 1599562,
+    "elapsed_s": 180.08,
+    "cnf_sha256": "67a3081f955fb722a9605a8eaa29bffc8e41bc03d3db145bb4796a3408249db5"
+  },
+  "original_certificate_holders_alive": {
+    "872525": true,
+    "881517": true,
+    "1538402": true
+  },
+  "lower18_final_olean_present": true,
+  "selected_high_rank4_branch": "Actual tensor hypotheses and universal low-direction theorem Lean verified; stage10 admitted",
+  "intrinsic_obstructions": [
+    "results/sl3_F_2/code19_tight_domain_obstruction18/REPORT.md",
+    "results/sl3_F_2/code20_tight_domain_obstruction18/REPORT.md"
+  ],
+  "necessary_low_direction": "Every actual at-most18 decomposition has a rank4 weight4/5/6 input in every factor family; Lean and exact CNF verified, production admitted",
+  "compact_geometry_queries": {
+    "status": "COMPLETE_PENDING_FORMAL_COVERAGE",
+    "started_utc": "2026-10-14T14:35:38.006747+00:00",
+    "holder_pid": 257400,
+    "source_sha256": "61e0856e46a5cb27a0b983ccb454ebbb87ffb930b4bab3d1825c6cf534e0ac3a",
+    "input_sha256": "f88eb6feffb4b0da4da905204dcf55dd479600afab18c4466f53a53bdcda8870",
+    "review_sha256": "db2ec4f5bb8969137a951572a2289775ffa2b9a26846e15190c8c164ff30a71a",
+    "driver_sha256": "192eda9416796d33ca1b217b409b75bb389604adc34a36ba86b2180e8f43cc89",
+    "stages": [
+      0,
+      1
+    ],
+    "formal_coverage_status": "PENDING",
+    "global_rank_claim": null,
+    "scope": "Only selected-family code19 anchors0/1; pure orientation, no tensor equations",
+    "release_file": ".work/sl3_F_2/release_orientation_stages01",
+    "proof_storage": "RAM only",
+    "records": [
+      {
+        "case_index": 1,
+        "stage": 1,
+        "status": "SAT_FEASIBLE_ORIENTATION_VERIFIED",
+        "variables": 3256,
+        "clauses": 16043,
+        "started_utc": "2026-10-14T14:35:40.113513+00:00",
+        "stopped_utc": "2026-10-14T14:35:40.578739+00:00",
+        "elapsed_s": 0.465,
+        "proof_bytes": null
+      },
+      {
+        "case_index": 1,
+        "stage": 0,
+        "status": "SAT_FEASIBLE_ORIENTATION_VERIFIED",
+        "variables": 2464,
+        "clauses": 11883,
+        "started_utc": "2026-10-14T14:35:40.067041+00:00",
+        "stopped_utc": "2026-10-14T14:35:40.621624+00:00",
+        "elapsed_s": 0.555,
+        "proof_bytes": null
+      },
+      {
+        "case_index": 0,
+        "stage": 0,
+        "status": "SAT_FEASIBLE_ORIENTATION_VERIFIED",
+        "variables": 2464,
+        "clauses": 11883,
+        "started_utc": "2026-10-14T14:35:39.983329+00:00",
+        "stopped_utc": "2026-10-14T14:35:40.639592+00:00",
+        "elapsed_s": 0.656,
+        "proof_bytes": null
+      },
+      {
+        "case_index": 0,
+        "stage": 1,
+        "status": "SAT_FEASIBLE_ORIENTATION_VERIFIED",
+        "variables": 3256,
+        "clauses": 16043,
+        "started_utc": "2026-10-14T14:35:40.093137+00:00",
+        "stopped_utc": "2026-10-14T14:35:41.076489+00:00",
+        "elapsed_s": 0.983,
+        "proof_bytes": null
+      }
+    ],
+    "controls_verified": 10,
+    "stopped_utc": "2026-10-14T14:35:41.118404+00:00",
+    "retained_proofs": 0
+  },
+  "current_formula": {
+    "epoch": 18,
+    "variables": 1143112,
+    "clauses": 3186367,
+    "sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+    "manifest_sha256": "a5ce52bc14c505a9e70712a5ef35678e4e64952b1594d2b1d2503f688fd0ac0c",
+    "axiom_count": 127,
+    "new_native_premises": 0
+  },
+  "regular_tight_live_parent_admission": "results/sl3_F_2/regular_tight_live_capacity18/parent_admission.json",
+  "flag_parent_admission": "results/sl3_F_2/flag_live14_capacity18/parent_admission.json",
+  "intrinsic_parent_audit": "results/sl3_F_2/rank4_low_direction18/parent_intrinsic_audit.json",
+  "odd_low6_exception_floor": {
+    "minimum_actual_rank4_inputs": 7,
+    "independent_audit": "proofs/sl3_F_2/six_low_rank4_obstruction18/independent_audit.json",
+    "Lean_status": "PENDING",
+    "scope": "Each selected canonical Code19/Code20 family; under noflag6 allseven are semisimple; no globalminimumassumption",
+    "global_rank_claim": null
+  },
+  "even_no_flag_six_triple": {
+    "independent_audit": "proofs/sl3_F_2/no_flag_six_triple_obstruction18/independent_audit.json",
+    "status": "ANALYTIC_EXCLUSION_INDEPENDENT_PASS_LEAN_PENDING",
+    "scope": "Selected minimum6 family with no flag6 and some six-triple",
+    "global_rank_claim": null
+  },
+  "normalized_lift_queries": {
+    "status": "NORMALIZED_336_LIFT_COVER_AND_EXACT_BLOCKED_CNFS_LEAN_VERIFIED",
+    "started_utc": "2026-10-14T16:42:48.297933+00:00",
+    "holder_pid": 639103,
+    "encoder_sha256": "6c70276d03c6e64fb67ee2d52ac923952984dddb1cc0fa831231aa01b7908fd1",
+    "input_sha256": "b354ae84c27d68ccb2840d0f9a530a9eb1af5e9b747c00a58bbb4194a3a222ff",
+    "review_sha256": "a006ef9dbab845611e7af11ffa0652093105210e49289da633ab198644bfaa44",
+    "driver_sha256": "bc9acbcdd13f3a5d4a0281ad62372b446616bec24241bb9306182aa437ad50bf",
+    "formal_coverage_status": "VERIFIED_NORMALIZED_336_LIFT_COVER",
+    "global_rank_claim": null,
+    "release_file": ".work/sl3_F_2/release_blocked_lifts18",
+    "proof_storage": "anonymous RAM pipes and retained memfds",
+    "scope": "Normalized odd projective min6 triangle-free lift completeness; no tensor orientation",
+    "seconds_per_query": 600.0,
+    "records": [
+      {
+        "residual_type": 0,
+        "status": "UNSAT_VERIFIED",
+        "variables": 1122,
+        "clauses": 9867,
+        "started_utc": "2026-10-14T16:42:48.621229+00:00",
+        "stopped_utc": "2026-10-14T16:42:48.830796+00:00",
+        "elapsed_s": 0.21,
+        "proof_bytes": 1521700,
+        "proof_sha256": "2c380b5b25d01a14c999739fb3651172c026a3790beb2b066889d545b6ede21a",
+        "proof_path": "/proc/639103/fd/14",
+        "proof_currently_available": true,
+        "proof_rehash_verified": true
+      },
+      {
+        "residual_type": 1,
+        "status": "UNSAT_VERIFIED",
+        "variables": 1144,
+        "clauses": 10081,
+        "started_utc": "2026-10-14T16:42:48.619789+00:00",
+        "stopped_utc": "2026-10-14T16:42:48.880357+00:00",
+        "elapsed_s": 0.261,
+        "proof_bytes": 1661815,
+        "proof_sha256": "ad239000cd3e68b61ac6a3cb53e106dd99a1400f740e36aa58f22525851762e6",
+        "proof_path": "/proc/639103/fd/4",
+        "proof_currently_available": true,
+        "proof_rehash_verified": true
+      }
+    ],
+    "controls_verified": 2,
+    "stopped_utc": "2026-10-14T16:42:48.882090+00:00",
+    "retained_proofs": 2,
+    "proof_bytes": 3183515,
+    "holder_alive": true,
+    "root_observed_utc": "2026-10-14T20:52:22.731759+00:00",
+    "parent_audit": "results/sl3_F_2/triangle_free_min6_blocked_lifts18/parent_audit.json",
+    "total_classification_native_premises": 3
+  },
+  "intrinsic_normalization_parent_audit": "results/sl3_F_2/rank4_low_direction18/parent_normalization_audit.json",
+  "four_exception_reduction": {
+    "status": "INDEPENDENT_ANALYTIC_AND_EXACT_PASS_LEAN_PENDING",
+    "code19_minimum_rank4_low6": 5,
+    "code20_minimum_rank4_low6": 5,
+    "code20_exactly_four_remaining_orbit": null,
+    "quad_audit": "proofs/sl3_F_2/four_low_rank4_reduction18/independent_audit.json",
+    "regular_quad_audit": "proofs/sl3_F_2/code20_regular_quad_obstruction18/independent_audit.json",
+    "global_rank_claim": null,
+    "all_exact4_branches_excluded": true,
+    "intrinsic_audit": "proofs/sl3_F_2/code20_special_quad_intrinsic18/independent_audit.json"
+  },
+  "semisimple_B12_point5_refinement": {
+    "status": "INDEPENDENT_ANALYTIC_REVIEW_PASS_LEAN_PENDING",
+    "audit": "proofs/sl3_F_2/semisimple_six_opposite_point5_cover18/analytic_review.json",
+    "global_rank_claim": null
+  },
+  "analytic_updated_utc": "2026-10-15T20:48:09.599760+00:00",
+  "radical_pair_parent_admission": "results/sl3_F_2/radical_live_pairs_capacity18/parent_admission.json",
+  "radical_pair_live_admission": "results/sl3_F_2/radical_live_pairs_capacity18/live_admission_audit.json",
+  "special_four_normalform": {
+    "status": "INDEPENDENT_ANALYTIC_AND_EXACT_PASS_LEAN_PENDING",
+    "proof": "proofs/sl3_F_2/code20_special_quad_sixspace18/README.md",
+    "audit": "proofs/sl3_F_2/code20_special_quad_sixspace18/independent_audit.json",
+    "shape_certificates": 19,
+    "full_slot_matrix_parameters": 272,
+    "unresolved": false,
+    "global_rank_claim": null,
+    "SEM_exact4_branch_excluded": true,
+    "mixed_exact4_branch_remaining": false,
+    "all_physical_rank4_types_excluded": true,
+    "superseded_by_domain_only_proof": "proofs/sl3_F_2/code20_special_quad_intrinsic18/README.md"
+  },
+  "special_four_host_filter": {
+    "status": "INDEPENDENT_FINITE_CONSTRUCTION_AND_ROOT_LITERAL_SPACE_CHECKS_PASS_LEAN_PENDING",
+    "isotropic_hosts": 735,
+    "matching_restriction_census": 637,
+    "transversal_floor_survivors": 21,
+    "SEM_coset_quadruples": 42,
+    "scope": "Complete necessary physical(U,unorderedE) cover; separate product-completion obstruction excludes42 cases",
+    "host_file": ".work/sl3_F_2/rank4_maximal_isotropic_hosts.json",
+    "filter_file": ".work/sl3_F_2/rank4_host_transversal_filter.json",
+    "global_rank_claim": null,
+    "proof": "proofs/sl3_F_2/code20_special_quad_hosts18/README.md"
+  },
+  "affine_cap12_classification_leaf": {
+    "status": "AFFINE_CAP12_CLASSIFICATION_LEAF_AND_EXACT_CNF_LEAN_VERIFIED",
+    "started_utc": "2026-10-14T18:02:18.198974+00:00",
+    "holder_pid": 879240,
+    "input_sha256": "9c0f6bdb690b349e8e593368708b1c142befbb0a46a44307be41004e9d136cdb",
+    "encoder_sha256": "bf5cb8f97a200c0d41edf2742fd691664c02ca45cd224bd8fc129de92f788f35",
+    "driver_sha256": "7a7a99da702de8fd97817e9ecb3b5e62c51c683467761d139f77a55660a3132f",
+    "release_file": ".work/sl3_F_2/release_affine_cap12",
+    "proof_storage": "anonymous RAM pipes and retained memfd; no disk histories",
+    "scope": "Finite12-cap affine classification leaf, no tensor equations",
+    "formal_semantics": "VERIFIED_FINITE_AFFINE_CAP_LEAF",
+    "global_rank_claim": null,
+    "positive_control_verified": true,
+    "query": {
+      "started_utc": "2026-10-14T18:02:18.266094+00:00",
+      "variables": 337,
+      "clauses": 768,
+      "cnf_sha256": "bfaf3630e8c165b98d7564f711f8da695e88c693bb84b21a0e56428d850f82eb",
+      "proof_storage": "anonymous RAM pipe and transient memfd; no disk proof file",
+      "holder_pid": 879240,
+      "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+      "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+      "solver_pid": 879246,
+      "checker_pid": 879245,
+      "stopped_utc": "2026-10-14T18:02:18.981060+00:00",
+      "elapsed_s": 0.715,
+      "solver_exit": 20,
+      "checker_exit": 0,
+      "checker_output": "c parsed a formula with 337 variables and 768 clauses\nc WARNING hint already satisfied in lemma with index 30989\nc VERIFIED\nc allocated 1024 59049 3370\nc Added clauses = 32554.  Deleted clauses = 30701.  Max live clauses = 4227\nc verification time = 0.69 secs\n",
+      "status": "UNSAT_VERIFIED",
+      "proof_path": "/proc/879240/fd/4",
+      "proof_bytes": 7418021,
+      "proof_sha256": "c8f13738fafa9f9cd3bb1498934d644e4f7614e1ab13bc015345c74632c62c3c"
+    },
+    "stopped_utc": "2026-10-14T18:02:18.981277+00:00",
+    "retained_proofs": 1,
+    "proof_bytes": 7418021,
+    "root_proof_rehash": true,
+    "root_observed_utc": "2026-10-14T20:52:22.731759+00:00",
+    "formal_verification": "lean/sl3_F_2/affine_cap12_query/verification.json",
+    "parent_audit": "results/sl3_F_2/affine_cap12_query/parent_audit.json",
+    "new_native_premises": 1,
+    "production_baseline124_unchanged": false,
+    "full_classification_composition": "ACTUAL_LEAN_VERIFIED_AND_ADMITTED_IN_STAGE10",
+    "holder_alive": true,
+    "lower18_baseline124_unchanged": true
+  },
+  "special_four_completion": {
+    "status": "INDEPENDENT_ANALYTIC_STATIC_CERTIFICATES_AND_ALL42_PASS_LEAN_PENDING",
+    "independent_audit": "proofs/sl3_F_2/code20_special_quad_completion18/independent_audit.json",
+    "parent_all42_audit": "proofs/sl3_F_2/code20_special_quad_completion18/parent_all42_audit.json",
+    "conditional_branch_excluded": true,
+    "scope": "Exact4SEM distinguished code20 branch; noflag/min6 selected family needs>=5SEM low6",
+    "global_rank_claim": null
+  },
+  "no_flag_min6_sem_low_floor": {
+    "minimum_semisimple_low6": 7,
+    "status": "ANALYTIC_COMPLETE_INDEPENDENT_REVIEW_PASS_LEAN_PENDING",
+    "scope": "A selected family withminimum6 and noflag6; no globalminimumassumption",
+    "global_rank_claim": null
+  },
+  "code20_regular_low_parity": {
+    "status": "INDEPENDENT_ANALYTIC_AND_EXACT_PASS_LEAN_PENDING",
+    "audit": "proofs/sl3_F_2/code20_regular_low_parity18/independent_audit.json",
+    "scope": "Distinguishedfour + exactlyoneadditionalregular-orbit rank4 low6 impossible",
+    "all_five_exception_sets_excluded": false,
+    "global_rank_claim": null
+  },
+  "broader_special_four_rank4_filter": {
+    "status": "PARTIAL_MATRIX_COMPLETIONS_REVIEWED_ACTUAL_BRANCH_EXCLUDED_BY_INTRINSIC_PROOF",
+    "rank4_outside_coset_sets": 588,
+    "necessary_matrix_completion_survivors": 84,
+    "SEM_per_surviving_set": 2,
+    "FLAG_per_surviving_set": 2,
+    "scope": "84 necessary partial matrix completions; whole-tensor distinguished exact4 branch now excluded by independent domain-only proof",
+    "data": ".work/literature_recovery/special_four_all_rank4_completion.json",
+    "global_rank_claim": null,
+    "proof": "proofs/sl3_F_2/code20_special_quad_mixed_reduction18/README.md",
+    "actual_branch_excluding_proof": "proofs/sl3_F_2/code20_special_quad_intrinsic18/README.md"
+  },
+  "classification_progress": "Actual tensor classification composition complete. Universal low-direction packet admitted with exactly127 axioms.",
+  "admitted_packet_hashes_rechecked": true,
+  "certificate_holders": [
+    {
+      "pid": 872525,
+      "state": "S",
+      "start_ticks": 170932188,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 881517,
+      "state": "S",
+      "start_ticks": 170949480,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 1538402,
+      "state": "S",
+      "start_ticks": 172214098,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 639103,
+      "state": "S",
+      "start_ticks": 178818118,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 879240,
+      "state": "S",
+      "start_ticks": 179295109,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 1575389,
+      "state": "S",
+      "start_ticks": 180672301,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 1713706,
+      "state": "S",
+      "start_ticks": 180936196,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 383126,
+      "state": "S",
+      "start_ticks": 187111112,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 386627,
+      "state": "S",
+      "start_ticks": 187119904,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 558563,
+      "state": "S",
+      "start_ticks": 187544256,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 571839,
+      "state": "S",
+      "start_ticks": 187573857,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 940768,
+      "state": "S",
+      "start_ticks": 188474057,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    },
+    {
+      "pid": 988387,
+      "state": "S",
+      "start_ticks": 188581097,
+      "alive": true,
+      "observed_utc": "2026-10-15T20:48:09.599760+00:00"
+    }
+  ],
+  "special_four_intrinsic": {
+    "status": "INDEPENDENT_ANALYTIC_AND_PARENT_REPLAY_PASS_LEAN_PENDING",
+    "proof": "proofs/sl3_F_2/code20_special_quad_intrinsic18/README.md",
+    "audit": "proofs/sl3_F_2/code20_special_quad_intrinsic18/independent_audit.json",
+    "parent_audit": "results/sl3_F_2/code20_special_quad_intrinsic18/parent_audit.json",
+    "code20_sixteen_point_rank4_minimum": 2,
+    "code19_quad_composed_rank4_low6_minimum": 5,
+    "code20_quad_composed_rank4_low6_minimum": 5,
+    "all_physical_types_covered": true,
+    "production_admission": false,
+    "global_rank_claim": null
+  },
+  "five_exception_followup": {
+    "status": "INDEPENDENT_ANALYTIC_AND_PARENT_REPLAY_PASS_LEAN_PENDING",
+    "proposed_classified_rank4_low6_minimum": 6,
+    "currently_reviewed_minimum": 6,
+    "global_rank_claim": null,
+    "proof": "proofs/sl3_F_2/five_low_rank4_obstruction18/README.md",
+    "parent_replay": "results/sl3_F_2/five_low_rank4_obstruction18/parent_replay.json",
+    "literal_exception_set_maps": 27132,
+    "representative_cases": 268,
+    "static_rankfloor_entry_certificates": 38640,
+    "independent_audit": "proofs/sl3_F_2/five_low_rank4_obstruction18/independent_audit.json"
+  },
+  "selected_odd_code_rank4_low6_floor": {
+    "code19": 7,
+    "code20": 7,
+    "status": "COMPLETE_HYBRID_COVER_INDEPENDENT_AND_PARENT_PASS_LEAN_PENDING",
+    "global_rank_claim": null,
+    "proof": "proofs/sl3_F_2/six_low_rank4_obstruction18/README.md",
+    "parent_audit": "results/sl3_F_2/six_low_rank4_obstruction18/parent_audit.json"
+  },
+  "six_exception_geometry": {
+    "reviewed_universal_representative_closures": 4,
+    "capacity_cases": 2,
+    "plane_intersection_cases": 2,
+    "universal_minimum7_claim": false,
+    "remaining_scratch_boundary": {
+      "code19": 0,
+      "code20": 0
+    },
+    "full_six_cover_package": "INDEPENDENT_AND_PARENT_PASS_LEAN_PENDING",
+    "global_rank_claim": null,
+    "reviewed_minor_closures": 12,
+    "minor_parent_audit": "results/sl3_F_2/six_low_rankone_minor_obstruction18/parent_audit.json"
+  },
+  "residual_two_types": {
+    "status": "LEAN_VERIFIED_WITH_STANDARD3_AND_AFFINE_CAP_NATIVE1",
+    "parent_audit": "results/sl3_F_2/triangle_free_min6_residual18/parent_audit.json",
+    "full_classification_complete": true
+  },
+  "future_proof_retention": {
+    "status": "STRICT_AND_LEAN_CONTROL_VERIFIED",
+    "driver": "code/sl3_F_2/tensor_rank_search_ram.py",
+    "control_lean_audit": "results/sl3_F_2/live_proof_ram/negative_driver_control_v2/lean_verification.json",
+    "legacy_checker_false_empty_acceptance_confirmed": true,
+    "Lean_false_control_rejection_standard3": true,
+    "all_three_classification_histories_strictly_reverified": true,
+    "current_full_searches_modified": false,
+    "production_baseline124_unchanged": false,
+    "global_rank_claim": null,
+    "timeout_control": "results/sl3_F_2/live_proof_ram/timeout_driver_control/status.json",
+    "lower18_baseline124_unchanged": true,
+    "current_full_model_axiom_count": 127,
+    "current_full_search_driver_modified": false,
+    "current_full_searches_captured": true,
+    "actual_terminal_prior_runs": [
+      7,
+      8
+    ],
+    "retained_new_runs": [
+      9,
+      10
+    ],
+    "startup_audit": "results/sl3_F_2/live_proof_ram/full_rank18_capture_startup12.json"
+  },
+  "final_document_links_checked": 99,
+  "latest_pending_analytic": {
+    "complete_six_cover": "INDEPENDENT_AND_PARENT_PASS_LEAN_PENDING",
+    "three_image_field_generic_supplement": "INDEPENDENT_AND_PARENT_PASS_LEAN_PENDING",
+    "next_general_branch": "FLAG near-five middle10 only after reviewed local exclusions; universal upper10 formally admitted; complete64-code/10-orbit completion relaxation under independent review",
+    "new_FLAG_weight5_profile": "ACTUAL_LEAN_VERIFIED_AND_PRODUCTION_STAGE12",
+    "universal_rank_claim": null,
+    "flag_four": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "flag_six": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "flag_seven": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "flag_eight": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "flag_nine": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "strict_live16": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "high_point13": "EXCLUDED_BY_FORMALLY_ADMITTED_UPPER10",
+    "double_ten": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "middle12": "ACTUAL_COMPLETION_EXCLUDED_BY_UNIVERSAL_UPPER10; bare restriction query outcomes unchanged",
+    "paired_high_residual": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING; frame corrections zero; superseded for high-middle closure by short universal upper10 proof",
+    "middle11": "EXCLUDED_BY_FORMALLY_ADMITTED_UPPER10",
+    "middle10": "Complete64-code cover/10actualorbits reviewed; bounded batch3strictnegatives/7timeouts, all negatives retained; affine polynomial minor certificates in preparation"
+  },
+  "two_code_classification": {
+    "status": "GENERIC_BINARY_CLASSIFICATION_AND_CONDITIONAL_INTRINSIC_EXCLUSION_LEAN_AND_PARENT_VERIFIED",
+    "scope": "Full-support eighteen-column binary family, minimum6, no-six-triple",
+    "coordinate_equivalence_classes": 2,
+    "kernel_witnesses": 336,
+    "native_premises": 3,
+    "new_native_premises_at_equivalence": 0,
+    "parent_audit": "results/sl3_F_2/triangle_free_min6_equivalence18/parent_audit.json",
+    "actual_tensor_premises": "LEAN_VERIFIED",
+    "production_admitted": true,
+    "global_rank_claim": null,
+    "production_scope": "Used in stage10 actual universal low-direction implication"
+  },
+  "six_exception_complete_cover": {
+    "status": "INDEPENDENT_AND_PARENT_PASS_LEAN_PENDING",
+    "literal_subsets": 65892,
+    "representatives": 581,
+    "direct_radical_cases": 526,
+    "binary_image_cases": 55,
+    "binary_image_candidates": 13124,
+    "fixed_target_ordinary_polynomial_contradictions": 381,
+    "selected_code_rank4_low_count_lower_bound": 7,
+    "field_scope": "Complete cover over F2 for fixed selected binary code arrays",
+    "parent_audit": "results/sl3_F_2/six_low_rank4_obstruction18/parent_audit.json",
+    "global_rank_claim": null,
+    "production_admitted": false
+  },
+  "three_image_common_radicals": {
+    "status": "INDEPENDENT_AND_PARENT_PASS_LEAN_PENDING",
+    "cases": 3,
+    "complete_parameter_generators": 129,
+    "radical_entries": 6192,
+    "field_scope": "Every characteristic-two field with these fixed binary first factors",
+    "parent_audit": "results/sl3_F_2/three_image_common_radicals18/parent_audit.json",
+    "all_twelve_fixed_arrangements_field_generic": true,
+    "global_extension_field_rank_claim": null
+  },
+  "low_direction_packet_preparation": {
+    "status": "UNCONDITIONAL_FULL_MODEL_AND_EXACT_STAGE10_PARENT_AUDIT_PASS",
+    "packet_sha256": "08fe77bfb5bd5fa54ff393e94b0adad652c572146cfe6575bc0763d071872db8",
+    "start_var": 966289,
+    "variables_after_tail": 993469,
+    "new_variables": 27180,
+    "appended_clauses": 61977,
+    "positive_mode_clauses": 3,
+    "circuit_controls": 2,
+    "planned_full_model_axiom_count": 127,
+    "production_admitted": true,
+    "global_rank_claim": null,
+    "actual_full_model_axiom_count": 127
+  },
+  "last_changed_document_links_checked": 100,
+  "low_direction_parent_admission": "results/sl3_F_2/rank4_low_direction_capacity18/parent_admission.json",
+  "minimal_pair_parent_admission": "results/sl3_F_2/minimal_pair_products_capacity18/parent_admission.json",
+  "flag_profile_parent_admission": "results/sl3_F_2/flag_near5_profile_capacity18/parent_admission.json",
+  "latest_live_admission": "results/sl3_F_2/flag_commuting_no5_capacity18/live_admission_audit.json",
+  "flag_near5_progress": {
+    "reviewed_excluded_middle_weights": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13
+    ],
+    "remaining_middle_weights": [
+      10
+    ],
+    "production_contains_local_exclusions": true,
+    "formalization_status": "UPPER10_LEAN_AND_PRODUCTION_STAGE14; LOWER10_DEPENDENCIES_PENDING",
+    "global_rank_claim": null,
+    "root_reports": [
+      "results/sl3_F_2/flag_near5_tight_four_obstruction18/REPORT.md",
+      "results/sl3_F_2/flag_near5_six_obstruction18/REPORT.md",
+      "results/sl3_F_2/flag_near5_line_block18/REPORT.md",
+      "results/sl3_F_2/flag_centralizer13_low_direction18/REPORT.md",
+      "results/sl3_F_2/flag_minimal_live13_pair_weights18/REPORT.md",
+      "results/sl3_F_2/flag_near5_eight_obstruction18/REPORT.md",
+      "results/sl3_F_2/flag_near5_nine_obstruction18/REPORT.md"
+    ],
+    "high_middle_opposite_quotient_ranks": [
+      3,
+      3
+    ],
+    "high_middle_full_active_spans": "Ann(x), dimension7",
+    "production_excluded_middle_weights": [
+      11,
+      12,
+      13
+    ],
+    "pending_formal_local_exclusions": [
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "weight5_own_radical_live_lower_bound": 16,
+    "strict_at_all_nonzero_commuting_inputs": true,
+    "strict_live16_Lean_status": "PENDING",
+    "strict_live16_production_admitted": false,
+    "all_reviewed_local_exclusions_production_admitted": false,
+    "production_scope": "Upper10 implies exclusion11/12/13; lower4/6/7/8/9 exclusions remain separately pending actual Lean composition"
+  },
+  "alternating_three_foundation": {
+    "status": "ORDINARY_ALT3_RANK_FIVE_AND_ARBITRARY_SPAN_STANDARD3_PARENT_PASS",
+    "ordinary_binary_tensor_rank": 5,
+    "qualified_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "new_native_premises": 0,
+    "parent_audit": "results/sl3_F_2/alternating_three_rank5_F2/parent_audit.json",
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "upper12_parent_admission": "results/sl3_F_2/flag_near5_upper12_capacity18/parent_admission.json",
+  "new_foundations": [
+    {
+      "name": "alternating_three_rank5_F2",
+      "parent_audit": "results/sl3_F_2/alternating_three_rank5_F2/parent_audit.json",
+      "new_native_premises": 0,
+      "qualified_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "rankone_superspace_cardinality_F2",
+      "parent_audit": "results/sl3_F_2/rankone_superspace_cardinality_F2/parent_audit.json",
+      "new_native_premises": 0,
+      "qualified_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "alternating_three_projection_rank4_F2",
+      "parent_audit": "results/sl3_F_2/alternating_three_projection_rank4_F2/parent_audit.json",
+      "new_native_premises": 0,
+      "qualified_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "alternating_three_projection_rank2_F2",
+      "parent_audit": "results/sl3_F_2/alternating_three_projection_rank2_F2/parent_audit.json",
+      "new_native_premises": 0,
+      "qualified_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "ALL_ONE_ROW_ALT3_PROJECTIONS_RANK_TWO_STANDARD3_PARENT_PASS"
+    },
+    {
+      "name": "alternating_three_projection_span_floors_F2",
+      "parent_audit": "results/sl3_F_2/alternating_three_projection_span_floors_F2/parent_audit.json",
+      "new_native_premises": 0,
+      "qualified_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "PROJECTED_ALT3_MATRIX_SPAN_FLOORS_FRESH_STANDARD3_PARENT_PASS"
+    },
+    {
+      "name": "rankone_group_projection_F2",
+      "parent_audit": "results/sl3_F_2/rankone_group_projection_F2/parent_audit.json",
+      "new_native_premises": 0,
+      "qualified_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "NINE_SLOT_GROUPED_PRODUCT_RANK_SIX_DISTINCTNESS_FRESH_STANDARD3_PARENT_PASS"
+    }
+  ],
+  "one_row_projection_rank2": {
+    "status": "LEAN_AND_ROOT_STANDARD3_PARENT_PASS",
+    "verification": "lean/sl3_F_2/alternating_three_projection_rank2_F2/verification.json",
+    "new_native_premises": 0,
+    "production_admitted": false,
+    "parent_audit": "results/sl3_F_2/alternating_three_projection_rank2_F2/parent_audit.json"
+  },
+  "minimal_commuting_radical_pairs": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "proof": "proofs/sl3_F_2/flag_commuting_minimal_live_pair18/README.md",
+    "production_admitted": false,
+    "global_rank_claim": null,
+    "parent_audit": "results/sl3_F_2/flag_commuting_minimal_live_pair18/parent_audit.json",
+    "maximum_minimal_FLAG_radicals_per_family": 7
+  },
+  "cross_trigger": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "parent_audit": "results/sl3_F_2/flag_near5_cross_trigger18/parent_audit.json",
+    "rank_obstruction_claim": false,
+    "production_admitted": false
+  },
+  "final_checkpoint_verified_utc": "2026-10-15T14:02:03.870876+00:00",
+  "projected_matrix_span_floors": {
+    "status": "FRESH_SOURCE_STANDARD3_ROOT_PASS",
+    "parent_audit": "results/sl3_F_2/alternating_three_projection_span_floors_F2/parent_audit.json",
+    "two_row_dimension_lower_bound": 4,
+    "one_row_dimension_lower_bound": 2,
+    "full_FLAG_completion_pending": true,
+    "new_native_premises": 0,
+    "production_admitted": false
+  },
+  "nine_slot_grouped_H": {
+    "status": "FRESH_SOURCE_STANDARD3_ROOT_PASS",
+    "parent_audit": "results/sl3_F_2/rankone_group_projection_F2/parent_audit.json",
+    "pair_span_dimension": 6,
+    "pair_products_distinct": true,
+    "distinctness_assumed": false,
+    "actual18_instantiation_pending": false,
+    "finite_AC_cover_pending": false,
+    "new_native_premises": 0,
+    "production_admitted": false
+  },
+  "double_ten_obstruction": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "proof": "proofs/sl3_F_2/flag_near5_double_ten_residual18/README.md",
+    "parent_audit": "results/sl3_F_2/flag_near5_double_ten_residual18/parent_audit.json",
+    "ordered_actual_pairs": 84,
+    "binary_residual_cases": 64,
+    "all_full_factor_extensions_retained": true,
+    "conditional_double_ten_excluded": true,
+    "universal_middle10_excluded": false,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "short_six_double_quotient": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "proof": "proofs/sl3_F_2/flag_near5_six_double_quotient18/README.md",
+    "parent_audit": "results/sl3_F_2/flag_near5_six_double_quotient18/parent_audit.json",
+    "old_57071_leaf_used": false,
+    "binary_P5_classifier_still_required": true,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "first_code_cross_switch_diagnostic": {
+    "status": "DIAGNOSTIC_ONLY_INPUT_COMPLETENESS_NOT_CERTIFIED",
+    "data": ".work/analytic/flag_first_code_cross_switch_diagnostic.json",
+    "counts_by_weight": {
+      "10": 456,
+      "11": 220,
+      "12": 20
+    },
+    "no_neighbor_FLAG5_counts": {
+      "10": 384,
+      "11": 76,
+      "12": 4
+    },
+    "new_rank_claim": null,
+    "double_ten_negative_used": false
+  },
+  "latest_capture_observation": "results/sl3_F_2/campaign_20261015/capture_observation_2050.json",
+  "double_ten_packet_preparation": {
+    "rank": 18,
+    "start_var": 1033420,
+    "variables": 1054678,
+    "status": "PREPARED_NOT_ADMITTED_STALE_PREFIX_REBASE_REQUIRED",
+    "counts": {
+      "circuit_clauses": 44460,
+      "positive_double_ten_guards": 504,
+      "new_variables": 21258,
+      "appended_clauses": 44964,
+      "flag_inputs": 21,
+      "ordered_commuting_pairs": 84
+    },
+    "source_sha256": {
+      "code/sl3_F_2/flag_near5_double_ten_capacity18.py": "caf1188afab06dcb152af0e415543a42420c8f04646c1d7c915ac85a6a3c5059",
+      "code/sl3_F_2/pencil_capacity18.py": "8ea7fcc381b47eb76d9c3c4349ec14828fd611b722d6f31707849d1a46896806",
+      "code/sl3_F_2/flag_near5_live_profile18.py": "089ec330a9640ad5db0d3febbb33ee76fa1ab3ead8bb4f4ffb0ed7554ac9ddf9",
+      "proofs/sl3_F_2/flag_near5_double_ten_residual18/data.json": "baf71943c0eba81b3018d3b7eeb87e8e1993a0ff7902fe22e03b155c6cf4ff31"
+    },
+    "packet_sha256": "da41b198617281d50f785500b8143fe56f938c89c51c2256e946cda477294e98",
+    "actual_Lean_bridge_pending": true,
+    "exact_full_CNF_Lean_bridge_pending": true,
+    "production_admitted": false,
+    "circuit_control_count": 2,
+    "circuit_control_status": "SAT_CNF_VERIFIED",
+    "report": "results/sl3_F_2/flag_near5_double_ten_capacity18/REPORT.md",
+    "requires_rebase_after_stage14": true
+  },
+  "actual_flag_four_nine_slot_bridge": {
+    "status": "ACTUAL_LEAN_AND_EXACT4_ROOT_PASS",
+    "parent_audit": "results/sl3_F_2/flag_near5_tight_four_obstruction18/actual_bridge_parent_audit.json",
+    "assumes_only_actual_decomposition_and_point_weights": true,
+    "pair_spaces_derived": 3,
+    "pair_span_dimension": 6,
+    "product_distinctness_derived": true,
+    "new_native_premises": 0,
+    "finite_cover_pending": false,
+    "full_contradiction_pending": false,
+    "production_admitted": false,
+    "finite_pair_list_cover_pending": false,
+    "finite_third_factor_certificate_interpretation_pending": false,
+    "actual_all_FLAG_contradiction_complete": true
+  },
+  "middle12_first_code_queries": {
+    "cover_status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "complete_multisets": 1024,
+    "necessary_first_codes": 20,
+    "orbit_status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "representatives": [
+      0,
+      6,
+      8
+    ],
+    "orbit_sizes": [
+      8,
+      8,
+      4
+    ],
+    "batch": "results/sl3_F_2/flag_near5_twelve_first_code18/batch60_20261014/status.json",
+    "started_utc": "2026-10-14T21:51:50.113829+00:00",
+    "stopped_utc": "2026-10-14T21:56:29.876712+00:00",
+    "strict_static_negative_cases": [
+      0,
+      6,
+      7,
+      14,
+      15,
+      18,
+      19,
+      16,
+      17
+    ],
+    "timeout_cases": [
+      3,
+      2,
+      1,
+      4,
+      5,
+      10,
+      11,
+      8,
+      9,
+      12,
+      13
+    ],
+    "representatives_strictly_refuted": [
+      0,
+      6
+    ],
+    "representatives_unresolved": [
+      8
+    ],
+    "branch_exclusion_claim": false,
+    "formal_status": "PENDING_LEAN_ENCODER_REPLAY_AND_COMPLETE_CASE_COVER",
+    "raw_opposite_bits": 182,
+    "actual_target_coefficients": 196,
+    "retained_proofs": 9,
+    "proof_holder_pid": 1575389,
+    "release_file": "/hdd/math/sl3_tensor_rank/.work/sl3_F_2/release_flag_twelve_first_code60",
+    "root_retention_audit": "results/sl3_F_2/flag_near5_twelve_first_code18/batch60_20261014/parent_retention_audit.json",
+    "production_admitted": false,
+    "global_rank_claim": null,
+    "driver_provenance": {
+      "active_preserved_v1": "code/sl3_F_2/hold_flag_twelve_first_code_ram_v1.py",
+      "active_sha256": "b23e52ce630d9656d46ba17d0bb1defdcae9485ff61929ee769d03fe5d8811d0",
+      "future_hardened_driver": "code/sl3_F_2/hold_flag_twelve_first_code_ram.py",
+      "future_sha256": "814c28d5aa7d751388862b1aab57b0cf13194661939b2448397a57f9bb007484",
+      "independent_review": "proofs/sl3_F_2/flag_near5_twelve_first_code18/INDEPENDENT_DRIVER_REVIEW.md",
+      "actual_negative_exception_paths_observed": false
+    },
+    "actual_full_completion_excluded_by_separate_theorem": "results/sl3_F_2/flag_near5_upper10_capacity18/REPORT.md",
+    "bare_query_outcomes_unchanged": true
+  },
+  "upper10_parent_admission": "results/sl3_F_2/flag_near5_upper10_capacity18/parent_admission.json",
+  "checkpoint_certificate_holders_alive": {
+    "872525": true,
+    "881517": true,
+    "1538402": true,
+    "639103": true,
+    "879240": true,
+    "1575389": true,
+    "1713706": true,
+    "383126": true,
+    "386627": true,
+    "558563": true,
+    "571839": true,
+    "940768": true,
+    "988387": true
+  },
+  "upper10_result": {
+    "status": "ADMITTED_AFTER_ACTUAL_LEAN_AND_FULL_CNF_PARENT_PASS",
+    "admitted_utc": "2026-10-14T22:28:16.871492+00:00",
+    "epoch": 14,
+    "variables": 1051528,
+    "clauses": 2952268,
+    "axiom_count": 127,
+    "lower18_baseline_axioms": 124,
+    "new_native_premises": 0,
+    "global_rank_claim": null,
+    "actual_theorem": "Sl3Rank.Sl3.FlagTen.all_two_fives_upper",
+    "actual_Lean_verification": "lean/sl3_F_2/flag_minimal_live13_middle_ten18/verification.json",
+    "parent_audit": "results/sl3_F_2/flag_near5_upper10_capacity18/parent_admission.json",
+    "production_admitted": true
+  },
+  "middle10_first_code_cover": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "parent_audit": "results/sl3_F_2/flag_minimal_live13_middle_ten_codes18/parent_audit.json",
+    "source_parameter_count": 11520,
+    "necessary_codes": 64,
+    "representatives": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      14,
+      26,
+      27
+    ],
+    "orbit_sizes": [
+      4,
+      8,
+      8,
+      8,
+      8,
+      4,
+      8,
+      8,
+      4,
+      4
+    ],
+    "raw_opposite_factor_bits": 182,
+    "completion_relaxation_query": "proofs/sl3_F_2/flag_minimal_live13_ten_completion_query18/README.md",
+    "completion_query_status": "INDEPENDENT_AND_ROOT_PASS; BOUNDED_TEN_REP_BATCH_COMPLETE",
+    "global_rank_claim": null,
+    "completion_query_parent_audit": "results/sl3_F_2/flag_minimal_live13_ten_completion_query18/parent_audit.json",
+    "complete_static_representative_exclusion": true,
+    "static_composition": "results/sl3_F_2/flag_near5_exclusion18/parent_audit.json",
+    "formal_composition_pending": true
+  },
+  "rank_six_superspace_cover": {
+    "status": "LEAN_STANDARD3_AND_ROOT_PASS",
+    "parent_audit": "results/sl3_F_2/alternating_three_rankone_superspaces_F2/parent_audit.json",
+    "records": 1395,
+    "source_files": 126,
+    "new_native_premises": 0,
+    "complete_R9_obstruction_pending": false
+  },
+  "near_domains_twelve": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "parent_audit": "results/sl3_F_2/flag_near5_twelve_near_domains18/parent_audit.json",
+    "domain_choices": 64,
+    "query_launched": false,
+    "superseded_for_completion_exclusion_by_upper10": true
+  },
+  "paired_high_residual": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "parent_audit": "results/sl3_F_2/flag_near5_paired_high_residual18/parent_audit.json",
+    "forces_both_frame_corrections_zero": true,
+    "global_rank_claim": null
+  },
+  "middle10_completion_queries": {
+    "status": "ROOT_STRICT_REPLAY_AND_RAM_RETENTION_PASS_BARE_QUERY_OUTCOMES_UNCHANGED",
+    "started_utc": "2026-10-14T22:35:49.059035+00:00",
+    "stopped_utc": "2026-10-14T22:38:51.110074+00:00",
+    "representatives": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      14,
+      26,
+      27
+    ],
+    "strict_static_negative_cases": [
+      3,
+      4,
+      14
+    ],
+    "actual60s_timeout_cases": [
+      0,
+      1,
+      2,
+      5,
+      10,
+      26,
+      27
+    ],
+    "positive_models": 0,
+    "retained_proofs": 3,
+    "retained_proof_bytes": 180042684,
+    "proof_holder_pid": 1713706,
+    "root_retention_audit": "results/sl3_F_2/flag_minimal_live13_ten_completion_query18/batch60_20261014/parent_retention_audit.json",
+    "report": "results/sl3_F_2/flag_minimal_live13_ten_completion_query18/batch60_20261014/REPORT.md",
+    "formal_status": "PENDING_LEAN_ENCODER_REPLAY_AND_COMPLETE_CASE_COVER",
+    "global_rank_claim": null,
+    "branch_exclusion_claim": false,
+    "production_admitted": false,
+    "actual_completion_excluded_by_separate_static_analytic_composition": "results/sl3_F_2/flag_near5_exclusion18/REPORT.md",
+    "bare_query_outcomes_unchanged": true
+  },
+  "rank_six_record_size_refinement": {
+    "status": "LEAN_AND_ROOT_STANDARD3_PASS",
+    "source_files": 32,
+    "allowed_covering_record_sizes": [
+      9,
+      12
+    ],
+    "parent_audit": "results/sl3_F_2/alternating_three_rankone_superspace_sizes_F2/parent_audit.json",
+    "new_native_premises": 0
+  },
+  "R9_complete_selection_cover": {
+    "status": "LEAN_AND_ROOT_STANDARD3_PASS",
+    "source_files": 104,
+    "eligible_records": 70,
+    "complete_product_lists": 6202,
+    "whole_term_permutation_proved": true,
+    "parent_audit": "results/sl3_F_2/flag_near5_tight_four_obstruction18/selection_cover_parent_audit.json",
+    "certificate_interpretation_pending": false,
+    "actual_final_contradiction_pending": false,
+    "production_admitted": false
+  },
+  "R3_opposite_independence": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "parent_audit": "results/sl3_F_2/flag_minimal_live13_R3_independence18/parent_audit.json",
+    "opposite_column_ranks": [
+      3,
+      3
+    ],
+    "matrix_control_satisfies_both_residual_rank3": true,
+    "global_rank_claim": null
+  },
+  "cross_mode_commuting_trigger_exclusion": {
+    "status": "ACTUAL_LEAN_ROOT_EXACT4_PASS_AND_ADMITTED18",
+    "parent_audit": "results/sl3_F_2/flag_commuting_any_near5_pair18/parent_audit.json",
+    "all_trigger_locations_at_most": 7,
+    "point_mode_guards_prospective": 378,
+    "production_admitted": true,
+    "actual_audit": "results/sl3_F_2/flag_near5_double_ten_residual18/actual_parent_audit.json"
+  },
+  "R9_projected_obstruction": {
+    "status": "FRESH_ROOT_LEAN_STANDARD3_PASS",
+    "verification": "lean/sl3_F_2/flag_near5_tight_four_obstruction18/Finite/Leaves/verification.json",
+    "parent_audit": "results/sl3_F_2/flag_near5_tight_four_obstruction18/projected_obstruction_parent_audit.json",
+    "source_files": 678,
+    "complete_lists": 6202,
+    "point_certificates": 6146,
+    "kernel_certificates": 56,
+    "kernel_choices_each": 512,
+    "paired_physical_floors_explicit": true,
+    "actual_paired_floor_binding_pending": false,
+    "actual_all_FLAG_contradiction_pending": false,
+    "new_native_premises": 0,
+    "production_admitted": false,
+    "global_rank_claim": null,
+    "actual_root_audit": "results/sl3_F_2/flag_low_profiles18/parent_audit.json"
+  },
+  "universal_FLAG_no5_analytic": {
+    "status": "ANALYTIC_INDEPENDENT_AND_ROOT_COMPOSITION_PASS_LEAN_PENDING",
+    "proof": "proofs/sl3_F_2/flag_near5_exclusion18/README.md",
+    "report": "results/sl3_F_2/flag_near5_exclusion18/REPORT.md",
+    "parent_audit": "results/sl3_F_2/flag_near5_exclusion18/parent_audit.json",
+    "data_sha256": "a4e1d00f8f50ad2153c04d8d8a98f7b5010d235378aa936757ec51939eb3061d",
+    "verifier_sha256": "7e17a1c657777074abfc4ec056ca75b584d6ff1dad62fee16c6f05a4b70a30ad",
+    "complete_representatives": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      14,
+      26,
+      27
+    ],
+    "complete_first_lists": 64,
+    "full_static_case_packages": 5,
+    "all21_FLAG_inputs": true,
+    "all_modes": true,
+    "ordinary_length_at_most": 18,
+    "zero_and_repeated_original_terms_allowed": true,
+    "point_weight5_excluded": true,
+    "radical_live_floor": 14,
+    "semantic_dependency_DAG_acyclic": true,
+    "solver_result_premise": false,
+    "global_minimum6_claim": false,
+    "bare_restriction_rank13_preserved": true,
+    "extension_field_claim": false,
+    "formal_composition_pending": true,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "FLAG_six_common_lines": {
+    "actual_status": "ACTUAL_LEAN_AND_ROOT_EXACT4_PASS",
+    "actual_verification": "lean/sl3_F_2/flag_slack_lines18/verification.json",
+    "actual_parent_audit": "results/sl3_F_2/flag_slack_lines18/parent_audit.json",
+    "packet_preparation_status": "ADMITTED_FULL_LEAN_AND_ROOT_BYTE_AUDIT_PASS",
+    "packet_parent_audit": "results/sl3_F_2/flag_six_common_lines_capacity18/parent_preparation_audit.json",
+    "prepared_formula": "results/sl3_F_2/flag_six_common_lines_capacity18/prepared_formula.json",
+    "prospective_variables": 1085998,
+    "prospective_clauses": 3056947,
+    "prospective_cnf_sha256": "5b4c6e695e6678cfd7e66009dcedace3cc8e335f7b0f9f3b019529f4ab129123",
+    "Lean_dump_bytes_match": true,
+    "full_model_witness_guard_implication_pending": false,
+    "new_native_premises": 0,
+    "production_admitted": true,
+    "global_rank_claim": null,
+    "epoch": 15,
+    "admitted_utc": "2026-10-15T13:26:54.721138+00:00",
+    "full_model_parent_audit": "results/sl3_F_2/flag_six_common_lines_capacity18/parent_admission.json",
+    "live_capture_audit": "results/sl3_F_2/flag_six_common_lines_capacity18/live_admission_audit.json"
+  },
+  "active_analytic_frontier": "Balanced SEM13 complete. Zero-mu h10 transfers to mu one or45 full-output domains per SEM input (fullCG3, all3G active on E, output span annihilates E). Zero-mu h11 active-rank2 transfers to mu one/h10; rank3 and h12/13 remain open. P4H3 fullBG>=7 and no regular common kernel leave12 R4-kernel hyperplanes or full rank8; P3H4 remains open. Actual FLAG cases7/10 closed, cases1/5/26 pending. Global18\u201319 unresolved.",
+  "actual_FLAG_low_profiles": {
+    "status": "LEAN_AND_ROOT_EXACT4_PASS",
+    "parent_audit": "results/sl3_F_2/flag_low_profiles18/parent_audit.json",
+    "profiles": [
+      [
+        5,
+        4,
+        5
+      ],
+      [
+        5,
+        6,
+        5
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        5,
+        8,
+        5
+      ]
+    ],
+    "all21_inputs": true,
+    "ordinary_length_at_most": 18,
+    "zero_and_repeated_factors_allowed": true,
+    "weight4_all3_radical_live_floor": 14,
+    "weight4_both_opposite_point_floor": 6,
+    "new_native_premises": 0,
+    "production_admitted": false,
+    "weight9_and_final_no5_formal_pending": false,
+    "weight9_actual_root_audit": "results/sl3_F_2/flag_near5_nine_obstruction18/actual_parent_audit.json",
+    "final_no5_formal_pending": true
+  },
+  "SEM12_reviewed_bounds": {
+    "status": "COMPLETE_ANALYTIC_SEM12_EXCLUSION_CONDITIONAL_ON_REVIEWED_ANALYTIC_FLAG_NO5_LEAN_PENDING",
+    "report": "results/sl3_F_2/sem12_completion_bounds18/REPORT.md",
+    "root_replay": "results/sl3_F_2/campaign_20261015/SEM_completed_replay.json",
+    "inside_selected_full_rank_at_least": 7,
+    "selected_point4_forces_full_rank": 8,
+    "selected_point_weight_at_most": 8,
+    "upper8_uses_pending_formal_analytic_noFLAG5": true,
+    "inside_rank_bounds_use_noFLAG5": false,
+    "sharp_local_restriction_rank": 12,
+    "explicit_local_controls": 36,
+    "all_stored_controls_fail_six_outside_completion": true,
+    "all_local_algorithms_classified": false,
+    "SEM12_excluded": true,
+    "SEM13_excluded": false,
+    "production_admitted": false,
+    "global_rank_claim": null,
+    "selected_point4_excluded_analytically": true,
+    "tight4_inside_rank8_branch_now_closed": true,
+    "tight4_final_report": "results/sl3_F_2/semisimple_minimal12_tight4_obstruction18/REPORT.md",
+    "tight4_final_parent": "results/sl3_F_2/semisimple_minimal12_tight4_obstruction18/parent_audit.json",
+    "tight4_cover_parent": "results/sl3_F_2/semisimple_minimal12_tight4_restriction_cover18/parent_audit.json",
+    "remaining_selected_weights_with_analytic_upper8": [],
+    "point4_forces_all3_SEM_radical_live_at_least13": true,
+    "formal_tight4_composition_pending": true,
+    "additional_complete_cover_and_obstruction_root_packages": 2,
+    "selected_point5_excluded_analytically": true,
+    "selected_points7_and8_excluded_analytically": true,
+    "selected_point5_uses_noFLAG5": false,
+    "selected_points7_and8_use_analytic_noFLAG5": true,
+    "point5_parent": "results/sl3_F_2/semisimple_minimal12_point5_obstruction18/parent_audit.json",
+    "point7_and8_parent": "results/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/parent_audit.json",
+    "full_SEM12_exclusion": true,
+    "selected_point6_excluded_analytically": true,
+    "point6_parent": "results/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/parent_audit.json",
+    "formal_composition_pending": true,
+    "master_parent": "results/sl3_F_2/semisimple_minimal12_exclusion18/parent_audit.json"
+  },
+  "lower10_packet_preparation": {
+    "status": "ADMITTED_AFTER_FULL_LEAN_AND_ROOT_BYTE_AUDIT_PASS",
+    "source": "code/sl3_F_2/flag_near5_lower10_capacity18.py",
+    "source_sha256": "86711ca96bc62a1e0e8e7a64ee6c1854dc867f2950f18627a9c209b08de53c4c",
+    "packet_sha256": "2fb8f64ae681c23e801d2d428edc087306ba0cab115551c917cb6580cea0520a",
+    "start_var": 1085998,
+    "variables": 1106752,
+    "clauses": 3100462,
+    "new_variables": 20754,
+    "appended_clauses": 43515,
+    "positive_guards": 63,
+    "actual_lower10_Lean_pending": false,
+    "full_model_Lean_pending": false,
+    "independent_encoder_review_pending": false,
+    "production_admitted": true,
+    "root_preparation_audit": "results/sl3_F_2/flag_near5_lower10_capacity18/parent_preparation_audit.json",
+    "full_cnf_sha256": "adb4009196fddf4f14ebe0a275eb858001ff20d5a875ae86b41fadffb52859bb",
+    "epoch": 16,
+    "admitted_utc": "2026-10-15T13:49:12.586161+00:00",
+    "parent_audit": "results/sl3_F_2/flag_near5_lower10_capacity18/parent_admission.json",
+    "live_audit": "results/sl3_F_2/flag_near5_lower10_capacity18/live_admission_audit.json"
+  },
+  "actual_FLAG_exact_middle10": {
+    "status": "FRESH_SOURCE_LEAN_AND_ROOT_EXACT4_PASS",
+    "parent_audit": "results/sl3_F_2/flag_near5_high_profile18/actual_parent_audit.json",
+    "all21_FLAG_inputs": true,
+    "all_three_modes": true,
+    "actual_ordinary_length_at_most": 18,
+    "new_native_premises": 0,
+    "global_rank_claim": null
+  },
+  "strict_commuting_live16_new_formal_handoff": {
+    "status": "ACTUAL_FLAG_CONTINUATION_FRESH_SOURCE_EXACT4_PARENT_PASS",
+    "parent_audit": "results/sl3_F_2/flag_near5_commuting_strict_live16_18/parent_audit.json",
+    "new_native_premises": 0,
+    "production_admitted": false,
+    "global_rank_claim": null,
+    "own_live_conclusion_admitted_via": "flag_near5_live16_capacity18"
+  },
+  "current_goal_turn_classification": "progress: SEM12 complete analytic obstruction independently/root replayed; actual FLAG64-to-ten Lean/root pass; SEM13 analytic work and two rank18 searches continue",
+  "variables": 1143112,
+  "clauses": 3186367,
+  "full_cnf_sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+  "commuting_minimum_pair_actual": {
+    "status": "ACTUAL_FLAG_CONTINUATION_FRESH_SOURCE_EXACT4_PARENT_PASS",
+    "parent_audit": "results/sl3_F_2/flag_commuting_minimal_live_pair18/parent_audit.json",
+    "new_native_premises": 0,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "cross_trigger_actual_profiles": {
+    "status": "ACTUAL_CROSS_TRIGGER_PROFILES_AND_SUPPORT_PARTITION_FRESH_ROOT_EXACT4_PASS",
+    "parent_audit": "results/sl3_F_2/flag_near5_cross_trigger18/parent_audit.json",
+    "new_native_premises": 0,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "live16_packet": {
+    "status": "ADMITTED_FULL_LEAN_EXACT_BYTES127_AXIOMS_AND_LIVE_CONTINUITY_PASS",
+    "epoch": 17,
+    "admitted_utc": "2026-10-15T14:26:26.818362+00:00",
+    "variables": 1143112,
+    "clauses": 3185989,
+    "full_cnf_sha256": "11a72989544b889e1744c30281c8f690f32f4dd86203e2568a35d5ea0570f020",
+    "new_variables": 36360,
+    "appended_clauses": 85527,
+    "positive_guards": 63,
+    "free_witness_variables": 0,
+    "axiom_count": 127,
+    "lower18_baseline_axioms": 124,
+    "new_native_premises": 0,
+    "parent_audit": "results/sl3_F_2/flag_near5_live16_capacity18/parent_admission.json",
+    "live_audit": "results/sl3_F_2/flag_near5_live16_capacity18/live_admission_audit.json",
+    "continuity": "results/sl3_F_2/flag_near5_live16_capacity18/continuity.json",
+    "production_admitted": true,
+    "global_rank_claim": null
+  },
+  "SEM13_reviewed_normal_forms": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "full_inside_span": 8,
+    "rank_one_full_defect_rewrites_exactly_to_SEM12": true,
+    "defect_ranks_two_to_four_open": true,
+    "fullspan_parent": "results/sl3_F_2/semisimple_near5_thirteen_fullspan18/parent_audit.json",
+    "defect_parent": "results/sl3_F_2/semisimple_near5_thirteen_defect18/parent_audit.json",
+    "SEM13_excluded": false,
+    "global_rank_claim": null,
+    "balanced_selected_point_lower": 10,
+    "balanced_parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_point_lower8_18/parent_audit.json",
+    "balanced_selected_point_upper": 10,
+    "balanced_selected_point_weight_exactly": 10,
+    "balanced_weights8_and9_excluded_analytically": true,
+    "balanced_point8_parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_point8_obstruction18/parent_audit.json",
+    "balanced_point9_parent": "results/sl3_F_2/semisimple_near5_thirteen_nine_obstruction18/parent_audit.json",
+    "balanced_upper10_parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_point_upper10_18/parent_audit.json",
+    "balanced_active_opposite_radical_ranks": [
+      3,
+      3
+    ],
+    "rank_one_defect_now_reduces_to_excluded_SEM12_analytically": true,
+    "formal_composition_pending": true
+  },
+  "SEM12_rank7_pencil_coupling": {
+    "status": "INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "opposite_U_live_floor": 10,
+    "selected_point5_forces_full_inside_span": 8,
+    "parent_audit": "results/sl3_F_2/semisimple_minimal12_rank7_Ulive18/parent_audit.json",
+    "later_point5_excluded_unconditionally": true,
+    "proposed_floor10_not_yet_root_replayed": false,
+    "selected_U_live_floor": 10,
+    "opposite10_parent": "results/sl3_F_2/semisimple_minimal12_rank7_Ulive10_18/parent_audit.json",
+    "selected10_parent": "results/sl3_F_2/semisimple_minimal12_rank7_selected_Ulive10_18/parent_audit.json",
+    "rank7_excluded": true
+  },
+  "frozen_noFLAG5_master_dependency_pins_intact_at": "2026-10-15T15:24:38.102269+00:00",
+  "double_ten_residual_finite_family": {
+    "status": "DOUBLE_TEN_RESIDUAL_ALL64_FRESH_ROOT_STANDARD3_PASS",
+    "parent_audit": "results/sl3_F_2/flag_near5_double_ten_residual18/residual_parent_audit.json",
+    "choices": 64,
+    "qualified_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "actual_projection_pending": false,
+    "new_native_premises": 0,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "cached_counter_driver_failure": {
+    "status": "OLD11_12_TERMINAL_BEFORE_APPEND18_NEW13_14_AUTHENTICATED_AT18",
+    "failure": "results/sl3_F_2/campaign_20261015/cached_counter_driver_failure.json",
+    "fix": "results/sl3_F_2/campaign_20261015/CACHED_COUNTER_DRIVER_FIX.md",
+    "regression": "results/sl3_F_2/campaign_20261015/cached_update_policy_verification.json",
+    "deployment": "results/sl3_F_2/flag_commuting_no5_capacity18/deployment_outcome.json",
+    "old_learned_clauses_lost": true,
+    "completed_unsat_certificate": false
+  },
+  "commuting_no5_packet": {
+    "status": "ADMITTED_FULL_LEAN_ROOT127_AXIOMS_BYTES_AND_FRESH_LIVE18_PASS",
+    "epoch": 18,
+    "admitted_utc": "2026-10-15T14:53:34.964042+00:00",
+    "new_variables": 0,
+    "appended_clauses": 378,
+    "cached_counter_variables": 126,
+    "axiom_count": 127,
+    "new_native_premises": 0,
+    "parent_audit": "results/sl3_F_2/flag_commuting_no5_capacity18/parent_admission.json",
+    "live_audit": "results/sl3_F_2/flag_commuting_no5_capacity18/live_admission_audit.json",
+    "production_admitted": true,
+    "original11_12_accepted": false,
+    "new13_14_accepted": true,
+    "global_rank_claim": null
+  },
+  "double_ten_actual": {
+    "status": "ACTUAL_ALL_COMMUTING_FLAG_PAIRS_ALL_MODES_FRESH_ROOT_EXACT4_PASS",
+    "parent_audit": "results/sl3_F_2/flag_near5_double_ten_residual18/actual_parent_audit.json",
+    "ordered_actual_pair_transports": 84,
+    "elapsed_s": 122.880946,
+    "isolated_FLAG5_excluded": false,
+    "new_native_premises": 0
+  },
+  "SEM12_point6_necessary_forms": {
+    "status": "ANALYTIC_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "full_remainder_ranks": [
+      5,
+      5
+    ],
+    "fixed_actual_D_dimension": 3,
+    "independent_full_five_space_domains_each": 35,
+    "opposite_domains_identified": false,
+    "rank5_full_orientation_sums_actual_eta": true,
+    "kernel_points_rank4": true,
+    "point6_excluded": true,
+    "parents": [
+      "results/sl3_F_2/semisimple_minimal12_outside_active_span18/parent_audit.json",
+      "results/sl3_F_2/semisimple_minimal12_six_kernel_point_rank4_18/parent_audit.json",
+      "results/sl3_F_2/semisimple_minimal12_six_remainder_ranks18/parent_audit.json",
+      "results/sl3_F_2/semisimple_minimal12_six_rank5_remainder_form18/parent_audit.json",
+      "results/sl3_F_2/semisimple_minimal12_six_remainder_domains18/parent_audit.json"
+    ],
+    "global_rank_claim": null,
+    "full_remainder_rank_at_most_four_excluded": true,
+    "independent_exact_full_five_space_domains_each": 9,
+    "source_line_opposite_domain_choices": 27,
+    "ordered_source_choices": 729,
+    "nine_domain_parent": "results/sl3_F_2/semisimple_minimal12_six_nine_remainder_domains18/parent_audit.json",
+    "exact5_parent": "results/sl3_F_2/semisimple_minimal12_six_remainders_exact5_18/parent_audit.json",
+    "all_rank3_rank4_rank5_spans_covered_by_earlier35domain": true
+  },
+  "formal_certificate_engine": {
+    "status": "ALL64_REP14_COEFFICIENT_LEAVES_FRESH_ROOT_STANDARD3_PASS",
+    "parent_audit": "results/sl3_F_2/flag_middle_ten_static_ram_replacements18/product_parent_audit.json",
+    "actual_domain_instantiation_pending": true,
+    "complete_no5_pending": true
+  },
+  "actual_FLAG13_coefficient_interface": {
+    "status": "ACTUAL_SAME_DECOMPOSITION_13_TERM_AND_EXACT196_FULL_ANN_COORDINATES_ROOT_PASS",
+    "parent_audit": "results/sl3_F_2/flag_minimal_live13_middle_ten_codes18/restriction_parent_audit.json",
+    "actual_axioms": 4,
+    "generic_axioms": 3,
+    "new_native_premises": 0,
+    "histogram11520_to64_pending": false
+  },
+  "SEM12_rank7_common_remainder_span": {
+    "status": "INDEPENDENT_AND_ROOT_MATHEMATICAL_REPLAY_PASS_LEAN_PENDING",
+    "parent_audit": "results/sl3_F_2/semisimple_minimal12_rank7_common_remainder_span18/parent_audit.json",
+    "full_R_ranks": [
+      5,
+      5,
+      5
+    ],
+    "same_actual_S_y": true,
+    "ordered_line_pairs_each": 12,
+    "selected_rank8_preserved_as_separate_case": true,
+    "rank7_excluded": true,
+    "rank7_excluded_by_later_full_own6_theorem": "results/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/parent_audit.json"
+  },
+  "SEM12_point6_full_query_partition": {
+    "status": "FULL512_NECESSARY_ENCODER_INDEPENDENT_AND_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent_audit": "results/sl3_F_2/semisimple_minimal12_six_completion_query18/parent_preparation_audit.json",
+    "full_case_count": 29160,
+    "first_representatives": 40,
+    "coupled_source_choices_each": 27,
+    "original_factor_coordinates": 276,
+    "actual_equations": 512,
+    "selected_rank8_included": true,
+    "primary_synthetic_models": 58320,
+    "production_admitted": false,
+    "full_case_cover_solved": false,
+    "global_rank_claim": null
+  },
+  "actual_FLAG13_histogram_cover": {
+    "status": "FRESH_SOURCE_ROOT_ACTUAL64_COVER_PASS",
+    "parent_audit": "results/sl3_F_2/flag_minimal_live13_middle_ten_codes18/histogram_parent_audit.json",
+    "actual_axiom_count": 74,
+    "generic_axiom_count": 3,
+    "new_native_premises": 0,
+    "actual_term_correspondence_preserved": true,
+    "actual64_to10_transport_pending": false,
+    "actual_no5_complete": false
+  },
+  "SEM12_bounded_full512_queries": {
+    "status": "ALL52_RECORDS_STRICT_NEGATIVE_RAM_AUTHENTICATED",
+    "unique_cases": 49,
+    "complete_case_count": 29160,
+    "retention_audit": "results/sl3_F_2/semisimple_minimal12_six_completion_query18/retention_audit.json",
+    "holders": [
+      383126,
+      386627
+    ],
+    "retained_proof_bytes": 3810937,
+    "retained_cnf_bytes": 16429538,
+    "Lean_encoder_and_cover_pending": true,
+    "full_case_cover_solved": false,
+    "global_rank_claim": null
+  },
+  "SEM12_point6_static_candidate": {
+    "status": "COMPLETE_STATIC_PRIMARY_INDEPENDENT_AND_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "direct_minor": 28745,
+    "zero_active_line": 396,
+    "common_point_XOR": 18,
+    "common_point_six_equations_and_minors": 1,
+    "expected_actual_symmetry_certificate_representatives": 8964,
+    "mathematical_candidate_only": false,
+    "Lean_pending": true,
+    "global_rank_claim": null,
+    "parent_audit": "results/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/parent_audit.json",
+    "primary_parent_audit": "results/sl3_F_2/semisimple_minimal12_point6_minor_obstruction18/parent_primary_audit.json",
+    "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+    "certificate_representatives": 8964,
+    "raw_parameter_cases": 29160,
+    "frozen_raw_leaf_counts": {
+      "ACTIVE_LINE_ZERO": 396,
+      "COMMON_POINT_XOR": 1836,
+      "LINEAR_TARGET": 4158,
+      "MINOR_CONSTANT_ONE": 22770
+    },
+    "full_selected_rank8_retained": true,
+    "analytic_obstruction_complete": true,
+    "production_admitted": false
+  },
+  "actual_FLAG13_ten_representative_cover": {
+    "status": "ACTUAL_FULL_COMPLETION_TEN_REPRESENTATIVE_COVER_FRESH_ROOT_PASS",
+    "parent_audit": "results/sl3_F_2/flag_minimal_live13_middle_ten_codes18/orbit_parent_audit.json",
+    "actual_axiom_count": 74,
+    "generic_axiom_count": 3,
+    "new_native_premises": 0,
+    "actual_full_completion_and_whole_terms_preserved": true,
+    "actual_no5_complete": false
+  },
+  "last_authenticated_capture_observation": "results/sl3_F_2/campaign_20261015/capture_observation_2050.json",
+  "actual_FLAG_selected_domain_bridge": {
+    "status": "ACTUAL_ROOT_EXACT4_PASS",
+    "parent_audit": "results/sl3_F_2/flag_minimal_live13_middle_ten_codes18/domain_bridge_parent_audit.json",
+    "tight_and_near_std3": true,
+    "common_lines_actual4": true,
+    "all_full_selected_opposite_factors_retained": true,
+    "new_native_premises": 0
+  },
+  "actual_FLAG_seven_line_cover": {
+    "status": "ACTUAL_ROOT_EXACT4_PASS",
+    "parent_audit": "results/sl3_F_2/flag_minimal_live13_middle_ten_codes18/seven_line_parent_audit.json",
+    "projected_zero_columns_retained": true,
+    "independent_opposite_choices": true,
+    "new_native_premises": 0
+  },
+  "SEM13_zero_mu_support": {
+    "status": "ANALYTIC_PRIMARY_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "opposite_point_weight_lower": 8,
+    "parent_audit": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_small_support18/parent_audit.json",
+    "uses_analytic_SEM12_closure": true,
+    "orientation_cycle_retained": true,
+    "whole_branch_excluded": false
+  },
+  "SEM13_balanced_ten_normal_form": {
+    "status": "ANALYTIC_PRIMARY_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "outside_free_bits": 14,
+    "unordered_fiveframes": 168,
+    "opposite_inside_regular_count_lower": 9,
+    "formal_squares_unreduced": true,
+    "parent_audit": "results/sl3_F_2/semisimple_near5_thirteen_balanced_ten_normal_forms18/parent_audit.json",
+    "whole_branch_excluded": false
+  },
+  "SEM13_balanced_quadratic_cover": {
+    "status": "ANALYTIC_PRIMARY_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+    "physical_symmetric_forms": 63,
+    "regular_rank1_excluded": true,
+    "FLAG_rank1_mixed_profiles_retained": true,
+    "parent_audit": "results/sl3_F_2/semisimple_near5_thirteen_balanced_quadratic_cover18/parent_audit.json",
+    "whole_branch_excluded": false
+  },
+  "actual_FLAG_rep14_domains": {
+    "status": "FRESH_ROOT_EXACT4_PASS",
+    "parent_audit": "results/sl3_F_2/flag_middle_ten_static_ram_replacements18/domain_parent_audit.json",
+    "sources_compiled": 21,
+    "source_pins": 87,
+    "byte_exact_generated_exports": 16,
+    "new_native_premises": 0,
+    "rep14_excluded": false
+  },
+  "SEM13_balanced_ten_full_query_preparation": {
+    "status": "FULL512_BALANCED_SEM13_ENCODER_INDEPENDENT_AND_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "proof": "proofs/sl3_F_2/semisimple_near5_thirteen_ten_completion_query18/README.md",
+    "parameter_cases": 51912,
+    "selected_profiles": 309,
+    "full_outside_frames": 168,
+    "factor_bits": 248,
+    "actual_tensor_equations": 512,
+    "independent_CNF_hashes": 476,
+    "solver_calls": 21,
+    "Lean_pending": true,
+    "full_casecover_refuted": false,
+    "parent_audit": "results/sl3_F_2/semisimple_near5_thirteen_ten_completion_query18/parent_preparation_audit.json",
+    "parent_elapsed_s": 144.909941,
+    "unique_sampled_cases": 12,
+    "strict_negative_cases": 4,
+    "unresolved_sampled_cases": 8,
+    "first_batch_memory_cap_failures": 9,
+    "retry_timeouts": 8,
+    "retained_proof_bytes": 178864240,
+    "retention_audit": "results/sl3_F_2/semisimple_near5_thirteen_ten_completion_query18/retention_parent_audit.json"
+  },
+  "actual_FLAG_rep14_mode_reduction": {
+    "status": "FRESH_ROOT_PASS_EXACT4",
+    "parent": "results/sl3_F_2/flag_middle_ten_static_ram_replacements18/mode_reduction_parent_audit.json",
+    "full_ordinary_domain_choices_per_mode": 16,
+    "elapsed_s": 180.257828,
+    "rep14_excluded": false
+  },
+  "actual_FLAG_rep14_pair_reduction": {
+    "status": "FRESH_ROOT_PASS_EXACT4",
+    "parent": "results/sl3_F_2/flag_middle_ten_static_ram_replacements18/pair_reduction_parent_audit.json",
+    "full_ordinary_product_pairs": 64,
+    "elapsed_s": 111.578559,
+    "rep14_excluded": false
+  },
+  "SEM13_balanced_ten_tight_subcover": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "proof": "proofs/sl3_F_2/semisimple_near5_thirteen_balanced_ten_tight_subcover18/README.md",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_ten_tight_subcover18/parent_audit.json",
+    "profiles_excluded": 60,
+    "profiles_open": 249,
+    "all_full_outside_frames_retained": 168,
+    "frame_cases_excluded": 10080,
+    "global_rank_claim": null
+  },
+  "SEM13_zero_mu_large_support": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_large_support18/parent_audit.json",
+    "weight8_transfers_to_nonzero_mu_at_another_SEM": true,
+    "weight9_rank3_excluded": true,
+    "whole_zero_mu_branch_excluded": false
+  },
+  "SEM13_zero_mu_point9_obstruction": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point9_obstruction18/parent_audit.json",
+    "actual_action_restrictions": 196,
+    "first_covector_multisets": 462,
+    "point_failures": 90216,
+    "linear_leaves": 336,
+    "whole_point9_subcase_excluded_analytically": true,
+    "remaining_opposite_weights": [
+      8,
+      10,
+      11,
+      12,
+      13
+    ],
+    "global_rank_claim": null
+  },
+  "actual_FLAG_rep14_final": {
+    "status": "ACTUAL_ORDINARY_COMPLETION_IMPOSSIBLE_FRESH_ROOT_EXACT4_PASS",
+    "parent": "results/sl3_F_2/flag_middle_ten_static_ram_replacements18/actual_parent_audit.json",
+    "elapsed_s": 395.739308,
+    "sources": 68,
+    "source_pins": 212,
+    "generated_exports": 65,
+    "new_native_axioms": 0,
+    "whole_noFLAG5_complete": false
+  },
+  "actual_FLAG_rep2_final": {
+    "status": "ACTUAL_ORDINARY_COMPLETION_IMPOSSIBLE_FRESH_ROOT_EXACT4_PASS",
+    "parent": "results/sl3_F_2/flag_middle_ten_rep2_mode_reduction18/actual_parent_audit.json",
+    "elapsed_s": 226.066962,
+    "sources": 42,
+    "source_pins": 165,
+    "generated_exports": 39,
+    "new_native_axioms": 0,
+    "other_representatives_remaining": 8,
+    "whole_noFLAG5_complete": false
+  },
+  "SEM13_balanced_ten_near_subcover": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_ten_near_subcover18/parent_audit.json",
+    "additional_profiles_excluded": 24,
+    "total_disjoint_profiles_excluded": 84,
+    "profiles_open": 225,
+    "actual_automorphisms": 12,
+    "complete_domain_tree_nodes": 1574,
+    "leaves": 1462,
+    "global_rank_claim": null
+  },
+  "actual_FLAG_rep3_final": {
+    "status": "ACTUAL_ORDINARY_COMPLETION_IMPOSSIBLE_FRESH_ROOT_STANDARD3_PASS",
+    "parent": "results/sl3_F_2/flag_middle_ten_minor_obstruction18/rep3_parent_audit.json",
+    "elapsed_s": 252.880265,
+    "new_sources": 38,
+    "source_pins": 254,
+    "generated_exports": 36,
+    "new_native_axioms": 0,
+    "other_representatives_remaining": 7,
+    "whole_noFLAG5_complete": false
+  },
+  "SEM13_zero_mu_point10_full_domains": {
+    "status": "BOTH_PRIMARIES_SHARED_PEER_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_domains18/parent_audit.json",
+    "full_domains": 6076,
+    "rejected": 2212,
+    "retained_open": 3864,
+    "FLAG_kernel_outside_bit_one": true,
+    "whole_point10_excluded": false
+  },
+  "SEM13_mu1_opposite6_rank3_defect": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_six_rank3_defect18/parent_audit.json",
+    "opposite_W_live": [
+      14,
+      "at_least14"
+    ],
+    "selected_H_line_evaluation": 1,
+    "selected_point_lower": 7,
+    "whole_P2H4_exclusion_later_composition_pending": false
+  },
+  "SEM13_balanced_ten_FLAG_six_subcover": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_ten_FLAG_six_subcover18/parent_audit.json",
+    "additional_profiles_excluded": 78,
+    "total_disjoint_profiles_excluded": 162,
+    "profiles_open": 147,
+    "all_full_outside_frames_retained": 168,
+    "complete_domain_tree_nodes": 4074,
+    "complete_forty_nine_way_splits": 83,
+    "static_algebraic_leaves": 3991,
+    "global_rank_claim": null
+  },
+  "SEM13_mu1_opposite6_rank3_obstruction": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_six_rank3_obstruction18/parent_audit.json",
+    "whole_P2_H4_split_excluded": true,
+    "P3_H3_remains_open": false,
+    "actual_kernels": 224,
+    "global_rank_claim": null
+  },
+  "SEM13_mu1_opposite6_rank2_beta_zero": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_six_rank2_beta_zero18/parent_audit.json",
+    "selected_point_weight": 10,
+    "active_ranks": [
+      3,
+      3
+    ],
+    "weight6_and8_excluded": true,
+    "whole_branch_excluded": false,
+    "later_selected10_excluded": true
+  },
+  "SEM13_zero_mu_point11_rank2": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point11_rank2_form18/parent_audit.json",
+    "Cartan_point_weights": [
+      4,
+      5
+    ],
+    "conditional_mu1_transfer": true,
+    "whole_branch_excluded": false
+  },
+  "alternating_two_plane_block": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/alt3_two_plane_block_rank3/parent_audit.json",
+    "outside_ordinary_terms_lower": 3,
+    "generic_hand_proof_any_field": true,
+    "global_rank_claim": null
+  },
+  "actual_FLAG_rep27_final": {
+    "status": "FRESH_ROOT_ACTUAL_COMPLETION_PASS_AFTER_FINAL_DIAGNOSTIC_NAME_FIX",
+    "parent": "results/sl3_F_2/flag_middle_ten_rep27_mode_reduction18/actual_parent_audit.json",
+    "local_sources": 239,
+    "paired_floor_sources": 2,
+    "source_pins": 1568,
+    "generated_exports": 236,
+    "new_native_axioms": 0,
+    "other_representatives_remaining": 6,
+    "whole_noFLAG5_complete": false
+  },
+  "actual_FLAG_rep4_final": {
+    "status": "FRESH_ROOT_ACTUAL_COMPLETION_EXACT4_PASS",
+    "parent": "results/sl3_F_2/flag_middle_ten_rep4_mode_reduction18/actual_parent_audit.json",
+    "local_sources": 75,
+    "source_pins": 1397,
+    "generated_exports": 72,
+    "elapsed_s": 228.92889633681625,
+    "new_native_axioms": 0,
+    "other_representatives_remaining": 5,
+    "whole_noFLAG5_complete": false
+  },
+  "actual_FLAG_closed_representatives_fresh_root": [
+    0,
+    2,
+    3,
+    4,
+    10,
+    14,
+    27
+  ],
+  "actual_FLAG_open_representatives": [
+    1,
+    5,
+    26
+  ],
+  "SEM13_balanced_ten_full_output_subcover": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_ten_full_output_subcover18/parent_audit.json",
+    "additional_profiles_excluded": 30,
+    "total_disjoint_profiles_excluded": 192,
+    "profiles_open": 117,
+    "full_factor_lifts_retained": true,
+    "all_outside_frames_retained": 168,
+    "frame_independent_tensor_cells": 384,
+    "full_output_terminal_domains": 18,
+    "necessary_affine_consequences": 385,
+    "global_rank_claim": null
+  },
+  "SEM13_balanced_profiles_analytic_excluded": 309,
+  "SEM13_balanced_profiles_open": 0,
+  "SEM13_mu1_P3H3_beta1": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_one_obstruction18/parent_audit.json",
+    "whole_beta1_subcase_excluded": true,
+    "local_rank10_positive_controls_preserved": true
+  },
+  "SEM13_mu1_P3H3_beta0_selected10": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_zero_ten_obstruction18/parent_audit.json",
+    "whole_selected10_subcase_excluded": true,
+    "finite_count_cases": 161
+  },
+  "SEM13_mu1_point6_master": {
+    "status": "ALL_LEAVES_PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_point6_exclusion18/parent_audit.json",
+    "complete_opposite_point6_excluded": true,
+    "nonzero_mu1_opposite_point_lower": 7,
+    "balanced_point5_retained": true,
+    "general_transfers_not_automatically_excluded": true,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_balanced_ten_profile22_SEM_six18": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_ten_profile22_SEM_six18/parent_audit.json",
+    "additional_profiles_excluded": 6,
+    "total_disjoint_profiles_excluded": 261,
+    "profiles_open": 48,
+    "explicit_analytic_SEM12_master_premise": true,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_balanced_ten_SEM_six_subcover18": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_ten_SEM_six_subcover18/parent_audit.json",
+    "additional_profiles_excluded": 63,
+    "total_disjoint_profiles_excluded": 261,
+    "profiles_open": 48,
+    "explicit_analytic_SEM12_master_premise": true,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "FLAG_compact_reps0_10": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_FINITE_REPLAY_PASS_ACTUAL_LEAN_PENDING",
+    "parent": "results/sl3_F_2/flag_middle_ten_final_mode_reduction18/parent_audit.json",
+    "full_domain_catalogue": 2226,
+    "complete_mode_tables": 28,
+    "new_native_premises": 0,
+    "actual_Lean_complete": true,
+    "production_admitted": false
+  },
+  "SEM13_balanced_ten_odd_subcover": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_ten_odd_subcover18/parent_audit.json",
+    "additional_profiles_excluded": 30,
+    "total_disjoint_profiles_excluded": 291,
+    "profiles_open": 18,
+    "DAG_nodes": 43719,
+    "complete_literal_choices": 81832,
+    "full_output_terminal_domains": 384,
+    "full_outside_frames": 168,
+    "global_rank_claim": null
+  },
+  "SEM13_balanced_ten_hard18": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "data_sha256": "4614c938e17473199a4e8737af5a64b6edc26c3bca82d138c568c052457bb8b9",
+    "profiles": 18,
+    "DAG_nodes": 59590,
+    "all168frames_full512_terminal": true,
+    "excluded_profiles_counted": true,
+    "global_rank_claim": null,
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_ten_hard_domains_subcover18/parent_audit.json"
+  },
+  "SEM13_mu1_double_active_line": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_double_line_obstruction18/parent_audit.json",
+    "active_rank11_excluded_all_P": true,
+    "point7_remaining_ordered_active_ranks": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "global_rank_claim": null
+  },
+  "SEM13_zero_mu_h10_FLAG_kernel_obstruction": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_FLAG_obstruction18/parent_audit.json",
+    "all_FLAG_REG_kernel_planes_excluded": true,
+    "actual_planes": 84,
+    "explicit_image_overlap_witnesses": 1260,
+    "canonical_domains_remaining": 93,
+    "remaining_plane_type": "SEM_SEM",
+    "whole_h10_excluded": false,
+    "global_rank_claim": null
+  },
+  "actual_FLAG_reps0_10_fresh_root": {
+    "status": "FRESH_SOURCE_ACTUAL_FINAL_REP0_REP10_ORDINARY_COMPLETIONS_IMPOSSIBLE_REPLAY_PASS",
+    "parent": "results/sl3_F_2/flag_middle_ten_final_mode_reduction18/actual_parent_audit.json",
+    "new_sources": 277,
+    "pins": 1606,
+    "exports": 270,
+    "elapsed_s": 2067.458513538819,
+    "actual_axioms": 4,
+    "generic_axioms": 3,
+    "new_native_premises": 0,
+    "root_closed_counted": true
+  },
+  "SEM13_mu1_common_H_line_beta1": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_H3_beta_one_obstruction18/parent_audit.json",
+    "whole_common_H_line_beta1_excluded": true,
+    "AH_radical_rank_restricted": false,
+    "P_weight_restricted": false,
+    "local_models": 31104,
+    "necessary_defect_passing_minors": 2070912,
+    "full_residual_rank_lower": 3,
+    "required_full_H_residual_rank_upper": 2,
+    "global_rank_claim": null
+  },
+  "SEM13_zero_mu_h10_full_E_probe": {
+    "necessary_domains": 93,
+    "positive_partial_E_relaxations": 93,
+    "domains_excluded": 0,
+    "full_completion_claim": false,
+    "source": ".work/sl3_F_2/zero_mu_h10_full_E_pencil_probe.py"
+  },
+  "SEM13_balanced_master": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "data_sha256": "f4b062035d33873de39d23321c068391a7b71394554743bc798e90dd3cba59d8",
+    "source_sha256": "58c64bd0a520511870260ddea18403e25b1d96c59b7f62f83df0e85df52b1fa9",
+    "all309_subcover_root_replays_pass": true,
+    "nonbalanced_cases_excluded": false,
+    "global_rank_claim": null,
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_balanced_exclusion18/parent_audit.json",
+    "root_elapsed_s": 7.591451,
+    "all309_profiles_excluded": true
+  },
+  "SEM13_common_H_beta0_profile": {
+    "status": "PRIMARY_INDEPENDENT_AND_FRESH_ROOT_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_common_H_line_beta_zero_profile18/parent_audit.json",
+    "h_upper": 8,
+    "large_h6_to8_only_k5_oriented_mu0_transfer": true,
+    "k6_h_upper": 4,
+    "whole_branch_excluded": false,
+    "global_rank_claim": null
+  },
+  "central_SEM_E_lower9": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_central_hyperplane_lower9_F2/parent_audit.json",
+    "elapsed_s": 36.826853,
+    "global_rank_claim": null
+  },
+  "central_SEM_E_lower10": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_central_hyperplane_lower10_F2/parent_audit.json",
+    "elapsed_s": 2.689291,
+    "global_rank_claim": null
+  },
+  "central_SEM_low84_exact10": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_central_hyperplane_rank10_controls_F2/parent_audit.json",
+    "elapsed_s": 1.864356,
+    "global_rank_claim": null
+  },
+  "SEM13_point7_P4H3_full_form": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P4H3_full_form18/parent_audit.json",
+    "elapsed_s": 4.723749,
+    "global_rank_claim": null
+  },
+  "central_SEM_all196_exact10": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "data_sha256": "a921c4ad9243cc4a7b6c8d4102795b589ab4d6e3e6b0dd677a2fe8985ce5e314",
+    "actual_spaces": 196,
+    "actual_orbit_sizes": [
+      84,
+      84,
+      28
+    ],
+    "ordinary_local_rank": 10,
+    "full_tensor_rank_claim": null,
+    "parent": "results/sl3_F_2/semisimple_central_hyperplane_exact10_F2/parent_audit.json",
+    "elapsed_s": 3.156777
+  },
+  "semisimple_near5_thirteen_mu1_point7_P3H4_full_form18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P3H4_full_form18/parent_audit.json",
+    "elapsed_s": 14.158304,
+    "scope": "Complete necessary P3/H4 full-coordinate form; all1680 outside frames and5040 H geometries retained,68 free I/H bits andG9 open. This is not a negative branch result.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_point7_one_two_reduction18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_point7_one_two_reduction18/parent_audit.json",
+    "elapsed_s": 1.147024,
+    "scope": "Point-seven active-rank(1,2) reduces to P3/H4; exact full tensor two-slot identities exclude P2/H5 and the repeated-pair H pattern. The retained P3/H4 branch remains open.",
+    "global_rank_claim": null
+  },
+  "semisimple_central_hyperplane_ten_center_profiles_F2": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_central_hyperplane_ten_center_profiles_F2/parent_audit.json",
+    "elapsed_s": 1.148459,
+    "scope": "Complete necessary ten-term first lists on all196 central spaces give center caps8,4,6 in the three actual classes. In84 spaces center weight five needs at least eleven terms. These are necessary profiles, not a classification of all algorithms.",
+    "global_rank_claim": null
+  },
+  "semisimple_Cartan_cross_kernel_obstruction_F2": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_Cartan_cross_kernel_obstruction_F2/parent_audit.json",
+    "elapsed_s": 2.832103,
+    "scope": "The standalone binary Cartan cross-code obstruction proves that the specified two4D factor codes cannot fit into the full A-column kernel of dimension at most five: the forced intersection>=3 conflicts with the actual commuting-graph bound<=2. All168 actual ordered pairs are covered; no global rank or SEM12 premise is used.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_zero_mu_point11_rank2_transfer18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point11_rank2_transfer18/parent_audit.json",
+    "elapsed_s": 1.584245,
+    "scope": "Every precise zero-mu h11 active-A-rank2 case transfers, with the same original summands, to mu one or zero-mu h10. The eleven-to-eleven self-cycle is excluded by the full Cartan code obstruction. The rank-three h11 alternative and target branches remain open.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_zero_mu_point10_rank2_two_G_transfer18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_rank2_two_G_transfer18/parent_audit.json",
+    "elapsed_s": 1.438572,
+    "scope": "In zero-mu h10 with full CG rank two and two E-active G terms, the zero c-evaluation subcase is impossible and the one subcase transfers to precise mu one. Full original factors and every permitted kernel marker are retained.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_zero_mu_point10_rank2_complete_transfer18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_rank2_complete_transfer18/parent_audit.json",
+    "elapsed_s": 11.005854,
+    "scope": "Every zero-mu h10 case with full CG rank two transfers to precise mu one. Alternation fixes the complete three-column kernel word; the ten-to-ten self-cycle is excluded. Full CG rank three and the mu-one targets remain open.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_point7_P4H3_diagonal_domains18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_point7_P4H3_diagonal_domains18/parent_audit.json",
+    "elapsed_s": 6.069863,
+    "scope": "Corrected revision2 proves a full-output diagonal identity, the exact307-space G-span cover and the complete30-hyperplane-or7-bilinear domain disjunction. Alpha product contexts and beta point contexts are separate. The original indexing error was archived before independent PASS. This is a necessary cover, not a branch exclusion.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_mu1_P4H3_regular_G_kernel18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_regular_G_kernel18/parent_audit.json",
+    "elapsed_s": 1.352752,
+    "scope": "A regular full G-kernel in D-perp fixes all I evaluations and a full image-plane condition. Only216/840 outside frames admit a regular kernel, with a unique alpha when possible. Nonregular kernels and the full completion remain open.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_mu1_P4H3_G_full_rank7_18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_G_full_rank7_18/parent_audit.json",
+    "elapsed_s": 1.675975,
+    "scope": "The full selected G span in P4/H3 has rank at least seven. The complete3920 actual plane cover excludes all lower ranks while preserving the essential full-J span-eight premise. Exactly30 rank-seven spans and the rank-eight space remain open.",
+    "global_rank_claim": null
+  },
+  "central_ten_center_capacity_preparation": {
+    "metadata": ".work/sl3_F_2/central_ten_center_capacity18_preparation.json",
+    "guards": 252,
+    "new_variables": 101220,
+    "new_clauses": 273756,
+    "D19_control_pass": true,
+    "actual_Lean_and_admission_pending": true,
+    "production_admitted": false
+  },
+  "semisimple_Cartan_cross_kernel_weighted_obstruction_F2": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_Cartan_cross_kernel_weighted_obstruction_F2/parent_audit.json",
+    "elapsed_s": 0.920835,
+    "scope": "Two full-factor binary Cartan code obstructions are checked: weighted covering codes on at most eleven terms, and ten-term codes with a cross residual whose first-factor image has dimension at most two. The latter uses all168 quotient graphs; neither theorem asserts a global rank.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_zero_mu_point10_two_G_complete_transfer18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_two_G_complete_transfer18/parent_audit.json",
+    "elapsed_s": 0.268946,
+    "scope": "Every precise zero-mu weight-ten case with exactly two E-active G terms transfers to precise mu one, for full G-output rank two or three. All twelve critical support cases include the extra original term. The mu-one targets remain open.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_zero_mu_point10_reduced_frontier18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_reduced_frontier18/parent_audit.json",
+    "elapsed_s": 0.562744,
+    "scope": "Every precise zero-mu weight-ten instance transfers to mu one or has three independent full G-output columns, all three G first factors active on E, and full G-output span annihilating E. Exactly45 centered full-output domains per SEM input remain, compared with93 previously; the other48 transfer to an open branch rather than being declared impossible.",
+    "global_rank_claim": null
+  },
+  "semisimple_near5_thirteen_mu1_P4H3_regular_G_kernel_obstruction18": {
+    "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+    "parent": "results/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_regular_G_kernel_obstruction18/parent_audit.json",
+    "elapsed_s": 9.018294,
+    "scope": "No regular input can annihilate every full selected G factor in the precise P4/H3 form. All3456 full affine cases have explicit positive separators, checked independently from the original factor formulas. Combined with the separately reviewed full G-rank lower bound seven, this leaves twelve rank-four-kernel hyperplanes or full rank eight. These remaining alternatives are open.",
+    "global_rank_claim": null
+  }
+}

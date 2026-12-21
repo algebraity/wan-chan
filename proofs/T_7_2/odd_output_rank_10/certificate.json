@@ -1,0 +1,760 @@
+{
+  "schema": "actual_odd_residual_rank_ten_certificate_v1",
+  "field": "F2",
+  "tensor_dimensions": [
+    6,
+    6,
+    3
+  ],
+  "actual_output_coordinates": [
+    1,
+    3,
+    5
+  ],
+  "source_minors": {
+    "path": "proofs/T_7_2/normalized_residual_support/certificate.json",
+    "sha256": "010942b19bcca92155696f50019203fa159c598d0d65846355b85e1c985888c8"
+  },
+  "actual_seven_bit_query_order": [
+    2,
+    8,
+    10,
+    32,
+    34,
+    40,
+    42
+  ],
+  "rank_order": [
+    2,
+    4,
+    4,
+    6,
+    6,
+    6,
+    6
+  ],
+  "slice_minors": [
+    {
+      "mask": 2,
+      "bound": 2,
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "inverse_columns": [
+        2,
+        1
+      ]
+    },
+    {
+      "mask": 8,
+      "bound": 4,
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_columns": [
+        8,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "mask": 10,
+      "bound": 4,
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverse_columns": [
+        8,
+        4,
+        10,
+        5
+      ]
+    },
+    {
+      "mask": 32,
+      "bound": 6,
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_columns": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "mask": 34,
+      "bound": 6,
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_columns": [
+        32,
+        16,
+        8,
+        4,
+        34,
+        17
+      ]
+    },
+    {
+      "mask": 40,
+      "bound": 6,
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_columns": [
+        32,
+        16,
+        40,
+        20,
+        42,
+        21
+      ]
+    },
+    {
+      "mask": 42,
+      "bound": 6,
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inverse_columns": [
+        32,
+        16,
+        40,
+        20,
+        10,
+        5
+      ]
+    }
+  ],
+  "identity_rows": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "reversal_rows": [
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "nilpotent_rows": [
+    4,
+    8,
+    16,
+    32,
+    0,
+    0
+  ],
+  "nilpotent_square_rows": [
+    16,
+    32,
+    0,
+    0,
+    0,
+    0
+  ],
+  "radical_points": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "socle_points": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "units": [
+    {
+      "b": 0,
+      "c": 0,
+      "rows": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "inverse_rows": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "b": 0,
+      "c": 1,
+      "rows": [
+        17,
+        34,
+        4,
+        8,
+        16,
+        32
+      ],
+      "inverse_rows": [
+        17,
+        34,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "b": 1,
+      "c": 0,
+      "rows": [
+        5,
+        10,
+        20,
+        40,
+        16,
+        32
+      ],
+      "inverse_rows": [
+        21,
+        42,
+        20,
+        40,
+        16,
+        32
+      ]
+    },
+    {
+      "b": 1,
+      "c": 1,
+      "rows": [
+        21,
+        42,
+        20,
+        40,
+        16,
+        32
+      ],
+      "inverse_rows": [
+        5,
+        10,
+        20,
+        40,
+        16,
+        32
+      ]
+    }
+  ],
+  "nine_profile_domain_compositions": 5005,
+  "nine_output_profiles": [
+    {
+      "multiplicities": [
+        0,
+        1,
+        0,
+        4,
+        1,
+        2,
+        1
+      ],
+      "weights": [
+        2,
+        4,
+        4,
+        8,
+        6,
+        6,
+        6
+      ],
+      "pure_degree_five_count": 4,
+      "rank_tight_unit_covectors": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "multiplicities": [
+        0,
+        2,
+        1,
+        3,
+        0,
+        2,
+        1
+      ],
+      "weights": [
+        2,
+        6,
+        4,
+        6,
+        6,
+        6,
+        6
+      ],
+      "pure_degree_five_count": 3,
+      "selected_tight_nonunit_covectors": [
+        1,
+        3
+      ],
+      "nonpure_output_labels": [
+        2,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "multiplicities": [
+        0,
+        2,
+        1,
+        4,
+        1,
+        1,
+        0
+      ],
+      "weights": [
+        2,
+        4,
+        4,
+        6,
+        6,
+        8,
+        6
+      ],
+      "pure_degree_five_count": 4,
+      "rank_tight_unit_covectors": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "multiplicities": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "weights": [
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        6
+      ],
+      "pure_degree_five_count": 3,
+      "selected_tight_nonunit_covectors": [
+        2,
+        3
+      ],
+      "nonpure_output_labels": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "multiplicities": [
+        1,
+        1,
+        1,
+        4,
+        0,
+        2,
+        0
+      ],
+      "weights": [
+        2,
+        4,
+        4,
+        6,
+        8,
+        6,
+        6
+      ],
+      "pure_degree_five_count": 4,
+      "rank_tight_unit_covectors": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "multiplicities": [
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0
+      ],
+      "weights": [
+        2,
+        4,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "pure_degree_five_count": 3,
+      "selected_tight_nonunit_covectors": [
+        1,
+        2
+      ],
+      "nonpure_output_labels": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "multiplicities": [
+        1,
+        2,
+        0,
+        4,
+        0,
+        1,
+        1
+      ],
+      "weights": [
+        2,
+        4,
+        4,
+        6,
+        6,
+        6,
+        8
+      ],
+      "pure_degree_five_count": 4,
+      "rank_tight_unit_covectors": [
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "pattern_values": [
+    {
+      "word": 0,
+      "covector_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "word": 1,
+      "covector_values": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "word": 2,
+      "covector_values": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "word": 3,
+      "covector_values": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "word": 4,
+      "covector_values": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "word": 5,
+      "covector_values": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "word": 6,
+      "covector_values": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "word": 7,
+      "covector_values": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "witness": {
+    "path": "witness.json",
+    "sha256": "47c1e96d36cec723ddc628c45e52a98c983e246ea018ba1e0048548b467a6fef"
+  },
+  "scope": "Finite actual matrix and output-code facts; the generic rank-tight image/row and incompatibility proofs are in proof.md.",
+  "pure_sum_forced_minor": {
+    "actual_indices": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "possible_rows": [
+      [
+        1,
+        2,
+        4,
+        8
+      ],
+      [
+        5,
+        2,
+        4,
+        8
+      ],
+      [
+        9,
+        2,
+        4,
+        8
+      ],
+      [
+        13,
+        2,
+        4,
+        8
+      ],
+      [
+        1,
+        6,
+        4,
+        8
+      ],
+      [
+        5,
+        6,
+        4,
+        8
+      ],
+      [
+        9,
+        6,
+        4,
+        8
+      ],
+      [
+        13,
+        6,
+        4,
+        8
+      ],
+      [
+        1,
+        10,
+        4,
+        8
+      ],
+      [
+        5,
+        10,
+        4,
+        8
+      ],
+      [
+        9,
+        10,
+        4,
+        8
+      ],
+      [
+        13,
+        10,
+        4,
+        8
+      ],
+      [
+        1,
+        14,
+        4,
+        8
+      ],
+      [
+        5,
+        14,
+        4,
+        8
+      ],
+      [
+        9,
+        14,
+        4,
+        8
+      ],
+      [
+        13,
+        14,
+        4,
+        8
+      ]
+    ],
+    "inverse_is_same": true
+  }
+}

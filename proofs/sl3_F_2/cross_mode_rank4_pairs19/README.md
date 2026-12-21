@@ -1,0 +1,9 @@
+# At most one tight rank-four family at any rank-four direction
+
+For every ordinary decomposition of the actual sl3(F2) trace tensor with at most nineteen terms, at each of the49 rank-four directions x, at most one of the three factor-family weights equals four. Equivalently each pair of family weights at x sums to at least nine. This gives147 positive binary threshold clauses, strengthening the earlier147 ternary rank-four clauses. Zero and repeated factors are allowed.
+
+Let W=ker τ(x,−,−). Its restricted tensor rank in any mode is at least twelve by the existing formally checked `rrank_radical_ge_12`, with symmetry transporting the modes. Suppose two families A,B have weights four at x, and write their active groups G_A,G_B. Tightness makes B,C vanish on W at every G_A slot, and A,C vanish on W at every G_B slot. Since x∈W, G_A and G_B are disjoint. The C family vanishes on W at all eight slots of their union. It therefore contributes at most nineteen minus eight, namely eleven, terms to the mode-C restriction, contradicting restricted tensor rank at least twelve.
+
+This proves the result, with no condition on the third family weight. More generally, for two tight modes of contraction rank d, if the restriction to a common radical subspace has tensor rank at leastρ, the same disjoint-group count forces decomposition length at least2d+ρ. It unifies this rank-four statement(d=4,ρ=12) and the existing rank-six statement(d=6,ρ≥8).
+
+`data.json` pins the existing49 checked rank-four radicals. `verify.py` independently checks all point ranks and kernels by actual packed matrix arithmetic and checks the147 binary clauses on eighteen genuine rank-nineteen all-mode controls, with all512 tensor coefficients verified. The clause for each mode pair is `(weight≥5 in mode A) OR (weight≥5 in mode B)`. The earlier frozen ternary bundle is unchanged; admission of this stronger separate packet requires formal verification first.

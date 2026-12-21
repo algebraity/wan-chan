@@ -1,0 +1,9 @@
+# Agent2 independent review: PASS
+
+The nine-live varying-absorption proof is sound and retains all full opposite factors. A zero relation would itself force a near-five point support containing both independent L restrictions, so the relation is nonzero. A one-slot relation is impossible because the original minimal SEM12 expression has nonzero full opposite factors. Every supported removal gives a minimal eight-term U expression; varying the removal kills the unmodified third-factor evaluation at v on all nine original live slots. The remaining five slots include both L restrictions, contradicting near-five defect.
+
+The eight-live proof correctly uses distinct additional dependencies. Minimality kills both opposite v evaluations on its eight slots. Both point supports are five or six in T4 plus L2. Six forces six selected radical-zero factors; five containing both L has active radical rank at least two. The two remaining five-set choices either have union six or coincide. The coincident case is precisely a balanced SEM13 selected-point-four profile at SEM v, or the independently reviewed FLAG (5,4,5) profile. The point-triggered SEM own-live-thirteen theorem is used, not a universal SEM floor thirteen. The dependency order is acyclic and does not use the new selected-U-live result.
+
+The separate audit imports no primary verifier, reconstructs the trace tensor by direct 3x3 multiplication, and checks all 336 actual quotient geometries, all 49 support-mask cases, all 2,295 packed absorption identities and all 4,518 retained-slot witnesses. Every primary and dependency hash is checked. Owned source/receipt: `analytic_independent_audit.py/json`.
+
+All full extensions and zero/repeated original factors remain covered. This proves selected U-live at least ten, not exclusion of the rank-seven branch or global rank nineteen. Frozen primary sources and receipts were preserved; Lean composition is pending.

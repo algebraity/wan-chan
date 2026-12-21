@@ -1,0 +1,56 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T20:37:03.519365+00:00",
+  "stopped_utc": "2026-10-15T20:37:03.788295+00:00",
+  "elapsed_s": 0.268946,
+  "mathematical_scope_reviewed": "Allzero-mu h10 exactlytwoE-activeG transfermu1 regardlessCGfullrank: c1exactPtransfer,c0B-zero h<=8transfer,c0C-zero12criticalmasks 11weighted-cover+1singlefullresidualCartannegative; exactweightsessential, nofalseAcolumnflip, fulloriginalterms/liftsretained.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "2f6edc08e581d5be31472407a5a6cdb8e7ff35b552d91ecb4fbc87731c9d6026",
+    "verify.py": "e5bdf1f55b238f1fb50ae8f541d0679a2514d4f8f556dee6c30bd78576fb0210",
+    "independent_audit.py": "04161ec2384f7d4fd280f55238a374745ec4bf112277c7705e95df6b561e59f0"
+  },
+  "primary": {
+    "status": "ZERO_MU_H10_ALL_TWO_ACTIVE_G_COMPLETE_TRANSFER_TO_MU1_PASS_LEAN_PENDING",
+    "data_sha256": "2f6edc08e581d5be31472407a5a6cdb8e7ff35b552d91ecb4fbc87731c9d6026",
+    "verifier_sha256": "e5bdf1f55b238f1fb50ae8f541d0679a2514d4f8f556dee6c30bd78576fb0210",
+    "actual_pairs": 168,
+    "critical_weight_masks": 12,
+    "weighted_cover_cases": 11,
+    "single_residual_cases": 1,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "elapsed_s": 0.03335695597343147
+  },
+  "independent": {
+    "status": "INDEPENDENT_H10_ALL_TWO_ACTIVE_G_TRANSFER_PASS",
+    "subject_data_sha256": "2f6edc08e581d5be31472407a5a6cdb8e7ff35b552d91ecb4fbc87731c9d6026",
+    "subject_source_sha256": "e5bdf1f55b238f1fb50ae8f541d0679a2514d4f8f556dee6c30bd78576fb0210",
+    "audit_source_sha256": "04161ec2384f7d4fd280f55238a374745ec4bf112277c7705e95df6b561e59f0",
+    "actual_ordered_Cartan_pairs": 168,
+    "actual_cross_coefficients": 10752,
+    "critical_support_cases": {
+      "covered": 11,
+      "one_residual": 1
+    },
+    "complete_c_one_markers": 70,
+    "invertible_quotient_graph_census": {
+      "3": 1,
+      "4": 18,
+      "5": 87,
+      "6": 62
+    },
+    "all_original_full_factors_retained": true,
+    "whole_h10_negative": false,
+    "mu1_targets_open": true,
+    "seconds": 0.13115775887854397
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

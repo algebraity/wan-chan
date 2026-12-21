@@ -1,0 +1,13 @@
+# Ordinary completion obstruction for representative 1
+
+This is a completed primary actual kernel export of case1 in the independently reviewed [three-case obstruction](../flag_middle_ten_more_six_line_obstructions18/README.md). The actual theorem and its exact public alias have compiled. The independent fresh-source parent replay is separate; no production change or global no-FLAG-five conclusion follows from this case alone.
+
+The actual thirteen-slot completion has first list `[1, 3, 3, 4, 5, 5, 7, 9, 10, 12, 13, 15, 15]`. Both opposite families retain all seven full coordinates in Ann(FLAG1), including zero factors, repeated factors and every lift invisible on the radical. The actual tight selected slices give the displayed radical annihilators. Three actual selected FLAG-six inputs independently supply seven possible nonzero radical lines for each opposite mode; a particular active column may still have zero radical restriction.
+
+All343 line choices are retained initially. Earlier acyclic actual completion point floors and the inside live-eleven theorem exclude213 choices. The130 other choices retain their entire full domains. There are242 raw equation sets and153 literal spanning lists; necessary membership is obtained by a complete128-vector implication rather than assumed from a catalogue.
+
+All16,900 ordered retained pairs are covered. The256 original tensor functionals exclude16,164 pairs. The shared separator cache checks each literal matrix and each basis pair once, then records every exact slot, first covector and two domain bases used by an occurrence. The736 matrix-positive pairs are the unchanged original positive set. Actual stabilizers0 and2, one whole-term permutation and an optional opposite-mode exchange pull each pair to one of196 original polynomial certificates. No independent per-term or arbitrary coordinate normalization is used.
+
+Each certificate keeps its own original132–139 scalar coefficients of the full ordinary slot matrices. Every actual solution supplies that same original coefficient vector throughout its certified readouts and source-equation XORs. The320 necessary minor consequences in total lead to0=1. Boolean coefficient checks are interpreted by standard-three-axiom soundness theorems as the original field equations; the F2 square rule is explicit in the existing minor engine. No solver history, rank census, Gaussian completeness or new native premise is used.
+
+The immutable original input data has SHA256 `b8e9fab65e2acf19d2e440d4cd5cdbbae08086f63e17d07bdcd68f44d8dd2309`. The matching Lean sources are separate from all frozen case0/10 and case26 inputs. This is one first-code obstruction, not by itself the complete no-FLAG-five theorem or a global tensor-rank claim.

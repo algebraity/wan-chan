@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The written original-factor argument and the primary and independent checker sources were reviewed. Both fresh replays pass, with all frozen certificate and receipt bytes preserved. This is an analytic and finite-certificate review; complete Lean composition and production admission remain separate gates. The certified global ordinary tensor-rank interval remains **18–19**.
+
+Read complete six-cross original-factor proof and primary/peer sources/review. F=S+AZ3 has rank5; separate slot cross-t products vanish. Rank4 imageNx forces fivegroups missinginactive and bothBK/CK=D+Nt; rank5 imageL forces BZt0 and sixgroups with tau_x1/tau_t0 and full original BKx=BKt. All840 physical contexts and147 occupied-support cases checked with107520 full cross values. Necessary split only; separate negatives compose later.
+
+The root replay began at 2026-10-16T05:54:53.830859+00:00 and finished at 2026-10-16T05:55:00.583469+00:00, taking 6.752627 seconds. It made no solver calls, so no CNF variable or clause counts apply. This packet was not admitted to the running searches, and it makes no global or extension-field rank claim.
+
+See the [complete mathematical proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_cross_form18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_cross_form18/INDEPENDENT_REVIEW.md), [frozen primary checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_cross_form18/verify.py), [independent checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_cross_form18/independent_audit.py), and [root receipt](parent_audit.json). The [root replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py) pins both sources and data and compares receipts apart from timing.

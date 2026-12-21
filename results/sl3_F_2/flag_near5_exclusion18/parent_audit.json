@@ -1,0 +1,553 @@
+{
+  "status": "ANALYTIC_UNIVERSAL_NO_FLAG5_AND_ALL_FLAG_LIVE14_ROOT_COMPOSITION_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-14T23:18:47.881999+00:00",
+  "pins": {
+    "data.json": "a4e1d00f8f50ad2153c04d8d8a98f7b5010d235378aa936757ec51939eb3061d",
+    "verify.py": "7e17a1c657777074abfc4ec056ca75b584d6ff1dad62fee16c6f05a4b70a30ad",
+    "independent_audit.py": "27966ef72d12e98c256b2e74c7066922353e17fb11250edff1fa538076b784a8"
+  },
+  "parent_auditor_sha256": "5e0642b3783c54658fe2288d0e09a9dcf511c9616fd77ac15ee2ee0b1d58c4a6",
+  "mathematical_composition_read_and_reviewed": true,
+  "global_rank_claim": null,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "new_global_minimum_six_claim": false,
+  "sharp_ordinary_FLAG_restriction_rank13_preserved": true,
+  "primary": {
+    "status": "COMPOSITION_DEPENDENCY_AND_CASE_UNION_MANIFEST_PASS",
+    "scope": "Manifest only; full linked proof replays and Lean theorem are separate",
+    "data_sha256": "a4e1d00f8f50ad2153c04d8d8a98f7b5010d235378aa936757ec51939eb3061d",
+    "verifier_sha256": "7e17a1c657777074abfc4ec056ca75b584d6ff1dad62fee16c6f05a4b70a30ad",
+    "representatives": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      14,
+      26,
+      27
+    ],
+    "complete_first_code_lists": 64,
+    "packages": [
+      {
+        "directory": "flag_middle_ten_minor_obstruction18",
+        "representatives": [
+          3,
+          27
+        ],
+        "first_code_lists": [
+          3,
+          15,
+          16,
+          18,
+          20,
+          27,
+          32,
+          45,
+          53,
+          54,
+          62,
+          63
+        ]
+      },
+      {
+        "directory": "flag_middle_ten_six_line_obstruction18",
+        "representatives": [
+          5
+        ],
+        "first_code_lists": [
+          5,
+          9,
+          25,
+          35
+        ]
+      },
+      {
+        "directory": "flag_middle_ten_more_six_line_obstructions18",
+        "representatives": [
+          1,
+          2,
+          26
+        ],
+        "first_code_lists": [
+          1,
+          2,
+          7,
+          8,
+          12,
+          13,
+          21,
+          23,
+          26,
+          33,
+          36,
+          37,
+          39,
+          43,
+          44,
+          50,
+          55,
+          56,
+          57,
+          58
+        ]
+      },
+      {
+        "directory": "flag_middle_ten_final_near_lines18",
+        "representatives": [
+          0,
+          10
+        ],
+        "first_code_lists": [
+          0,
+          6,
+          10,
+          11,
+          24,
+          29,
+          34,
+          40,
+          41,
+          46,
+          51,
+          52
+        ]
+      },
+      {
+        "directory": "flag_middle_ten_static_ram_replacements18",
+        "representatives": [
+          4,
+          14
+        ],
+        "first_code_lists": [
+          4,
+          14,
+          17,
+          19,
+          22,
+          28,
+          30,
+          31,
+          38,
+          42,
+          47,
+          48,
+          49,
+          59,
+          60,
+          61
+        ]
+      }
+    ],
+    "proposed_conclusions": [
+      "No FLAG point weight five in any mode for ordinary length<=18",
+      "All FLAG radical live counts>=14 in every mode for ordinary length<=18"
+    ],
+    "formal_composition_pending": true,
+    "global_rank19_claim": false,
+    "seconds": 0.45333731081336737
+  },
+  "independent": {
+    "status": "INDEPENDENT_ACYCLIC_FLAG_NEAR5_COMPOSITION_AND_EXACT64_UNION_PASS",
+    "data_sha256": "a4e1d00f8f50ad2153c04d8d8a98f7b5010d235378aa936757ec51939eb3061d",
+    "primary_manifest_sha256": "7e17a1c657777074abfc4ec056ca75b584d6ff1dad62fee16c6f05a4b70a30ad",
+    "audit_sha256": "27966ef72d12e98c256b2e74c7066922353e17fb11250edff1fa538076b784a8",
+    "case_packages": [
+      {
+        "directory": "flag_middle_ten_minor_obstruction18",
+        "representatives": [
+          3,
+          27
+        ],
+        "first_lists": [
+          3,
+          15,
+          16,
+          18,
+          20,
+          27,
+          32,
+          45,
+          53,
+          54,
+          62,
+          63
+        ],
+        "independent_audit_sha256": "00b40af389a31cd12810a029dad75322b9d2a09eceb1195b1c0f0983d4ac9449"
+      },
+      {
+        "directory": "flag_middle_ten_six_line_obstruction18",
+        "representatives": [
+          5
+        ],
+        "first_lists": [
+          5,
+          9,
+          25,
+          35
+        ],
+        "independent_audit_sha256": "252ecf6c20070632ea850766e2158fe5edb5364766e9e6e7537e0c42979839dd"
+      },
+      {
+        "directory": "flag_middle_ten_more_six_line_obstructions18",
+        "representatives": [
+          1,
+          2,
+          26
+        ],
+        "first_lists": [
+          1,
+          2,
+          7,
+          8,
+          12,
+          13,
+          21,
+          23,
+          26,
+          33,
+          36,
+          37,
+          39,
+          43,
+          44,
+          50,
+          55,
+          56,
+          57,
+          58
+        ],
+        "independent_audit_sha256": "c227f8fe5affde0a86f1d800f9899d6559cb2ae546e9709837c6e3996082cc46"
+      },
+      {
+        "directory": "flag_middle_ten_final_near_lines18",
+        "representatives": [
+          0,
+          10
+        ],
+        "first_lists": [
+          0,
+          6,
+          10,
+          11,
+          24,
+          29,
+          34,
+          40,
+          41,
+          46,
+          51,
+          52
+        ],
+        "independent_audit_sha256": "ef1ccfc54849bf9bc591c21a5408e0b6f2d10b7257ca5950738d0e6d74148306"
+      },
+      {
+        "directory": "flag_middle_ten_static_ram_replacements18",
+        "representatives": [
+          4,
+          14
+        ],
+        "first_lists": [
+          4,
+          14,
+          17,
+          19,
+          22,
+          28,
+          30,
+          31,
+          38,
+          42,
+          47,
+          48,
+          49,
+          59,
+          60,
+          61
+        ],
+        "independent_audit_sha256": "929b5a92e2ca9dd634cccc6ec8cd00fd4dd991577b7c48fa0ec823d8ac2b4f6f"
+      }
+    ],
+    "distinct_representatives": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      14,
+      26,
+      27
+    ],
+    "distinct_first_lists": 64,
+    "existing_actual_transports_attached": 64,
+    "semantic_dependency_DAG": {
+      "actual_FLAG_ranks_and_restriction13": [],
+      "generic_minimal_live_pair_and_defect_lemmas": [],
+      "certified_pencil_floors": [],
+      "near5_profile": [
+        "actual_FLAG_ranks_and_restriction13",
+        "generic_minimal_live_pair_and_defect_lemmas"
+      ],
+      "earlier_local_lower_ten_obstructions": [
+        "near5_profile",
+        "certified_pencil_floors"
+      ],
+      "lower_ten": [
+        "near5_profile",
+        "earlier_local_lower_ten_obstructions"
+      ],
+      "hand_upper_ten": [
+        "near5_profile"
+      ],
+      "exact_ten": [
+        "lower_ten",
+        "hand_upper_ten"
+      ],
+      "strict_commuting_live16": [
+        "near5_profile",
+        "lower_ten"
+      ],
+      "cross_trigger": [
+        "near5_profile",
+        "lower_ten"
+      ],
+      "double_ten": [
+        "near5_profile",
+        "cross_trigger",
+        "exact_ten"
+      ],
+      "neighbor_no5": [
+        "near5_profile",
+        "exact_ten",
+        "double_ten"
+      ],
+      "inside_capacity_floors": [
+        "strict_commuting_live16",
+        "neighbor_no5"
+      ],
+      "first_code_cover": [
+        "near5_profile",
+        "exact_ten",
+        "neighbor_no5"
+      ],
+      "FLAG6_lines": [
+        "actual_FLAG_ranks_and_restriction13",
+        "generic_minimal_live_pair_and_defect_lemmas"
+      ],
+      "five_static_case_packages": [
+        "near5_profile",
+        "first_code_cover",
+        "inside_capacity_floors",
+        "FLAG6_lines"
+      ],
+      "no_FLAG5": [
+        "near5_profile",
+        "first_code_cover",
+        "five_static_case_packages"
+      ],
+      "FLAG_radical_live14": [
+        "actual_FLAG_ranks_and_restriction13",
+        "near5_profile",
+        "no_FLAG5"
+      ]
+    },
+    "topological_order": [
+      "actual_FLAG_ranks_and_restriction13",
+      "certified_pencil_floors",
+      "generic_minimal_live_pair_and_defect_lemmas",
+      "FLAG6_lines",
+      "near5_profile",
+      "earlier_local_lower_ten_obstructions",
+      "hand_upper_ten",
+      "lower_ten",
+      "cross_trigger",
+      "exact_ten",
+      "strict_commuting_live16",
+      "double_ten",
+      "neighbor_no5",
+      "first_code_cover",
+      "inside_capacity_floors",
+      "five_static_case_packages",
+      "no_FLAG5",
+      "FLAG_radical_live14"
+    ],
+    "older_dependency_pins_checked": {
+      "flag_near5_high_profile18": {
+        "data_sha256": "fb7d70ecf565c57f8382162e45ed2fc50f57eeccb5f7f8de5c2b063ffcd53bd9",
+        "source_sha256": "82d1b487f6f92b3eed722978479e36537045cd388456c4987bae7536e0af0f22"
+      },
+      "flag_near5_commuting_strict_live16_18": {
+        "data_sha256": "a1dc73a559a05982e1db4feff471b7e2dec1e96d430c027c59ed41f0ec283d0f",
+        "source_sha256": "4e09e234f3096f8ec0d930e29d4d184d04ddd2b335f057eb7d8d85d5f7608492"
+      },
+      "flag_near5_double_ten_residual18": {
+        "data_sha256": "baf71943c0eba81b3018d3b7eeb87e8e1993a0ff7902fe22e03b155c6cf4ff31",
+        "source_sha256": "a644d3882e4b8737d97bbf44bd42f0629054c5e3b9eb782c9d5d5ac1d6401a0f"
+      },
+      "flag_minimal_live13_middle_ten18": {
+        "data_sha256": "ef958372f5c7c78f8abb2e3ee78687cf3d4da003c669570087acd60b621a21c9",
+        "source_sha256": "7ab057ac7b50fea029ade78fc1ea932c9d854659485ae51b357b3aad25326d8a"
+      }
+    },
+    "minimal13_opposite_profile": [
+      18,
+      5,
+      5
+    ],
+    "no_new_full_leaf_replay_claim": true,
+    "all_five_existing_independent_static_receipts_checked": true,
+    "solver_result_used_as_premise": false,
+    "preserves_sharp_ordinary_C13": true,
+    "binary_only": true,
+    "formal_composition_pending": true,
+    "production_admission_claim": false,
+    "global_rank19_claim": false,
+    "seconds": 0.5742907770909369
+  },
+  "complete_representatives": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    14,
+    26,
+    27
+  ],
+  "complete_first_lists": 64,
+  "full_static_leaf_root_replays": [
+    {
+      "directory": "flag_middle_ten_minor_obstruction18",
+      "representatives": [
+        3,
+        27
+      ],
+      "receipt": "results/sl3_F_2/flag_middle_ten_minor_obstruction18/parent_audit.json",
+      "sha256": "94530148071f5a59f8f409d41b3b1ecf19f7c7cd83eca4ee24db7a9bae533ff9",
+      "started_utc": "2026-10-14T22:45:31.204947+00:00",
+      "stopped_utc": "2026-10-14T22:45:33.428649+00:00",
+      "elapsed_s": 2.223672
+    },
+    {
+      "directory": "flag_middle_ten_six_line_obstruction18",
+      "representatives": [
+        5
+      ],
+      "receipt": "results/sl3_F_2/flag_middle_ten_six_line_obstruction18/parent_audit.json",
+      "sha256": "1a675e5530c1c654502e7ceae436e35de8db30d4086de7d5f4d6c42523613716",
+      "started_utc": "2026-10-14T22:59:17.415731+00:00",
+      "stopped_utc": "2026-10-14T23:01:03.369538+00:00",
+      "elapsed_s": 105.953773
+    },
+    {
+      "directory": "flag_middle_ten_more_six_line_obstructions18",
+      "representatives": [
+        1,
+        2,
+        26
+      ],
+      "receipt": "results/sl3_F_2/flag_middle_ten_more_six_line_obstructions18/parent_audit.json",
+      "sha256": "5c8dee2e8ad6b5f2486ee70375bc658479dea1890de0980d26ea9fdb1c5e91f5",
+      "started_utc": "2026-10-14T23:07:30.497369+00:00",
+      "stopped_utc": "2026-10-14T23:08:12.781538+00:00",
+      "elapsed_s": 42.284141
+    },
+    {
+      "directory": "flag_middle_ten_final_near_lines18",
+      "representatives": [
+        0,
+        10
+      ],
+      "receipt": "results/sl3_F_2/flag_middle_ten_final_near_lines18/parent_audit.json",
+      "sha256": "6cb69b924921f19e7ae5b7170fa9b032c0c48883031bcd0882f77e2c3acd9107",
+      "started_utc": "2026-10-14T23:17:44.275264+00:00",
+      "stopped_utc": "2026-10-14T23:18:19.471839+00:00",
+      "elapsed_s": 35.196499
+    },
+    {
+      "directory": "flag_middle_ten_static_ram_replacements18",
+      "representatives": [
+        4,
+        14
+      ],
+      "receipt": "results/sl3_F_2/flag_middle_ten_static_ram_replacements18/parent_audit.json",
+      "sha256": "35204eec97b5a82405cbb7970be8065f6e50dfb107e7a075fcfea75f9ced0f26",
+      "started_utc": "2026-10-14T23:17:44.033334+00:00",
+      "stopped_utc": "2026-10-14T23:17:49.029080+00:00",
+      "elapsed_s": 4.995664
+    }
+  ],
+  "earlier_review_anchors": [
+    {
+      "path": "results/sl3_F_2/flag_near5_high_profile18/parent_audit.json",
+      "sha256": "8bd7b787894055be4cbd92be4d6656916a63b03429fabe3873520689fcdf8e2a",
+      "status": "ROOT_FROZEN_INDEPENDENT_REPLAY_PASS"
+    },
+    {
+      "path": "results/sl3_F_2/flag_near5_commuting_strict_live16_18/parent_audit.json",
+      "sha256": "6a0737bd636e0be4e32ff185c314275fdc682cc1d5594152c7a6513e7d928afe",
+      "status": "ROOT_FROZEN_INDEPENDENT_REPLAY_PASS"
+    },
+    {
+      "path": "results/sl3_F_2/flag_near5_cross_trigger18/parent_audit.json",
+      "sha256": "a02c9da0df4eb1fe6062c80465472e45846fa32c21047334480a7053fc713a5d",
+      "status": "ROOT_FROZEN_INDEPENDENT_REPLAY_PASS_LEAN_PENDING"
+    },
+    {
+      "path": "results/sl3_F_2/flag_near5_double_ten_residual18/parent_audit.json",
+      "sha256": "b33b4c43e5caced46d97e0b077e6ea78755ec43f9450fc071f8761c50c406ee5",
+      "status": "DOUBLE_TEN_FULL_EXTENSION_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING"
+    },
+    {
+      "path": "results/sl3_F_2/flag_minimal_live13_middle_ten18/parent_audit.json",
+      "sha256": "50cc72631d9de3d9bcaba141da0f6d4fbad9e0f3edc622457e3aa91a72130913",
+      "status": "MINIMAL_FLAG_LIVE13_UPPER10_AND_COMPOSED_EXACT10_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING"
+    },
+    {
+      "path": "results/sl3_F_2/flag_minimal_live13_middle_ten_codes18/parent_audit.json",
+      "sha256": "89c2acf86de73dc9e60bfaf81189f635217331d7a50243b1a1dd5c572f3e2775",
+      "status": "COMPLETE_MIDDLE10_FIRST_CODE_AND_ACTUAL_ORBITS_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING"
+    },
+    {
+      "path": "results/sl3_F_2/flag_minimal_live13_ten_completion_query18/parent_audit.json",
+      "sha256": "4fd83aa1c288b8306c4e20a00fcf4074b6a48a70b0cd2cb4176552b932a4c83a",
+      "status": "INDEPENDENT_AND_ROOT_FULL_COMPLETION_QUERY_REPLAY_PASS_LEAN_PENDING"
+    },
+    {
+      "path": "results/sl3_F_2/flag_near5_profile_capacity18/parent_admission.json",
+      "sha256": "83b1421a000f60be37a000e6bb5408d853ca8217f389182cfafdb0f1b92b74e7",
+      "status": "UNCONDITIONAL_FULL_MODEL_AND_EXACT_STAGE12_PARENT_AUDIT_PASS"
+    },
+    {
+      "path": "results/sl3_F_2/flag_near5_upper10_capacity18/parent_admission.json",
+      "sha256": "cdd71a52f2cec2f5230e0018de7ce83ef8a49e9430c02bbed3a1302869035e8a",
+      "status": "UNCONDITIONAL_FULL_MODEL_AND_EXACT_STAGE14_PARENT_AUDIT_PASS"
+    },
+    {
+      "path": "results/sl3_F_2/flag_slack_lines18/parent_audit.json",
+      "sha256": "f1eb84bdd32305644fbc5f840adf2de98241b80fe0f5ae3591820bde08e1d508",
+      "status": "ACTUAL_FLAG_SIX_LINES_SUPPORT_PARITY_AND_BASES_EXACT4_PARENT_PASS"
+    }
+  ],
+  "semantic_dependency_DAG_acyclic": true,
+  "solver_calls": 0,
+  "solver_result_used_as_premise": false,
+  "all_original_zero_and_repeated_terms_retained": true,
+  "analytic_conclusions": [
+    "All modes/all21 FLAG inputs: point weight is not5 at ordinary length<=18",
+    "All modes/all21 FLAG radicals: live count>=14 at ordinary length<=18"
+  ],
+  "finite_binary_reductions": true,
+  "extension_field_claim": false,
+  "production_manifest_unchanged_sha256": "1d5289582d049b2b32fbc1f3e128193f9f21ea8c2871aebfbe37e21d982c004a",
+  "stopped_utc": "2026-10-14T23:18:49.206155+00:00",
+  "elapsed_s": 1.324175,
+  "frozen_composition_receipts_preserved": true
+}

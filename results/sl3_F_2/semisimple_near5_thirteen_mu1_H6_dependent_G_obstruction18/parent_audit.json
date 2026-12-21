@@ -1,0 +1,68 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T15:45:05.717305+00:00",
+  "stopped_utc": "2026-10-16T15:45:24.369288+00:00",
+  "elapsed_s": 18.651982526062056,
+  "frozen_pins": {
+    "verify.py": "4d90b5b2e3c21064764fe31da34a3f504e2d1a1fb6d0e29fc9b0db50ee657fea",
+    "data.json": "58fda447d758299352aa52caff8dded4596ae7b1002a705f6ef2119f60ab0d0a",
+    "README.md": "a527d3d4c0856cd55a20e132e99100d932b7e58fc084443989c58c4def202b55",
+    "independent_audit.py": "64df940801283dc196005d6a517a32adcc8f133131b866b3544e87edfe406387",
+    "independent_audit.json": "1e950875fec38ae360379bdf97ea8665b21f22a3def237502fb79fed8049c4a9",
+    "SECOND_MATHEMATICAL_REVIEW.md": "acfce9cbd1a8200c85e0d28395d75643bc4540cc945d7b22275a042ca44c0262",
+    "verification.json": "c50a8df65341d4c4cf6a7b5a957a567cb6e87b883c11782e70fc71acd1987423",
+    "dependent_product_cover.cpp": "c51d73191d034caff7871700c55590831246baecf13db666aa223cb86dfe40b1",
+    "independent_profile_cover.cpp": "4dc5eb4736a2b3d2aaad7b0ef98d593ad3c9cc9d6e737c72a6c7d33b5e78efb5",
+    "input_pins.json": "d8b3f59040d96952f52b18ab0a9b515a7664e84f25b88954ae055d62aed8345d",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_REVIEW.md": "fcb427473e8bab4d2a8db2048ed12aa8e428fd54dae5a98cfc44987f7d1354b5"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_H6_DEPENDENT_ORIGINAL_G_OBSTRUCTION_PASS",
+      "elapsed_s": 8.197874158853665,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "381f0a89d7e111691d1b4effa0096a6a841ec792e06d03a9ad552f0d3914fcc1"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "SEPARATE_COMPLETE_H6_DEPENDENT_ORIGINAL_G_FULL_HIDDEN_LIFT_REVIEW_PASS",
+      "elapsed_s": 10.38968517514877,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "c86391f654c1324d54bb47bacd6c0321ca5f30322365efd0349d4a99b360557e"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Precise mu-one H6/fullAH4 with dependent original G provided first-middle products is impossible for every original outside P support. Full hidden shared C lift, zero and repeated products retained. IndependentG and wholeH6composition separate.",
+  "finite_census": {
+    "S4": 11811,
+    "low_J_kernel_contexts": 30,
+    "physical_R3_controls": 238,
+    "F6_domains": 360,
+    "remaining_S4": 204,
+    "all_seven_multisets": 8054073,
+    "rank6_profiles": 282099,
+    "original_middle_variants": 743595,
+    "Cartan_floor_controls": 34653,
+    "tight_first_domain_controls": 24237,
+    "tight_third_domain_controls": 3978,
+    "shared_full_lambda_controls": 105228,
+    "middle_E_positive_equations": 104400,
+    "remaining_fullN_positive_controls": 828,
+    "distinct_fullN_necessities": 198,
+    "centers": 28
+  },
+  "review_contribution_disclosure": "Root authored the full proof and clean primary; Agent2 provided a separate full mathematical review before finite freezing, explicitly checking the prefix bound, full one-lambda parameterization, lifted product relation, actual affine offsets and affine-hull relaxation. Agent4 rebuilt every domain, kernel minor, rank-six multiset, zero/repeated factor, changed-coordinate full readout and reverse-slot/low-pivot affine system with explicit matrix trace, independently deriving all104400 positive middle-E equations. All828 full-N masks are checked on separately chosen physical first lifts and exact full third factors. Repeated-product swaps retain multiplicity. Prior shared-H conceptual contributions are disclosed. Root read the full review, audit, separate C++ and previously fully read helpers before this fresh replay.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

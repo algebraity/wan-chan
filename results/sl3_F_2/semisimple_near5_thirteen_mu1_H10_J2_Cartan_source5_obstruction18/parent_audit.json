@@ -1,0 +1,111 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T19:18:15.850657+00:00",
+  "stopped_utc": "2026-10-16T19:20:19.899193+00:00",
+  "elapsed_s": 124.04853504919447,
+  "frozen_pins": {
+    "README.md": "be09c9e964880d92ec27b65a023fe96c8d2f3a200a5dacfbec28463bd009a3f8",
+    "verify.py": "51427539e77ea80f9e6e98f9700c22f1db0f9c2a355ea1b661e29b2dbcc1c891",
+    "data.json": "ff4f2d651331b7466ceebe5d8c60fb0828cd6e6d4cab70f225bc49e6f6a3440e",
+    "verification.json": "539dd9eba6957c2c67d6dd334ac7b38d1867de08808f66e3b0040e94370e8df4",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "cb06a95541128b4d602f74b93baddbd99869b8a30cab0f9320ecfe2e5d9bc737",
+    "SECOND_MATHEMATICAL_REVIEW.md": "313568ec372c53d06808fa0df73644d509c976b8b283b2aea7b4af3fd0940d5b",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "74a3f355b8608d36582581c5b080639b440de4acecff476e4e981603654d1795",
+    "PRE_FREEZE_SOURCE_REVIEW.json": "58c334be2ed42a50a1858bcc01ec6912735164f4077cbc558ff04883a60a59c4",
+    "independent_audit.py": "6a3ba16d2d1e81d134deb14c077eb0db1c70c81642eecaedd6fea5c9bf21639e",
+    "independent_geometry.py": "58cfba30786bf17e566070c538d5c0657db0d8ae420c60ae760f153feb8bf205",
+    "independent_provenance.py": "c91f4654fbc6b00e2fe3a669be4c6fe2608b50a6ab068dfa36acb14c8f851d5e",
+    "independent_source_frames.py": "e12063ad0d38484f16a80bb30d8bc0f5181850cf68cc24275c18c142de05517e",
+    "independent_verification.json": "6aceb155fedde8f650db964e55de35839b4cf608ef766eacbd73a21116f9cd60",
+    "INDEPENDENT_REVIEW.md": "832d6562ce62baa7b53dc68188ae5d70e79b15533f63eb01d096c26262e9cc5b"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "COMPLETE_CARTAN_J2_THREE_G_SOURCE5_SIX_ORIGINAL_FACTOR_OBSTRUCTION_PASS",
+      "elapsed_s": 61.10232537589036,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "e55a7c3b2f12ce5678a516200cef678e5049f35e0d9efe6313531f4310d6e95b"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "INDEPENDENT_COMPLETE_CARTAN_J2_THREE_G_SOURCE5_SIX_ORIGINAL_FACTOR_OBSTRUCTION_PASS",
+      "elapsed_s": 62.871957890922204,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "4652ecb80abb5a728d7d90ccc70eb136964938bcb6867e45467b08d8719fc47e"
+    }
+  ],
+  "root_replay_helper_sha256": "2a9472eae5ca4c32ad276100537c62e9ad923a52dab031b353e65a2eadb32203",
+  "peer_receipt_filename": "independent_verification.json",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Precise binary original mu1 I5/H10/G3 at SEM x, same source A/selected B/other C, full AH rank6 and restricted BH_W rank4 with H first kernel the actual Cartan E2. All three original G first factors active at non-source y,z, with source weights5/6. Only this three-G Cartan source5/six branch is excluded; original outside circuit, full lifts, both point labels and whole original slots are retained. Tight4/seven, other J2, wholeH10, actual Lean assembly and global rank remain separate.",
+  "finite_census": {
+    "source": {
+      "physical_ordered_Nx_bases": 20160,
+      "original_BI_frames": 624960,
+      "common_C_parameters_per_frame": 128,
+      "symbolic_full_CI_families": 79994880,
+      "original_essential_column_readouts": 1512000
+    },
+    "cross": {
+      "full_cross_contexts": 24,
+      "rank2_G_triples": 252,
+      "rank3_G_triples": 3024
+    },
+    "final_rank6": {
+      "full_CIz_containing_spans": 1120,
+      "full_CG_containing_spans": 96,
+      "ordered_full_CG_frames": 16128,
+      "positive_full_rank6_pairings": 107520
+    },
+    "labeled_words": {
+      "activity_words": 32,
+      "whole_original_support_maps": 20,
+      "rank4_labeled_controls": 2048,
+      "rank5_point_kernel_words": 992,
+      "compatible_rank5_point_kernel_words": 118,
+      "rank5_labeled_controls": 120832
+    },
+    "transport": {
+      "physical_ordered_Cartan_pairs": 168,
+      "actual_tensor_transport_coefficients": 14336,
+      "full_original_covector_pairings": 57344,
+      "full_inverse_form_pairings": 43008
+    },
+    "independent_direct_physical_BI_tuples": 1048576,
+    "independent_literal_rankone_fiber_tests": 14040,
+    "declared_dependency_JSON_vertices": 384,
+    "declared_dependency_edges": 1530,
+    "declared_dependency_pins": 882
+  },
+  "scope_flags": {
+    "complete_Cartan_J2_three_G_source5_six_excluded": true,
+    "Cartan_tight4_seven_excluded": false,
+    "whole_Cartan_J2_excluded": false,
+    "whole_J2_excluded": false,
+    "whole_H10_excluded": false,
+    "whole_mu1_excluded": false,
+    "actual_Lean_assembly_complete": false,
+    "production_admitted": false,
+    "intrinsic_SEM13_claim": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "complete_Cartan_J2_three_G_source5_six_excluded": true,
+  "Cartan_tight4_seven_excluded": false,
+  "whole_Cartan_J2_excluded": false,
+  "whole_J2_excluded": false,
+  "whole_H10_excluded": false,
+  "whole_mu1_excluded": false,
+  "actual_Lean_assembly_complete": false,
+  "intrinsic_SEM13_claim": false
+}

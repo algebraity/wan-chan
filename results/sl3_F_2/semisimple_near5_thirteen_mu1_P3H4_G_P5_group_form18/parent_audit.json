@@ -1,0 +1,44 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T05:21:09.608935+00:00",
+  "stopped_utc": "2026-10-16T05:21:19.148698+00:00",
+  "elapsed_s": 9.539766,
+  "mathematical_scope_reviewed": "Read full group-sum proof, primary and independent sources/review. Unique all-six P5 relation fixes original full middle group sums; four independent quotient directions account for full rank7. Formal diagonal coefficient code equals the full two-dimensional middle kernel. Zero projected products retain the other full factor and all lifts. All5880 multiplicity contexts retained; necessary form only.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "4fcef3d8d667497497681419aae39635052c598e991b207b08602902e9cdff70",
+    "verify.py": "eb5ed6dc46e67c6e3b52576b5566dcabda132e688023cf06c7147fb13b46086b",
+    "independent_audit.py": "61e1cdf7c037761a61cc0300f10f8b13570b41c1aa686205004c1f4b512d414d"
+  },
+  "primary": {
+    "status": "P3H4_FULL_G_P5_GROUP_SUM_AND_EXACT_DIAGONAL_CODE_PASS",
+    "data_sha256": "4fcef3d8d667497497681419aae39635052c598e991b207b08602902e9cdff70",
+    "source_sha256": "eb5ed6dc46e67c6e3b52576b5566dcabda132e688023cf06c7147fb13b46086b",
+    "projected_multiplicity_contexts": 5880,
+    "profiles_per_m": 840,
+    "actual_full_tensor_cells": 14112,
+    "full_B_relation_dimension": 2,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "seconds": 5.22258742689155
+  },
+  "independent": {
+    "status": "INDEPENDENT_FULL_P3H4_G_P5_GROUP_AND_RELATION_CODE_PASS",
+    "subject_data_sha256": "4fcef3d8d667497497681419aae39635052c598e991b207b08602902e9cdff70",
+    "subject_verifier_sha256": "eb5ed6dc46e67c6e3b52576b5566dcabda132e688023cf06c7147fb13b46086b",
+    "audit_sha256": "61e1cdf7c037761a61cc0300f10f8b13570b41c1aa686205004c1f4b512d414d",
+    "all_multiplicity_contexts": 5880,
+    "independent_formal_middle_cells": 370440,
+    "actual_tensor_cells": 14112,
+    "seconds": 4.187603367026895,
+    "formal_pending": true,
+    "global_rank_claim": null
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The written original-factor argument and the primary and independent checker sources were reviewed. Both fresh replays pass, with all frozen certificate and receipt bytes preserved. This is an analytic and finite-certificate review; complete Lean composition and production admission remain separate gates. The certified global ordinary tensor-rank interval remains **18–19**.
+
+Read complete frontier composition and primary/independent sources/review. SEM weight5 and nonzero-P tight4 are excluded by the three reviewed ancestors. All576 zero-P fixed frame/point cases have exactly one outside B_P in Nt, giving an extra fifth zero that excludes FLAG; the384 SEM cases have one extra C_L too and exact distinct B/C zero sets of size5. All actual covector memberships and positive image witnesses rebuilt. This necessary form precedes a separate final offset1 negative; m0 retained.
+
+The root replay began at 2026-10-16T05:49:39.714958+00:00 and finished at 2026-10-16T05:49:40.969972+00:00, taking 1.255030 seconds. It made no solver calls, so no CNF variable or clause counts apply. This packet was not admitted to the running searches, and it makes no global or extension-field rank claim.
+
+See the [complete mathematical proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_one_frontier18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_one_frontier18/INDEPENDENT_REVIEW.md), [frozen primary checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_one_frontier18/verify.py), [independent checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_one_frontier18/independent_audit.py), and [root receipt](parent_audit.json). The [root replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py) pins both sources and data and compares receipts apart from timing.

@@ -1,0 +1,28 @@
+{
+  "status": "FRESH_RESIDUAL_TWO_TYPES_AND_FALSE_EMPTY_KERNEL_CONTROL_PARENT_VERIFIED",
+  "started_utc": "2026-10-14T19:10:00.913746+00:00",
+  "global_rank_claim": null,
+  "classification_complete": false,
+  "source_inventory_hashes_verified": true,
+  "formal_verification_sha256": "3e6fe154815161abbb2e5975d9a62264e32e2c89b0aa0ef5608746b7fb65b956",
+  "attempts": [
+    {
+      "source": "/dev/shm/sl3rank18-unconditional-iu39_n4t/TriangleFreeResidualFinal.lean",
+      "ram_copy": "/dev/shm/sl3rank18-unconditional-iu39_n4t/ParentResidualTypeFinal.lean",
+      "source_sha256": "e46fa8095992eb49049c4df7578364da5eb17e02e0e80957f15fca4f1f7eea74",
+      "lean_output": "'Sl3Rank.RamTriangleFreeResidual18.residual_two_types' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1]\n"
+    },
+    {
+      "source": "/hdd/math/sl3_tensor_rank/lean/sl3_F_2/live_proof_ram/FalseEmptyControl.lean",
+      "ram_copy": "/dev/shm/sl3rank18-unconditional-iu39_n4t/ParentFalseEmptyControl.lean",
+      "source_sha256": "8bc780e9f2271035732cec2bd2fd349bc13742cd0abdb5745829153cad161fcb",
+      "lean_output": "false\n'Sl3Rank.Sat.FalseEmptyControl.false_empty_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ],
+  "lean_output": "Sl3Rank.RamTriangleFreeResidual18.residual_two_types (f : Fin 18 \u2192 Fin 8 \u2192 Sl3Rank.F2) (hnz : \u2200 (t : Fin 18), f t \u2260 0)\n  (hmin : \u2200 (x : Fin 8 \u2192 Sl3Rank.F2), x \u2260 0 \u2192 6 \u2264 Sl3Rank.LowWeightDirections.weight f x)\n  (hno : Sl3Rank.TriangleFreeResidual.NoSixTriple f) :\n  \u2203 c e k p,\n    Sl3Rank.LowWeightDirections.weight f c = 6 \u2227\n      (\u2191(Sl3Rank.TriangleFreeResidual.coordinateEquiv p) \u2218\u2097\n            Sl3Rank.TriangleFreeResidual.canonicalResidual f c e).range =\n        (Sl3Rank.TriangleFreeResidual.Canonical.generatorMap k).range\n'Sl3Rank.RamTriangleFreeResidual18.residual_two_types' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1]\n'Sl3Rank.Sat.FalseEmptyControl.false_empty_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "residual_native_premises": 1,
+  "false_control_native_premises": 0,
+  "production_baseline124_unchanged": true,
+  "stopped_utc": "2026-10-14T19:10:07.363914+00:00",
+  "elapsed_s": 6.450029
+}

@@ -1,0 +1,69 @@
+{
+  "status": "ACTUAL_CROSS_TRIGGER_PROFILES_AND_SUPPORT_PARTITION_FRESH_ROOT_EXACT4_PASS",
+  "started_utc": "2026-10-15T14:17:18.266507+00:00",
+  "stopped_utc": "2026-10-15T14:17:58.475334+00:00",
+  "elapsed_s": 40.20882547786459,
+  "fresh_source_replay": {
+    "status": "FRESH_SOURCE_ACTUAL_CROSS_TRIGGER_PROFILE_REPLAY_PASS",
+    "started_utc": "2026-10-15T14:17:18.266507+00:00",
+    "stopped_utc": "2026-10-15T14:17:58.475334+00:00",
+    "elapsed_seconds": 40.20882547786459,
+    "new_sources_compiled": 5,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 5,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "records": [
+      {
+        "source": "lean/sl3_F_2/flag_near5_cross_trigger18/Common.lean",
+        "elapsed_seconds": 3.178112020017579,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_cross_trigger18/Evaluations.lean",
+        "elapsed_seconds": 3.5736298779956996,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_cross_trigger18/Geometry.lean",
+        "elapsed_seconds": 17.17704486218281,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_cross_trigger18/Blocks.lean",
+        "elapsed_seconds": 11.395213345065713,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_cross_trigger18/Main.lean",
+        "elapsed_seconds": 2.476195689989254,
+        "returncode": 0
+      },
+      {
+        "source": ".work/root_flag_cross_trigger_replay/PublicAlias.lean",
+        "elapsed_seconds": 2.408146394882351,
+        "returncode": 0
+      }
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "formal_verification_sha256": "c11789a38619e4f3b9b8e925ccb24c2547213a302891061d7316a4f385284cd1",
+  "reproducer": "code/sl3_F_2/verify_flag_cross_trigger_lean.py",
+  "reproducer_sha256": "347ffca428befd64bb23d5f8d60740166af9b02cdb2ab8b3ebc340f1745ef001",
+  "explicit_actual_public_alias_sha256": "8a1dab2b59b5dff0a5618246a542f295067551933d8d35176966e69feafc5ea3",
+  "public_alias_log_sha256": "b576c2f8dc0c7a5437aa3d47def920afe07f81d3d769ea7788b48dd516ae72b4",
+  "new_native_premises": 0,
+  "actual_three_frame_projection_and_double_ten_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

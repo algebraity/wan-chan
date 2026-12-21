@@ -1,0 +1,27 @@
+# Independent addressing, positive-XOR pilot and certificate-application review
+
+Read-only PASS on the first audit run, 24.558525752 seconds. Reviewed the complete new generic definitions and proofs, all fifteen bounded lookup cases and universal lookup Main, the positive-XOR pilot, the matching-certificate theorem, producer verifiers, relevant exporters and frozen scope documents. The deliberately preserved failed monolithic lookup supplies only its generic definition prefix to the accepted bounded exporter; no failed theorem or failed object is a proof input. No producer, exporter, compiler, solver or existing worker was invoked by this review.
+
+The five frozen subjects are:
+
+| Receipt | SHA256 |
+| --- | --- |
+| line_mode_lookup_full_verification.json | `42059ba470bee82f19c269b71ee8e2cb9cd7bbb82e0acf2e010f4003540cd937` |
+| constraint_row_xor_verification.json | `141b9b209c4db06ca678de525abf1c34ca88bc017ccb74f0a967630f75b7b687` |
+| line_mode_xor_controls_verification.json | `ea6ba18d425372e0692551872bd4078beef583359d21f7de3c53f43b33dd3b23` |
+| line_mode_xor_pilot_verification.json | `da87df3d1c8b9b1a4f1d2879cf931c5443f078dda9144de601f65acd62890d54` |
+| line_certificate_application_verification.json | `63735a1ace935ddc89d8f139f7bad94d7d502995d46ea34497d030c26c3757b8` |
+
+The [independent audit](independent_mode_lookup_xor_and_application_lean_audit.py), SHA256 `9196802a0c408f642bb809224adc454894587164bb2bbff85471cf8fb26f05b9`, writes the [complete receipt](independent_mode_lookup_xor_and_application_lean_audit.json). It authenticates 20,912 unique file pins and exact source closures of 10,009, 75, 9,997, 9,998 and 10,394 sources, with 9,992, 74, 9,996, 9,997 and 10,393 inherited objects. All 21 accepted source/object/log triples are checked: five recorded fresh compiles and sixteen retained lookup objects reused. This is artifact authentication rather than another compiler pass or a claim of new manual review of every inherited source.
+
+Every accepted log's theorem names and complete axiom lists match both source and receipt. There are 42 public gates: 41 standard-axiom subsets and one original live-capacity theorem with exactly the inherited 76 axioms. There is no new native premise. New sources contain no sorry, admit, axiom declaration or native_decide invocation; accepted logs have no error or sorryAx. All pinned bytes are rechecked after the independent numerical audit. No accepted source, receipt, object or log is modified.
+
+The complete addressing theorem retains the exact case, side and all three line/free codes. For each of the fifteen cases and both sides, the separate audit enumerates every admissible code assignment and reconstructs its mixed-radix address before any modulus. All 5,670 addresses are in range, distinct and cover the entire table, with exact case/side/code agreement. It also checks all 5,670 kind values are at most two. The fourteen later bounded case sources are compared to their precise case-zero template substitutions, and the fifteen consecutive 378-address kind blocks cover every address. Weight-zero code is zero, weight-six codes are nonzero, and weight-seven permits zero as the unrestricted side. This supplies addressing and kind bounds only.
+
+The generic raw-XOR theorem is a direct induction on the unchanged original row list and keeps the same full eight-coordinate vector. A checked row XOR therefore transfers zero evaluation to its target without a Gaussian-elimination or rank premise. The mode consequence theorem separately handles zero factors, full-domain membership through I=B L+R C, and dead-slot live-capacity contradictions. Its raw rows, masks and mode consequences remain explicit hypotheses. In particular its capacity conclusion uses the original full family and the same original selected embedding; the selected SEM floor thirteen is the previously reviewed completion statement, not an intrinsic thirteen claim.
+
+The pilot proves only addresses zero through seven. The independent check reconstructs their original eight base rows and nine enabled physical FLAG annihilator rows from the complete profile, same case/side context and line/free codes. It directly XORs all 744 required positive masks and performs 190,464 full eight-vector consequence tests. The pilot has five domain-membership modes and three live-capacity modes. It does not contain a literal zero-factor mode; zero-factor soundness here is the reviewed generic theorem, not an inferred additional pilot case. The other 5,662 positive controls are outside this audit.
+
+The matching-certificate theorem preserves exactly the same D, embedding, original profiles, outside middle annihilation and full original A/C vectors. Its explicit metadata equality matches all twelve profiles and both twelve-by-seven full basis arrays. The actual 256 tensor coefficients follow from D.eval=tau and the original outside terms; no caller tensor equations or independent factor sorting are substituted. Full-domain membership of both original outer families and the exact compiled certificate metadata remain explicit premises. This generic application is not the later 266-case metadata cover.
+
+These subjects do not yet supply the remaining positive-XOR family, compatible viable-pair dispatch, all 266 actual applications, or whole seven/eight coverage. Newly completed later packages require their own separate audit. No actual whole SEM12, production admission, global or extension-field rank conclusion is made. Existing workers and every accepted byte remain preserved.

@@ -1,0 +1,79 @@
+{
+  "rank": 18,
+  "start_var": 1033420,
+  "variables": 1054678,
+  "status": "PREPARED_NOT_ADMITTED",
+  "counts": {
+    "circuit_clauses": 44460,
+    "positive_double_ten_guards": 504,
+    "new_variables": 21258,
+    "appended_clauses": 44964,
+    "flag_inputs": 21,
+    "ordered_commuting_pairs": 84
+  },
+  "source_sha256": {
+    "code/sl3_F_2/flag_near5_double_ten_capacity18.py": "caf1188afab06dcb152af0e415543a42420c8f04646c1d7c915ac85a6a3c5059",
+    "code/sl3_F_2/pencil_capacity18.py": "8ea7fcc381b47eb76d9c3c4349ec14828fd611b722d6f31707849d1a46896806",
+    "code/sl3_F_2/flag_near5_live_profile18.py": "089ec330a9640ad5db0d3febbb33ee76fa1ab3ead8bb4f4ffb0ed7554ac9ddf9",
+    "proofs/sl3_F_2/flag_near5_double_ten_residual18/data.json": "baf71943c0eba81b3018d3b7eeb87e8e1993a0ff7902fe22e03b155c6cf4ff31"
+  },
+  "packet_sha256": "da41b198617281d50f785500b8143fe56f938c89c51c2256e946cda477294e98",
+  "actual_Lean_bridge_pending": true,
+  "exact_full_CNF_Lean_bridge_pending": true,
+  "circuit_controls": [
+    {
+      "point1_weights": [
+        5,
+        11,
+        6
+      ],
+      "checked_guards": 504,
+      "verification": {
+        "started_utc": "2026-10-14T21:46:03.031257+00:00",
+        "variables": 21690,
+        "clauses": 45396,
+        "cnf_sha256": "da72b52f897ebf7e82704a5362071071ece9be5a5977c44d01f36766a541fe24",
+        "seed": 0,
+        "proof_storage": "anonymous RAM pipe; no proof file",
+        "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+        "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+        "solver_pid": 1557821,
+        "checker_pid": 1557820,
+        "stopped_utc": "2026-10-14T21:46:03.141521+00:00",
+        "elapsed_s": 0.102,
+        "solver_exit": 10,
+        "checker_exit": 1,
+        "checker_output": "c parsed a formula with 21690 variables and 45396 clauses\nc WARNING: Verification incomplete. Last line checked = 56423\nc NOT VERIFIED\nc allocated 1024 306423 216900\nc Added clauses = 56423.  Deleted clauses = 0.  Max live clauses = 56423\nc verification time = 0.07 secs\n",
+        "status": "SAT_CNF_VERIFIED"
+      },
+      "actual_bracket_witness_claim": false
+    },
+    {
+      "point1_weights": [
+        6,
+        10,
+        6
+      ],
+      "checked_guards": 504,
+      "verification": {
+        "started_utc": "2026-10-14T21:46:03.282383+00:00",
+        "variables": 21690,
+        "clauses": 45396,
+        "cnf_sha256": "b0d5fc266b2a3a4c1ab5d05bd60d6171ffd24ccc632d3d0b9feb740a9018c93b",
+        "seed": 0,
+        "proof_storage": "anonymous RAM pipe; no proof file",
+        "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+        "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+        "solver_pid": 1557829,
+        "checker_pid": 1557828,
+        "stopped_utc": "2026-10-14T21:46:03.392219+00:00",
+        "elapsed_s": 0.102,
+        "solver_exit": 10,
+        "checker_exit": 1,
+        "checker_output": "c parsed a formula with 21690 variables and 45396 clauses\nc WARNING: Verification incomplete. Last line checked = 56271\nc NOT VERIFIED\nc allocated 1024 306423 216900\nc Added clauses = 56271.  Deleted clauses = 0.  Max live clauses = 56271\nc verification time = 0.08 secs\n",
+        "status": "SAT_CNF_VERIFIED"
+      },
+      "actual_bracket_witness_claim": false
+    }
+  ]
+}

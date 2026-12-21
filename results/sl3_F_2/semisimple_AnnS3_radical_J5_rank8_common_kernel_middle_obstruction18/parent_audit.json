@@ -1,0 +1,57 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T14:36:59.442493+00:00",
+  "stopped_utc": "2026-10-16T14:37:14.260684+00:00",
+  "elapsed_s": 14.818191158818081,
+  "frozen_pins": {
+    "verify.py": "f7b0cce82e973b9ae4ca0a3058ade0e827fa63c71b8bddd5aed0ba4b0e773dc5",
+    "data.json": "3335ba5d82768027baf20288b928587a0e4d4ba48b5aa5e67c2833cd21c8ba73",
+    "README.md": "75c50ad5257bcd021a4de99d494ca907cd2fbf0b2bacfd50a70b0f773bde656b",
+    "verification.json": "0d06c0f70018ef7c8b57eb55718014c89c50ac12a8d76a0ad8849d4848e72d41",
+    "independent_audit.py": "f35848876eb6e41d7a48cfc061b1270092b68387709664ee95781d3747b5d1ed",
+    "independent_audit.json": "0e68da18787258a0257f5b905fd00cdbd73c81a5819ae8884b94d978db112380",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_REVIEW.md": "451dc70361238e06541dc4e3b2448a3397a1fffb45f432dc3b9e31f4cb117953",
+    "SECOND_MATHEMATICAL_REVIEW.md": "86065062557c70f5181949f52a5c6c168391af8e82eeb33fba707433afb5190a"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "ACTUAL56_J5_RANK8_AND_SAME_ORIGINAL_H_COMMON_KERNEL_MIDDLE_OBSTRUCTION_PASS",
+      "elapsed_s": 3.4337583258748055,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "5784117e57ff7c6643e6de4ca7f8b6c85b52bd1c5e21bd93a9e0cb73de0cb8b1"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "INDEPENDENT_ACTUAL56_J5_RANK8_AND_SAME_H_COMMON_KERNEL_MIDDLE_OBSTRUCTION_PASS",
+      "elapsed_s": 11.360361668979749,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "faab57d0fc0d0e030574f4828fcf3498ae355436b25fc65f5ff5376466ac575c"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Actual56 J5/NI2 S3 restriction rank>=8 and same original H<=5 fullAHrank3/G<=8 zero-H-middle-relation obstruction; all6 N-contained J5 rank7 positive controls retained.",
+  "finite_census": {
+    "all_S3": 11811,
+    "negative_J5": 56,
+    "positive_J5_controls": 6,
+    "negative_quotient_planes": 838110,
+    "negative_plane_positive_functionals": 20120,
+    "control_quotient_planes": 71364,
+    "positive_actual_rank7_expressions": 48,
+    "positive_joint_middle_four_minors": 62
+  },
+  "review_contribution_disclosure": "Root authored the primary proof and implementation. Agent4 contributed the shared-H capacity idea and implemented the separate complete finite audit; this is not independent discovery. Agent2 separately read the entire frozen proof and source, recorded in SECOND_MATHEMATICAL_REVIEW.md; root read both reviews and the full separate implementation before replay.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

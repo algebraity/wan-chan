@@ -1,0 +1,263 @@
+{
+  "scope": "Two exact blocked normalized35-bit lift completeness queries",
+  "source_path": ".work/analytic/triangle_free_min6_blocked_lifts18.py",
+  "source_sha256": "6c70276d03c6e64fb67ee2d52ac923952984dddb1cc0fa831231aa01b7908fd1",
+  "dependency_sha256": {
+    "proofs/sl3_F_2/triangle_free_min6_residual18/data.json": "cb15e753df29fc0eabda260820b29fee4b589b860e62063b3239694dd6569785",
+    "proofs/sl3_F_2/triangle_free_min6_lifts18/data.json": "ce15cfa3ec45111b24c76575372557de5d3a56a94ee4c5901016299d4af81805",
+    "code/sat/check_centralizer.py": "c87be223795d3141136a27b055bd24dc63af1922ea2851770a4c92d86124c49d"
+  },
+  "queries": [
+    {
+      "scope": "Normalized trianglefree min6 lift completeness only; no physicalGL8 orientation",
+      "residual_type": 0,
+      "raw_lift_ids": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      ],
+      "raw_bits": 35,
+      "sixth_lift_form_fixed_zero": true,
+      "strict_numeric_ordered_nonzero_forms": true,
+      "odd_guard": true,
+      "blocked_all168": true,
+      "listed_lifts": 168,
+      "clauses_before_blocks": 9699,
+      "variables": 1122,
+      "clauses": 9867,
+      "cnf_sha256": "3283b8ccc0d3cb6b53e4d1f260ac9513816b09735fac2743ff0c02f4f5dd15ef",
+      "control_index": null
+    },
+    {
+      "scope": "Normalized trianglefree min6 lift completeness only; no physicalGL8 orientation",
+      "residual_type": 1,
+      "raw_lift_ids": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      ],
+      "raw_bits": 35,
+      "sixth_lift_form_fixed_zero": true,
+      "strict_numeric_ordered_nonzero_forms": true,
+      "odd_guard": true,
+      "blocked_all168": true,
+      "listed_lifts": 168,
+      "clauses_before_blocks": 9913,
+      "variables": 1144,
+      "clauses": 10081,
+      "cnf_sha256": "9363d38afbfbc38c00c16de01eec36167bbb8c708753e075896bd8b6d56986d0",
+      "control_index": null
+    }
+  ],
+  "positive_controls": [
+    {
+      "scope": "Normalized trianglefree min6 lift completeness only; no physicalGL8 orientation",
+      "residual_type": 0,
+      "raw_lift_ids": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      ],
+      "raw_bits": 35,
+      "sixth_lift_form_fixed_zero": true,
+      "strict_numeric_ordered_nonzero_forms": true,
+      "odd_guard": true,
+      "blocked_all168": false,
+      "listed_lifts": 168,
+      "clauses_before_blocks": 9699,
+      "variables": 1122,
+      "clauses": 9734,
+      "cnf_sha256": "52eae03ffebbfb2e90f218795c5219b15953bd3bf124eb15a3df3703b77d08de",
+      "control_index": 0
+    },
+    {
+      "scope": "Normalized trianglefree min6 lift completeness only; no physicalGL8 orientation",
+      "residual_type": 1,
+      "raw_lift_ids": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      ],
+      "raw_bits": 35,
+      "sixth_lift_form_fixed_zero": true,
+      "strict_numeric_ordered_nonzero_forms": true,
+      "odd_guard": true,
+      "blocked_all168": false,
+      "listed_lifts": 168,
+      "clauses_before_blocks": 9913,
+      "variables": 1144,
+      "clauses": 9948,
+      "cnf_sha256": "a0a40d9385977f2f4b9ea0622d8da43b52ef7f2ae96c4014055d014ed18974f2",
+      "control_index": 0
+    }
+  ],
+  "solver_results_pending": true
+}

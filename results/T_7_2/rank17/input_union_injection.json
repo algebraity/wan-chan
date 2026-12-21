@@ -1,0 +1,67 @@
+{
+  "status": "VERIFIED_RESIDUAL_INPUT_UNIONS_APPLIED",
+  "tensor": "truncated",
+  "field": 2,
+  "dimension": 7,
+  "output_dimension": 7,
+  "rank": 17,
+  "search_started_utc": "2026-10-12T04:36:58.460552+00:00",
+  "added_utc": "2026-10-12T13:04:00.585952+00:00",
+  "acknowledged_utc": "2026-10-12T18:35:15.395682+00:00",
+  "epoch": 9,
+  "previous_variables": 12352,
+  "previous_clauses": 142593,
+  "variables": 12352,
+  "clauses": 161469,
+  "added_variables": 0,
+  "added_clauses": 18876,
+  "literal_count": 270270,
+  "applied_packet_sha256": "8a404ae39931e0ac80c3f7065163bfa68a81c0243ef50670271ede3487c8e532",
+  "mathematical_packet_sha256": "936bad54d7a1a2e6c5909aafedf052a84a83e3b14c348b7334bbc3e1027a37c3",
+  "epoch_nine_dimacs_sha256": "5799c377c8e358c23b656cc1fe2f72a216f3bf575570d3a1184f41df0e23c050",
+  "constraint_generator": "code/T_7_2/input_flag_unions.py",
+  "constraint_generator_sha256": "4c27bc80546eba7e702625dfc6e0bc1a573475dcddb08791456aa3b20413be68",
+  "literal_certificate": "proofs/T_7_2/residual_input_flag_unions/packet_literal_certificate.json",
+  "literal_certificate_sha256": "0da15c21637bbdabaf80a6efef4c93d57213da51c54b456db1ed82812a5671e2",
+  "formal_audit": "results/T_7_2/rank17/input_union_formal_verification.json",
+  "formal_audit_sha256": "ef0abd28392b62a8dee83de62558d4e787abf7948d9d8a8ffc69ec1a36e40bfe",
+  "independent_binding": "proofs/T_7_2/residual_input_flag_unions/agent4_packet_binding.json",
+  "independent_binding_sha256": "faaf53f57656cbbcdf1e41675446ffc4ef2114eac0059038102484599902f6d5",
+  "same_final_formula_equivalence": "TanukiT72.ResidualInputUnion.ordinary_bound_iff_input_union_packet",
+  "input_families_independently_constrained": [
+    "first",
+    "second"
+  ],
+  "input_bit_union_scopes": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "minimum_active_tail_counts": [
+    9,
+    11
+  ],
+  "subset_sizes": [
+    7,
+    5
+  ],
+  "contraction_bound_sums": [
+    18,
+    41
+  ],
+  "nonzero_word_multiplicities": [
+    2,
+    4
+  ],
+  "tail_count": 15,
+  "primary_variables_only": true,
+  "new_parity_flags": 0,
+  "previous_auxiliary_assignments_preserved": true,
+  "rank_exclusion_claimed": false
+}

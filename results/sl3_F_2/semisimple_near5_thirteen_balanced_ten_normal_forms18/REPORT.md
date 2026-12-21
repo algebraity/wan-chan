@@ -1,0 +1,5 @@
+The complete outside five-frame preimage retains fourteen correlated full parameters. The full formal diagonal is independent of the frame and common a, with all squares unreduced. At selected weight ten both opposite regular inside supports have size at least nine. This is a necessary normal form; the branch is not excluded.
+
+Root read the full necessity proof and freshly replayed the primary and independent checks from 2026-10-15T16:38:27.019225+00:00 to 2026-10-15T16:39:11.291785+00:00, in 44.272567 seconds. Frozen receipt bytes were preserved. No solver was used; CDCL variable and clause counts do not apply. Lean composition and any production admission remain pending. The global certified rank interval remains18–19.
+
+See the [written proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_balanced_ten_normal_forms18/README.md), [independent review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_balanced_ten_normal_forms18/INDEPENDENT_REVIEW.md), and [parent audit](parent_audit.json).

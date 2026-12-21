@@ -1,0 +1,13 @@
+# Tighter natural count parameters and a nontrivial finite-cover pilot
+
+This is an arithmetic proof from the exact `SevenEightCounts` predicate. It proves no whole original-decomposition exclusion. The independently audited actual input chain supplies this predicate only after retaining its explicit original twelve-slot embedding/profiles/outside and selected own-weight seven/eight assumptions.
+
+The eight selected-active type counts are partitioned by four pencil capacities. For each of entries0,1,10 the four caps sum to `4*n_i + own <=16`; own at least seven therefore gives `n_i<=2`. For entry7 the sum is at most14, giving `n_7<=1`. The proofs use explicit sums of the four given inequalities, ring identities and a separate two-natural-variable bound. Combining these with the completed unbounded reconstruction proves every unknown natural histogram has parameters `Fin21 × Fin729 × Fin3 × Fin3 × Fin2`. There is no bounded-count premise for a caller.
+
+A literal96-element array stores the reviewed candidate vectors. The Boolean matcher checks all fifteen coordinates and then all96 candidate indices. `countCandidate_spec` proves its result true if and only if the entire original histogram equals one literal candidate. Thus the later closed finite implications cannot substitute a hash, partial coordinate check or unproved list membership for equality.
+
+The pilot proves the complete kernel implication for special pattern12, odd-index block11, all32 indices and all3×3×2 remaining parameters:576 parameter tuples. This is a nontrivial block containing fifteen of the literal candidate histograms. The implication requires the exact complete original arithmetic predicate and supplies the proved candidate matcher; it introduces no native theorem or solver result.
+
+The three new sources pass5.004850s,3.641755s and16.276098s, with four exact standard/subset axiom gates and no new native assumption. The full pilot passes25.217789s, ending2026-10-16T16:04:48.158286Z. Receipt `lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/count_cover_pilot_verification.json` has SHA256 `6b65deae2b34e6ff284c247d8ff6f53d0e4d8194168a86d9a5c34de0e6b88aae`.
+
+The complete483-block generic cover is now running with all three accepted pilot objects reused. It will cover275,562 distinct parameter tuples; the last modulo-wrapped block contributes2,646 duplicate checks. No complete96-cover is asserted until that final receipt passes. Fourteen-orbit normalization, full original-factor domain/line/capacity extraction, the395 ordinary literal collection and actual whole point7/8 composition remain separate. No production, global rank or extension-field claim follows from this pilot.

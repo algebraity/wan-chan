@@ -1,0 +1,78 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T19:10:42.490206+00:00",
+  "stopped_utc": "2026-10-15T19:10:46.978561+00:00",
+  "elapsed_s": 4.488361,
+  "mathematical_scope_reviewed": "Complete zeroMu h10 FLAG/REG active-kernel exclusion: original kernelP lies in one complementary A support, full outside B partition imagesdisjoint, restrictionO isoAnnW, actual matriximages overlapdim1 all1260retaineddomains; canonical45removed93SEM/SEMremain; no optimality/globalmin6/globalrankpremise",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "bbcf4f3ac1804efb18d1cd1d6926add235b73552fcc5e2198cb4b906602e9c74",
+    "verify.py": "7fd668bc247efda562348c827321ca47305076f59ae66df2503c203878386161",
+    "independent_audit.py": "b98d74a14112454eb296671b90a79c3cb044138cd7ba8c41ec7a0490a892811e"
+  },
+  "primary": {
+    "status": "ZERO_MU_POINT10_ALL_FLAG_KERNEL_PLANES_EXCLUDED_PASS_LEAN_PENDING",
+    "data_sha256": "bbcf4f3ac1804efb18d1cd1d6926add235b73552fcc5e2198cb4b906602e9c74",
+    "verifier_sha256": "7fd668bc247efda562348c827321ca47305076f59ae66df2503c203878386161",
+    "actual_SEM_inputs": 28,
+    "actual_FLAG_kernel_planes": 84,
+    "explicit_nonzero_image_intersection_witnesses": 1260,
+    "all_kernel_marker_assignments": 992,
+    "canonical_full_domains_removed": 45,
+    "canonical_full_domains_remaining": 93,
+    "whole_zero_mu_h10_excluded": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "seconds": 1.2502767930272967
+  },
+  "independent": {
+    "status": "INDEPENDENT_ZERO_MU_H10_ALL_FLAG_KERNELS_PASS",
+    "data_sha256": "bbcf4f3ac1804efb18d1cd1d6926add235b73552fcc5e2198cb4b906602e9c74",
+    "primary_source_sha256": "7fd668bc247efda562348c827321ca47305076f59ae66df2503c203878386161",
+    "independent_source_sha256": "b98d74a14112454eb296671b90a79c3cb044138cd7ba8c41ec7a0490a892811e",
+    "actual_helper_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "actual_SEM_inputs": 28,
+    "actual_FLAG_REG_planes": 84,
+    "fresh_full_S_superspaces": 2604,
+    "fresh_retained_S_spaces": 1260,
+    "original_stored_positive_intersection_witnesses": 1260,
+    "direct_actual_tensor_cells": 123648,
+    "AnnW_to_O_restriction_isomorphisms": 28,
+    "all_kernel_marker_assignments": 992,
+    "admissible_disjoint_kernel_partitions": 422,
+    "image_rank_census": [
+      {
+        "FLAG_rank": 1,
+        "REG_rank": 3,
+        "joint_rank": 3,
+        "cases": 252
+      },
+      {
+        "FLAG_rank": 2,
+        "REG_rank": 3,
+        "joint_rank": 4,
+        "cases": 1008
+      }
+    ],
+    "newly_removed_domains_per_SEM": 45,
+    "SEM_SEM_domains_remaining_per_SEM": 93,
+    "full_lifts_zeros_repeats_unit_kernels_retained": true,
+    "subject_or_predecessor_verifiers_imported": false,
+    "frozen_primary_and_receipt_bytes_unchanged": true,
+    "formal_pending": true,
+    "whole_zero_mu_h10_excluded": false,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 3.000160153955221
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

@@ -1,0 +1,889 @@
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck00
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck01
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck02
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck03
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck04
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck05
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck06
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck07
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck08
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck09
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck10
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck11
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck12
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck13
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck14
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck15
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck16
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck17
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck18
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck19
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck20
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck21
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck22
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck23
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck24
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck25
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck26
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck27
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck28
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck29
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck30
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck31
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck32
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck33
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck34
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck35
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck36
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck37
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck38
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck39
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck40
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck41
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck42
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck43
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck44
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck45
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck46
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.RowCheck47
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck00
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck01
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck02
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck03
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck04
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck05
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck06
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck07
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck08
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck09
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck10
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck11
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck12
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck13
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck14
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck15
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck16
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck17
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck18
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck19
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck20
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck21
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck22
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck23
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck24
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck25
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck26
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck27
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck28
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck29
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck30
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck31
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck32
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck33
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck34
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck35
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck36
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck37
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck38
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck39
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck40
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck41
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck42
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck43
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck44
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck45
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck46
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck47
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck48
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck49
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck50
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck51
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck52
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck53
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck54
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck55
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck56
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck57
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck58
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck59
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck60
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck61
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck62
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck63
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck64
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck65
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck66
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck67
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck68
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck69
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck70
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck71
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck72
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck73
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck74
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck75
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck76
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck77
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck78
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck79
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck80
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck81
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck82
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck83
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck84
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck85
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck86
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck87
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck88
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck89
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck90
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck91
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck92
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck93
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck94
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck95
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck96
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck97
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.LocalFactCheck98
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.ModeLink0
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.ModeLink1
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.ModeLink2
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.ModeLink3
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.ModeLink4
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.ModeLink5
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.ModeLink6
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.TargetCheck
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow000
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow001
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow002
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow003
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow004
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow005
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow006
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow007
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow008
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow009
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow010
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow011
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow012
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow013
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow014
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow015
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow016
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow017
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow018
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow019
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow020
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow021
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow022
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow023
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow024
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow025
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow026
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow027
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow028
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow029
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow030
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow031
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow032
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow033
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow034
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow035
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow036
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow037
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow038
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow039
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow040
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow041
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow042
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow043
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow044
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow045
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow046
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow047
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow048
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow049
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow050
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow051
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow052
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow053
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow054
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow055
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow056
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow057
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow058
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow059
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow060
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow061
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow062
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow063
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow064
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow065
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow066
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow067
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow068
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow069
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow070
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow071
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow072
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow073
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow074
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow075
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow076
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow077
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow078
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow079
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow080
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow081
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow082
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow083
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow084
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow085
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow086
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow087
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow088
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow089
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow090
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow091
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow092
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow093
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow094
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow095
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow096
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow097
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow098
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow099
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow100
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow101
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow102
+import sl3_F_2.flag_middle_ten_rep26_mode_reduction18.PairRow103
+namespace Sl3Rank.BinaryMinor.Rep26
+open Matrix Finset Bits Sl3 Sl3.FlagTenCodes
+set_option maxHeartbeats 8000000
+set_option maxRecDepth 100000
+theorem all_separator_rows_good (i : Fin 1530) : (separatorRows i).good separatorPool := by
+ by_cases h0 : i.val < 32
+ · exact row_good_00 i (by omega) h0
+ by_cases h1 : i.val < 64
+ · exact row_good_01 i (by omega) h1
+ by_cases h2 : i.val < 96
+ · exact row_good_02 i (by omega) h2
+ by_cases h3 : i.val < 128
+ · exact row_good_03 i (by omega) h3
+ by_cases h4 : i.val < 160
+ · exact row_good_04 i (by omega) h4
+ by_cases h5 : i.val < 192
+ · exact row_good_05 i (by omega) h5
+ by_cases h6 : i.val < 224
+ · exact row_good_06 i (by omega) h6
+ by_cases h7 : i.val < 256
+ · exact row_good_07 i (by omega) h7
+ by_cases h8 : i.val < 288
+ · exact row_good_08 i (by omega) h8
+ by_cases h9 : i.val < 320
+ · exact row_good_09 i (by omega) h9
+ by_cases h10 : i.val < 352
+ · exact row_good_10 i (by omega) h10
+ by_cases h11 : i.val < 384
+ · exact row_good_11 i (by omega) h11
+ by_cases h12 : i.val < 416
+ · exact row_good_12 i (by omega) h12
+ by_cases h13 : i.val < 448
+ · exact row_good_13 i (by omega) h13
+ by_cases h14 : i.val < 480
+ · exact row_good_14 i (by omega) h14
+ by_cases h15 : i.val < 512
+ · exact row_good_15 i (by omega) h15
+ by_cases h16 : i.val < 544
+ · exact row_good_16 i (by omega) h16
+ by_cases h17 : i.val < 576
+ · exact row_good_17 i (by omega) h17
+ by_cases h18 : i.val < 608
+ · exact row_good_18 i (by omega) h18
+ by_cases h19 : i.val < 640
+ · exact row_good_19 i (by omega) h19
+ by_cases h20 : i.val < 672
+ · exact row_good_20 i (by omega) h20
+ by_cases h21 : i.val < 704
+ · exact row_good_21 i (by omega) h21
+ by_cases h22 : i.val < 736
+ · exact row_good_22 i (by omega) h22
+ by_cases h23 : i.val < 768
+ · exact row_good_23 i (by omega) h23
+ by_cases h24 : i.val < 800
+ · exact row_good_24 i (by omega) h24
+ by_cases h25 : i.val < 832
+ · exact row_good_25 i (by omega) h25
+ by_cases h26 : i.val < 864
+ · exact row_good_26 i (by omega) h26
+ by_cases h27 : i.val < 896
+ · exact row_good_27 i (by omega) h27
+ by_cases h28 : i.val < 928
+ · exact row_good_28 i (by omega) h28
+ by_cases h29 : i.val < 960
+ · exact row_good_29 i (by omega) h29
+ by_cases h30 : i.val < 992
+ · exact row_good_30 i (by omega) h30
+ by_cases h31 : i.val < 1024
+ · exact row_good_31 i (by omega) h31
+ by_cases h32 : i.val < 1056
+ · exact row_good_32 i (by omega) h32
+ by_cases h33 : i.val < 1088
+ · exact row_good_33 i (by omega) h33
+ by_cases h34 : i.val < 1120
+ · exact row_good_34 i (by omega) h34
+ by_cases h35 : i.val < 1152
+ · exact row_good_35 i (by omega) h35
+ by_cases h36 : i.val < 1184
+ · exact row_good_36 i (by omega) h36
+ by_cases h37 : i.val < 1216
+ · exact row_good_37 i (by omega) h37
+ by_cases h38 : i.val < 1248
+ · exact row_good_38 i (by omega) h38
+ by_cases h39 : i.val < 1280
+ · exact row_good_39 i (by omega) h39
+ by_cases h40 : i.val < 1312
+ · exact row_good_40 i (by omega) h40
+ by_cases h41 : i.val < 1344
+ · exact row_good_41 i (by omega) h41
+ by_cases h42 : i.val < 1376
+ · exact row_good_42 i (by omega) h42
+ by_cases h43 : i.val < 1408
+ · exact row_good_43 i (by omega) h43
+ by_cases h44 : i.val < 1440
+ · exact row_good_44 i (by omega) h44
+ by_cases h45 : i.val < 1472
+ · exact row_good_45 i (by omega) h45
+ by_cases h46 : i.val < 1504
+ · exact row_good_46 i (by omega) h46
+ exact row_good_47 i (by omega) i.isLt
+theorem all_separator_facts_good (i : Fin 12645) : (separatorFacts i).good separatorRows bases := by
+ by_cases h0 : i.val < 128
+ · have hh := fact_local_good_00 ⟨i.val-0,by omega⟩
+   have he : (⟨0+(i.val-0),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h1 : i.val < 256
+ · have hh := fact_local_good_01 ⟨i.val-128,by omega⟩
+   have he : (⟨128+(i.val-128),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h2 : i.val < 384
+ · have hh := fact_local_good_02 ⟨i.val-256,by omega⟩
+   have he : (⟨256+(i.val-256),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h3 : i.val < 512
+ · have hh := fact_local_good_03 ⟨i.val-384,by omega⟩
+   have he : (⟨384+(i.val-384),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h4 : i.val < 640
+ · have hh := fact_local_good_04 ⟨i.val-512,by omega⟩
+   have he : (⟨512+(i.val-512),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h5 : i.val < 768
+ · have hh := fact_local_good_05 ⟨i.val-640,by omega⟩
+   have he : (⟨640+(i.val-640),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h6 : i.val < 896
+ · have hh := fact_local_good_06 ⟨i.val-768,by omega⟩
+   have he : (⟨768+(i.val-768),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h7 : i.val < 1024
+ · have hh := fact_local_good_07 ⟨i.val-896,by omega⟩
+   have he : (⟨896+(i.val-896),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h8 : i.val < 1152
+ · have hh := fact_local_good_08 ⟨i.val-1024,by omega⟩
+   have he : (⟨1024+(i.val-1024),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h9 : i.val < 1280
+ · have hh := fact_local_good_09 ⟨i.val-1152,by omega⟩
+   have he : (⟨1152+(i.val-1152),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h10 : i.val < 1408
+ · have hh := fact_local_good_10 ⟨i.val-1280,by omega⟩
+   have he : (⟨1280+(i.val-1280),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h11 : i.val < 1536
+ · have hh := fact_local_good_11 ⟨i.val-1408,by omega⟩
+   have he : (⟨1408+(i.val-1408),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h12 : i.val < 1664
+ · have hh := fact_local_good_12 ⟨i.val-1536,by omega⟩
+   have he : (⟨1536+(i.val-1536),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h13 : i.val < 1792
+ · have hh := fact_local_good_13 ⟨i.val-1664,by omega⟩
+   have he : (⟨1664+(i.val-1664),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h14 : i.val < 1920
+ · have hh := fact_local_good_14 ⟨i.val-1792,by omega⟩
+   have he : (⟨1792+(i.val-1792),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h15 : i.val < 2048
+ · have hh := fact_local_good_15 ⟨i.val-1920,by omega⟩
+   have he : (⟨1920+(i.val-1920),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h16 : i.val < 2176
+ · have hh := fact_local_good_16 ⟨i.val-2048,by omega⟩
+   have he : (⟨2048+(i.val-2048),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h17 : i.val < 2304
+ · have hh := fact_local_good_17 ⟨i.val-2176,by omega⟩
+   have he : (⟨2176+(i.val-2176),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h18 : i.val < 2432
+ · have hh := fact_local_good_18 ⟨i.val-2304,by omega⟩
+   have he : (⟨2304+(i.val-2304),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h19 : i.val < 2560
+ · have hh := fact_local_good_19 ⟨i.val-2432,by omega⟩
+   have he : (⟨2432+(i.val-2432),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h20 : i.val < 2688
+ · have hh := fact_local_good_20 ⟨i.val-2560,by omega⟩
+   have he : (⟨2560+(i.val-2560),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h21 : i.val < 2816
+ · have hh := fact_local_good_21 ⟨i.val-2688,by omega⟩
+   have he : (⟨2688+(i.val-2688),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h22 : i.val < 2944
+ · have hh := fact_local_good_22 ⟨i.val-2816,by omega⟩
+   have he : (⟨2816+(i.val-2816),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h23 : i.val < 3072
+ · have hh := fact_local_good_23 ⟨i.val-2944,by omega⟩
+   have he : (⟨2944+(i.val-2944),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h24 : i.val < 3200
+ · have hh := fact_local_good_24 ⟨i.val-3072,by omega⟩
+   have he : (⟨3072+(i.val-3072),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h25 : i.val < 3328
+ · have hh := fact_local_good_25 ⟨i.val-3200,by omega⟩
+   have he : (⟨3200+(i.val-3200),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h26 : i.val < 3456
+ · have hh := fact_local_good_26 ⟨i.val-3328,by omega⟩
+   have he : (⟨3328+(i.val-3328),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h27 : i.val < 3584
+ · have hh := fact_local_good_27 ⟨i.val-3456,by omega⟩
+   have he : (⟨3456+(i.val-3456),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h28 : i.val < 3712
+ · have hh := fact_local_good_28 ⟨i.val-3584,by omega⟩
+   have he : (⟨3584+(i.val-3584),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h29 : i.val < 3840
+ · have hh := fact_local_good_29 ⟨i.val-3712,by omega⟩
+   have he : (⟨3712+(i.val-3712),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h30 : i.val < 3968
+ · have hh := fact_local_good_30 ⟨i.val-3840,by omega⟩
+   have he : (⟨3840+(i.val-3840),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h31 : i.val < 4096
+ · have hh := fact_local_good_31 ⟨i.val-3968,by omega⟩
+   have he : (⟨3968+(i.val-3968),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h32 : i.val < 4224
+ · have hh := fact_local_good_32 ⟨i.val-4096,by omega⟩
+   have he : (⟨4096+(i.val-4096),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h33 : i.val < 4352
+ · have hh := fact_local_good_33 ⟨i.val-4224,by omega⟩
+   have he : (⟨4224+(i.val-4224),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h34 : i.val < 4480
+ · have hh := fact_local_good_34 ⟨i.val-4352,by omega⟩
+   have he : (⟨4352+(i.val-4352),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h35 : i.val < 4608
+ · have hh := fact_local_good_35 ⟨i.val-4480,by omega⟩
+   have he : (⟨4480+(i.val-4480),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h36 : i.val < 4736
+ · have hh := fact_local_good_36 ⟨i.val-4608,by omega⟩
+   have he : (⟨4608+(i.val-4608),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h37 : i.val < 4864
+ · have hh := fact_local_good_37 ⟨i.val-4736,by omega⟩
+   have he : (⟨4736+(i.val-4736),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h38 : i.val < 4992
+ · have hh := fact_local_good_38 ⟨i.val-4864,by omega⟩
+   have he : (⟨4864+(i.val-4864),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h39 : i.val < 5120
+ · have hh := fact_local_good_39 ⟨i.val-4992,by omega⟩
+   have he : (⟨4992+(i.val-4992),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h40 : i.val < 5248
+ · have hh := fact_local_good_40 ⟨i.val-5120,by omega⟩
+   have he : (⟨5120+(i.val-5120),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h41 : i.val < 5376
+ · have hh := fact_local_good_41 ⟨i.val-5248,by omega⟩
+   have he : (⟨5248+(i.val-5248),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h42 : i.val < 5504
+ · have hh := fact_local_good_42 ⟨i.val-5376,by omega⟩
+   have he : (⟨5376+(i.val-5376),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h43 : i.val < 5632
+ · have hh := fact_local_good_43 ⟨i.val-5504,by omega⟩
+   have he : (⟨5504+(i.val-5504),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h44 : i.val < 5760
+ · have hh := fact_local_good_44 ⟨i.val-5632,by omega⟩
+   have he : (⟨5632+(i.val-5632),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h45 : i.val < 5888
+ · have hh := fact_local_good_45 ⟨i.val-5760,by omega⟩
+   have he : (⟨5760+(i.val-5760),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h46 : i.val < 6016
+ · have hh := fact_local_good_46 ⟨i.val-5888,by omega⟩
+   have he : (⟨5888+(i.val-5888),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h47 : i.val < 6144
+ · have hh := fact_local_good_47 ⟨i.val-6016,by omega⟩
+   have he : (⟨6016+(i.val-6016),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h48 : i.val < 6272
+ · have hh := fact_local_good_48 ⟨i.val-6144,by omega⟩
+   have he : (⟨6144+(i.val-6144),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h49 : i.val < 6400
+ · have hh := fact_local_good_49 ⟨i.val-6272,by omega⟩
+   have he : (⟨6272+(i.val-6272),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h50 : i.val < 6528
+ · have hh := fact_local_good_50 ⟨i.val-6400,by omega⟩
+   have he : (⟨6400+(i.val-6400),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h51 : i.val < 6656
+ · have hh := fact_local_good_51 ⟨i.val-6528,by omega⟩
+   have he : (⟨6528+(i.val-6528),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h52 : i.val < 6784
+ · have hh := fact_local_good_52 ⟨i.val-6656,by omega⟩
+   have he : (⟨6656+(i.val-6656),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h53 : i.val < 6912
+ · have hh := fact_local_good_53 ⟨i.val-6784,by omega⟩
+   have he : (⟨6784+(i.val-6784),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h54 : i.val < 7040
+ · have hh := fact_local_good_54 ⟨i.val-6912,by omega⟩
+   have he : (⟨6912+(i.val-6912),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h55 : i.val < 7168
+ · have hh := fact_local_good_55 ⟨i.val-7040,by omega⟩
+   have he : (⟨7040+(i.val-7040),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h56 : i.val < 7296
+ · have hh := fact_local_good_56 ⟨i.val-7168,by omega⟩
+   have he : (⟨7168+(i.val-7168),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h57 : i.val < 7424
+ · have hh := fact_local_good_57 ⟨i.val-7296,by omega⟩
+   have he : (⟨7296+(i.val-7296),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h58 : i.val < 7552
+ · have hh := fact_local_good_58 ⟨i.val-7424,by omega⟩
+   have he : (⟨7424+(i.val-7424),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h59 : i.val < 7680
+ · have hh := fact_local_good_59 ⟨i.val-7552,by omega⟩
+   have he : (⟨7552+(i.val-7552),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h60 : i.val < 7808
+ · have hh := fact_local_good_60 ⟨i.val-7680,by omega⟩
+   have he : (⟨7680+(i.val-7680),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h61 : i.val < 7936
+ · have hh := fact_local_good_61 ⟨i.val-7808,by omega⟩
+   have he : (⟨7808+(i.val-7808),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h62 : i.val < 8064
+ · have hh := fact_local_good_62 ⟨i.val-7936,by omega⟩
+   have he : (⟨7936+(i.val-7936),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h63 : i.val < 8192
+ · have hh := fact_local_good_63 ⟨i.val-8064,by omega⟩
+   have he : (⟨8064+(i.val-8064),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h64 : i.val < 8320
+ · have hh := fact_local_good_64 ⟨i.val-8192,by omega⟩
+   have he : (⟨8192+(i.val-8192),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h65 : i.val < 8448
+ · have hh := fact_local_good_65 ⟨i.val-8320,by omega⟩
+   have he : (⟨8320+(i.val-8320),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h66 : i.val < 8576
+ · have hh := fact_local_good_66 ⟨i.val-8448,by omega⟩
+   have he : (⟨8448+(i.val-8448),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h67 : i.val < 8704
+ · have hh := fact_local_good_67 ⟨i.val-8576,by omega⟩
+   have he : (⟨8576+(i.val-8576),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h68 : i.val < 8832
+ · have hh := fact_local_good_68 ⟨i.val-8704,by omega⟩
+   have he : (⟨8704+(i.val-8704),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h69 : i.val < 8960
+ · have hh := fact_local_good_69 ⟨i.val-8832,by omega⟩
+   have he : (⟨8832+(i.val-8832),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h70 : i.val < 9088
+ · have hh := fact_local_good_70 ⟨i.val-8960,by omega⟩
+   have he : (⟨8960+(i.val-8960),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h71 : i.val < 9216
+ · have hh := fact_local_good_71 ⟨i.val-9088,by omega⟩
+   have he : (⟨9088+(i.val-9088),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h72 : i.val < 9344
+ · have hh := fact_local_good_72 ⟨i.val-9216,by omega⟩
+   have he : (⟨9216+(i.val-9216),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h73 : i.val < 9472
+ · have hh := fact_local_good_73 ⟨i.val-9344,by omega⟩
+   have he : (⟨9344+(i.val-9344),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h74 : i.val < 9600
+ · have hh := fact_local_good_74 ⟨i.val-9472,by omega⟩
+   have he : (⟨9472+(i.val-9472),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h75 : i.val < 9728
+ · have hh := fact_local_good_75 ⟨i.val-9600,by omega⟩
+   have he : (⟨9600+(i.val-9600),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h76 : i.val < 9856
+ · have hh := fact_local_good_76 ⟨i.val-9728,by omega⟩
+   have he : (⟨9728+(i.val-9728),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h77 : i.val < 9984
+ · have hh := fact_local_good_77 ⟨i.val-9856,by omega⟩
+   have he : (⟨9856+(i.val-9856),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h78 : i.val < 10112
+ · have hh := fact_local_good_78 ⟨i.val-9984,by omega⟩
+   have he : (⟨9984+(i.val-9984),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h79 : i.val < 10240
+ · have hh := fact_local_good_79 ⟨i.val-10112,by omega⟩
+   have he : (⟨10112+(i.val-10112),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h80 : i.val < 10368
+ · have hh := fact_local_good_80 ⟨i.val-10240,by omega⟩
+   have he : (⟨10240+(i.val-10240),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h81 : i.val < 10496
+ · have hh := fact_local_good_81 ⟨i.val-10368,by omega⟩
+   have he : (⟨10368+(i.val-10368),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h82 : i.val < 10624
+ · have hh := fact_local_good_82 ⟨i.val-10496,by omega⟩
+   have he : (⟨10496+(i.val-10496),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h83 : i.val < 10752
+ · have hh := fact_local_good_83 ⟨i.val-10624,by omega⟩
+   have he : (⟨10624+(i.val-10624),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h84 : i.val < 10880
+ · have hh := fact_local_good_84 ⟨i.val-10752,by omega⟩
+   have he : (⟨10752+(i.val-10752),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h85 : i.val < 11008
+ · have hh := fact_local_good_85 ⟨i.val-10880,by omega⟩
+   have he : (⟨10880+(i.val-10880),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h86 : i.val < 11136
+ · have hh := fact_local_good_86 ⟨i.val-11008,by omega⟩
+   have he : (⟨11008+(i.val-11008),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h87 : i.val < 11264
+ · have hh := fact_local_good_87 ⟨i.val-11136,by omega⟩
+   have he : (⟨11136+(i.val-11136),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h88 : i.val < 11392
+ · have hh := fact_local_good_88 ⟨i.val-11264,by omega⟩
+   have he : (⟨11264+(i.val-11264),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h89 : i.val < 11520
+ · have hh := fact_local_good_89 ⟨i.val-11392,by omega⟩
+   have he : (⟨11392+(i.val-11392),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h90 : i.val < 11648
+ · have hh := fact_local_good_90 ⟨i.val-11520,by omega⟩
+   have he : (⟨11520+(i.val-11520),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h91 : i.val < 11776
+ · have hh := fact_local_good_91 ⟨i.val-11648,by omega⟩
+   have he : (⟨11648+(i.val-11648),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h92 : i.val < 11904
+ · have hh := fact_local_good_92 ⟨i.val-11776,by omega⟩
+   have he : (⟨11776+(i.val-11776),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h93 : i.val < 12032
+ · have hh := fact_local_good_93 ⟨i.val-11904,by omega⟩
+   have he : (⟨11904+(i.val-11904),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h94 : i.val < 12160
+ · have hh := fact_local_good_94 ⟨i.val-12032,by omega⟩
+   have he : (⟨12032+(i.val-12032),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h95 : i.val < 12288
+ · have hh := fact_local_good_95 ⟨i.val-12160,by omega⟩
+   have he : (⟨12160+(i.val-12160),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h96 : i.val < 12416
+ · have hh := fact_local_good_96 ⟨i.val-12288,by omega⟩
+   have he : (⟨12288+(i.val-12288),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ by_cases h97 : i.val < 12544
+ · have hh := fact_local_good_97 ⟨i.val-12416,by omega⟩
+   have he : (⟨12416+(i.val-12416),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+   simpa only [he] using hh
+ have hh := fact_local_good_98 ⟨i.val-12544,by omega⟩
+ have he : (⟨12544+(i.val-12544),by omega⟩ : Fin 12645)=i := Fin.ext (by simp only [Fin.val_mk];omega)
+ simpa only [he] using hh
+theorem all_mode_links (a b c : Fin 7) (hl : modeLinear a b c=true) (t : Fin 13) :
+ factLinks (modeFacts a b c t) (modeMask a b c) (firstCodes 26 t)
+ (domainBasis (slotIndex a b c t)) (domainBasis (baseIndex t)) := by
+ fin_cases a
+ · exact mode_link_0 b c hl t
+ · exact mode_link_1 b c hl t
+ · exact mode_link_2 b c hl t
+ · exact mode_link_3 b c hl t
+ · exact mode_link_4 b c hl t
+ · exact mode_link_5 b c hl t
+ · exact mode_link_6 b c hl t
+theorem all_pair_links (i j : Fin 104) (h : (pairMask i j).val<260) (t : Fin 13) :
+ factLinks (pairFacts i j t) ⟨(pairMask i j).val,h⟩ (firstCodes 26 t) (retainedBasis i t) (retainedBasis j t) := by
+ fin_cases i
+ · exact pair_row_link_000 j h t
+ · exact pair_row_link_001 j h t
+ · exact pair_row_link_002 j h t
+ · exact pair_row_link_003 j h t
+ · exact pair_row_link_004 j h t
+ · exact pair_row_link_005 j h t
+ · exact pair_row_link_006 j h t
+ · exact pair_row_link_007 j h t
+ · exact pair_row_link_008 j h t
+ · exact pair_row_link_009 j h t
+ · exact pair_row_link_010 j h t
+ · exact pair_row_link_011 j h t
+ · exact pair_row_link_012 j h t
+ · exact pair_row_link_013 j h t
+ · exact pair_row_link_014 j h t
+ · exact pair_row_link_015 j h t
+ · exact pair_row_link_016 j h t
+ · exact pair_row_link_017 j h t
+ · exact pair_row_link_018 j h t
+ · exact pair_row_link_019 j h t
+ · exact pair_row_link_020 j h t
+ · exact pair_row_link_021 j h t
+ · exact pair_row_link_022 j h t
+ · exact pair_row_link_023 j h t
+ · exact pair_row_link_024 j h t
+ · exact pair_row_link_025 j h t
+ · exact pair_row_link_026 j h t
+ · exact pair_row_link_027 j h t
+ · exact pair_row_link_028 j h t
+ · exact pair_row_link_029 j h t
+ · exact pair_row_link_030 j h t
+ · exact pair_row_link_031 j h t
+ · exact pair_row_link_032 j h t
+ · exact pair_row_link_033 j h t
+ · exact pair_row_link_034 j h t
+ · exact pair_row_link_035 j h t
+ · exact pair_row_link_036 j h t
+ · exact pair_row_link_037 j h t
+ · exact pair_row_link_038 j h t
+ · exact pair_row_link_039 j h t
+ · exact pair_row_link_040 j h t
+ · exact pair_row_link_041 j h t
+ · exact pair_row_link_042 j h t
+ · exact pair_row_link_043 j h t
+ · exact pair_row_link_044 j h t
+ · exact pair_row_link_045 j h t
+ · exact pair_row_link_046 j h t
+ · exact pair_row_link_047 j h t
+ · exact pair_row_link_048 j h t
+ · exact pair_row_link_049 j h t
+ · exact pair_row_link_050 j h t
+ · exact pair_row_link_051 j h t
+ · exact pair_row_link_052 j h t
+ · exact pair_row_link_053 j h t
+ · exact pair_row_link_054 j h t
+ · exact pair_row_link_055 j h t
+ · exact pair_row_link_056 j h t
+ · exact pair_row_link_057 j h t
+ · exact pair_row_link_058 j h t
+ · exact pair_row_link_059 j h t
+ · exact pair_row_link_060 j h t
+ · exact pair_row_link_061 j h t
+ · exact pair_row_link_062 j h t
+ · exact pair_row_link_063 j h t
+ · exact pair_row_link_064 j h t
+ · exact pair_row_link_065 j h t
+ · exact pair_row_link_066 j h t
+ · exact pair_row_link_067 j h t
+ · exact pair_row_link_068 j h t
+ · exact pair_row_link_069 j h t
+ · exact pair_row_link_070 j h t
+ · exact pair_row_link_071 j h t
+ · exact pair_row_link_072 j h t
+ · exact pair_row_link_073 j h t
+ · exact pair_row_link_074 j h t
+ · exact pair_row_link_075 j h t
+ · exact pair_row_link_076 j h t
+ · exact pair_row_link_077 j h t
+ · exact pair_row_link_078 j h t
+ · exact pair_row_link_079 j h t
+ · exact pair_row_link_080 j h t
+ · exact pair_row_link_081 j h t
+ · exact pair_row_link_082 j h t
+ · exact pair_row_link_083 j h t
+ · exact pair_row_link_084 j h t
+ · exact pair_row_link_085 j h t
+ · exact pair_row_link_086 j h t
+ · exact pair_row_link_087 j h t
+ · exact pair_row_link_088 j h t
+ · exact pair_row_link_089 j h t
+ · exact pair_row_link_090 j h t
+ · exact pair_row_link_091 j h t
+ · exact pair_row_link_092 j h t
+ · exact pair_row_link_093 j h t
+ · exact pair_row_link_094 j h t
+ · exact pair_row_link_095 j h t
+ · exact pair_row_link_096 j h t
+ · exact pair_row_link_097 j h t
+ · exact pair_row_link_098 j h t
+ · exact pair_row_link_099 j h t
+ · exact pair_row_link_100 j h t
+ · exact pair_row_link_101 j h t
+ · exact pair_row_link_102 j h t
+ · exact pair_row_link_103 j h t
+theorem all_mode_pairs (a b c : Fin 7) (hl : modeLinear a b c=true) :
+ ∀ t,∀ u∈modeBasis a b c t,∀ v∈baseBasis t,
+ vec 7 u ⬝ᵥ (separatorMatrix (separatorPool (modeMask a b c)) (vec 4 (firstCodes 26 t).val)*ᵥ vec 7 v)=0 := by
+ exact cached_separator_pairs separatorPool separatorRows bases separatorFacts
+   all_separator_rows_good all_separator_facts_good (modeMask a b c)
+   (firstCodes 26) (fun t => domainBasis (slotIndex a b c t))
+   (fun t => domainBasis (baseIndex t)) (modeFacts a b c) (all_mode_links a b c hl)
+theorem all_negative_pairs (i j : Fin 104) (h : (pairMask i j).val<260) :
+ ∀ t,∀ u∈bases (retainedBasis i t),∀ v∈bases (retainedBasis j t),
+ vec 7 u ⬝ᵥ (separatorMatrix (separatorPool ⟨(pairMask i j).val,h⟩)
+   (vec 4 (firstCodes 26 t).val)*ᵥ vec 7 v)=0 := by
+ exact cached_separator_pairs separatorPool separatorRows bases separatorFacts
+   all_separator_rows_good all_separator_facts_good ⟨(pairMask i j).val,h⟩
+   (firstCodes 26) (retainedBasis i) (retainedBasis j) (pairFacts i j) (all_pair_links i j h)
+end Sl3Rank.BinaryMinor.Rep26
+#print axioms Sl3Rank.BinaryMinor.Rep26.all_negative_pairs

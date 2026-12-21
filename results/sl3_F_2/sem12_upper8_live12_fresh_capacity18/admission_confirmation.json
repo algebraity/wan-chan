@@ -1,0 +1,149 @@
+{
+  "status": "SCOPED_SEM_UPPER8_LIVE12_PACKET_ACCEPTED_BY_BOTH_ORIGINAL_SEARCHES_FULL_FORMULA_CAPTURE_PASS",
+  "started_utc": "2026-10-16T16:04:23.578086+00:00",
+  "confirmed_utc": "2026-10-16T16:04:24.704666+00:00",
+  "elapsed_s": 1.1265788718592376,
+  "auditor_sha256": "4a03abac7dbb087c03e8c65818d604ad5bb8d5e57076c2b6dbf15bc329c4cf08",
+  "admission_receipt_sha256": "573a1a0dee1906bca2fabc2d631adbb262f4b342d1f678ff7fc5382825cb0401",
+  "root_fresh_model_receipt": "results/sl3_F_2/sem12_upper8_live12_fresh_capacity18/parent_audit.json",
+  "root_fresh_model_sha256": "da761dc88a5b9e23e0be7beec937f7a5310edd97435fcd3187c855ce1c51dde1",
+  "manifest_sha256": "40b4d3219fdb435531641f5e96db7571697c56f263719572fa928223ae68703b",
+  "epoch": 21,
+  "variables": 1282879,
+  "clauses": 3513931,
+  "full_cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+  "guard_count": 84,
+  "accepted_events": [
+    {
+      "seed": 21,
+      "event": {
+        "utc": "2026-10-16T16:01:29.532439+00:00",
+        "admitted": {
+          "name": "sem12_upper8_live12_fresh_capacity18",
+          "admitted_by": "Agent1",
+          "lean_verified": true,
+          "clauses_file": "/proc/298599/fd/3",
+          "clauses_sha256": "ef713debb81c1b6838dff2a3f5bf9997946ddaa9ba053891ce94f09a0ce0abc7",
+          "formalization": "lean/sl3_F_2/sem12_upper8_live12_fresh_capacity18/Main.lean",
+          "semantic_review": "proofs/sl3_F_2/sem12_upper8_live12_fresh_capacity18/MODEL_LEAN_SEMANTICS.md",
+          "verification": "lean/sl3_F_2/sem12_upper8_live12_fresh_capacity18/verification.json",
+          "full_cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03"
+        },
+        "epoch": 21,
+        "full_cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+        "dependency_policy": {
+          "policy": "RAW_INPUTS_AND_FRESH_VARIABLES",
+          "cached_variables": 0
+        }
+      }
+    },
+    {
+      "seed": 22,
+      "event": {
+        "utc": "2026-10-16T16:01:26.014562+00:00",
+        "admitted": {
+          "name": "sem12_upper8_live12_fresh_capacity18",
+          "admitted_by": "Agent1",
+          "lean_verified": true,
+          "clauses_file": "/proc/298599/fd/3",
+          "clauses_sha256": "ef713debb81c1b6838dff2a3f5bf9997946ddaa9ba053891ce94f09a0ce0abc7",
+          "formalization": "lean/sl3_F_2/sem12_upper8_live12_fresh_capacity18/Main.lean",
+          "semantic_review": "proofs/sl3_F_2/sem12_upper8_live12_fresh_capacity18/MODEL_LEAN_SEMANTICS.md",
+          "verification": "lean/sl3_F_2/sem12_upper8_live12_fresh_capacity18/verification.json",
+          "full_cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03"
+        },
+        "epoch": 21,
+        "full_cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+        "dependency_policy": {
+          "policy": "RAW_INPUTS_AND_FRESH_VARIABLES",
+          "cached_variables": 0
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "seed": 21,
+      "observed_utc": "2026-10-16T16:04:14.845945+00:00",
+      "epoch": 21,
+      "original_process_identities": {
+        "controller_pid": {
+          "pid": 3940504,
+          "start_ticks": 194714358
+        },
+        "solver_pid": {
+          "pid": 3940559,
+          "start_ticks": 194714587
+        },
+        "checker_pid": {
+          "pid": 3940558,
+          "start_ticks": 194714587
+        }
+      },
+      "authenticated_full_cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+      "variables": 1282879,
+      "clauses": 3513931,
+      "authenticated_body_bytes": 78040933,
+      "checker_reader_position": 78040933,
+      "checker_reader_fetched_complete_body": true,
+      "latest_solver_statistics": "stats 21 19269391 149937311 1779798",
+      "checker_active_without_observed_rejection": true,
+      "proof_descriptor_metadata_only": {
+        "fd": 3,
+        "device": 1,
+        "inode": 778340,
+        "size": 5046703734
+      },
+      "terminal_certificate_verified": false
+    },
+    {
+      "seed": 22,
+      "observed_utc": "2026-10-16T16:04:11.312451+00:00",
+      "epoch": 21,
+      "original_process_identities": {
+        "controller_pid": {
+          "pid": 3941815,
+          "start_ticks": 194716818
+        },
+        "solver_pid": {
+          "pid": 3941923,
+          "start_ticks": 194717040
+        },
+        "checker_pid": {
+          "pid": 3941922,
+          "start_ticks": 194717040
+        }
+      },
+      "authenticated_full_cnf_sha256": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+      "variables": 1282879,
+      "clauses": 3513931,
+      "authenticated_body_bytes": 78040933,
+      "checker_reader_position": 78040933,
+      "checker_reader_fetched_complete_body": true,
+      "latest_solver_statistics": "stats 21 10298694 18029919 1448522",
+      "checker_active_without_observed_rejection": true,
+      "proof_descriptor_metadata_only": {
+        "fd": 3,
+        "device": 1,
+        "inode": 755061,
+        "size": 4563692247
+      },
+      "terminal_certificate_verified": false
+    }
+  ],
+  "original_controller_solver_checker_startticks_unchanged": true,
+  "sealed_new_packet_holder_alive": true,
+  "new_packet_holder_pid": 298599,
+  "new_packet_holder_start_ticks": 195804443,
+  "new_packet_sha256": "ef713debb81c1b6838dff2a3f5bf9997946ddaa9ba053891ce94f09a0ce0abc7",
+  "new_packet_seals": 15,
+  "proof_bytes_read": 0,
+  "proof_bytes_written": 0,
+  "processes_restarted": 0,
+  "release_markers_touched": 0,
+  "original_admission_receipt_preserved_with_historical_pending_flag": true,
+  "production_admitted": true,
+  "full_SEM12_completion_claimed": false,
+  "terminal_certificate_verified": false,
+  "global_rank_claim": null
+}

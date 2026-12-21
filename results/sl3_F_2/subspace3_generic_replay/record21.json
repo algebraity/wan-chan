@@ -1,0 +1,63 @@
+{
+  "started_utc": "2026-10-13T18:43:21.854886+00:00",
+  "variables": 37925,
+  "clauses": 113412,
+  "cnf_sha256": "aff7c927bfd321a41ab80c9c282c08b92a021b5bc9d02ac5957444d909171a13",
+  "seed": 0,
+  "proof_storage": "anonymous RAM pipe; no proof file",
+  "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+  "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "solver_pid": 856520,
+  "checker_pid": 856519,
+  "stopped_utc": "2026-10-13T18:48:26.560902+00:00",
+  "elapsed_s": 304.696,
+  "solver_exit": 20,
+  "checker_exit": 0,
+  "solver_output": "s UNSATISFIABLE\n",
+  "checker_output": "c parsed a formula with 37925 variables and 113412 clauses\nc WARNING hint already satisfied in lemma with index 535229\nc VERIFIED\nc allocated 1024 1722444 379250\nc Added clauses = 4019163.  Deleted clauses = 3968723.  Max live clauses = 314997\nc verification time = 304.68 secs\n",
+  "status": "UNSAT_VERIFIED",
+  "record": 21,
+  "rank_lower_bound": 12,
+  "basis": [
+    44,
+    74,
+    129
+  ],
+  "shape": [
+    3,
+    8,
+    8
+  ],
+  "table": [
+    [
+      16,
+      4,
+      2,
+      32,
+      1,
+      8,
+      0,
+      0
+    ],
+    [
+      64,
+      128,
+      64,
+      192,
+      64,
+      128,
+      29,
+      42
+    ],
+    [
+      130,
+      81,
+      64,
+      0,
+      130,
+      64,
+      38,
+      17
+    ]
+  ]
+}

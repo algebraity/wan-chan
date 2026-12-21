@@ -1,0 +1,59 @@
+{
+  "status": "DOUBLE_TEN_RESIDUAL_ALL64_FRESH_ROOT_STANDARD3_PASS",
+  "started_utc": "2026-10-15T14:33:04.063094+00:00",
+  "stopped_utc": "2026-10-15T14:33:38.902815+00:00",
+  "elapsed_s": 34.839728269027546,
+  "fresh_source_replay": {
+    "status": "FRESH_SOURCE_DOUBLE_TEN_RESIDUAL_FAMILY_REPLAY_PASS",
+    "started_utc": "2026-10-15T14:33:04.063094+00:00",
+    "stopped_utc": "2026-10-15T14:33:38.902815+00:00",
+    "elapsed_seconds": 34.839728269027546,
+    "new_sources_compiled": 3,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 3,
+    "qualified_leaf_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "records": [
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/Flatten.lean",
+        "elapsed_seconds": 2.7624911330640316,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/Residual.lean",
+        "elapsed_seconds": 14.891154582845047,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_double_ten_residual18/Family.lean",
+        "elapsed_seconds": 15.015211559133604,
+        "returncode": 0
+      },
+      {
+        "source": ".work/root_double_ten_residual_replay/PublicAlias.lean",
+        "elapsed_seconds": 2.170526989037171,
+        "returncode": 0
+      }
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "formal_verification_sha256": "1e06fff9a71b86bdcab8c8ba2eb896f91d5001e46771dc5563677a0c940e1f76",
+  "reproducer": "code/sl3_F_2/verify_double_ten_residual_family_lean.py",
+  "reproducer_sha256": "ebae35978b71c2a1a3f9f968fad9cb1d6992f2df6db73c043aa6b7038642c34d",
+  "explicit_public_alias_sha256": "c159629e5d9de722b79def9da30eaa144505e78f88c32a382c44396ad1ba9924",
+  "new_native_premises": 0,
+  "complete_residual_choices": 64,
+  "actual_three_frame_projection_bridge_pending": true,
+  "full_double_ten_actual_obstruction_claim": false,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

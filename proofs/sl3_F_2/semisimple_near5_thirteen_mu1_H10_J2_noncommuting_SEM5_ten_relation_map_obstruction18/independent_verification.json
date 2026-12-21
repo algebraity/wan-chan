@@ -1,0 +1,3796 @@
+{
+  "status": "INDEPENDENT_PURE_BINARY_TEN_TO_NINE_COMPLETE_ORIGINAL_COEFFICIENT_QUOTIENT_PASS",
+  "audit_source_sha256": "64148d74e9afb42059df91ed1fba1dc89d4d940344fb02aa5f152023233b64fb",
+  "subject_hashes": {
+    "README.md": "9584e5f5701c50479f5e302babe50955c66cca7626b099463009f3b13cd62c27",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "901c4fa4c43b07059f528108fc6aa1683bd60ed8f30c8c3ac57b3c1ad8329111",
+    "SECOND_MATHEMATICAL_REVIEW.md": "b8240a9f1f951b6f04ccc20d4bc535185fc5780bdb41655425cc85b63fe73f74",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "5aa18facc473d60cd24b4239911b786af377d91dd43fbaf37168b0ab2c6719f1",
+    "PRE_FREEZE_SOURCE_REVIEW.json": "4ef0f67bbb41e729ad43cef17332374159d00d86264dda4abddabe285c013da5",
+    "verify.py": "e3c9404fb5696846284085b5ba7c794cf9c498a40858e1d20c5d18d239dcce06",
+    "data.json": "68be8fb33f1b32d439709731149cc00a6b17f0e37b89f347a874a8c67fe46f68",
+    "verification.json": "3c8cbe5f8515bb9f628adeeb372ee786893deb6cad687d5aed2028e96a7b8cd5",
+    "ORDINARY_REPLAY.md": "d761b2427faf8614a0009eac7518f944fe9a6cf8874bb9efff30c9108adca563"
+  },
+  "ordinary_complete_payload_receipt_sha256": "953c8759c8adba8ee9e7c7aa5d3d4bed30bc04ccdb3d369cd4acdd864328271e",
+  "completed_child_parent_sha256": "8874775c7841e3e084047830c194163b5e148ff0ce21355fe1281390e7cbf11e",
+  "exact_counts": {
+    "scalar_matrices": 32,
+    "ranktwo_middle_lines": 13,
+    "multiplicity_partitions": 42,
+    "zero_pair_readouts": 15,
+    "zero_triple_readouts": 210,
+    "positive_C_difference_XOR_masks": 1740,
+    "full_C_difference_coefficients": 20640,
+    "pair_slot_quotients": 90,
+    "triple_slot_quotients": 360,
+    "generic_full_bilinear_coefficient_identities": 72000,
+    "ten_distinct_supports": 3003,
+    "positive_forbidden_line_witnesses": 3003,
+    "actual_distinct_triple_quotients": 9009,
+    "complete_original_D6_word_checks": 576576
+  },
+  "independent_dense_bilinear_scalar_coefficients": 332100,
+  "full_universal_coefficient_word_checks": 460800,
+  "independently_rebuilt_actual_D6_bases_changed": 3003,
+  "independently_constructed_positive_C_difference_masks": [
+    {
+      "B": [
+        1,
+        1
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        2,
+        2
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        3,
+        3
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        4,
+        4
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        5,
+        5
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        6,
+        6
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        7,
+        7
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        8,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        9,
+        9
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        10,
+        10
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        11,
+        11
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        12,
+        12
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        13,
+        13
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        14,
+        14
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        15,
+        15
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        1,
+        2,
+        3
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        1,
+        3,
+        2
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        1,
+        4,
+        5
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        1,
+        5,
+        4
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        1,
+        6,
+        7
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        1,
+        7,
+        6
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        1,
+        8,
+        9
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        1,
+        9,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4097,
+        8194,
+        16388,
+        32776,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        1,
+        10,
+        11
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        1,
+        11,
+        10
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        1,
+        12,
+        13
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        1,
+        13,
+        12
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        1,
+        14,
+        15
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        1,
+        15,
+        14
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        2,
+        1,
+        3
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        2,
+        3,
+        1
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        2,
+        4,
+        6
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        2,
+        5,
+        7
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        2,
+        6,
+        4
+      ],
+      "independent_C_difference_masks": [
+        272,
+        544,
+        1088,
+        2176,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        2,
+        7,
+        5
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        2,
+        8,
+        10
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        2,
+        9,
+        11
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        2,
+        10,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4112,
+        8224,
+        16448,
+        32896,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        2,
+        11,
+        9
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        2,
+        12,
+        14
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        2,
+        13,
+        15
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        2,
+        14,
+        12
+      ],
+      "independent_C_difference_masks": [
+        272,
+        544,
+        1088,
+        2176,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        2,
+        15,
+        13
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        3,
+        1,
+        2
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        3,
+        2,
+        1
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        3,
+        4,
+        7
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        3,
+        5,
+        6
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        3,
+        6,
+        5
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        3,
+        7,
+        4
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        3,
+        8,
+        11
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        3,
+        9,
+        10
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        3,
+        10,
+        9
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        3,
+        11,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4097,
+        8194,
+        16388,
+        32776,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        3,
+        12,
+        15
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        3,
+        13,
+        14
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        3,
+        14,
+        13
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        3,
+        15,
+        12
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        4,
+        1,
+        5
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        4,
+        2,
+        6
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        4,
+        3,
+        7
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        4,
+        5,
+        1
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        4,
+        6,
+        2
+      ],
+      "independent_C_difference_masks": [
+        272,
+        544,
+        1088,
+        2176,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        4,
+        7,
+        3
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        4,
+        8,
+        12
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        4,
+        9,
+        13
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        4,
+        10,
+        14
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        4,
+        11,
+        15
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        4,
+        12,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4352,
+        8704,
+        17408,
+        34816,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        4,
+        13,
+        9
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        4,
+        14,
+        10
+      ],
+      "independent_C_difference_masks": [
+        272,
+        544,
+        1088,
+        2176,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        4,
+        15,
+        11
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        5,
+        1,
+        4
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        5,
+        2,
+        7
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        5,
+        3,
+        6
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        5,
+        4,
+        1
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        5,
+        6,
+        3
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        5,
+        7,
+        2
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        5,
+        8,
+        13
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        5,
+        9,
+        12
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        5,
+        10,
+        15
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        5,
+        11,
+        14
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        5,
+        12,
+        9
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        5,
+        13,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4097,
+        8194,
+        16388,
+        32776,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        5,
+        14,
+        11
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        5,
+        15,
+        10
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        6,
+        1,
+        7
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        6,
+        2,
+        4
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        272,
+        544,
+        1088,
+        2176
+      ]
+    },
+    {
+      "B": [
+        6,
+        3,
+        5
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        6,
+        4,
+        2
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        272,
+        544,
+        1088,
+        2176
+      ]
+    },
+    {
+      "B": [
+        6,
+        5,
+        3
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        6,
+        7,
+        1
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        6,
+        8,
+        14
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        6,
+        9,
+        15
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        6,
+        10,
+        12
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        272,
+        544,
+        1088,
+        2176
+      ]
+    },
+    {
+      "B": [
+        6,
+        11,
+        13
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        6,
+        12,
+        10
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        272,
+        544,
+        1088,
+        2176
+      ]
+    },
+    {
+      "B": [
+        6,
+        13,
+        11
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        6,
+        14,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4112,
+        8224,
+        16448,
+        32896,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        6,
+        15,
+        9
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        7,
+        1,
+        6
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        7,
+        2,
+        5
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        7,
+        3,
+        4
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        7,
+        4,
+        3
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        7,
+        5,
+        2
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        7,
+        6,
+        1
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        7,
+        8,
+        15
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        7,
+        9,
+        14
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        7,
+        10,
+        13
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        7,
+        11,
+        12
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        7,
+        12,
+        11
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        7,
+        13,
+        10
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        7,
+        14,
+        9
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        7,
+        15,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4097,
+        8194,
+        16388,
+        32776,
+        4096,
+        8192,
+        16384,
+        32768
+      ]
+    },
+    {
+      "B": [
+        8,
+        1,
+        9
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        8,
+        2,
+        10
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        8,
+        3,
+        11
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        8,
+        4,
+        12
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        8,
+        5,
+        13
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        8,
+        6,
+        14
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        8,
+        7,
+        15
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        8,
+        9,
+        1
+      ],
+      "independent_C_difference_masks": [
+        4097,
+        8194,
+        16388,
+        32776,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        8,
+        10,
+        2
+      ],
+      "independent_C_difference_masks": [
+        4112,
+        8224,
+        16448,
+        32896,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        8,
+        11,
+        3
+      ],
+      "independent_C_difference_masks": [
+        4097,
+        8194,
+        16388,
+        32776,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        8,
+        12,
+        4
+      ],
+      "independent_C_difference_masks": [
+        4352,
+        8704,
+        17408,
+        34816,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        8,
+        13,
+        5
+      ],
+      "independent_C_difference_masks": [
+        4097,
+        8194,
+        16388,
+        32776,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        8,
+        14,
+        6
+      ],
+      "independent_C_difference_masks": [
+        4112,
+        8224,
+        16448,
+        32896,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        8,
+        15,
+        7
+      ],
+      "independent_C_difference_masks": [
+        4097,
+        8194,
+        16388,
+        32776,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        9,
+        1,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        4097,
+        8194,
+        16388,
+        32776
+      ]
+    },
+    {
+      "B": [
+        9,
+        2,
+        11
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        9,
+        3,
+        10
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        9,
+        4,
+        13
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        9,
+        5,
+        12
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        9,
+        6,
+        15
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        9,
+        7,
+        14
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        9,
+        8,
+        1
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        4097,
+        8194,
+        16388,
+        32776
+      ]
+    },
+    {
+      "B": [
+        9,
+        10,
+        3
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        9,
+        11,
+        2
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        9,
+        12,
+        5
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        9,
+        13,
+        4
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        9,
+        14,
+        7
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        9,
+        15,
+        6
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        10,
+        1,
+        11
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        10,
+        2,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        4112,
+        8224,
+        16448,
+        32896
+      ]
+    },
+    {
+      "B": [
+        10,
+        3,
+        9
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        10,
+        4,
+        14
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        10,
+        5,
+        15
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        10,
+        6,
+        12
+      ],
+      "independent_C_difference_masks": [
+        272,
+        544,
+        1088,
+        2176,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        10,
+        7,
+        13
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        10,
+        8,
+        2
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        4112,
+        8224,
+        16448,
+        32896
+      ]
+    },
+    {
+      "B": [
+        10,
+        9,
+        3
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        10,
+        11,
+        1
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        10,
+        12,
+        6
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        10,
+        13,
+        7
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        10,
+        14,
+        4
+      ],
+      "independent_C_difference_masks": [
+        272,
+        544,
+        1088,
+        2176,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        10,
+        15,
+        5
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        11,
+        1,
+        10
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        11,
+        2,
+        9
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        11,
+        3,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        4097,
+        8194,
+        16388,
+        32776
+      ]
+    },
+    {
+      "B": [
+        11,
+        4,
+        15
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        11,
+        5,
+        14
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        11,
+        6,
+        13
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        11,
+        7,
+        12
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        11,
+        8,
+        3
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        4097,
+        8194,
+        16388,
+        32776
+      ]
+    },
+    {
+      "B": [
+        11,
+        9,
+        2
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        11,
+        10,
+        1
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        11,
+        12,
+        7
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        11,
+        13,
+        6
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        11,
+        14,
+        5
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        11,
+        15,
+        4
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        256,
+        512,
+        1024,
+        2048
+      ]
+    },
+    {
+      "B": [
+        12,
+        1,
+        13
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        12,
+        2,
+        14
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        12,
+        3,
+        15
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        12,
+        4,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        4352,
+        8704,
+        17408,
+        34816
+      ]
+    },
+    {
+      "B": [
+        12,
+        5,
+        9
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        12,
+        6,
+        10
+      ],
+      "independent_C_difference_masks": [
+        272,
+        544,
+        1088,
+        2176,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        12,
+        7,
+        11
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        12,
+        8,
+        4
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        4352,
+        8704,
+        17408,
+        34816
+      ]
+    },
+    {
+      "B": [
+        12,
+        9,
+        5
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        12,
+        10,
+        6
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        12,
+        11,
+        7
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        12,
+        13,
+        1
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        12,
+        14,
+        2
+      ],
+      "independent_C_difference_masks": [
+        272,
+        544,
+        1088,
+        2176,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        12,
+        15,
+        3
+      ],
+      "independent_C_difference_masks": [
+        257,
+        514,
+        1028,
+        2056,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        13,
+        1,
+        12
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        13,
+        2,
+        15
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        13,
+        3,
+        14
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        13,
+        4,
+        9
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        13,
+        5,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        4097,
+        8194,
+        16388,
+        32776
+      ]
+    },
+    {
+      "B": [
+        13,
+        6,
+        11
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        13,
+        7,
+        10
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        13,
+        8,
+        5
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        4097,
+        8194,
+        16388,
+        32776
+      ]
+    },
+    {
+      "B": [
+        13,
+        9,
+        4
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        13,
+        10,
+        7
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        13,
+        11,
+        6
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        13,
+        12,
+        1
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        13,
+        14,
+        3
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        13,
+        15,
+        2
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "B": [
+        14,
+        1,
+        15
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        14,
+        2,
+        12
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        272,
+        544,
+        1088,
+        2176
+      ]
+    },
+    {
+      "B": [
+        14,
+        3,
+        13
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        14,
+        4,
+        10
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        272,
+        544,
+        1088,
+        2176
+      ]
+    },
+    {
+      "B": [
+        14,
+        5,
+        11
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        14,
+        6,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        4112,
+        8224,
+        16448,
+        32896
+      ]
+    },
+    {
+      "B": [
+        14,
+        7,
+        9
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        14,
+        8,
+        6
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        4112,
+        8224,
+        16448,
+        32896
+      ]
+    },
+    {
+      "B": [
+        14,
+        9,
+        7
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        14,
+        10,
+        4
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        272,
+        544,
+        1088,
+        2176
+      ]
+    },
+    {
+      "B": [
+        14,
+        11,
+        5
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        14,
+        12,
+        2
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        272,
+        544,
+        1088,
+        2176
+      ]
+    },
+    {
+      "B": [
+        14,
+        13,
+        3
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        14,
+        15,
+        1
+      ],
+      "independent_C_difference_masks": [
+        17,
+        34,
+        68,
+        136,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "B": [
+        15,
+        1,
+        14
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        15,
+        2,
+        13
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        15,
+        3,
+        12
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        15,
+        4,
+        11
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        15,
+        5,
+        10
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        15,
+        6,
+        9
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        15,
+        7,
+        8
+      ],
+      "independent_C_difference_masks": [
+        4096,
+        8192,
+        16384,
+        32768,
+        4097,
+        8194,
+        16388,
+        32776
+      ]
+    },
+    {
+      "B": [
+        15,
+        8,
+        7
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        4097,
+        8194,
+        16388,
+        32776
+      ]
+    },
+    {
+      "B": [
+        15,
+        9,
+        6
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        15,
+        10,
+        5
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        15,
+        11,
+        4
+      ],
+      "independent_C_difference_masks": [
+        256,
+        512,
+        1024,
+        2048,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        15,
+        12,
+        3
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        257,
+        514,
+        1028,
+        2056
+      ]
+    },
+    {
+      "B": [
+        15,
+        13,
+        2
+      ],
+      "independent_C_difference_masks": [
+        16,
+        32,
+        64,
+        128,
+        17,
+        34,
+        68,
+        136
+      ]
+    },
+    {
+      "B": [
+        15,
+        14,
+        1
+      ],
+      "independent_C_difference_masks": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        34,
+        68,
+        136
+      ]
+    }
+  ],
+  "no_even_coefficient_kernel_premise": true,
+  "all_original_zero_and_repeated_third_columns_retained": true,
+  "child_or_subject_code_import_execution_or_C_assignment_search": false,
+  "full_original_tensor_factor_merge_or_deletion": false,
+  "physical_sl3_J2_H10_intrinsic_rank_Lean_admission_global_or_extension_claim": false,
+  "all_frozen_bytes_preserved": true,
+  "compiler_solver_or_protected_runtime_calls": 0,
+  "seconds": 6.786535931983963
+}

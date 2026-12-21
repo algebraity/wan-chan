@@ -1,0 +1,3 @@
+Any actual original raw case now forces the complete original witness for the exact same coupled labels. Fresh one-source gate PASS48.259385s/eleven exact gates/ten STD3 and one actual5-old-axiom gate/new native0. Receipt `lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/complete_uniqueness_verification.json`, SHA256 `09b8fb1e87f56c069b378de30147ad3d9ea3f7c82a9eece2c47f86eb21096030`.
+
+[Full original-span proof and scope](../../../proofs/sl3_F_2/semisimple_minimal12_point6_count_cover18/COMPLETE_UNIQUENESS_LEAN_SEMANTICS.md). No outside-support, positive-witness or re-extraction label premise is added. Pair-orbit/certificate/whole-case coverage remain separate; production unchanged/global18–19.

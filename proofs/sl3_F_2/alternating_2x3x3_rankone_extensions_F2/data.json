@@ -1,0 +1,1406 @@
+{
+  "source_sha256": "df147894e5e78054cb0b611be7507fbfe3ca468cade9cdc4e099b150878123ae",
+  "field": "F2",
+  "pair_coordinate_convention": "two A rows; three C columns; row0 in low three bits",
+  "actual_middle_image_basis": [
+    32,
+    4,
+    10
+  ],
+  "actual_middle_image": [
+    0,
+    4,
+    10,
+    14,
+    32,
+    36,
+    42,
+    46
+  ],
+  "actual_middle_image_rankone_matrices": [
+    4,
+    32,
+    36
+  ],
+  "actual_middle_image_rankone_span_dimension": 2,
+  "explicit_ordinary_rank_four_terms": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      2,
+      1,
+      4
+    ],
+    [
+      2,
+      4,
+      1
+    ]
+  ],
+  "complete_four_dimensional_extensions": [
+    {
+      "representative_extra_matrix": 1,
+      "full_space": [
+        0,
+        1,
+        4,
+        5,
+        10,
+        11,
+        14,
+        15,
+        32,
+        33,
+        36,
+        37,
+        42,
+        43,
+        46,
+        47
+      ],
+      "nonzero_rankone_matrices": [
+        1,
+        4,
+        5,
+        32,
+        36
+      ],
+      "rankone_factors": {
+        "1": [
+          1,
+          1
+        ],
+        "4": [
+          1,
+          4
+        ],
+        "5": [
+          1,
+          5
+        ],
+        "32": [
+          2,
+          4
+        ],
+        "36": [
+          3,
+          4
+        ]
+      },
+      "rankone_span_dimension": 3,
+      "rankone_basis_count": 0,
+      "complete_minimum_tensor_reconstructions": [],
+      "quotient_functional": 1
+    },
+    {
+      "representative_extra_matrix": 2,
+      "full_space": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "nonzero_rankone_matrices": [
+        2,
+        4,
+        6,
+        8,
+        32,
+        36,
+        40
+      ],
+      "rankone_factors": {
+        "2": [
+          1,
+          2
+        ],
+        "4": [
+          1,
+          4
+        ],
+        "6": [
+          1,
+          6
+        ],
+        "8": [
+          2,
+          1
+        ],
+        "32": [
+          2,
+          4
+        ],
+        "36": [
+          3,
+          4
+        ],
+        "40": [
+          2,
+          5
+        ]
+      },
+      "rankone_span_dimension": 4,
+      "rankone_basis_count": 21,
+      "complete_minimum_tensor_reconstructions": [
+        {
+          "pair_basis": [
+            2,
+            4,
+            8,
+            32
+          ],
+          "middle_columns": [
+            4,
+            2,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 5
+        },
+        {
+          "pair_basis": [
+            2,
+            4,
+            8,
+            36
+          ],
+          "middle_columns": [
+            4,
+            3,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 5
+        },
+        {
+          "pair_basis": [
+            2,
+            4,
+            8,
+            40
+          ],
+          "middle_columns": [
+            4,
+            2,
+            5,
+            1
+          ],
+          "actual_middle_kernel_word": 13
+        },
+        {
+          "pair_basis": [
+            2,
+            4,
+            32,
+            40
+          ],
+          "middle_columns": [
+            4,
+            2,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        },
+        {
+          "pair_basis": [
+            2,
+            4,
+            36,
+            40
+          ],
+          "middle_columns": [
+            4,
+            7,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        },
+        {
+          "pair_basis": [
+            2,
+            6,
+            8,
+            32
+          ],
+          "middle_columns": [
+            6,
+            2,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 7
+        },
+        {
+          "pair_basis": [
+            2,
+            6,
+            8,
+            36
+          ],
+          "middle_columns": [
+            7,
+            3,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 7
+        },
+        {
+          "pair_basis": [
+            2,
+            6,
+            8,
+            40
+          ],
+          "middle_columns": [
+            6,
+            2,
+            5,
+            1
+          ],
+          "actual_middle_kernel_word": 15
+        },
+        {
+          "pair_basis": [
+            2,
+            6,
+            32,
+            40
+          ],
+          "middle_columns": [
+            6,
+            2,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            2,
+            6,
+            36,
+            40
+          ],
+          "middle_columns": [
+            3,
+            7,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            2,
+            8,
+            32,
+            36
+          ],
+          "middle_columns": [
+            4,
+            4,
+            3,
+            2
+          ],
+          "actual_middle_kernel_word": 3
+        },
+        {
+          "pair_basis": [
+            2,
+            8,
+            36,
+            40
+          ],
+          "middle_columns": [
+            4,
+            7,
+            2,
+            3
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            2,
+            32,
+            36,
+            40
+          ],
+          "middle_columns": [
+            4,
+            7,
+            2,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        },
+        {
+          "pair_basis": [
+            4,
+            6,
+            8,
+            32
+          ],
+          "middle_columns": [
+            6,
+            4,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 6
+        },
+        {
+          "pair_basis": [
+            4,
+            6,
+            8,
+            36
+          ],
+          "middle_columns": [
+            7,
+            4,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 6
+        },
+        {
+          "pair_basis": [
+            4,
+            6,
+            8,
+            40
+          ],
+          "middle_columns": [
+            6,
+            4,
+            5,
+            1
+          ],
+          "actual_middle_kernel_word": 14
+        },
+        {
+          "pair_basis": [
+            4,
+            6,
+            32,
+            40
+          ],
+          "middle_columns": [
+            6,
+            4,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 10
+        },
+        {
+          "pair_basis": [
+            4,
+            6,
+            36,
+            40
+          ],
+          "middle_columns": [
+            3,
+            4,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 10
+        },
+        {
+          "pair_basis": [
+            6,
+            8,
+            32,
+            36
+          ],
+          "middle_columns": [
+            4,
+            4,
+            7,
+            6
+          ],
+          "actual_middle_kernel_word": 3
+        },
+        {
+          "pair_basis": [
+            6,
+            8,
+            36,
+            40
+          ],
+          "middle_columns": [
+            4,
+            3,
+            6,
+            7
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            6,
+            32,
+            36,
+            40
+          ],
+          "middle_columns": [
+            4,
+            3,
+            6,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        }
+      ],
+      "quotient_functional": 10
+    },
+    {
+      "representative_extra_matrix": 3,
+      "full_space": [
+        0,
+        3,
+        4,
+        7,
+        9,
+        10,
+        13,
+        14,
+        32,
+        35,
+        36,
+        39,
+        41,
+        42,
+        45,
+        46
+      ],
+      "nonzero_rankone_matrices": [
+        3,
+        4,
+        7,
+        9,
+        32,
+        36,
+        45
+      ],
+      "rankone_factors": {
+        "3": [
+          1,
+          3
+        ],
+        "4": [
+          1,
+          4
+        ],
+        "7": [
+          1,
+          7
+        ],
+        "9": [
+          3,
+          1
+        ],
+        "32": [
+          2,
+          4
+        ],
+        "36": [
+          3,
+          4
+        ],
+        "45": [
+          3,
+          5
+        ]
+      },
+      "rankone_span_dimension": 4,
+      "rankone_basis_count": 21,
+      "complete_minimum_tensor_reconstructions": [
+        {
+          "pair_basis": [
+            3,
+            4,
+            9,
+            32
+          ],
+          "middle_columns": [
+            4,
+            2,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 5
+        },
+        {
+          "pair_basis": [
+            3,
+            4,
+            9,
+            36
+          ],
+          "middle_columns": [
+            4,
+            3,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 5
+        },
+        {
+          "pair_basis": [
+            3,
+            4,
+            9,
+            45
+          ],
+          "middle_columns": [
+            4,
+            3,
+            5,
+            1
+          ],
+          "actual_middle_kernel_word": 13
+        },
+        {
+          "pair_basis": [
+            3,
+            4,
+            32,
+            45
+          ],
+          "middle_columns": [
+            4,
+            6,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        },
+        {
+          "pair_basis": [
+            3,
+            4,
+            36,
+            45
+          ],
+          "middle_columns": [
+            4,
+            3,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        },
+        {
+          "pair_basis": [
+            3,
+            7,
+            9,
+            32
+          ],
+          "middle_columns": [
+            6,
+            2,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 7
+        },
+        {
+          "pair_basis": [
+            3,
+            7,
+            9,
+            36
+          ],
+          "middle_columns": [
+            7,
+            3,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 7
+        },
+        {
+          "pair_basis": [
+            3,
+            7,
+            9,
+            45
+          ],
+          "middle_columns": [
+            7,
+            3,
+            5,
+            1
+          ],
+          "actual_middle_kernel_word": 15
+        },
+        {
+          "pair_basis": [
+            3,
+            7,
+            32,
+            45
+          ],
+          "middle_columns": [
+            2,
+            6,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            3,
+            7,
+            36,
+            45
+          ],
+          "middle_columns": [
+            7,
+            3,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            3,
+            9,
+            32,
+            36
+          ],
+          "middle_columns": [
+            4,
+            4,
+            3,
+            2
+          ],
+          "actual_middle_kernel_word": 3
+        },
+        {
+          "pair_basis": [
+            3,
+            9,
+            32,
+            45
+          ],
+          "middle_columns": [
+            4,
+            6,
+            3,
+            2
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            3,
+            32,
+            36,
+            45
+          ],
+          "middle_columns": [
+            4,
+            3,
+            6,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        },
+        {
+          "pair_basis": [
+            4,
+            7,
+            9,
+            32
+          ],
+          "middle_columns": [
+            6,
+            4,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 6
+        },
+        {
+          "pair_basis": [
+            4,
+            7,
+            9,
+            36
+          ],
+          "middle_columns": [
+            7,
+            4,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 6
+        },
+        {
+          "pair_basis": [
+            4,
+            7,
+            9,
+            45
+          ],
+          "middle_columns": [
+            7,
+            4,
+            5,
+            1
+          ],
+          "actual_middle_kernel_word": 14
+        },
+        {
+          "pair_basis": [
+            4,
+            7,
+            32,
+            45
+          ],
+          "middle_columns": [
+            2,
+            4,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 10
+        },
+        {
+          "pair_basis": [
+            4,
+            7,
+            36,
+            45
+          ],
+          "middle_columns": [
+            7,
+            4,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 10
+        },
+        {
+          "pair_basis": [
+            7,
+            9,
+            32,
+            36
+          ],
+          "middle_columns": [
+            4,
+            4,
+            7,
+            6
+          ],
+          "actual_middle_kernel_word": 3
+        },
+        {
+          "pair_basis": [
+            7,
+            9,
+            32,
+            45
+          ],
+          "middle_columns": [
+            4,
+            2,
+            7,
+            6
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            7,
+            32,
+            36,
+            45
+          ],
+          "middle_columns": [
+            4,
+            7,
+            2,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        }
+      ],
+      "quotient_functional": 1
+    },
+    {
+      "representative_extra_matrix": 16,
+      "full_space": [
+        0,
+        4,
+        10,
+        14,
+        16,
+        20,
+        26,
+        30,
+        32,
+        36,
+        42,
+        46,
+        48,
+        52,
+        58,
+        62
+      ],
+      "nonzero_rankone_matrices": [
+        4,
+        16,
+        32,
+        36,
+        48
+      ],
+      "rankone_factors": {
+        "4": [
+          1,
+          4
+        ],
+        "16": [
+          2,
+          2
+        ],
+        "32": [
+          2,
+          4
+        ],
+        "36": [
+          3,
+          4
+        ],
+        "48": [
+          2,
+          6
+        ]
+      },
+      "rankone_span_dimension": 3,
+      "rankone_basis_count": 0,
+      "complete_minimum_tensor_reconstructions": [],
+      "quotient_functional": 16
+    },
+    {
+      "representative_extra_matrix": 17,
+      "full_space": [
+        0,
+        4,
+        10,
+        14,
+        17,
+        21,
+        27,
+        31,
+        32,
+        36,
+        42,
+        46,
+        49,
+        53,
+        59,
+        63
+      ],
+      "nonzero_rankone_matrices": [
+        4,
+        27,
+        32,
+        36,
+        63
+      ],
+      "rankone_factors": {
+        "4": [
+          1,
+          4
+        ],
+        "27": [
+          3,
+          3
+        ],
+        "32": [
+          2,
+          4
+        ],
+        "36": [
+          3,
+          4
+        ],
+        "63": [
+          3,
+          7
+        ]
+      },
+      "rankone_span_dimension": 3,
+      "rankone_basis_count": 0,
+      "complete_minimum_tensor_reconstructions": [],
+      "quotient_functional": 1
+    },
+    {
+      "representative_extra_matrix": 18,
+      "full_space": [
+        0,
+        4,
+        10,
+        14,
+        18,
+        22,
+        24,
+        28,
+        32,
+        36,
+        42,
+        46,
+        50,
+        54,
+        56,
+        60
+      ],
+      "nonzero_rankone_matrices": [
+        4,
+        18,
+        24,
+        32,
+        36,
+        54,
+        56
+      ],
+      "rankone_factors": {
+        "4": [
+          1,
+          4
+        ],
+        "18": [
+          3,
+          2
+        ],
+        "24": [
+          2,
+          3
+        ],
+        "32": [
+          2,
+          4
+        ],
+        "36": [
+          3,
+          4
+        ],
+        "54": [
+          3,
+          6
+        ],
+        "56": [
+          2,
+          7
+        ]
+      },
+      "rankone_span_dimension": 4,
+      "rankone_basis_count": 21,
+      "complete_minimum_tensor_reconstructions": [
+        {
+          "pair_basis": [
+            4,
+            18,
+            24,
+            32
+          ],
+          "middle_columns": [
+            2,
+            4,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 6
+        },
+        {
+          "pair_basis": [
+            4,
+            18,
+            24,
+            36
+          ],
+          "middle_columns": [
+            3,
+            4,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 6
+        },
+        {
+          "pair_basis": [
+            4,
+            18,
+            24,
+            54
+          ],
+          "middle_columns": [
+            3,
+            5,
+            4,
+            1
+          ],
+          "actual_middle_kernel_word": 14
+        },
+        {
+          "pair_basis": [
+            4,
+            18,
+            24,
+            56
+          ],
+          "middle_columns": [
+            2,
+            4,
+            5,
+            1
+          ],
+          "actual_middle_kernel_word": 14
+        },
+        {
+          "pair_basis": [
+            4,
+            18,
+            32,
+            56
+          ],
+          "middle_columns": [
+            2,
+            4,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 10
+        },
+        {
+          "pair_basis": [
+            4,
+            18,
+            36,
+            56
+          ],
+          "middle_columns": [
+            7,
+            4,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 10
+        },
+        {
+          "pair_basis": [
+            4,
+            18,
+            54,
+            56
+          ],
+          "middle_columns": [
+            7,
+            1,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 14
+        },
+        {
+          "pair_basis": [
+            4,
+            24,
+            32,
+            54
+          ],
+          "middle_columns": [
+            6,
+            4,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 10
+        },
+        {
+          "pair_basis": [
+            4,
+            24,
+            36,
+            54
+          ],
+          "middle_columns": [
+            3,
+            4,
+            5,
+            4
+          ],
+          "actual_middle_kernel_word": 10
+        },
+        {
+          "pair_basis": [
+            4,
+            24,
+            54,
+            56
+          ],
+          "middle_columns": [
+            6,
+            1,
+            4,
+            5
+          ],
+          "actual_middle_kernel_word": 14
+        },
+        {
+          "pair_basis": [
+            4,
+            32,
+            54,
+            56
+          ],
+          "middle_columns": [
+            6,
+            1,
+            4,
+            4
+          ],
+          "actual_middle_kernel_word": 12
+        },
+        {
+          "pair_basis": [
+            4,
+            36,
+            54,
+            56
+          ],
+          "middle_columns": [
+            7,
+            1,
+            4,
+            4
+          ],
+          "actual_middle_kernel_word": 12
+        },
+        {
+          "pair_basis": [
+            18,
+            24,
+            32,
+            36
+          ],
+          "middle_columns": [
+            4,
+            4,
+            3,
+            2
+          ],
+          "actual_middle_kernel_word": 3
+        },
+        {
+          "pair_basis": [
+            18,
+            24,
+            32,
+            54
+          ],
+          "middle_columns": [
+            6,
+            4,
+            3,
+            2
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            18,
+            24,
+            36,
+            56
+          ],
+          "middle_columns": [
+            4,
+            7,
+            2,
+            3
+          ],
+          "actual_middle_kernel_word": 11
+        },
+        {
+          "pair_basis": [
+            18,
+            24,
+            54,
+            56
+          ],
+          "middle_columns": [
+            6,
+            7,
+            2,
+            3
+          ],
+          "actual_middle_kernel_word": 15
+        },
+        {
+          "pair_basis": [
+            18,
+            32,
+            36,
+            56
+          ],
+          "middle_columns": [
+            4,
+            7,
+            2,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        },
+        {
+          "pair_basis": [
+            18,
+            32,
+            54,
+            56
+          ],
+          "middle_columns": [
+            6,
+            7,
+            2,
+            4
+          ],
+          "actual_middle_kernel_word": 13
+        },
+        {
+          "pair_basis": [
+            24,
+            32,
+            36,
+            54
+          ],
+          "middle_columns": [
+            4,
+            3,
+            6,
+            4
+          ],
+          "actual_middle_kernel_word": 9
+        },
+        {
+          "pair_basis": [
+            24,
+            36,
+            54,
+            56
+          ],
+          "middle_columns": [
+            7,
+            6,
+            4,
+            3
+          ],
+          "actual_middle_kernel_word": 13
+        },
+        {
+          "pair_basis": [
+            32,
+            36,
+            54,
+            56
+          ],
+          "middle_columns": [
+            7,
+            6,
+            4,
+            4
+          ],
+          "actual_middle_kernel_word": 12
+        }
+      ],
+      "quotient_functional": 10
+    },
+    {
+      "representative_extra_matrix": 19,
+      "full_space": [
+        0,
+        4,
+        10,
+        14,
+        19,
+        23,
+        25,
+        29,
+        32,
+        36,
+        42,
+        46,
+        51,
+        55,
+        57,
+        61
+      ],
+      "nonzero_rankone_matrices": [
+        4,
+        32,
+        36
+      ],
+      "rankone_factors": {
+        "4": [
+          1,
+          4
+        ],
+        "32": [
+          2,
+          4
+        ],
+        "36": [
+          3,
+          4
+        ]
+      },
+      "rankone_span_dimension": 2,
+      "rankone_basis_count": 0,
+      "complete_minimum_tensor_reconstructions": [],
+      "quotient_functional": 1
+    }
+  ],
+  "admissible_rankone_spanned_extensions": 3,
+  "complete_minimum_tensor_reconstructions": 63,
+  "original_eight_slot_seven_rank_equality_argument_in_README": true,
+  "zero_pair_products_and_repetitions_not_excluded": true,
+  "physical_SEM13_application_not_claimed": true,
+  "solver_calls": 0,
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_claim": null
+}

@@ -1,0 +1,21 @@
+# Independent conditional integer bounds and bounded-input cover review
+
+The two frozen Lean gates pass read-only source, arithmetic and artifact review. The first derives all fifteen multiplicity caps from two exact six-column totals and 35 explicit pencil-capacity inequalities. The second proves generic bounded-tuple enumeration completeness and reconstructs every conditional count vector from a pair of bounded compositions. This is a conditional arithmetic result. It does not prove that an arbitrary actual decomposition supplies those premises, nor the later 853/268 output cover, representative normalization, physical transport or whole SEM12 point-six exclusion.
+
+The primary receipts are `d67b6032a7bea817638c20398cc98bc9cf735d58149b4b14daf188bde510b15a` and `5246c4caa9398de35e7e94e91bef101b0fc13588610697a3e13c22707e638e78`. The independent audit authenticates all 21 distinct declared source, input, exporter, object and log pins. The seven exact public axiom gates match the frozen logs: the two bound theorems and the cap-fitting theorem use only `propext` and `Quot.sound`; generic enumeration, count reconstruction and conditional coverage use the standard three logical axioms; the closed list-size theorem has no axioms. There is no new native premise, LP or solver invocation, or duplicate Lean build. All frozen bytes were preserved.
+
+## Premises and derived caps
+
+The audit parses the Lean proposition bodies directly and independently compares their index sets, inequality directions and constants with the frozen diagnostic. `PencilCounts` contains exactly the two disjoint totals and 35 pencil inequalities. `NecessaryCounts` additionally contains fifteen displayed point floors. All 35 underlying two-planes and their three nonzero annihilating covectors are independently enumerated in F2^4 and matched with the literal triples; this check does not promote their lower bounds to actual decomposition premises.
+
+Each of the fifteen helper theorems uses only its displayed subset of the two totals and pencil inequalities, followed by exact kernel-checked integer arithmetic. The cap vector is `[2,2,1,2,2,2,1,2,1,1,2,2,2,2,1]`. No multiplicity cap, point floor, no-FLAG-five hypothesis, floating-point result or numerical oracle is a premise of these implications.
+
+As a separate finite calibration, the audit enumerates every natural tuple with the two six-column totals before imposing any cap: 1,716 weak compositions on the eight odd types and 924 on the seven even types, or 1,585,584 pairs. Every tuple satisfying the 35 pencil inequalities obeys the derived caps; each cap is attained. This finite check finds 853 pencil-only tuples. That number is an independent Python calibration of this explicit arithmetic predicate, not a new Lean output-cover theorem or an actual decomposition reduction.
+
+## Generic completeness and exact reconstruction
+
+`boundedCompositions_complete` proves completeness for arbitrary finite lists and natural totals by structural induction. The head value lies in the displayed bounded range, subtraction leaves the exact tail total, and the induction hypothesis supplies the tail. It assumes only that the input tuple fits the supplied list of caps. The SEM12 application derives that fitting premise from the previous integer theorem, uses the two exact totals and rejoins the odd/even coordinates in their original order.
+
+The independent audit uses Cartesian products rather than the Lean recursive enumerator. It finds exactly 483 odd and 131 even bounded tuples, matching the closed kernel proof. It checks all 63,273 pair reconstructions and their original fifteen-coordinate indexing. Those pairs are a complete conditional input list, not a list of realizable decompositions or the final normalized output representatives.
+
+The executable audit is [independent_audit.py](independent_audit.py), with full [receipt](independent_audit.json). It passed in 1.741154 seconds. Its first development run matched the Lean function-parameter binder as an inequality; the parser was narrowed to the proposition body before any receipt was written. No primary source or mathematical assertion changed. Production remains unchanged, and the certified global ordinary tensor rank remains 18–19.

@@ -1,0 +1,221 @@
+import T_7_2.rank_16_lower_bound.NodeRules000
+import T_7_2.rank_16_lower_bound.NodeRules001
+import T_7_2.rank_16_lower_bound.NodeRules002
+import T_7_2.rank_16_lower_bound.NodeRules003
+import T_7_2.rank_16_lower_bound.NodeRules004
+import T_7_2.rank_16_lower_bound.NodeRules005
+import T_7_2.rank_16_lower_bound.NodeRules006
+import T_7_2.rank_16_lower_bound.NodeRules007
+import T_7_2.rank_16_lower_bound.NodeRules008
+import T_7_2.rank_16_lower_bound.NodeRules009
+import T_7_2.rank_16_lower_bound.NodeRules010
+import T_7_2.rank_16_lower_bound.NodeRules011
+import T_7_2.rank_16_lower_bound.NodeRules012
+import T_7_2.rank_16_lower_bound.AcceptedMaps
+namespace TanukiT72.InternalRank16
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem actual_node_rules (i : Fin 200) : NodeRule actualNodes i := by
+  fin_cases i
+  · exact node000_rule actual_maps_preserved
+  · exact node001_rule actual_maps_preserved
+  · exact node002_rule actual_maps_preserved
+  · exact node003_rule actual_maps_preserved
+  · exact node004_rule actual_maps_preserved
+  · exact node005_rule actual_maps_preserved
+  · exact node006_rule actual_maps_preserved
+  · exact node007_rule actual_maps_preserved
+  · exact node008_rule actual_maps_preserved
+  · exact node009_rule actual_maps_preserved
+  · exact node010_rule actual_maps_preserved
+  · exact node011_rule actual_maps_preserved
+  · exact node012_rule actual_maps_preserved
+  · exact node013_rule actual_maps_preserved
+  · exact node014_rule actual_maps_preserved
+  · exact node015_rule actual_maps_preserved
+  · exact node016_rule actual_maps_preserved
+  · exact node017_rule actual_maps_preserved
+  · exact node018_rule actual_maps_preserved
+  · exact node019_rule actual_maps_preserved
+  · exact node020_rule actual_maps_preserved
+  · exact node021_rule actual_maps_preserved
+  · exact node022_rule actual_maps_preserved
+  · exact node023_rule actual_maps_preserved
+  · exact node024_rule actual_maps_preserved
+  · exact node025_rule actual_maps_preserved
+  · exact node026_rule actual_maps_preserved
+  · exact node027_rule actual_maps_preserved
+  · exact node028_rule actual_maps_preserved
+  · exact node029_rule actual_maps_preserved
+  · exact node030_rule actual_maps_preserved
+  · exact node031_rule actual_maps_preserved
+  · exact node032_rule actual_maps_preserved
+  · exact node033_rule actual_maps_preserved
+  · exact node034_rule actual_maps_preserved
+  · exact node035_rule actual_maps_preserved
+  · exact node036_rule actual_maps_preserved
+  · exact node037_rule actual_maps_preserved
+  · exact node038_rule actual_maps_preserved
+  · exact node039_rule actual_maps_preserved
+  · exact node040_rule actual_maps_preserved
+  · exact node041_rule actual_maps_preserved
+  · exact node042_rule actual_maps_preserved
+  · exact node043_rule actual_maps_preserved
+  · exact node044_rule actual_maps_preserved
+  · exact node045_rule actual_maps_preserved
+  · exact node046_rule actual_maps_preserved
+  · exact node047_rule actual_maps_preserved
+  · exact node048_rule actual_maps_preserved
+  · exact node049_rule actual_maps_preserved
+  · exact node050_rule actual_maps_preserved
+  · exact node051_rule actual_maps_preserved
+  · exact node052_rule actual_maps_preserved
+  · exact node053_rule actual_maps_preserved
+  · exact node054_rule actual_maps_preserved
+  · exact node055_rule actual_maps_preserved
+  · exact node056_rule actual_maps_preserved
+  · exact node057_rule actual_maps_preserved
+  · exact node058_rule actual_maps_preserved
+  · exact node059_rule actual_maps_preserved
+  · exact node060_rule actual_maps_preserved
+  · exact node061_rule actual_maps_preserved
+  · exact node062_rule actual_maps_preserved
+  · exact node063_rule actual_maps_preserved
+  · exact node064_rule actual_maps_preserved
+  · exact node065_rule actual_maps_preserved
+  · exact node066_rule actual_maps_preserved
+  · exact node067_rule actual_maps_preserved
+  · exact node068_rule actual_maps_preserved
+  · exact node069_rule actual_maps_preserved
+  · exact node070_rule actual_maps_preserved
+  · exact node071_rule actual_maps_preserved
+  · exact node072_rule actual_maps_preserved
+  · exact node073_rule actual_maps_preserved
+  · exact node074_rule actual_maps_preserved
+  · exact node075_rule actual_maps_preserved
+  · exact node076_rule actual_maps_preserved
+  · exact node077_rule actual_maps_preserved
+  · exact node078_rule actual_maps_preserved
+  · exact node079_rule actual_maps_preserved
+  · exact node080_rule actual_maps_preserved
+  · exact node081_rule actual_maps_preserved
+  · exact node082_rule actual_maps_preserved
+  · exact node083_rule actual_maps_preserved
+  · exact node084_rule actual_maps_preserved
+  · exact node085_rule actual_maps_preserved
+  · exact node086_rule actual_maps_preserved
+  · exact node087_rule actual_maps_preserved
+  · exact node088_rule actual_maps_preserved
+  · exact node089_rule actual_maps_preserved
+  · exact node090_rule actual_maps_preserved
+  · exact node091_rule actual_maps_preserved
+  · exact node092_rule actual_maps_preserved
+  · exact node093_rule actual_maps_preserved
+  · exact node094_rule actual_maps_preserved
+  · exact node095_rule actual_maps_preserved
+  · exact node096_rule actual_maps_preserved
+  · exact node097_rule actual_maps_preserved
+  · exact node098_rule actual_maps_preserved
+  · exact node099_rule actual_maps_preserved
+  · exact node100_rule actual_maps_preserved
+  · exact node101_rule actual_maps_preserved
+  · exact node102_rule actual_maps_preserved
+  · exact node103_rule actual_maps_preserved
+  · exact node104_rule actual_maps_preserved
+  · exact node105_rule actual_maps_preserved
+  · exact node106_rule actual_maps_preserved
+  · exact node107_rule actual_maps_preserved
+  · exact node108_rule actual_maps_preserved
+  · exact node109_rule actual_maps_preserved
+  · exact node110_rule actual_maps_preserved
+  · exact node111_rule actual_maps_preserved
+  · exact node112_rule actual_maps_preserved
+  · exact node113_rule actual_maps_preserved
+  · exact node114_rule actual_maps_preserved
+  · exact node115_rule actual_maps_preserved
+  · exact node116_rule actual_maps_preserved
+  · exact node117_rule actual_maps_preserved
+  · exact node118_rule actual_maps_preserved
+  · exact node119_rule actual_maps_preserved
+  · exact node120_rule actual_maps_preserved
+  · exact node121_rule actual_maps_preserved
+  · exact node122_rule actual_maps_preserved
+  · exact node123_rule actual_maps_preserved
+  · exact node124_rule actual_maps_preserved
+  · exact node125_rule actual_maps_preserved
+  · exact node126_rule actual_maps_preserved
+  · exact node127_rule actual_maps_preserved
+  · exact node128_rule actual_maps_preserved
+  · exact node129_rule actual_maps_preserved
+  · exact node130_rule actual_maps_preserved
+  · exact node131_rule actual_maps_preserved
+  · exact node132_rule actual_maps_preserved
+  · exact node133_rule actual_maps_preserved
+  · exact node134_rule actual_maps_preserved
+  · exact node135_rule actual_maps_preserved
+  · exact node136_rule actual_maps_preserved
+  · exact node137_rule actual_maps_preserved
+  · exact node138_rule actual_maps_preserved
+  · exact node139_rule actual_maps_preserved
+  · exact node140_rule actual_maps_preserved
+  · exact node141_rule actual_maps_preserved
+  · exact node142_rule actual_maps_preserved
+  · exact node143_rule actual_maps_preserved
+  · exact node144_rule actual_maps_preserved
+  · exact node145_rule actual_maps_preserved
+  · exact node146_rule actual_maps_preserved
+  · exact node147_rule actual_maps_preserved
+  · exact node148_rule actual_maps_preserved
+  · exact node149_rule actual_maps_preserved
+  · exact node150_rule actual_maps_preserved
+  · exact node151_rule actual_maps_preserved
+  · exact node152_rule actual_maps_preserved
+  · exact node153_rule actual_maps_preserved
+  · exact node154_rule actual_maps_preserved
+  · exact node155_rule actual_maps_preserved
+  · exact node156_rule actual_maps_preserved
+  · exact node157_rule actual_maps_preserved
+  · exact node158_rule actual_maps_preserved
+  · exact node159_rule actual_maps_preserved
+  · exact node160_rule actual_maps_preserved
+  · exact node161_rule actual_maps_preserved
+  · exact node162_rule actual_maps_preserved
+  · exact node163_rule actual_maps_preserved
+  · exact node164_rule actual_maps_preserved
+  · exact node165_rule actual_maps_preserved
+  · exact node166_rule actual_maps_preserved
+  · exact node167_rule actual_maps_preserved
+  · exact node168_rule actual_maps_preserved
+  · exact node169_rule actual_maps_preserved
+  · exact node170_rule actual_maps_preserved
+  · exact node171_rule actual_maps_preserved
+  · exact node172_rule actual_maps_preserved
+  · exact node173_rule actual_maps_preserved
+  · exact node174_rule actual_maps_preserved
+  · exact node175_rule actual_maps_preserved
+  · exact node176_rule actual_maps_preserved
+  · exact node177_rule actual_maps_preserved
+  · exact node178_rule actual_maps_preserved
+  · exact node179_rule actual_maps_preserved
+  · exact node180_rule actual_maps_preserved
+  · exact node181_rule actual_maps_preserved
+  · exact node182_rule actual_maps_preserved
+  · exact node183_rule actual_maps_preserved
+  · exact node184_rule actual_maps_preserved
+  · exact node185_rule actual_maps_preserved
+  · exact node186_rule actual_maps_preserved
+  · exact node187_rule actual_maps_preserved
+  · exact node188_rule actual_maps_preserved
+  · exact node189_rule actual_maps_preserved
+  · exact node190_rule actual_maps_preserved
+  · exact node191_rule actual_maps_preserved
+  · exact node192_rule actual_maps_preserved
+  · exact node193_rule actual_maps_preserved
+  · exact node194_rule actual_maps_preserved
+  · exact node195_rule actual_maps_preserved
+  · exact node196_rule actual_maps_preserved
+  · exact node197_rule actual_maps_preserved
+  · exact node198_rule actual_maps_preserved
+  · exact node199_rule actual_maps_preserved
+#print axioms actual_node_rules
+end TanukiT72.InternalRank16

@@ -1,0 +1,63 @@
+{
+  "package": "semisimple_near5_thirteen_mu1_P4H3_point8_active_ranks18",
+  "status": "FROZEN_PRIMARY_AND_PEER_FINITE_ROOT_REPLAY_PASS",
+  "started_utc": "2026-10-16T04:53:29.695643+00:00",
+  "stopped_utc": "2026-10-16T04:53:34.034293+00:00",
+  "elapsed_s": 4.338656,
+  "pins": {
+    "data.json": "dc2b84394b2d4e56773507590fb52806ec11713edb9b4fcfcbdef61a9ff29cf6",
+    "verify.py": "b422074bcf68f5ca16f23d2c51243b9433c66719daf017119fc1e08b67771285",
+    "independent_audit.py": "fd0b756f43fdce84f5c539caa4c5781a64cb5518c3fb59d881d231573622e8c4",
+    "verification.json": "20d866b9e83d433597ec24c92c61fd7aaf046305b48d458a26904d4930538994",
+    "independent_audit.json": "fbeb201be54edaf88b7764b81fbf9e462d351b774ff913467ce5c34c1c30df75"
+  },
+  "primary": {
+    "status": "P4H3_OWN8_ACTIVE_RANKS_TWO_TWO_PASS",
+    "data_sha256": "dc2b84394b2d4e56773507590fb52806ec11713edb9b4fcfcbdef61a9ff29cf6",
+    "source_sha256": "b422074bcf68f5ca16f23d2c51243b9433c66719daf017119fc1e08b67771285",
+    "actual_SEM_centers": 28,
+    "actual_quotient_planes": 196,
+    "actual_W_cube_coefficients": 114688,
+    "actual_plane_coefficients": 3528,
+    "unreduced_nonzero_formal_products": 27,
+    "active_rank_pairs": 16,
+    "forced_radical_ranks": [
+      2,
+      2
+    ],
+    "forced_full_ranks": [
+      6,
+      6
+    ],
+    "own8_negative_claim": false,
+    "formal_pending": true,
+    "seconds": 3.5359655539505184
+  },
+  "independent": {
+    "status": "INDEPENDENT_P4H3_OWN8_ACTIVE_RANKS_TWO_TWO_PASS",
+    "subject_source_sha256": "b422074bcf68f5ca16f23d2c51243b9433c66719daf017119fc1e08b67771285",
+    "subject_data_sha256": "dc2b84394b2d4e56773507590fb52806ec11713edb9b4fcfcbdef61a9ff29cf6",
+    "audit_source_sha256": "fd0b756f43fdce84f5c539caa4c5781a64cb5518c3fb59d881d231573622e8c4",
+    "packed_actual_helper_sha256": "ec94d8c3cb9b88e08b7884952afc59f4225be60d2d211a61a8f6d91d41dfac47",
+    "actual_SEM_centers": 28,
+    "actual_W_cube_coefficients": 114688,
+    "actual_plane_coefficients": 3528,
+    "ordinary_formal_nonzero_products": 27,
+    "abstract_four_product_controls": 1792,
+    "active_rank_pairs": 16,
+    "forced_radical_ranks": [
+      2,
+      2
+    ],
+    "no_subject_or_subject_actual_helper_import": true,
+    "primary_bytes_preserved": true,
+    "seconds": 0.6912654971238226
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "semantic_scope_reviewed_by_this_finite_driver": false,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

@@ -1,0 +1,85 @@
+{
+  "started_utc": "2026-10-15T19:49:58.110898+00:00",
+  "variables": 583,
+  "clauses": 1969,
+  "cnf_sha256": "097192c0a3de3c64609452eb77bd039d95365c2b390136993d5094dd9cdd0059",
+  "proof_storage": "anonymous RAM pipe and transient memfd; no disk proof file",
+  "holder_pid": 988387,
+  "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+  "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "solver_pid": 988393,
+  "checker_pid": 988391,
+  "stopped_utc": "2026-10-15T19:49:58.179593+00:00",
+  "elapsed_s": 0.069,
+  "solver_exit": 10,
+  "checker_exit": 1,
+  "checker_output": "c parsed a formula with 583 variables and 1969 clauses\nc WARNING: Verification incomplete. Last line checked = 2042\nc NOT VERIFIED\nc allocated 1024 13290 5830\nc Added clauses = 2042.  Deleted clauses = 119.  Max live clauses = 1969\nc verification time = 0.02 secs\n",
+  "status": "SAT_ACTUAL_LOCAL192_TENSOR_DIRECTLY_VERIFIED",
+  "profile": 0,
+  "first_list": [
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6
+  ],
+  "global_rank_claim": null,
+  "formal_pending": true,
+  "terms": [
+    [
+      2,
+      143,
+      128
+    ],
+    [
+      2,
+      128,
+      133
+    ],
+    [
+      3,
+      140,
+      128
+    ],
+    [
+      3,
+      128,
+      132
+    ],
+    [
+      4,
+      10,
+      176
+    ],
+    [
+      4,
+      48,
+      10
+    ],
+    [
+      5,
+      16,
+      8
+    ],
+    [
+      5,
+      8,
+      144
+    ],
+    [
+      6,
+      34,
+      2
+    ],
+    [
+      6,
+      2,
+      162
+    ]
+  ]
+}

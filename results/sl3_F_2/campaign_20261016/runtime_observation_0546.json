@@ -1,0 +1,80 @@
+{
+  "status": "LIVE_SEARCH_IDENTITIES_CAPTURE_SIZES_AND_SEALED_PACKET_CURRENT",
+  "observed_utc": "2026-10-16T05:46:13.719149+00:00",
+  "searches": [
+    {
+      "seed": 17,
+      "status": "RUNNING",
+      "epoch": 18,
+      "variables": 1143112,
+      "clauses": 3186367,
+      "cnf_sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+      "observed_utc": "2026-10-16T05:46:01.036512+00:00",
+      "processes": {
+        "controller_pid": {
+          "pid": 2473334,
+          "state": "S",
+          "start_ticks": 191814547
+        },
+        "solver_pid": {
+          "pid": 2473431,
+          "state": "R",
+          "start_ticks": 191814806
+        },
+        "checker_pid": {
+          "pid": 2473430,
+          "state": "S",
+          "start_ticks": 191814806
+        }
+      },
+      "captured_proof": {
+        "fd": 3,
+        "compressed_bytes": 1105194657,
+        "inode": 733828,
+        "device": 1
+      },
+      "duplicate_handles_same_memfd": 2,
+      "compressed_limit_bytes": 17179869184,
+      "terminal_certificate_claim": false
+    },
+    {
+      "seed": 18,
+      "status": "RUNNING",
+      "epoch": 18,
+      "variables": 1143112,
+      "clauses": 3186367,
+      "cnf_sha256": "3308100dad911dfbd65e5a8049ad3f987f1e2d0e8b6d17935bc2ecd38564671e",
+      "observed_utc": "2026-10-16T05:45:59.316102+00:00",
+      "processes": {
+        "controller_pid": {
+          "pid": 2474452,
+          "state": "S",
+          "start_ticks": 191817110
+        },
+        "solver_pid": {
+          "pid": 2474610,
+          "state": "R",
+          "start_ticks": 191817324
+        },
+        "checker_pid": {
+          "pid": 2474609,
+          "state": "S",
+          "start_ticks": 191817324
+        }
+      },
+      "captured_proof": {
+        "fd": 3,
+        "compressed_bytes": 2080693707,
+        "inode": 61158,
+        "device": 1
+      },
+      "duplicate_handles_same_memfd": 2,
+      "compressed_limit_bytes": 17179869184,
+      "terminal_certificate_claim": false
+    }
+  ],
+  "sealed_packet_holder_pid": 2606401,
+  "sealed_packet_hash_matches": true,
+  "production_epoch": 18,
+  "global_rank_claim": null
+}

@@ -1,0 +1,51 @@
+{
+  "status": "VERIFIED_RESIDUAL_LOW_INPUT_CAPS_APPLIED",
+  "tensor": "truncated",
+  "field": 2,
+  "dimension": 7,
+  "output_dimension": 7,
+  "rank": 17,
+  "search_started_utc": "2026-10-12T04:36:58.460552+00:00",
+  "added_utc": "2026-10-12T06:59:16.201156+00:00",
+  "acknowledged_utc": "2026-10-12T06:59:56.717698+00:00",
+  "epoch": 8,
+  "previous_variables": 12352,
+  "previous_clauses": 134403,
+  "variables": 12352,
+  "clauses": 142593,
+  "added_variables": 0,
+  "added_clauses": 8190,
+  "literal_count": 196560,
+  "applied_packet_sha256": "e7fa7bbe1896cd02e86b5f1b4cabf14e0632e3dab84c5dae16767d47f72f8c8a",
+  "mathematical_packet_sha256": "03faaa281e44aab1dada7d2f941f0f51aa241aa1b6403b2952bf123ac78fca84",
+  "epoch_eight_dimacs_sha256": "aef38e675ce5f3bc2436901f5c944c08d635ac6cb64ad878ae06ef7ea9846d12",
+  "constraint_generator": "code/T_7_2/low_input_caps.py",
+  "constraint_generator_sha256": "d2e9be93ec11abb22f7b78edddf02f21c2da58f134d0bf1a3eea2c2924c8acb7",
+  "literal_certificate": "proofs/T_7_2/residual_low_input_caps/packet_literal_certificate.json",
+  "literal_certificate_sha256": "9e085a1e356848e1363813822a439c29a13c7eed229f65796ee107c1992a5e82",
+  "formal_audit": "results/T_7_2/rank17/low_input_formal_verification.json",
+  "formal_audit_sha256": "1f1390bc4a838c9f0b2e7b3424cb144aab79da5b393a6e3efd637319744172ea",
+  "independent_binding": "proofs/T_7_2/residual_low_input_caps/agent4_packet_binding.json",
+  "independent_binding_sha256": "1758cc5baa26076ffb0db4f35b9dfc12d8009032c810ea5e28809c54d3bf1e74",
+  "same_final_formula_equivalence": "TanukiT72.ResidualLowInputCaps.ordinary_bound_iff_low_input_packet",
+  "forbidden_words_per_family": [
+    1,
+    2,
+    3
+  ],
+  "maximum_tail_multiplicity_per_word": 3,
+  "independent_cap_per_input_family": true,
+  "canonical_prefix_equal_counts": [
+    1,
+    0,
+    0
+  ],
+  "actual_full_support_lower_bounds": [
+    13,
+    14,
+    14
+  ],
+  "subset_size": 4,
+  "literals_per_clause": 24,
+  "rank_exclusion_claimed": false
+}

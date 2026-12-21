@@ -1,0 +1,1172 @@
+{
+  "status": "CHECKED",
+  "started_utc": "2026-10-12T04:46:39.754133+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "targets": [
+    "T_7_2/bilateral_socle_normalization/ClauseMeanings.lean"
+  ],
+  "checks": [
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/Quotient.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:46:39.755793+00:00",
+      "checked_utc": "2026-10-12T04:46:44.040915+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "stdout": "'TanukiT72.root_power_seven' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.basis_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.quotient_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.coefficient_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.coefficient_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.genuine_quotient_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Quotient.json",
+      "inputs_before_compilation_sha256": "2e400a3fbfca7b3c5169f4863be29ae12ec4e6ade4d6254f207ae402481fe359",
+      "actual_imports_before_compilation": {},
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/contraction_support/Contraction.lean",
+      "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/contraction_support/Contraction.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/contraction_support/Contraction.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:46:44.051596+00:00",
+      "checked_utc": "2026-10-12T04:46:47.149338+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "stdout": "'TanukiT72.Contraction.swap_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.output_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.output_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.contraction_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.contraction_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.mulVec_is_truncatedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.minor_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/contraction_support/Contraction.json",
+      "inputs_before_compilation_sha256": "f6bc4d3d52d50684ca326a362c108fcbf8ab48829f9166eb30d81a337c52ea36",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+      "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/Masks.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:46:47.156482+00:00",
+      "checked_utc": "2026-10-12T04:47:06.764895+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "stdout": "'TanukiT72.Masks.masks_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Masks.mask_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Masks.chooseMask_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Masks.chooseMask_mask' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Masks.json",
+      "inputs_before_compilation_sha256": "6b0af9956e049ac1aba396fecdd58c8c50c802de13f55f15edcf3b756d5ded3b",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+      "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Unit.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Unit.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:47:06.771866+00:00",
+      "checked_utc": "2026-10-12T04:47:29.660449+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+      "stdout": "'TanukiT72.UnitFirstForm.inverse_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Unit.lean:184:2: warning: Try `simp at he` instead of `simpa using he`\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n'TanukiT72.UnitFirstForm.masks_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.normalization_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.normalize_covector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.normalization_tensor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.transport_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.selected_product_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.normalize_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/Unit.json",
+      "inputs_before_compilation_sha256": "c9992387853a85db17907cf5679b822bc10b5271d1ade4e4541a8b84687dc709",
+      "actual_imports_before_compilation": {
+        "T_7_2.contraction_support.Contraction": {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/contraction_support/Contraction.olean",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64"
+        },
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+      "source_sha256": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/FirstSocle.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:47:29.679229+00:00",
+      "checked_utc": "2026-10-12T04:47:31.944997+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean:38:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean:30:53: warning: This simp argument is unused:\n  mul_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [canonicalFirst, canonicalSecond, canonicalOutput, Fin.cases_zero, Fin.cases_succ, dropTop,\n    \u2193reduceIte, zero_mul, Finset.sum_const_zero, add_zero]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiT72.CanonicalSocle.canonical_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.CanonicalSocle.canonical_conditions' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/FirstSocle.json",
+      "inputs_before_compilation_sha256": "0f25ab511b23c6a461fdb12ae568054ea157e2ad9abbeab6c8ddea88e849cbc3",
+      "actual_imports_before_compilation": {
+        "T_7_2.bilateral_socle_normalization.Unit": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Unit.olean",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9"
+        },
+        "T_7_2.contraction_support.Contraction": {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/contraction_support/Contraction.olean",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64"
+        },
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+      "source_sha256": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Core.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Core.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:47:31.952870+00:00",
+      "checked_utc": "2026-10-12T04:47:52.603343+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Core.lean:77:29: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n'TanukiT72.BilateralSocle.canonical_unit_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.normalize_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.right_conditions' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/Core.json",
+      "inputs_before_compilation_sha256": "1667cc7844a270579b4b5c580d02289dd3c505e6b930a59528eb1258db43d6c5",
+      "actual_imports_before_compilation": {
+        "T_7_2.bilateral_socle_normalization.FirstSocle": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+          "source_sha256": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/FirstSocle.olean",
+          "object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4"
+        },
+        "T_7_2.bilateral_socle_normalization.Unit": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Unit.olean",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9"
+        },
+        "T_7_2.contraction_support.Contraction": {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/contraction_support/Contraction.olean",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64"
+        },
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean",
+      "source_sha256": "51f4c691c61f5ea2fd32d5244fcaad8fbba01d47a878cf8e52dc6719a92029b6",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Cleanup.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Cleanup.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:47:52.618247+00:00",
+      "checked_utc": "2026-10-12T04:47:54.984892+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Cleanup.lean:54:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Cleanup.lean:61:41: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n'TanukiT72.BilateralSocle.clean_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.clean_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.clean_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/Cleanup.json",
+      "inputs_before_compilation_sha256": "bb5a59a98f2a8b8a775454736c4291b06bc4786132d2994a175107d16fc5f004",
+      "actual_imports_before_compilation": {
+        "T_7_2.bilateral_socle_normalization.Core": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+          "source_sha256": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Core.olean",
+          "object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9"
+        },
+        "T_7_2.bilateral_socle_normalization.FirstSocle": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+          "source_sha256": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/FirstSocle.olean",
+          "object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4"
+        },
+        "T_7_2.bilateral_socle_normalization.Unit": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Unit.olean",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9"
+        },
+        "T_7_2.contraction_support.Contraction": {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/contraction_support/Contraction.olean",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64"
+        },
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+      "source_sha256": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/TailSorting.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/TailSorting.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:47:54.988367+00:00",
+      "checked_utc": "2026-10-12T04:47:58.152876+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/TailSorting.lean:46:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead\n/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/TailSorting.lean:48:10: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead\n'TanukiT72.TailSorting.sort_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/TailSorting.json",
+      "inputs_before_compilation_sha256": "2ac142f7c23947442953cc2ccd55a11468845fc79ed8a484a6b2fab7ce5c85a2",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Sorting.lean",
+      "source_sha256": "b60e4cbdb0f436336b70e5a9adc008a6b04c9d6d73bcc6ce46f9aba6435a86cd",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Sorting.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Sorting.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:47:58.168228+00:00",
+      "checked_utc": "2026-10-12T04:48:01.533156+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Sorting.lean:36:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead\n/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Sorting.lean:38:10: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead\n'TanukiT72.BilateralSocleSorting.move_to_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocleSorting.sort_remaining_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/Sorting.json",
+      "inputs_before_compilation_sha256": "a4ebbabc91ff70e4c3047b6634e22beddea955514ffcb07eb685ba417270f09d",
+      "actual_imports_before_compilation": {
+        "T_7_2.bilateral_socle_normalization.TailSorting": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+          "source_sha256": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/TailSorting.olean",
+          "object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833"
+        },
+        "T_7_2.bilateral_socle_normalization.Unit": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Unit.olean",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9"
+        },
+        "T_7_2.contraction_support.Contraction": {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/contraction_support/Contraction.olean",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64"
+        },
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Existence.lean",
+      "source_sha256": "096666a941a154c2d4352e9e59a1c3e8b168a394875ff757fee317a661a4e38b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Existence.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Existence.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:01.546030+00:00",
+      "checked_utc": "2026-10-12T04:48:04.570629+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967",
+      "stdout": "'TanukiT72.BilateralSocle.existence_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/Existence.json",
+      "inputs_before_compilation_sha256": "f1f7d8ae6fbfae86ba9e5ed081fe53af3c8569243c59c9c59ffcd2d29f56150e",
+      "actual_imports_before_compilation": {
+        "T_7_2.bilateral_socle_normalization.Cleanup": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean",
+          "source_sha256": "51f4c691c61f5ea2fd32d5244fcaad8fbba01d47a878cf8e52dc6719a92029b6",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Cleanup.olean",
+          "object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf"
+        },
+        "T_7_2.bilateral_socle_normalization.Core": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+          "source_sha256": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Core.olean",
+          "object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9"
+        },
+        "T_7_2.bilateral_socle_normalization.FirstSocle": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+          "source_sha256": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/FirstSocle.olean",
+          "object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4"
+        },
+        "T_7_2.bilateral_socle_normalization.Sorting": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Sorting.lean",
+          "source_sha256": "b60e4cbdb0f436336b70e5a9adc008a6b04c9d6d73bcc6ce46f9aba6435a86cd",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Sorting.olean",
+          "object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0"
+        },
+        "T_7_2.bilateral_socle_normalization.TailSorting": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+          "source_sha256": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/TailSorting.olean",
+          "object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833"
+        },
+        "T_7_2.bilateral_socle_normalization.Unit": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Unit.olean",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9"
+        },
+        "T_7_2.contraction_support.Contraction": {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/contraction_support/Contraction.olean",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64"
+        },
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+      "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Gates.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/Gates.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:04.572795+00:00",
+      "checked_utc": "2026-10-12T04:48:05.277230+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+      "stdout": "'TanukiT72.and_cnf_exact' does not depend on any axioms\n'TanukiT72.xor_cnf_exact' does not depend on any axioms\n'TanukiT72.triple_product_exact' does not depend on any axioms\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Gates.json",
+      "inputs_before_compilation_sha256": "e45503a7339ee321a06aa26f9b829063f7a66b7fe002aaff11a3b48fd43a69a8",
+      "actual_imports_before_compilation": {},
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Comparator.lean",
+      "source_sha256": "322b70a2cc2e785a0c01136af6a25d3dd5258e099edab9a5467ffc6d03cb65d3",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Comparator.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Comparator.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:05.281945+00:00",
+      "checked_utc": "2026-10-12T04:48:11.837874+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702",
+      "stdout": "'TanukiT72.Comparator.comparator_exact' depends on axioms: [propext]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/Comparator.json",
+      "inputs_before_compilation_sha256": "b059dca493b01fb339bd84e53cb3d38bbfa447caa042c8ce5b1966ae5867a1dc",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Gates": {
+          "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+          "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Gates.olean",
+          "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+      "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Parity.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/Parity.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:11.845441+00:00",
+      "checked_utc": "2026-10-12T04:48:12.641548+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+      "stdout": "'TanukiT72.Parity.chain_length' depends on axioms: [propext]\n'TanukiT72.Parity.final_exact' does not depend on any axioms\n'TanukiT72.Parity.parity_chain_exact' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Parity.json",
+      "inputs_before_compilation_sha256": "dc072870de111f01236cffd2932bbd90e424cb60beb18934592d1f78875374e4",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Gates": {
+          "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+          "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Gates.olean",
+          "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+      "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/BooleanField.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/BooleanField.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:12.648855+00:00",
+      "checked_utc": "2026-10-12T04:48:14.924227+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+      "stdout": "'TanukiT72.BooleanField.value_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BooleanField.encode_value' depends on axioms: [propext, Quot.sound]\n'TanukiT72.BooleanField.xor_is_addition' depends on axioms: [propext, Quot.sound]\n'TanukiT72.BooleanField.and_is_multiplication' depends on axioms: [propext, Quot.sound]\n'TanukiT72.BooleanField.fold_is_sum' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/BooleanField.json",
+      "inputs_before_compilation_sha256": "4bd8db16f44040acc19503dbdc28cbec3d885ec66256760fda6c37f3d035f15b",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Circuit.lean",
+      "source_sha256": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Circuit.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/Circuit.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:14.933299+00:00",
+      "checked_utc": "2026-10-12T04:48:17.587398+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+      "stdout": "'TanukiT72.BooleanCircuit.seventeen_fold_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BooleanCircuit.seventeen_parity_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BooleanCircuit.circuit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BooleanCircuit.circuit_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BooleanCircuit.circuit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BooleanCircuit.field_formula_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Circuit.json",
+      "inputs_before_compilation_sha256": "18c4bd2d2e8c882d24914e2498f90b6fd8257d4c652d47495b1aaf44932ac5eb",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.BooleanField": {
+          "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+          "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/BooleanField.olean",
+          "object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011"
+        },
+        "T_7_2.encoding_semantics.Gates": {
+          "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+          "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Gates.olean",
+          "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392"
+        },
+        "T_7_2.encoding_semantics.Parity": {
+          "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+          "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Parity.olean",
+          "object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/ZeroPadding.lean",
+      "source_sha256": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/ZeroPadding.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/ZeroPadding.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:17.595526+00:00",
+      "checked_utc": "2026-10-12T04:48:20.035600+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+      "stdout": "'TanukiT72.ZeroPadding.append_zero_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.ZeroPadding.extend_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.ZeroPadding.extend_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/ZeroPadding.json",
+      "inputs_before_compilation_sha256": "cda3ff35825c6cd5ff7e9b5127f1a641e7c01a8a101590a46aa69402171d4627",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/LinearForms.lean",
+      "source_sha256": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/LinearForms.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/LinearForms.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:20.043380+00:00",
+      "checked_utc": "2026-10-12T04:48:22.258404+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/LinearForms.lean:16:45: warning: This simp argument is unused:\n  ite_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Finset.sum_apply, Pi.single_apply, mul_ite]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'TanukiT72.LinearForms.functional_as_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/LinearForms.json",
+      "inputs_before_compilation_sha256": "90f02f4deca59a3ee18e8b16f0b2a09e7e8afd6ac2faf7afa83107dff2d4ec2f",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Complete.lean",
+      "source_sha256": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Complete.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/Complete.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:22.268757+00:00",
+      "checked_utc": "2026-10-12T04:48:24.570586+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+      "stdout": "'TanukiT72.BooleanCircuit.ordinary_bound_iff_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BooleanCircuit.ordinary_quotient_bound_iff_circuit' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Complete.json",
+      "inputs_before_compilation_sha256": "408bef5f309d6d8d81638b7958084fb8f58f866606e7c2a8d09f7eef8c9fd9ed",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.BooleanField": {
+          "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+          "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/BooleanField.olean",
+          "object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011"
+        },
+        "T_7_2.encoding_semantics.Circuit": {
+          "source": "lean/T_7_2/encoding_semantics/Circuit.lean",
+          "source_sha256": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Circuit.olean",
+          "object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8"
+        },
+        "T_7_2.encoding_semantics.Gates": {
+          "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+          "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Gates.olean",
+          "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392"
+        },
+        "T_7_2.encoding_semantics.LinearForms": {
+          "source": "lean/T_7_2/encoding_semantics/LinearForms.lean",
+          "source_sha256": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/LinearForms.olean",
+          "object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac"
+        },
+        "T_7_2.encoding_semantics.Parity": {
+          "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+          "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Parity.olean",
+          "object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        },
+        "T_7_2.encoding_semantics.ZeroPadding": {
+          "source": "lean/T_7_2/encoding_semantics/ZeroPadding.lean",
+          "source_sha256": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/ZeroPadding.olean",
+          "object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Packet.lean",
+      "source_sha256": "7e9eead37a160485e07824c743afb9f84dbad1b1176cdea95bd574375f1435a7",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Packet.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Packet.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:24.588474+00:00",
+      "checked_utc": "2026-10-12T04:48:28.020165+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "ea6e1b88f357953df25b380c24a130f3aca441dc6c26aa080bd933ac9e4371bd",
+      "stdout": "'TanukiT72.BilateralSocle.mask_tail_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.existence_masks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.same_final_formula_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.ordinary_bound_iff_normalized_circuit' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/Packet.json",
+      "inputs_before_compilation_sha256": "9c74506c7c50821c57894544042483053896606ab5d4dd77c29838c084c5d349",
+      "actual_imports_before_compilation": {
+        "T_7_2.bilateral_socle_normalization.Cleanup": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean",
+          "source_sha256": "51f4c691c61f5ea2fd32d5244fcaad8fbba01d47a878cf8e52dc6719a92029b6",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Cleanup.olean",
+          "object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf"
+        },
+        "T_7_2.bilateral_socle_normalization.Comparator": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Comparator.lean",
+          "source_sha256": "322b70a2cc2e785a0c01136af6a25d3dd5258e099edab9a5467ffc6d03cb65d3",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Comparator.olean",
+          "object_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702"
+        },
+        "T_7_2.bilateral_socle_normalization.Core": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+          "source_sha256": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Core.olean",
+          "object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9"
+        },
+        "T_7_2.bilateral_socle_normalization.Existence": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Existence.lean",
+          "source_sha256": "096666a941a154c2d4352e9e59a1c3e8b168a394875ff757fee317a661a4e38b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Existence.olean",
+          "object_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967"
+        },
+        "T_7_2.bilateral_socle_normalization.FirstSocle": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+          "source_sha256": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/FirstSocle.olean",
+          "object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4"
+        },
+        "T_7_2.bilateral_socle_normalization.Sorting": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Sorting.lean",
+          "source_sha256": "b60e4cbdb0f436336b70e5a9adc008a6b04c9d6d73bcc6ce46f9aba6435a86cd",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Sorting.olean",
+          "object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0"
+        },
+        "T_7_2.bilateral_socle_normalization.TailSorting": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+          "source_sha256": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/TailSorting.olean",
+          "object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833"
+        },
+        "T_7_2.bilateral_socle_normalization.Unit": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Unit.olean",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9"
+        },
+        "T_7_2.contraction_support.Contraction": {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/contraction_support/Contraction.olean",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64"
+        },
+        "T_7_2.encoding_semantics.BooleanField": {
+          "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+          "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/BooleanField.olean",
+          "object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011"
+        },
+        "T_7_2.encoding_semantics.Circuit": {
+          "source": "lean/T_7_2/encoding_semantics/Circuit.lean",
+          "source_sha256": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Circuit.olean",
+          "object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8"
+        },
+        "T_7_2.encoding_semantics.Complete": {
+          "source": "lean/T_7_2/encoding_semantics/Complete.lean",
+          "source_sha256": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Complete.olean",
+          "object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa"
+        },
+        "T_7_2.encoding_semantics.Gates": {
+          "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+          "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Gates.olean",
+          "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392"
+        },
+        "T_7_2.encoding_semantics.LinearForms": {
+          "source": "lean/T_7_2/encoding_semantics/LinearForms.lean",
+          "source_sha256": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/LinearForms.olean",
+          "object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac"
+        },
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Parity": {
+          "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+          "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Parity.olean",
+          "object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        },
+        "T_7_2.encoding_semantics.ZeroPadding": {
+          "source": "lean/T_7_2/encoding_semantics/ZeroPadding.lean",
+          "source_sha256": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/ZeroPadding.olean",
+          "object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/ClauseMeanings.lean",
+      "source_sha256": "2a73d3308911e2ee1388623d52eaebd20227bc179f88c2802b39d533b29bd166",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/ClauseMeanings.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/ClauseMeanings.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:48:28.035119+00:00",
+      "checked_utc": "2026-10-12T04:48:31.477548+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "46e976e5b23cea87446d951ae797d3e9d9a0a97d0a3af8b7ec9fdff528950e7a",
+      "stdout": "'TanukiT72.BilateralSocle.fixed_bits_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.tail_clause_exact' depends on axioms: [propext]\n'TanukiT72.BilateralSocle.shape_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.BilateralSocle.ordinary_bound_iff_shape_packet' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/bilateral_socle_normalization/ClauseMeanings.json",
+      "inputs_before_compilation_sha256": "0d362f08d31975e52cac770b75e36f668fd52ef143c20f3be41f678561b14077",
+      "actual_imports_before_compilation": {
+        "T_7_2.bilateral_socle_normalization.Cleanup": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean",
+          "source_sha256": "51f4c691c61f5ea2fd32d5244fcaad8fbba01d47a878cf8e52dc6719a92029b6",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Cleanup.olean",
+          "object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf"
+        },
+        "T_7_2.bilateral_socle_normalization.Comparator": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Comparator.lean",
+          "source_sha256": "322b70a2cc2e785a0c01136af6a25d3dd5258e099edab9a5467ffc6d03cb65d3",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Comparator.olean",
+          "object_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702"
+        },
+        "T_7_2.bilateral_socle_normalization.Core": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+          "source_sha256": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Core.olean",
+          "object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9"
+        },
+        "T_7_2.bilateral_socle_normalization.Existence": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Existence.lean",
+          "source_sha256": "096666a941a154c2d4352e9e59a1c3e8b168a394875ff757fee317a661a4e38b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Existence.olean",
+          "object_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967"
+        },
+        "T_7_2.bilateral_socle_normalization.FirstSocle": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+          "source_sha256": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/FirstSocle.olean",
+          "object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4"
+        },
+        "T_7_2.bilateral_socle_normalization.Packet": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Packet.lean",
+          "source_sha256": "7e9eead37a160485e07824c743afb9f84dbad1b1176cdea95bd574375f1435a7",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Packet.olean",
+          "object_sha256": "ea6e1b88f357953df25b380c24a130f3aca441dc6c26aa080bd933ac9e4371bd"
+        },
+        "T_7_2.bilateral_socle_normalization.Sorting": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Sorting.lean",
+          "source_sha256": "b60e4cbdb0f436336b70e5a9adc008a6b04c9d6d73bcc6ce46f9aba6435a86cd",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Sorting.olean",
+          "object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0"
+        },
+        "T_7_2.bilateral_socle_normalization.TailSorting": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+          "source_sha256": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/TailSorting.olean",
+          "object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833"
+        },
+        "T_7_2.bilateral_socle_normalization.Unit": {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/bilateral_socle_normalization/Unit.olean",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9"
+        },
+        "T_7_2.contraction_support.Contraction": {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/contraction_support/Contraction.olean",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64"
+        },
+        "T_7_2.encoding_semantics.BooleanField": {
+          "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+          "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/BooleanField.olean",
+          "object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011"
+        },
+        "T_7_2.encoding_semantics.Circuit": {
+          "source": "lean/T_7_2/encoding_semantics/Circuit.lean",
+          "source_sha256": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Circuit.olean",
+          "object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8"
+        },
+        "T_7_2.encoding_semantics.Complete": {
+          "source": "lean/T_7_2/encoding_semantics/Complete.lean",
+          "source_sha256": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Complete.olean",
+          "object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa"
+        },
+        "T_7_2.encoding_semantics.Gates": {
+          "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+          "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Gates.olean",
+          "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392"
+        },
+        "T_7_2.encoding_semantics.LinearForms": {
+          "source": "lean/T_7_2/encoding_semantics/LinearForms.lean",
+          "source_sha256": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/LinearForms.olean",
+          "object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac"
+        },
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Parity": {
+          "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+          "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Parity.olean",
+          "object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        },
+        "T_7_2.encoding_semantics.ZeroPadding": {
+          "source": "lean/T_7_2/encoding_semantics/ZeroPadding.lean",
+          "source_sha256": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/ZeroPadding.olean",
+          "object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    }
+  ],
+  "reused_compilations": [],
+  "project_import_graph": {
+    "T_7_2/encoding_semantics/Quotient.lean": [],
+    "T_7_2/contraction_support/Contraction.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/encoding_semantics/Masks.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/Unit.lean": [
+      "T_7_2/contraction_support/Contraction.lean",
+      "T_7_2/encoding_semantics/Masks.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/FirstSocle.lean": [
+      "T_7_2/bilateral_socle_normalization/Unit.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/Core.lean": [
+      "T_7_2/bilateral_socle_normalization/FirstSocle.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/Cleanup.lean": [
+      "T_7_2/bilateral_socle_normalization/Core.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/TailSorting.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/Sorting.lean": [
+      "T_7_2/bilateral_socle_normalization/Unit.lean",
+      "T_7_2/bilateral_socle_normalization/TailSorting.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/Existence.lean": [
+      "T_7_2/bilateral_socle_normalization/Cleanup.lean",
+      "T_7_2/bilateral_socle_normalization/Sorting.lean"
+    ],
+    "T_7_2/encoding_semantics/Gates.lean": [],
+    "T_7_2/bilateral_socle_normalization/Comparator.lean": [
+      "T_7_2/encoding_semantics/Gates.lean"
+    ],
+    "T_7_2/encoding_semantics/Parity.lean": [
+      "T_7_2/encoding_semantics/Gates.lean"
+    ],
+    "T_7_2/encoding_semantics/BooleanField.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/encoding_semantics/Circuit.lean": [
+      "T_7_2/encoding_semantics/Parity.lean",
+      "T_7_2/encoding_semantics/BooleanField.lean"
+    ],
+    "T_7_2/encoding_semantics/ZeroPadding.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/encoding_semantics/LinearForms.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/encoding_semantics/Complete.lean": [
+      "T_7_2/encoding_semantics/Circuit.lean",
+      "T_7_2/encoding_semantics/ZeroPadding.lean",
+      "T_7_2/encoding_semantics/LinearForms.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/Packet.lean": [
+      "T_7_2/bilateral_socle_normalization/Existence.lean",
+      "T_7_2/bilateral_socle_normalization/Comparator.lean",
+      "T_7_2/encoding_semantics/Complete.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/ClauseMeanings.lean": [
+      "T_7_2/bilateral_socle_normalization/Packet.lean"
+    ]
+  },
+  "all_project_sources_pinned_before_commands": {
+    "T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "T_7_2/contraction_support/Contraction.lean": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+    "T_7_2/encoding_semantics/Masks.lean": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+    "T_7_2/bilateral_socle_normalization/Unit.lean": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+    "T_7_2/bilateral_socle_normalization/FirstSocle.lean": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+    "T_7_2/bilateral_socle_normalization/Core.lean": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+    "T_7_2/bilateral_socle_normalization/Cleanup.lean": "51f4c691c61f5ea2fd32d5244fcaad8fbba01d47a878cf8e52dc6719a92029b6",
+    "T_7_2/bilateral_socle_normalization/TailSorting.lean": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+    "T_7_2/bilateral_socle_normalization/Sorting.lean": "b60e4cbdb0f436336b70e5a9adc008a6b04c9d6d73bcc6ce46f9aba6435a86cd",
+    "T_7_2/bilateral_socle_normalization/Existence.lean": "096666a941a154c2d4352e9e59a1c3e8b168a394875ff757fee317a661a4e38b",
+    "T_7_2/encoding_semantics/Gates.lean": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+    "T_7_2/bilateral_socle_normalization/Comparator.lean": "322b70a2cc2e785a0c01136af6a25d3dd5258e099edab9a5467ffc6d03cb65d3",
+    "T_7_2/encoding_semantics/Parity.lean": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+    "T_7_2/encoding_semantics/BooleanField.lean": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+    "T_7_2/encoding_semantics/Circuit.lean": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+    "T_7_2/encoding_semantics/ZeroPadding.lean": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+    "T_7_2/encoding_semantics/LinearForms.lean": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+    "T_7_2/encoding_semantics/Complete.lean": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+    "T_7_2/bilateral_socle_normalization/Packet.lean": "7e9eead37a160485e07824c743afb9f84dbad1b1176cdea95bd574375f1435a7",
+    "T_7_2/bilateral_socle_normalization/ClauseMeanings.lean": "2a73d3308911e2ee1388623d52eaebd20227bc179f88c2802b39d533b29bd166"
+  },
+  "scope": "Complete actual project import closure, source pins made before commands, fresh kernel checks or exact accepted source/object reuse, actual imported objects fixed before and rehashed after every new command. Numeric literal emission and solver conclusions remain separate.",
+  "stopped_utc": "2026-10-12T04:48:31.479342+00:00",
+  "project_source_count": 20,
+  "fresh_kernel_checks": 20,
+  "authenticated_reuse_count": 0,
+  "all_project_sources_and_objects_unchanged_at_completion": true
+}

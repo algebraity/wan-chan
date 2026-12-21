@@ -1,0 +1,134 @@
+{
+  "status": "INDEPENDENT_METADATA_ONLY_KEEPER_EIGHT_ORIGINAL_LIVE_INODES_PASS",
+  "observed_utc": "2026-10-16T12:56:11.537944+00:00",
+  "audit_source_sha256": "09d4609b9c6c0bdff3f66d7ee3ca9778eea7c61471b54d524cef716f0281aa32",
+  "keeper_source_sha256": "fbaffab712f440729268f280a2c31d2d5269d9e87005c9d58845a0194bd6f0c1",
+  "unchanged_previously_independently_reviewed_keeper_source": true,
+  "launch_sha256": "eca694a623cbddd6121237480776e339cc3f13d7b2c09dfc94656a180e54b931",
+  "baseline_sha256": "0988c8322dd32b3b05afe8d30ce4adc223dc5a869dd94daeeb642cb9656fec4a",
+  "keeper_process": {
+    "pid": 3946349,
+    "start_ticks": 194724950
+  },
+  "searches": [
+    {
+      "seed": 21,
+      "epoch": 20,
+      "original_processes": {
+        "controller_pid": {
+          "pid": 3940504,
+          "start_ticks": 194714358
+        },
+        "solver_pid": {
+          "pid": 3940559,
+          "start_ticks": 194714587
+        },
+        "checker_pid": {
+          "pid": 3940558,
+          "start_ticks": 194714587
+        }
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "device": 1,
+          "inode": 778340,
+          "bytes_observed": 190495207,
+          "bytes_at_launch": 115744270,
+          "read_only": true,
+          "keeper_position": 0,
+          "same_original_inode": true
+        },
+        "authenticated_axioms": {
+          "device": 1,
+          "inode": 778341,
+          "bytes_observed": 75343287,
+          "bytes_at_launch": 75343287,
+          "read_only": true,
+          "keeper_position": 0,
+          "same_original_inode": true
+        },
+        "solver_log": {
+          "device": 1,
+          "inode": 778342,
+          "bytes_observed": 1805,
+          "bytes_at_launch": 1262,
+          "read_only": true,
+          "keeper_position": 0,
+          "same_original_inode": true
+        },
+        "checker_log": {
+          "device": 1,
+          "inode": 778343,
+          "bytes_observed": 0,
+          "bytes_at_launch": 0,
+          "read_only": true,
+          "keeper_position": 0,
+          "same_original_inode": true
+        }
+      }
+    },
+    {
+      "seed": 22,
+      "epoch": 20,
+      "original_processes": {
+        "controller_pid": {
+          "pid": 3941815,
+          "start_ticks": 194716818
+        },
+        "solver_pid": {
+          "pid": 3941923,
+          "start_ticks": 194717040
+        },
+        "checker_pid": {
+          "pid": 3941922,
+          "start_ticks": 194717040
+        }
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "device": 1,
+          "inode": 755061,
+          "bytes_observed": 113605256,
+          "bytes_at_launch": 34273317,
+          "read_only": true,
+          "keeper_position": 0,
+          "same_original_inode": true
+        },
+        "authenticated_axioms": {
+          "device": 1,
+          "inode": 755062,
+          "bytes_observed": 75343287,
+          "bytes_at_launch": 75343287,
+          "read_only": true,
+          "keeper_position": 0,
+          "same_original_inode": true
+        },
+        "solver_log": {
+          "device": 1,
+          "inode": 755063,
+          "bytes_observed": 1620,
+          "bytes_at_launch": 1113,
+          "read_only": true,
+          "keeper_position": 0,
+          "same_original_inode": true
+        },
+        "checker_log": {
+          "device": 1,
+          "inode": 755064,
+          "bytes_observed": 0,
+          "bytes_at_launch": 0,
+          "read_only": true,
+          "keeper_position": 0,
+          "same_original_inode": true
+        }
+      }
+    }
+  ],
+  "all8_descriptors_read_only_and_at_position0": true,
+  "no_proof_axiom_or_log_body_opened_read_hashed_or_written": true,
+  "no_original_process_commands_signals_restarts_or_releases": true,
+  "release_marker_touched": false,
+  "terminal_proof_validation_performed": false,
+  "global_rank_claim": null,
+  "seconds": 0.00174051895737648
+}

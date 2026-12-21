@@ -1,0 +1,7 @@
+# Both original outside families form full six-column bases
+
+The complete actual original-factor theorem passed from 2026-10-16T06:58:03.090839+00:00 to 2026-10-16T06:58:08.337141+00:00 (5.246323 seconds). In the SEM12 selected point-six branch of an ordinary expression of length at most eighteen, exactly six original outside slots remain and both full opposite outside families are independent. The outside/active full spans have dimensions six/five, their union has dimension seven and their intersection is exactly the actual contraction image of dimension four. The branch also forces length exactly eighteen without invoking the global lower18 bound.
+
+The isolated new-source gate authenticated38 earlier fresh objects, four earlier proof receipts and 109 transitive source pins; all six public axiom sets are exact. Complete actual statements have75 inherited axioms and no new native premise. Original outside middle factors may still be zero or repeated. Physical kernel/transversality and whole SEM12 exclusion remain later work; the global certified interval stays18–19.
+
+See [the receipt](outside_bases_primary_verification.json), [semantics](../../../proofs/sl3_F_2/semisimple_minimal12_outside_active_span18/OUTSIDE_BASES_LEAN_SEMANTICS.md), [source](../../../lean/sl3_F_2/semisimple_minimal12_outside_active_span18/OutsideBases.lean), and [reproducer](../../../code/sl3_F_2/verify_sem12_outside_bases_lean.py). No solver, CNF or production state was changed; variable and clause counts do not apply.

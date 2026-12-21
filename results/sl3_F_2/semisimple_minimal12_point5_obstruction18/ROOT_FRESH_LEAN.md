@@ -1,0 +1,9 @@
+# Fresh root replay of the actual SEM12 point-five proof
+
+The unchanged actual original-factor proof passes a fresh isolated root Lean replay. All 35 scoped sources, including the original SEM12 extraction, were rebuilt; all 30 generated exports were byte-compared. All 51 public axiom gates match their exact expected sets. The final actual theorem has 75 inherited qualified axioms and no new native premise.
+
+The replay started at 2026-10-16 07:24:28.509729 UTC and finished at 07:25:41.399598 UTC, taking 72.889870 seconds. The [machine receipt](root_fresh_actual_lean_0724.json) pins sources, tools, analytic inputs, inherited cached dependency objects, and every fresh object and compiler log. The frozen primary receipt and sources were preserved. This rebuild covers the 35 scoped sources; previously established prerequisite objects remain explicitly pinned dependencies.
+
+The theorem applies to every ordinary full expression of length at most eighteen and every one of the 28 SEM directions, with all original full lifts, zero factors, repeats and all three whole modes. Own point weight five forces at least thirteen original radical-live slots. The proof covers the unknown original outside-factor kernel through all 784 physical avoiding planes and both near-tight opposite orientations.
+
+See the [complete semantic explanation](../../../proofs/sl3_F_2/semisimple_minimal12_point5_obstruction18/LEAN_SEMANTICS.md) and [independent source/artifact review](../../../proofs/sl3_F_2/semisimple_minimal12_point5_obstruction18/INDEPENDENT_LEAN_REVIEW.md). This result excludes the complete SEM12 own-point-five branch. The full SEM12 completion exclusion and a model-level production bridge remain separate; no new packet has been admitted by this replay. The intrinsic one-mode restriction rank remains twelve and the global ordinary rank interval remains 18–19. No extension-field result is asserted.

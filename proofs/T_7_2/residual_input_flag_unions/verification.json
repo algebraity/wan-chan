@@ -1,0 +1,35 @@
+{
+  "status": "ACTUAL_T7_RESIDUAL_INPUT_FLAG_UNIONS_WITNESSES_PASSED",
+  "artifact_sha256": {
+    "proofs/T_7_2/residual_input_flag_unions/proof.md": "924d37fb83904e19f6d1622af4684939e0aeabf1bfad04f68d2cdd0ff1b120d4",
+    "proofs/T_7_2/residual_input_flag_unions/certificate.json": "87bc5cb40c83d561031f28e46f1684e6b2034a888316c7f30a3aa2bafdec3e96",
+    "proofs/T_7_2/residual_input_flag_unions/verify.py": "a50d3fcd085642d5f27de78a8cd2a1efa29c76f7b33e0191b06b12dabe468776",
+    "proofs/T_7_2/normalized_residual_support/certificate.json": "010942b19bcca92155696f50019203fa159c598d0d65846355b85e1c985888c8",
+    "code/T_7_2/input_flag_unions.py": "4c27bc80546eba7e702625dfc6e0bc1a573475dcddb08791456aa3b20413be68"
+  },
+  "actual_input_minor_records": 7,
+  "actual_contraction_entries": 294,
+  "actual_minor_index_entries": 82,
+  "two_order_inverse_entries": 482,
+  "actual_six_bit_words": 64,
+  "actual_dot_product_cases": 448,
+  "pointwise_union_identities": 128,
+  "two_bit_bound_sum": 18,
+  "three_bit_bound_sum": 41,
+  "two_bit_union_support": 9,
+  "three_bit_union_support": 11,
+  "row_union_pattern_checks": 65536,
+  "clauses": 18876,
+  "positive_literals": 270270,
+  "new_variables": 0,
+  "new_gates": 0,
+  "new_flags": 0,
+  "canonical_mathematical_packet_sha256": "936bad54d7a1a2e6c5909aafedf052a84a83e3b14c348b7334bbc3e1027a37c3",
+  "optional_exact_candidate_match": false,
+  "native_verification_only": true,
+  "rank_conclusion_claimed": false,
+  "command": [
+    "python3",
+    "proofs/T_7_2/residual_input_flag_unions/verify.py"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "status": "TERMINAL_TIMEOUTS_AND_ORIGINAL_RAM_EVIDENCE_AUTHENTICATED_PASS",
+  "started_utc": "2026-10-16T08:50:26.348569+00:00",
+  "stopped_utc": "2026-10-16T08:51:43.830247+00:00",
+  "elapsed_s": 77.48169625597075,
+  "keeper_process": {
+    "pid": 3058159,
+    "start_ticks": 192950819
+  },
+  "launch_sha256": "c617d631fad1bf39084999b1c271ac4039cc9d60fad94cad319a0db557f32d14",
+  "baseline_sha256": "d9e73b8b7344fbca5eae8caf088fb17dbed7034f7d130d179e6907581455a228",
+  "manifest_sha256": "df596c0106f6fb96b5abbc0392ea17bf132628a891d4f708a608087a92c0d952",
+  "searches": [
+    {
+      "seed": 17,
+      "terminal_status": "UNKNOWN_TIMEOUT",
+      "started_utc": "2026-10-16T04:48:55.030834+00:00",
+      "stopped_utc": "2026-10-16T08:49:04.686180+00:00",
+      "elapsed_s": 14409.597,
+      "epoch": 20,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "source_status": "results/sl3_F_2/tensor_cnf_tau/rank18_seed17_retained_20261016_0453/status.json",
+      "source_status_sha256": "f353e01158a353a67c40b891236b3f2f3162e7309897d68fdf3c0289cc0893c8",
+      "retained_files": {
+        "compressed_proof": {
+          "path": "/proc/3058159/fd/3",
+          "device": 1,
+          "inode": 733828,
+          "bytes": 4927865511,
+          "sha256": "3fc85612c358764167348706030043c86ead72b504f17480763c47a08f1ab0c0",
+          "prefixed_sha256": "3fc85612c358764167348706030043c86ead72b504f17480763c47a08f1ab0c0"
+        },
+        "authenticated_axioms": {
+          "path": "/proc/3058159/fd/4",
+          "device": 1,
+          "inode": 733829,
+          "bytes": 75343287,
+          "sha256": "cc522e897d2c1a47f51d1c2450864b13420663bbd55be34baf0610a143e53147",
+          "prefixed_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1"
+        },
+        "solver_log": {
+          "path": "/proc/3058159/fd/5",
+          "device": 1,
+          "inode": 733830,
+          "bytes": 69187,
+          "sha256": "932f845d57000b3a1b336226b3d9f852230c0593d406e44e801455e9078ddc31",
+          "prefixed_sha256": "932f845d57000b3a1b336226b3d9f852230c0593d406e44e801455e9078ddc31"
+        },
+        "checker_log": {
+          "path": "/proc/3058159/fd/6",
+          "device": 1,
+          "inode": 733831,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "prefixed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "original_processes_have_exited": true,
+      "completed_unsat_certificate": false,
+      "tensor_decomposition_obtained": false,
+      "global_rank_claim": null
+    },
+    {
+      "seed": 18,
+      "terminal_status": "UNKNOWN_TIMEOUT",
+      "started_utc": "2026-10-16T04:49:20.211627+00:00",
+      "stopped_utc": "2026-10-16T08:49:33.801939+00:00",
+      "elapsed_s": 14413.533,
+      "epoch": 20,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "source_status": "results/sl3_F_2/tensor_cnf_tau/rank18_seed18_retained_20261016_0453/status.json",
+      "source_status_sha256": "06ddce54e4e2b81597206fb61d2414f84935c7fff789d9319445d2d6b215afb4",
+      "retained_files": {
+        "compressed_proof": {
+          "path": "/proc/3058159/fd/7",
+          "device": 1,
+          "inode": 61158,
+          "bytes": 10782259106,
+          "sha256": "53c0ede303057d74d33f73d80e5eca4b5c466f1ee019c71e7158ddc20f277958",
+          "prefixed_sha256": "53c0ede303057d74d33f73d80e5eca4b5c466f1ee019c71e7158ddc20f277958"
+        },
+        "authenticated_axioms": {
+          "path": "/proc/3058159/fd/8",
+          "device": 1,
+          "inode": 61159,
+          "bytes": 75343287,
+          "sha256": "cc522e897d2c1a47f51d1c2450864b13420663bbd55be34baf0610a143e53147",
+          "prefixed_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1"
+        },
+        "solver_log": {
+          "path": "/proc/3058159/fd/9",
+          "device": 1,
+          "inode": 61160,
+          "bytes": 67867,
+          "sha256": "923949cf7ad5ab6951ce331db9b7f7e6e333778f22e6d60607f63ac713631d64",
+          "prefixed_sha256": "923949cf7ad5ab6951ce331db9b7f7e6e333778f22e6d60607f63ac713631d64"
+        },
+        "checker_log": {
+          "path": "/proc/3058159/fd/10",
+          "device": 1,
+          "inode": 61161,
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "prefixed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "original_processes_have_exited": true,
+      "completed_unsat_certificate": false,
+      "tensor_decomposition_obtained": false,
+      "global_rank_claim": null
+    }
+  ],
+  "auditor_sha256": "2bd6940cc06ffcb196d6e943bd84c83df086b20901f2e18753c59903381dc107",
+  "proof_or_CNF_bytes_written_to_disk": false,
+  "decompression_or_LRAT_validation_performed": false,
+  "timeout_does_not_prove_rank18_impossible": true,
+  "release_markers_touched": false,
+  "global_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

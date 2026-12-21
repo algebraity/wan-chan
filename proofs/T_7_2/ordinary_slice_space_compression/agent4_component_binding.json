@@ -1,0 +1,923 @@
+{
+  "status": "INDEPENDENT_T7_SLICE_SPACE_COMPRESSION_ORIGINAL_COMPONENT_BINDING_PASSED",
+  "actual_original_kernel_scopes": {
+    "core": {
+      "audit": "lean/T_7_2/ordinary_slice_space_compression/core_verification.json",
+      "audit_sha256": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_slice_space_compression/Core.lean"
+      ],
+      "recursive_public_project_sources": 3,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 2,
+      "physical_before_manifest_checks": 3,
+      "physical_original_import_pairs": 3,
+      "standard_axiom_reports": 17,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Core.lean",
+          "source_sha256": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+          "object_sha256": "913d2f7cde563825030b7fab510891ba3c588fc168cac9dafbed90c230f2f388",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/core_verification.json",
+          "accepted_producer_audit_sha256": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_6/olean/T_7_2/ordinary_slice_space_compression/Core.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_6/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Core.json",
+          "before_command_manifest_sha256": "40fabc35dc9ee2d8fce95813f072e9173f5b2eadd57857dcdb606c9b71787cf7",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "ec8eed3671c522230bc78784a53825a837cb4f970ae9b66552dab97dac2d7329",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/contraction_support/manifest_fresh_verification.json",
+          "accepted_producer_audit_sha256": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/contraction_manifest_recheck/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/contraction_manifest_recheck/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "0041c735414074b90c8659bcd86a0852e4a5f7db0222ea5771813fbc6ab17320",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean",
+          "source_sha256": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+          "object_sha256": "a4c976eb75ff8cbb59027c4fedf90bd0384e4396505be14edb9c70e273f8b499",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/residual_constant_slice_extraction/extraction_verification.json",
+          "accepted_producer_audit_sha256": "5dc5b368c678bd1c4116c7666ff1a0fcec613cad628cec9e96d95cc1312c31ad",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/constant_2/olean/T_7_2/residual_constant_slice_extraction/Extraction.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/constant_2/olean/_verification_inputs/T_7_2/residual_constant_slice_extraction/Extraction.json",
+          "before_command_manifest_sha256": "fcba0abc48c1886843493c6288ae231c52a0ac7357e80e9c32abd9306cffa140",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "a2a6a1e2625eb65af6d6840359c05891b2becd12f7e0b450d5484ab39248a47b",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "criteria": {
+      "audit": "lean/T_7_2/ordinary_slice_space_compression/criteria_verification.json",
+      "audit_sha256": "a0429ddf92ae02bd0ea0408220b212a1a60e6838de65a4cd7968919e74fd65cd",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_slice_space_compression/Criteria.lean"
+      ],
+      "recursive_public_project_sources": 4,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 3,
+      "physical_before_manifest_checks": 4,
+      "physical_original_import_pairs": 6,
+      "standard_axiom_reports": 20,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Criteria.lean",
+          "source_sha256": "8a1de706371849b66cd356bf89b8fbed63e38d342f7d1a9916d72cef54a0bab1",
+          "object_sha256": "ab91699940324382647c2dec9a4077433556942bb9c2ad0123606f3ace71d9ee",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/criteria_verification.json",
+          "accepted_producer_audit_sha256": "a0429ddf92ae02bd0ea0408220b212a1a60e6838de65a4cd7968919e74fd65cd",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_9/olean/T_7_2/ordinary_slice_space_compression/Criteria.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 3,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_9/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Criteria.json",
+          "before_command_manifest_sha256": "84a998feea196dc952f2f726246069cc28c042c7327340e37d410e8496b212af",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "cf7b03fd45ab500bea8902d752061e6bc0c7eb945a0a64556ed71e99b2083822",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/contraction_support/manifest_fresh_verification.json",
+          "accepted_producer_audit_sha256": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/contraction_manifest_recheck/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/contraction_manifest_recheck/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "0041c735414074b90c8659bcd86a0852e4a5f7db0222ea5771813fbc6ab17320",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean",
+          "source_sha256": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+          "object_sha256": "a4c976eb75ff8cbb59027c4fedf90bd0384e4396505be14edb9c70e273f8b499",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/residual_constant_slice_extraction/extraction_verification.json",
+          "accepted_producer_audit_sha256": "5dc5b368c678bd1c4116c7666ff1a0fcec613cad628cec9e96d95cc1312c31ad",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/constant_2/olean/T_7_2/residual_constant_slice_extraction/Extraction.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/constant_2/olean/_verification_inputs/T_7_2/residual_constant_slice_extraction/Extraction.json",
+          "before_command_manifest_sha256": "fcba0abc48c1886843493c6288ae231c52a0ac7357e80e9c32abd9306cffa140",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "a2a6a1e2625eb65af6d6840359c05891b2becd12f7e0b450d5484ab39248a47b",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Core.lean",
+          "source_sha256": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+          "object_sha256": "913d2f7cde563825030b7fab510891ba3c588fc168cac9dafbed90c230f2f388",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/core_verification.json",
+          "accepted_producer_audit_sha256": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_6/olean/T_7_2/ordinary_slice_space_compression/Core.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_6/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Core.json",
+          "before_command_manifest_sha256": "40fabc35dc9ee2d8fce95813f072e9173f5b2eadd57857dcdb606c9b71787cf7",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "ec8eed3671c522230bc78784a53825a837cb4f970ae9b66552dab97dac2d7329",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "supports": {
+      "audit": "lean/T_7_2/ordinary_slice_space_compression/supports_verification.json",
+      "audit_sha256": "9c9b85970dc78f285e91c0dbde6f8124a2b25bae25bf2165743c2dff3101bd25",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_slice_space_compression/Supports.lean"
+      ],
+      "recursive_public_project_sources": 5,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 4,
+      "physical_before_manifest_checks": 5,
+      "physical_original_import_pairs": 10,
+      "standard_axiom_reports": 24,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Supports.lean",
+          "source_sha256": "c84968642b06678e0aef81baef65e94880006fe24d45090c4d9ed8a4654dae15",
+          "object_sha256": "7093dccf78cd9a964aba4d3dab1a6fa3b82653ac1fc1710c0b9d80623555d2c7",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/supports_verification.json",
+          "accepted_producer_audit_sha256": "9c9b85970dc78f285e91c0dbde6f8124a2b25bae25bf2165743c2dff3101bd25",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_10/olean/T_7_2/ordinary_slice_space_compression/Supports.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 4,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_10/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Supports.json",
+          "before_command_manifest_sha256": "b5865d751be58a761157a347a008da023a8a7ce4602371e42c51f4ce9ad6f5cc",
+          "actual_original_imported_source_object_pairs": 4,
+          "actual_original_import_tuples_sha256": "0e89e4b9fe708bde130d9cb3dc3ba2bc6f29091a0df5c4943f071bccc7ffec16",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/contraction_support/manifest_fresh_verification.json",
+          "accepted_producer_audit_sha256": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/contraction_manifest_recheck/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/contraction_manifest_recheck/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "0041c735414074b90c8659bcd86a0852e4a5f7db0222ea5771813fbc6ab17320",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean",
+          "source_sha256": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+          "object_sha256": "a4c976eb75ff8cbb59027c4fedf90bd0384e4396505be14edb9c70e273f8b499",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/residual_constant_slice_extraction/extraction_verification.json",
+          "accepted_producer_audit_sha256": "5dc5b368c678bd1c4116c7666ff1a0fcec613cad628cec9e96d95cc1312c31ad",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/constant_2/olean/T_7_2/residual_constant_slice_extraction/Extraction.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/constant_2/olean/_verification_inputs/T_7_2/residual_constant_slice_extraction/Extraction.json",
+          "before_command_manifest_sha256": "fcba0abc48c1886843493c6288ae231c52a0ac7357e80e9c32abd9306cffa140",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "a2a6a1e2625eb65af6d6840359c05891b2becd12f7e0b450d5484ab39248a47b",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Core.lean",
+          "source_sha256": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+          "object_sha256": "913d2f7cde563825030b7fab510891ba3c588fc168cac9dafbed90c230f2f388",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/core_verification.json",
+          "accepted_producer_audit_sha256": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_6/olean/T_7_2/ordinary_slice_space_compression/Core.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_6/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Core.json",
+          "before_command_manifest_sha256": "40fabc35dc9ee2d8fce95813f072e9173f5b2eadd57857dcdb606c9b71787cf7",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "ec8eed3671c522230bc78784a53825a837cb4f970ae9b66552dab97dac2d7329",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Criteria.lean",
+          "source_sha256": "8a1de706371849b66cd356bf89b8fbed63e38d342f7d1a9916d72cef54a0bab1",
+          "object_sha256": "ab91699940324382647c2dec9a4077433556942bb9c2ad0123606f3ace71d9ee",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/criteria_verification.json",
+          "accepted_producer_audit_sha256": "a0429ddf92ae02bd0ea0408220b212a1a60e6838de65a4cd7968919e74fd65cd",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_9/olean/T_7_2/ordinary_slice_space_compression/Criteria.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 3,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_9/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Criteria.json",
+          "before_command_manifest_sha256": "84a998feea196dc952f2f726246069cc28c042c7327340e37d410e8496b212af",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "cf7b03fd45ab500bea8902d752061e6bc0c7eb945a0a64556ed71e99b2083822",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "enumeration": {
+      "audit": "lean/T_7_2/ordinary_slice_space_compression/enumeration_verification.json",
+      "audit_sha256": "3115be8ee424d17deb7a4e4515bffe690c16acfb9954b4cd94abdd07c0c16eef",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_slice_space_compression/Enumeration.lean"
+      ],
+      "recursive_public_project_sources": 4,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 3,
+      "physical_before_manifest_checks": 4,
+      "physical_original_import_pairs": 6,
+      "standard_axiom_reports": 23,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Enumeration.lean",
+          "source_sha256": "b4c44f8cda9039e1fd9d68503337dbf323b5c7ca3068bda70f2c9411f57077dd",
+          "object_sha256": "fae956de3d11f1fe00f12c2454c3c113b61638bece58fbbf52585996d348f62e",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/enumeration_verification.json",
+          "accepted_producer_audit_sha256": "3115be8ee424d17deb7a4e4515bffe690c16acfb9954b4cd94abdd07c0c16eef",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_16/olean/T_7_2/ordinary_slice_space_compression/Enumeration.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_16/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Enumeration.json",
+          "before_command_manifest_sha256": "2ebf666e71134b580d00b5a20120e8fc302ffdbab67886602cd64d24ede74966",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "5e3440efccd6b031c99182b52f36428a203c7231ba39e65205b5aa8c7add8144",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/contraction_support/manifest_fresh_verification.json",
+          "accepted_producer_audit_sha256": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/contraction_manifest_recheck/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/contraction_manifest_recheck/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "0041c735414074b90c8659bcd86a0852e4a5f7db0222ea5771813fbc6ab17320",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean",
+          "source_sha256": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+          "object_sha256": "a4c976eb75ff8cbb59027c4fedf90bd0384e4396505be14edb9c70e273f8b499",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/residual_constant_slice_extraction/extraction_verification.json",
+          "accepted_producer_audit_sha256": "5dc5b368c678bd1c4116c7666ff1a0fcec613cad628cec9e96d95cc1312c31ad",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/constant_2/olean/T_7_2/residual_constant_slice_extraction/Extraction.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/constant_2/olean/_verification_inputs/T_7_2/residual_constant_slice_extraction/Extraction.json",
+          "before_command_manifest_sha256": "fcba0abc48c1886843493c6288ae231c52a0ac7357e80e9c32abd9306cffa140",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "a2a6a1e2625eb65af6d6840359c05891b2becd12f7e0b450d5484ab39248a47b",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Core.lean",
+          "source_sha256": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+          "object_sha256": "913d2f7cde563825030b7fab510891ba3c588fc168cac9dafbed90c230f2f388",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/core_verification.json",
+          "accepted_producer_audit_sha256": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_6/olean/T_7_2/ordinary_slice_space_compression/Core.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_6/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Core.json",
+          "before_command_manifest_sha256": "40fabc35dc9ee2d8fce95813f072e9173f5b2eadd57857dcdb606c9b71787cf7",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "ec8eed3671c522230bc78784a53825a837cb4f970ae9b66552dab97dac2d7329",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "slots": {
+      "audit": "lean/T_7_2/ordinary_slice_space_compression/slots_verification.json",
+      "audit_sha256": "5cee64750817f88e649fc4ec952c8258572e8ca11dfcc73c9e8fe5a387aa3f9f",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_slice_space_compression/Slots.lean"
+      ],
+      "recursive_public_project_sources": 5,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 4,
+      "physical_before_manifest_checks": 5,
+      "physical_original_import_pairs": 10,
+      "standard_axiom_reports": 28,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Slots.lean",
+          "source_sha256": "c6da7a8ca17bd670fb052316839773a6311d4d74adb4f56659eb1e166a911a7f",
+          "object_sha256": "d92d65505c1d49aefef11149a98d06aef0f014c19b56e62adb30372dc4d5ac09",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/slots_verification.json",
+          "accepted_producer_audit_sha256": "5cee64750817f88e649fc4ec952c8258572e8ca11dfcc73c9e8fe5a387aa3f9f",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_13/olean/T_7_2/ordinary_slice_space_compression/Slots.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 8,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_13/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Slots.json",
+          "before_command_manifest_sha256": "ae74bb9644768b41db97d5b22f4ce96d09c539bb42c9075688544d45ffc9d9db",
+          "actual_original_imported_source_object_pairs": 4,
+          "actual_original_import_tuples_sha256": "082201d2cc1d0c6d3b0e211cda0ac00c3594173ec50cdb6a7b5d97b8b4842c25",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/contraction_support/manifest_fresh_verification.json",
+          "accepted_producer_audit_sha256": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/contraction_manifest_recheck/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/contraction_manifest_recheck/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "0041c735414074b90c8659bcd86a0852e4a5f7db0222ea5771813fbc6ab17320",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean",
+          "source_sha256": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+          "object_sha256": "a4c976eb75ff8cbb59027c4fedf90bd0384e4396505be14edb9c70e273f8b499",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/residual_constant_slice_extraction/extraction_verification.json",
+          "accepted_producer_audit_sha256": "5dc5b368c678bd1c4116c7666ff1a0fcec613cad628cec9e96d95cc1312c31ad",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/constant_2/olean/T_7_2/residual_constant_slice_extraction/Extraction.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/constant_2/olean/_verification_inputs/T_7_2/residual_constant_slice_extraction/Extraction.json",
+          "before_command_manifest_sha256": "fcba0abc48c1886843493c6288ae231c52a0ac7357e80e9c32abd9306cffa140",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "a2a6a1e2625eb65af6d6840359c05891b2becd12f7e0b450d5484ab39248a47b",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Core.lean",
+          "source_sha256": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+          "object_sha256": "913d2f7cde563825030b7fab510891ba3c588fc168cac9dafbed90c230f2f388",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/core_verification.json",
+          "accepted_producer_audit_sha256": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_6/olean/T_7_2/ordinary_slice_space_compression/Core.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_6/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Core.json",
+          "before_command_manifest_sha256": "40fabc35dc9ee2d8fce95813f072e9173f5b2eadd57857dcdb606c9b71787cf7",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "ec8eed3671c522230bc78784a53825a837cb4f970ae9b66552dab97dac2d7329",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Criteria.lean",
+          "source_sha256": "8a1de706371849b66cd356bf89b8fbed63e38d342f7d1a9916d72cef54a0bab1",
+          "object_sha256": "ab91699940324382647c2dec9a4077433556942bb9c2ad0123606f3ace71d9ee",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/criteria_verification.json",
+          "accepted_producer_audit_sha256": "a0429ddf92ae02bd0ea0408220b212a1a60e6838de65a4cd7968919e74fd65cd",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_9/olean/T_7_2/ordinary_slice_space_compression/Criteria.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 3,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_9/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Criteria.json",
+          "before_command_manifest_sha256": "84a998feea196dc952f2f726246069cc28c042c7327340e37d410e8496b212af",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "cf7b03fd45ab500bea8902d752061e6bc0c7eb945a0a64556ed71e99b2083822",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "replacement": {
+      "audit": "lean/T_7_2/ordinary_slice_space_compression/replacement_verification.json",
+      "audit_sha256": "9988724b0c5117809ad4d55126f74518214db0eff362674e211d9073812687fd",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_slice_space_compression/Replacement.lean"
+      ],
+      "recursive_public_project_sources": 4,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 3,
+      "physical_before_manifest_checks": 4,
+      "physical_original_import_pairs": 6,
+      "standard_axiom_reports": 20,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Replacement.lean",
+          "source_sha256": "411c46b059cd986b331aeacef09ea68a6ecec85bf3d69d509c172e35f3b629e7",
+          "object_sha256": "5f91a24e25157ef9b57d2895a4b29b54f5b66ca8d692563f6513e65ab89675c8",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/replacement_verification.json",
+          "accepted_producer_audit_sha256": "9988724b0c5117809ad4d55126f74518214db0eff362674e211d9073812687fd",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_14/olean/T_7_2/ordinary_slice_space_compression/Replacement.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 3,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_14/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Replacement.json",
+          "before_command_manifest_sha256": "0345ea5cf6b7d8044e955b98d9c12f95c40f74adc186c8446c31d2d02d52931b",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "b9f6452bad66fa43f69bb8cb28dae7ef9d128ce21487f75ec0ac00fe501215ce",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/contraction_support/manifest_fresh_verification.json",
+          "accepted_producer_audit_sha256": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/contraction_manifest_recheck/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/contraction_manifest_recheck/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "0041c735414074b90c8659bcd86a0852e4a5f7db0222ea5771813fbc6ab17320",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean",
+          "source_sha256": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+          "object_sha256": "a4c976eb75ff8cbb59027c4fedf90bd0384e4396505be14edb9c70e273f8b499",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/residual_constant_slice_extraction/extraction_verification.json",
+          "accepted_producer_audit_sha256": "5dc5b368c678bd1c4116c7666ff1a0fcec613cad628cec9e96d95cc1312c31ad",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/constant_2/olean/T_7_2/residual_constant_slice_extraction/Extraction.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/constant_2/olean/_verification_inputs/T_7_2/residual_constant_slice_extraction/Extraction.json",
+          "before_command_manifest_sha256": "fcba0abc48c1886843493c6288ae231c52a0ac7357e80e9c32abd9306cffa140",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "a2a6a1e2625eb65af6d6840359c05891b2becd12f7e0b450d5484ab39248a47b",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Core.lean",
+          "source_sha256": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+          "object_sha256": "913d2f7cde563825030b7fab510891ba3c588fc168cac9dafbed90c230f2f388",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/core_verification.json",
+          "accepted_producer_audit_sha256": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_6/olean/T_7_2/ordinary_slice_space_compression/Core.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_6/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Core.json",
+          "before_command_manifest_sha256": "40fabc35dc9ee2d8fce95813f072e9173f5b2eadd57857dcdb606c9b71787cf7",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "ec8eed3671c522230bc78784a53825a837cb4f970ae9b66552dab97dac2d7329",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "complete": {
+      "audit": "lean/T_7_2/ordinary_slice_space_compression/complete_verification.json",
+      "audit_sha256": "df142a13990dd691fd3392db1461a3b5251ce1c54de1aa08bac24e620885b07d",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_slice_space_compression/Complete.lean"
+      ],
+      "recursive_public_project_sources": 9,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 8,
+      "physical_before_manifest_checks": 9,
+      "physical_original_import_pairs": 28,
+      "standard_axiom_reports": 58,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Complete.lean",
+          "source_sha256": "a0f2c323899748d128aca7f8acec38a18df2bc8ba979acbdeaa061352031a0ca",
+          "object_sha256": "2f20e9d942190dc910f9bdb7143f9cdac0211acf85b4d6d9b35383ff5e82a329",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/complete_verification.json",
+          "accepted_producer_audit_sha256": "df142a13990dd691fd3392db1461a3b5251ce1c54de1aa08bac24e620885b07d",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_17/olean/T_7_2/ordinary_slice_space_compression/Complete.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 17,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_17/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Complete.json",
+          "before_command_manifest_sha256": "e238a781b81f3bf671ce3400240cfba5e3962e4a3b4947d5873efd3c34be3b48",
+          "actual_original_imported_source_object_pairs": 8,
+          "actual_original_import_tuples_sha256": "e569e989b1465c8168bf9f4a980eb5513d796fe1e9a24171535cca770f16b291",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/contraction_support/manifest_fresh_verification.json",
+          "accepted_producer_audit_sha256": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/contraction_manifest_recheck/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/contraction_manifest_recheck/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "0041c735414074b90c8659bcd86a0852e4a5f7db0222ea5771813fbc6ab17320",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean",
+          "source_sha256": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+          "object_sha256": "a4c976eb75ff8cbb59027c4fedf90bd0384e4396505be14edb9c70e273f8b499",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/residual_constant_slice_extraction/extraction_verification.json",
+          "accepted_producer_audit_sha256": "5dc5b368c678bd1c4116c7666ff1a0fcec613cad628cec9e96d95cc1312c31ad",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/constant_2/olean/T_7_2/residual_constant_slice_extraction/Extraction.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 5,
+          "before_command_manifest": ".work/agent3/T_7_2/constant_2/olean/_verification_inputs/T_7_2/residual_constant_slice_extraction/Extraction.json",
+          "before_command_manifest_sha256": "fcba0abc48c1886843493c6288ae231c52a0ac7357e80e9c32abd9306cffa140",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "a2a6a1e2625eb65af6d6840359c05891b2becd12f7e0b450d5484ab39248a47b",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Core.lean",
+          "source_sha256": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+          "object_sha256": "913d2f7cde563825030b7fab510891ba3c588fc168cac9dafbed90c230f2f388",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/core_verification.json",
+          "accepted_producer_audit_sha256": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_6/olean/T_7_2/ordinary_slice_space_compression/Core.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_6/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Core.json",
+          "before_command_manifest_sha256": "40fabc35dc9ee2d8fce95813f072e9173f5b2eadd57857dcdb606c9b71787cf7",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "ec8eed3671c522230bc78784a53825a837cb4f970ae9b66552dab97dac2d7329",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Criteria.lean",
+          "source_sha256": "8a1de706371849b66cd356bf89b8fbed63e38d342f7d1a9916d72cef54a0bab1",
+          "object_sha256": "ab91699940324382647c2dec9a4077433556942bb9c2ad0123606f3ace71d9ee",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/criteria_verification.json",
+          "accepted_producer_audit_sha256": "a0429ddf92ae02bd0ea0408220b212a1a60e6838de65a4cd7968919e74fd65cd",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_9/olean/T_7_2/ordinary_slice_space_compression/Criteria.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 3,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_9/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Criteria.json",
+          "before_command_manifest_sha256": "84a998feea196dc952f2f726246069cc28c042c7327340e37d410e8496b212af",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "cf7b03fd45ab500bea8902d752061e6bc0c7eb945a0a64556ed71e99b2083822",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Supports.lean",
+          "source_sha256": "c84968642b06678e0aef81baef65e94880006fe24d45090c4d9ed8a4654dae15",
+          "object_sha256": "7093dccf78cd9a964aba4d3dab1a6fa3b82653ac1fc1710c0b9d80623555d2c7",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/supports_verification.json",
+          "accepted_producer_audit_sha256": "9c9b85970dc78f285e91c0dbde6f8124a2b25bae25bf2165743c2dff3101bd25",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_10/olean/T_7_2/ordinary_slice_space_compression/Supports.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 4,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_10/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Supports.json",
+          "before_command_manifest_sha256": "b5865d751be58a761157a347a008da023a8a7ce4602371e42c51f4ce9ad6f5cc",
+          "actual_original_imported_source_object_pairs": 4,
+          "actual_original_import_tuples_sha256": "0e89e4b9fe708bde130d9cb3dc3ba2bc6f29091a0df5c4943f071bccc7ffec16",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Enumeration.lean",
+          "source_sha256": "b4c44f8cda9039e1fd9d68503337dbf323b5c7ca3068bda70f2c9411f57077dd",
+          "object_sha256": "fae956de3d11f1fe00f12c2454c3c113b61638bece58fbbf52585996d348f62e",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/enumeration_verification.json",
+          "accepted_producer_audit_sha256": "3115be8ee424d17deb7a4e4515bffe690c16acfb9954b4cd94abdd07c0c16eef",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_16/olean/T_7_2/ordinary_slice_space_compression/Enumeration.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_16/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Enumeration.json",
+          "before_command_manifest_sha256": "2ebf666e71134b580d00b5a20120e8fc302ffdbab67886602cd64d24ede74966",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "5e3440efccd6b031c99182b52f36428a203c7231ba39e65205b5aa8c7add8144",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Slots.lean",
+          "source_sha256": "c6da7a8ca17bd670fb052316839773a6311d4d74adb4f56659eb1e166a911a7f",
+          "object_sha256": "d92d65505c1d49aefef11149a98d06aef0f014c19b56e62adb30372dc4d5ac09",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/slots_verification.json",
+          "accepted_producer_audit_sha256": "5cee64750817f88e649fc4ec952c8258572e8ca11dfcc73c9e8fe5a387aa3f9f",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_13/olean/T_7_2/ordinary_slice_space_compression/Slots.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 8,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_13/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Slots.json",
+          "before_command_manifest_sha256": "ae74bb9644768b41db97d5b22f4ce96d09c539bb42c9075688544d45ffc9d9db",
+          "actual_original_imported_source_object_pairs": 4,
+          "actual_original_import_tuples_sha256": "082201d2cc1d0c6d3b0e211cda0ac00c3594173ec50cdb6a7b5d97b8b4842c25",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Replacement.lean",
+          "source_sha256": "411c46b059cd986b331aeacef09ea68a6ecec85bf3d69d509c172e35f3b629e7",
+          "object_sha256": "5f91a24e25157ef9b57d2895a4b29b54f5b66ca8d692563f6513e65ab89675c8",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_slice_space_compression/replacement_verification.json",
+          "accepted_producer_audit_sha256": "9988724b0c5117809ad4d55126f74518214db0eff362674e211d9073812687fd",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/compression_14/olean/T_7_2/ordinary_slice_space_compression/Replacement.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 3,
+          "before_command_manifest": ".work/agent3/T_7_2/compression_14/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Replacement.json",
+          "before_command_manifest_sha256": "0345ea5cf6b7d8044e955b98d9c12f95c40f74adc186c8446c31d2d02d52931b",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "b9f6452bad66fa43f69bb8cb28dae7ef9d128ce21487f75ec0ac00fe501215ce",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    }
+  },
+  "frozen_small_dimension_native_corroboration_replayed": {
+    "status": "EXHAUSTIVE_SMALL_TENSOR_NATIVE_CHECK_PASSED",
+    "scope": "All 256 actual binary 2x2x2 coefficient arrays, all three selected factors, and both exact criteria, against shortest sums of all 27 rank-one tensors.",
+    "binary_tensors": 256,
+    "axis_criterion_comparisons": 1536,
+    "actual_rank_one_extension_spaces": 5697,
+    "complete_reconstructions_checked": 6051,
+    "generic_lean_verification_claim": false,
+    "improved_T7_rank_claim": false,
+    "bindings": [
+      {
+        "file": "proof.md",
+        "sha256": "2e7b87616476a7ac1f04d256bdac094a204372eae1037cacfdf2797372a29bc9"
+      },
+      {
+        "file": "verify.py",
+        "sha256": "408122ddbe0f1015139a9fc560ce31580ccfa9c9df4e7ca7ed29658989618830"
+      }
+    ]
+  },
+  "complete_ordinary_dimension_and_dimension_plus_one_equivalences_closed": true,
+  "all_natural_witness_lengths_zero_and_repeated_independent_factors_allowed": true,
+  "outside_dyad_original_factor_support_enumeration_complete": true,
+  "binary_row_test_and_all_little_endian_basis_words_complete": true,
+  "all_three_slot_common_permutations_preserve_exact_whole_formula": true,
+  "actual_whole_subformula_and_genuine_quotient_replacement_closed": true,
+  "additional_fresh_Root_gate_authenticated": false,
+  "concrete_improved_full_T7_witness_rank_or_search_conclusion_claim": false,
+  "compiler_construction_search_solver_or_production_replay_started": false,
+  "artifact_sha256": {
+    "lean/T_7_2/contraction_support/manifest_fresh_verification.json": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+    "lean/T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "lean/T_7_2/ordinary_slice_space_compression/Complete.lean": "a0f2c323899748d128aca7f8acec38a18df2bc8ba979acbdeaa061352031a0ca",
+    "lean/T_7_2/ordinary_slice_space_compression/Core.lean": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+    "lean/T_7_2/ordinary_slice_space_compression/Criteria.lean": "8a1de706371849b66cd356bf89b8fbed63e38d342f7d1a9916d72cef54a0bab1",
+    "lean/T_7_2/ordinary_slice_space_compression/Enumeration.lean": "b4c44f8cda9039e1fd9d68503337dbf323b5c7ca3068bda70f2c9411f57077dd",
+    "lean/T_7_2/ordinary_slice_space_compression/Replacement.lean": "411c46b059cd986b331aeacef09ea68a6ecec85bf3d69d509c172e35f3b629e7",
+    "lean/T_7_2/ordinary_slice_space_compression/Slots.lean": "c6da7a8ca17bd670fb052316839773a6311d4d74adb4f56659eb1e166a911a7f",
+    "lean/T_7_2/ordinary_slice_space_compression/Supports.lean": "c84968642b06678e0aef81baef65e94880006fe24d45090c4d9ed8a4654dae15",
+    "lean/T_7_2/ordinary_slice_space_compression/complete_verification.json": "df142a13990dd691fd3392db1461a3b5251ce1c54de1aa08bac24e620885b07d",
+    "lean/T_7_2/ordinary_slice_space_compression/core_verification.json": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+    "lean/T_7_2/ordinary_slice_space_compression/criteria_verification.json": "a0429ddf92ae02bd0ea0408220b212a1a60e6838de65a4cd7968919e74fd65cd",
+    "lean/T_7_2/ordinary_slice_space_compression/enumeration_verification.json": "3115be8ee424d17deb7a4e4515bffe690c16acfb9954b4cd94abdd07c0c16eef",
+    "lean/T_7_2/ordinary_slice_space_compression/replacement_verification.json": "9988724b0c5117809ad4d55126f74518214db0eff362674e211d9073812687fd",
+    "lean/T_7_2/ordinary_slice_space_compression/reproduce.md": "2fb9d41683dee92533968c5713ff06b007ef918a2cc733c30e7ecd6e10e0a165",
+    "lean/T_7_2/ordinary_slice_space_compression/semantics.md": "24a12cffafb999a194b77e1d3a85393be6d61cd14e2e165721e05ab0c61f52f6",
+    "lean/T_7_2/ordinary_slice_space_compression/slots_verification.json": "5cee64750817f88e649fc4ec952c8258572e8ca11dfcc73c9e8fe5a387aa3f9f",
+    "lean/T_7_2/ordinary_slice_space_compression/supports_verification.json": "9c9b85970dc78f285e91c0dbde6f8124a2b25bae25bf2165743c2dff3101bd25",
+    "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+    "lean/T_7_2/residual_constant_slice_extraction/extraction_verification.json": "5dc5b368c678bd1c4116c7666ff1a0fcec613cad628cec9e96d95cc1312c31ad",
+    "proofs/T_7_2/ordinary_slice_space_compression/agent4_component_review.md": "1320d1422c662991b52a9b6695be521f7076214b2484f9f0e76a7eb4808dbad5",
+    "proofs/T_7_2/ordinary_slice_space_compression/native_verification.json": "2dcdb38d1017bb07009214d4dcce2fd323b3848bddce54da4c56af783d79ad86",
+    "proofs/T_7_2/ordinary_slice_space_compression/proof.md": "2e7b87616476a7ac1f04d256bdac094a204372eae1037cacfdf2797372a29bc9",
+    "proofs/T_7_2/ordinary_slice_space_compression/verify.py": "408122ddbe0f1015139a9fc560ce31580ccfa9c9df4e7ca7ed29658989618830",
+    "proofs/T_7_2/ordinary_slice_space_compression/verify_component_bindings.py": "202554fb251659b2a9cf1988b020b87f18ad3819a982c32e4b7b144d750c922e",
+    "proofs/T_7_2/residual_projection_support/verify_component_bindings.py": "33765f227606a0c51be7013262f66673b07cd684582e8be1a1177bb09e6d323d"
+  }
+}

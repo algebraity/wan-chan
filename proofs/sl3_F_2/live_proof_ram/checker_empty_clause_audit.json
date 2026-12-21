@@ -1,0 +1,125 @@
+{
+  "status": "COUNTEREXAMPLE_CONFIRMED",
+  "started_utc": "2026-10-14T18:56:17.037835+00:00",
+  "stopped_utc": "2026-10-14T18:56:17.637977+00:00",
+  "generator_sha256": "56456d925e3bf9942a54d379cdf7ed2a44684e15f8c1b80b72c10c9052bb03a4",
+  "lrat_checker_source_sha256": "bf07c2ac96b9035da1ebcc578cb95e956a2b795629d613154cdb307f8a8f4a95",
+  "existing_lrat_checker_binary_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "independently_rebuilt_lrat_checker_binary_sha256": "6d9d1a567cb20c1ecebe981d152e39e9becb5aef2da0b4d23dcb2a47d9b1534b",
+  "strict_checker_source_sha256": "d678d47bb77cb4cbff880812bf9f857ccbf32a8289e9222bcb2280cd4a449866",
+  "strict_checker_binary_sha256": "e88b9066d3b8fbf3104f0ca66f26f0b5545109b261126948079f17e7195e35a4",
+  "satisfiable_formula_variables": 3,
+  "satisfiable_formula_clauses": [
+    [
+      1,
+      2
+    ],
+    [
+      -1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "exhaustive_assignments_checked": 8,
+  "satisfying_models": [
+    [
+      -1,
+      2,
+      3
+    ]
+  ],
+  "invalid_empty_derivation_cases": [
+    {
+      "case": "provided_five_line_counterexample",
+      "lrat_bytes": 48,
+      "lrat_sha256": "5d73c58e63b1c3d4b55fe000b3362aeb6980d53c1aadef2ec3183b2a874077a9",
+      "existing_lrat_check": {
+        "returncode": 0,
+        "stdout": "c expecting proof in stdin\nc parsed a formula with 3 variables and 4 clauses\nc WARNING hint already satisfied in lemma with index 7\nc VERIFIED\nc allocated 1024 18 30\nc Added clauses = 7.  Deleted clauses = 2.  Max live clauses = 5\nc verification time = 0.01 secs\n",
+        "stderr": ""
+      },
+      "source_rebuilt_lrat_check": {
+        "returncode": 0,
+        "stdout": "c expecting proof in stdin\nc parsed a formula with 3 variables and 4 clauses\nc WARNING hint already satisfied in lemma with index 7\nc VERIFIED\nc allocated 1024 18 30\nc Added clauses = 7.  Deleted clauses = 2.  Max live clauses = 5\nc verification time = 0.01 secs\n",
+        "stderr": ""
+      },
+      "strict_live_check": {
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "c REJECTED: RUP failed\n"
+      }
+    },
+    {
+      "case": "empty_clause_no_hints",
+      "lrat_bytes": 6,
+      "lrat_sha256": "0e812af589288e73166a2069b4b30aa7e3620d30611a67ad839bda48292428bb",
+      "existing_lrat_check": {
+        "returncode": 0,
+        "stdout": "c expecting proof in stdin\nc parsed a formula with 3 variables and 4 clauses\nc VERIFIED\nc allocated 1024 18 30\nc Added clauses = 5.  Deleted clauses = 0.  Max live clauses = 5\nc verification time = 0.01 secs\n",
+        "stderr": ""
+      },
+      "source_rebuilt_lrat_check": {
+        "returncode": 0,
+        "stdout": "c expecting proof in stdin\nc parsed a formula with 3 variables and 4 clauses\nc VERIFIED\nc allocated 1024 18 30\nc Added clauses = 5.  Deleted clauses = 0.  Max live clauses = 5\nc verification time = 0.00 secs\n",
+        "stderr": ""
+      },
+      "strict_live_check": {
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "c REJECTED: RUP failed\n"
+      }
+    },
+    {
+      "case": "empty_clause_consistent_unit_hints",
+      "lrat_bytes": 12,
+      "lrat_sha256": "de64653c849e48bacabba8defdd461a0b011a80b4abde84ef61abc68b500a90f",
+      "existing_lrat_check": {
+        "returncode": 0,
+        "stdout": "c expecting proof in stdin\nc parsed a formula with 3 variables and 4 clauses\nc VERIFIED\nc allocated 1024 18 30\nc Added clauses = 5.  Deleted clauses = 0.  Max live clauses = 5\nc verification time = 0.01 secs\n",
+        "stderr": ""
+      },
+      "source_rebuilt_lrat_check": {
+        "returncode": 0,
+        "stdout": "c expecting proof in stdin\nc parsed a formula with 3 variables and 4 clauses\nc VERIFIED\nc allocated 1024 18 30\nc Added clauses = 5.  Deleted clauses = 0.  Max live clauses = 5\nc verification time = 0.01 secs\n",
+        "stderr": ""
+      },
+      "strict_live_check": {
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "c REJECTED: RUP failed\n"
+      }
+    }
+  ],
+  "valid_prefix_strict_control": {
+    "returncode": 0,
+    "stdout": "c CHECKED_SAT_STREAM original=4 derived=2 deleted=2 live=4\n",
+    "stderr": ""
+  },
+  "valid_unsat_legacy_controls": [
+    {
+      "returncode": 0,
+      "stdout": "c expecting proof in stdin\nc parsed a formula with 1 variables and 2 clauses\nc VERIFIED\nc allocated 1024 9 10\nc Added clauses = 3.  Deleted clauses = 0.  Max live clauses = 3\nc verification time = 0.01 secs\n",
+      "stderr": ""
+    },
+    {
+      "returncode": 0,
+      "stdout": "c expecting proof in stdin\nc parsed a formula with 1 variables and 2 clauses\nc VERIFIED\nc allocated 1024 9 10\nc Added clauses = 3.  Deleted clauses = 0.  Max live clauses = 3\nc verification time = 0.01 secs\n",
+      "stderr": ""
+    }
+  ],
+  "valid_unsat_strict_control": {
+    "returncode": 0,
+    "stdout": "c VERIFIED original=2 derived=1 deleted=0 live=3\n",
+    "stderr": ""
+  },
+  "all_formula_and_proof_bytes_anonymous_RAM_only": true,
+  "solver_calls": 0,
+  "frozen_checker_sources_modified": false,
+  "independent_Lean_certificate_validity_not_inferred": true,
+  "global_tensor_bound_changed": false,
+  "seconds": 0.601453
+}

@@ -1,0 +1,11 @@
+# Complete original coupled witness retained
+
+`CompleteLayout.lean` strengthens the original canonical raw-case extraction with the original support facts required by the non-polynomial certificate families. The previously frozen raw selected-factor/256-coefficient cover remains unchanged and sound.
+
+The source begins with the same actual decomposition of length at most18, exact ordered representative profiles and full middle annihilation outside the original twelve-slot embedding. It obtains the same two separate coupled source choices directly from the existing actual coupled theorem, and kernel-identifies their physical points with the literal query catalogue. Every first/third full selected domain membership and nonzero factor, all256 original coefficients, and both exact original remainder full five-space spans are retained.
+
+In addition, every original first factor outside the first remainder—including all original active and outside slots—annihilates the first coupled physical point. The third family separately annihilates its own coupled physical point. Both original active families retain an actual positive restriction witness on the canonical radical. These facts are inherited from the original coupled theorem rather than inferred from a quotient lift or from the selected-factor coefficient equations.
+
+This stronger interface supplies original support containment for common-point certificates and positive active-line witnesses for forced-zero certificates. Neither those certificates nor any new contradiction is claimed here. It preserves every full lift, repetition, original outside slot and the separate coupling of the two outer families.
+
+The isolated fresh-source gate passes24.080714 seconds (2026-10-16 11:07:42–11:08:06 UTC), with two exact public gates: the literal physical-point alignment uses propext; complete original extraction uses exactly STD3 and the two old E12/H1 restriction-rank premises. No new native premise, old pencil/FLAG dependency, solver call or production change is introduced. All original frozen source/input/receipt/object/log bytes are preserved. Whole SEM12 point-six closure, pair symmetry and certificate coverage remain separate; no intrinsic13/global19/extension-field claim is made.

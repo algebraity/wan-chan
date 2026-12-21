@@ -1,0 +1,9 @@
+# Actual no-FLAG-five and full-decomposition live fourteen
+
+The kernel-compiled public theorems are `Sl3Rank.Sl3.FlagNoFive.all_weights_ne_five` and `Sl3Rank.Sl3.FlagNoFive.all_radical_lives_ge_fourteen` in `Main.lean`. For any ordinary binary actual decomposition `D` of length `r <= 18`, and every `x` in the actual twenty-one-element FLAG list, they give all three point weights different from five and all three radical live counts at least fourteen.
+
+`Cases.lean` instantiates every representative in the existing actual sixty-four-to-ten completion cover. All original terms and full factor coordinates remain in each completion record. `FlagTransport.lean` uses actual conjugations and exact live-count transport; the existing support argument forces length eighteen if radical live thirteen existed. `Main.lean` composes the old ordinary restriction floor thirteen, near-five opposite support bound and mode permutations.
+
+The primary composition and four explicit complete-premise aliases passed on 2026-10-15 at 22:14:36 UTC. Exact trust is 74 inherited qualified axioms, a subset of the admitted 127: standard three, seventy existing pencil certificates, and the inherited FLAG lower-thirteen native-checked LRAT certificate. No new native premise is used. `actual_verification.json` pins 9,372 formal sources, five inputs and nine leaf receipts. The matching mathematical `LEAN_ACTUAL_COMPOSITION.md` explains the semantics. `code/sl3_F_2/verify_flag_no5_actual_lean.py` freshly compiles the three composition modules over the pinned leaf dependency objects and rehashes all pins before and after.
+
+Independent parent replay and production admission are separate. The genuine ordinary local FLAG restriction rank remains thirteen; this live bound constrains full decompositions. The global certified tensor-rank interval remains 18–19.

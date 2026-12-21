@@ -1,0 +1,60 @@
+{
+  "status": "FULL_ORIGINAL_P3H4_OUTSIDE_C_AND_H_MIDDLE_COORDINATE_CONVERSE_FORMULAS_LEAN_PASS",
+  "started_utc": "2026-10-16T06:11:36.709906+00:00",
+  "stopped_utc": "2026-10-16T06:11:39.790175+00:00",
+  "elapsed_seconds": 3.080276843858883,
+  "source": "lean/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P3H4_full_form18/FullCoordinates.lean",
+  "rebuilt_olean_sha256": "9fd5e1b30569a664ad512b34e75fec62bb31b95ba72204b899b0b7e1035d747e",
+  "compile_log_sha256": "a5073494954ebc4a3389c9e965db0a642c2c112f8d84115d2610f0af28b6fe88",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P3H4_full_form18/FullCoordinates.lean": "11922a74defa6a60530bcee63170d8f12e2d7ee72b46073ac66e3f5d789fbf80",
+    "lean/Sl3Rank/Complement.lean": "d62cf972f85bd38f401706dff83146592bed5baf296f71da0694fc03b3461fa8",
+    "lean/Sl3Rank/SliceRadical.lean": "ee743f7979ffcd5f920a1aa07380ace524b07cce9385f3e7091108d24b82c829",
+    "lean/Sl3Rank/Restrict.lean": "9100e5517db45112b48feefdb0f1747c21e6b848fa9d5a15e4f2e1b7fb693fdd",
+    "lean/Sl3Rank/Tensor.lean": "5e5c336a3826b50429c91af006c7cd2c115d4df985ff87e3feabe85bf857799c",
+    "lean/Sl3Rank/Basic.lean": "d704d04858566f85129f91be4dc6178f43f919126432401946a8d3e614e89e65"
+  },
+  "reproducer_source_hashes": {
+    "code/sl3_F_2/verify_sem_P3H4_full_coordinates_lean.py": "ee9ce89a7b7d823e30f48468f313066276628a2e7e2126bfdd571221d7aa041a",
+    "code/sl3_F_2/verify_cartan_graph_lean.py": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c"
+  },
+  "reviewed_input_hashes": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P3H4_full_form18/data.json": "39a9936c0f60e4fb1ddcc35f55a418925639d75add7e78c9940f30891c5b4dd8",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P3H4_full_form18/verify.py": "b5e254097d9e78604437b44103f068f4fd5efe0b7de59da14d57340ad5df9e5a"
+  },
+  "inherited_cached_dependency_olean_hashes": {
+    "lean/.lake/build/lib/lean/Sl3Rank/Complement.olean": "bfeafee6f22525c5e7c9fc6be48283ba6d889ae56f7cb542d714c32b05ea31d7",
+    "lean/.lake/build/lib/lean/Sl3Rank/SliceRadical.olean": "9f3500f5b15ceee014a1bf1fe58785f10a087b8636665621d1f4f9b9f748bb19",
+    "lean/.lake/build/lib/lean/Sl3Rank/Restrict.olean": "e3243ee95e4df36c6d9b2a82f5f55a6fd6935b9af378ff0f36b95c629376f310",
+    "lean/.lake/build/lib/lean/Sl3Rank/Tensor.olean": "acc074f9a9f78b812abe417503b3d3db337875c84b9309337dabe7554a326b05",
+    "lean/.lake/build/lib/lean/Sl3Rank/Basic.olean": "caa76dddef23c609b9a37dd23a68a77ad6121764fd1d67378cf1a61cfa6fb687"
+  },
+  "exact_public_axiom_gates": {
+    "Sl3Rank.Sl3.SemP3H4Coordinates.original_outside_C_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sl3.SemP3H4Coordinates.original_H_middle_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_native_premises": 0,
+  "complete_full_outside_C_common_lift_formula_derived": true,
+  "complete_full_H_middle_two_free_lift_formula_derived": true,
+  "ordinary_full_matrix_equations_used": true,
+  "projected_or_Boolean_square_reduction_used": false,
+  "original_frame_and_physical_dual_input_extraction_formalized": false,
+  "full_H_plane_image_and_multiplicity_classification_formalized": false,
+  "all_full_P3H4_normal_forms_covered": false,
+  "production_changed": false,
+  "extension_field_formalization": false,
+  "global_rank_claim": null
+}

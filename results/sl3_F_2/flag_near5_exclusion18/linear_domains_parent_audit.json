@@ -1,0 +1,42 @@
+{
+  "status": "FINITE_LINEAR_DOMAIN_COMPLETENESS_FRESH_ROOT_STANDARD3_PASS",
+  "observed_utc": "2026-10-15T16:31:15.557964+00:00",
+  "full_premise_alias_and_span_semantics_read_and_reviewed": true,
+  "metadata_sha256": "299e289933cafb2c80769d035551079661ae0c0b9fd6d92259141256f8699057",
+  "replay": {
+    "status": "FRESH_SOURCE_FINITE_LINEAR_DOMAIN_COMPLETENESS_REPLAY_PASS",
+    "started_utc": "2026-10-15T16:28:23.351365+00:00",
+    "stopped_utc": "2026-10-15T16:28:27.554807+00:00",
+    "elapsed_seconds": 4.203474502079189,
+    "new_sources_compiled": 1,
+    "source_hashes_checked": 8,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "records": [
+      {
+        "source": "lean/sl3_F_2/flag_near5_exclusion18/LinearDomains.lean",
+        "elapsed_seconds": 2.2023087861016393,
+        "returncode": 0
+      },
+      {
+        "source": ".work/root_flag_linear_domains_replay/PublicAlias.lean",
+        "elapsed_seconds": 2.0006419690325856,
+        "returncode": 0
+      }
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "new_native_premises": 0,
+  "actual_domain_instantiation_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

@@ -1,0 +1,38 @@
+{
+  "observed_utc": "2026-10-15T13:31:10.877424+00:00",
+  "status": "BOTH_PRIOR_SEARCHES_ACTUALLY_TERMINAL_ALL_ORIGINAL_PROCESSES_ABSENT",
+  "searches": [
+    {
+      "seed": 9,
+      "status": "UNKNOWN_TIMEOUT",
+      "started_utc": "2026-10-14T21:08:47.724471+00:00",
+      "stopped_utc": "2026-10-15T01:09:02.516291+00:00",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed9_retained_20261014/status.json",
+      "status_sha256": "767c75ed062c28ffa2e80134855eab5aeca4c962506760726bd93f22aafc02ee",
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      },
+      "capture_errors": null,
+      "global_rank_claim": null
+    },
+    {
+      "seed": 10,
+      "status": "RAM_PROOF_CAPTURE_FAILED",
+      "started_utc": "2026-10-14T21:09:20.867297+00:00",
+      "stopped_utc": "2026-10-14T23:33:05.553642+00:00",
+      "status_file": "results/sl3_F_2/tensor_cnf_tau/rank18_seed10_retained_20261014/status.json",
+      "status_sha256": "ec717bfc354d1af19283328a3fe1d813b86d1b8d8da362185040384528c39639",
+      "processes_alive": {
+        "controller_pid": false,
+        "solver_pid": false,
+        "checker_pid": false
+      },
+      "capture_errors": [
+        "RuntimeError('compressed RAM proof limit exceeded')"
+      ],
+      "global_rank_claim": null
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "source_data_sha256": "062354aa526ca70e8ae7879bcc75f22f917a7ffa2b4597174b107679710cac57",
+  "independent_verifier_sha256": "26d3ce72238fbbff93041305c7a7677df8972fe8c531c9e796dcb755e921c4c3",
+  "construction": "direct 3x3 centralizers and trace tensor",
+  "directions": 255,
+  "shared_radicals": 190,
+  "shared_types": {
+    "(4, 13)": 21,
+    "(2, 8)": 133,
+    "(2, 9)": 8,
+    "(4, 12)": 28
+  },
+  "controls": [
+    {
+      "path": "data/D19_F2.json",
+      "tensor_cells": 512,
+      "pair_conditions": 765
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "tensor_cells": 512,
+      "pair_conditions": 765
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "tensor_cells": 512,
+      "pair_conditions": 765
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "tensor_cells": 512,
+      "pair_conditions": 765
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "tensor_cells": 512,
+      "pair_conditions": 765
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "tensor_cells": 512,
+      "pair_conditions": 765
+    }
+  ],
+  "control_tensor_cells": 3072,
+  "control_pair_conditions": 4590,
+  "scope": "arbitrary-field symmetric tensor; r<rho+2d; actual r<=19",
+  "tight_trigger_required": false,
+  "original_nonzero_minimality_required": false,
+  "global_rank_bound_changed": false,
+  "formal_composition_pending": true,
+  "seconds": 0.910009
+}

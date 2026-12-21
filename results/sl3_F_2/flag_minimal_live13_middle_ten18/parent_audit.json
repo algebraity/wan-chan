@@ -1,0 +1,97 @@
+{
+  "status": "MINIMAL_FLAG_LIVE13_UPPER10_AND_COMPOSED_EXACT10_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-14T22:12:58.838533+00:00",
+  "pins": {
+    "data.json": "ef958372f5c7c78f8abb2e3ee78687cf3d4da003c669570087acd60b621a21c9",
+    "verify.py": "7ab057ac7b50fea029ade78fc1ea932c9d854659485ae51b357b3aad25326d8a",
+    "independent_audit.py": "f00a3f1af235cb9be32f893f176a7c3686ce2bc226adebd7c8dddd51f7193d09"
+  },
+  "global_rank_claim": null,
+  "production_admitted": false,
+  "formal_status": "PENDING",
+  "semantic_full_hand_proof_reviewed": true,
+  "primary": {
+    "elapsed_s": 0.1752271382138133,
+    "result": {
+      "status": "FLAG_MINIMAL13_MIDDLE_EXACT10_REGULAR_PAIR88_PASS",
+      "data_sha256": "ef958372f5c7c78f8abb2e3ee78687cf3d4da003c669570087acd60b621a21c9",
+      "source_sha256": "7ab057ac7b50fea029ade78fc1ea932c9d854659485ae51b357b3aad25326d8a",
+      "actual_FLAG_regular_pair_geometries": 21,
+      "direct_actual_contraction_entries": 4032,
+      "near_rank_factor_cases": 3,
+      "noREG6_scalar_cases": 4,
+      "noREG7_support_gap": [
+        6,
+        7
+      ],
+      "final_middle_regular_triple": [
+        10,
+        8,
+        8
+      ],
+      "selected_plane_covector_multiplicities": [
+        0,
+        5,
+        3,
+        5
+      ],
+      "new_upper10_requires_reviewed_middle_ge10": false,
+      "exact10_composes_reviewed_middle_ge10": true,
+      "direct_local_strict_REG_support_cases": 12,
+      "uses_middle_le12_or_four_pencil_enumeration": false,
+      "solver_calls": 0,
+      "formal_pending": true,
+      "global_rank19_claim": false,
+      "seconds": 0.12882514903321862
+    }
+  },
+  "independent": {
+    "elapsed_s": 0.7625521989539266,
+    "result": {
+      "status": "INDEPENDENT_DIRECT_UPPER10_AND_EXACT10_REG88_PASS",
+      "data_sha256": "ef958372f5c7c78f8abb2e3ee78687cf3d4da003c669570087acd60b621a21c9",
+      "primary_source_sha256": "7ab057ac7b50fea029ade78fc1ea932c9d854659485ae51b357b3aad25326d8a",
+      "audit_sha256": "f00a3f1af235cb9be32f893f176a7c3686ce2bc226adebd7c8dddd51f7193d09",
+      "actual_FLAG_geometries": 21,
+      "actual_contraction_entries": 4032,
+      "direct_REG_strict_support_cases": 12,
+      "complete_commonline_cases": 4,
+      "upper10_uses_R9_or_old_lower10": false,
+      "upper10_uses_four_pencil_or_code_enumeration": false,
+      "upper10_uses_global_strict_theorem": false,
+      "exact10_uses_reviewed_lower10": true,
+      "final_triple": [
+        10,
+        8,
+        8
+      ],
+      "selected_plane_counts": [
+        0,
+        5,
+        3,
+        5
+      ],
+      "solver_calls": 0,
+      "formal_pending": true,
+      "global_rank19_claim": false,
+      "seconds": 0.7256062480155379
+    }
+  },
+  "stopped_utc": "2026-10-14T22:12:59.776858+00:00",
+  "elapsed_s": 0.9383397840429097,
+  "new_universal_upper10_uses_lower10": false,
+  "new_universal_upper10_uses_global_strict_theorem": false,
+  "new_universal_upper10_uses_R9_classifier": false,
+  "new_universal_upper10_uses_four_pencil_counts": false,
+  "exact10_separately_composes_reviewed_lower10": true,
+  "selected_REG_pair_when_k_at_least8_lower_bound": [
+    8,
+    8
+  ],
+  "composed_exact_profile": [
+    10,
+    8,
+    8
+  ],
+  "solver_calls": 0
+}

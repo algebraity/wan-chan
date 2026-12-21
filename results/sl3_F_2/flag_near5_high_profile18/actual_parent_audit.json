@@ -1,0 +1,58 @@
+{
+  "status": "ACTUAL_ALL_FLAG_TWO_FIVES_LOWER_AND_EXACT_TEN_FRESH_SOURCE_EXACT4_PARENT_PASS",
+  "started_utc": "2026-10-15T13:44:39.643577+00:00",
+  "stopped_utc": "2026-10-15T13:44:45.338216+00:00",
+  "elapsed_s": 5.694651,
+  "formal_verification_sha256": "21f42ffc1fc84aa762fb55c98f9fd110497a849cc6ee35002f7a4f4b996da6a1",
+  "fresh_replay": {
+    "status": "FRESH_SOURCE_ACTUAL_FLAG_EXACT_MIDDLE_TEN_REPLAY_PASS",
+    "started_utc": "2026-10-15T13:44:39.722679+00:00",
+    "stopped_utc": "2026-10-15T13:44:45.326706+00:00",
+    "elapsed_seconds": 5.604026715038344,
+    "new_sources_compiled": 1,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 1,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "records": [
+      {
+        "source": "lean/sl3_F_2/flag_near5_high_profile18/Main.lean",
+        "elapsed_seconds": 2.8788171419873834,
+        "returncode": 0
+      },
+      {
+        "source": ".work/root_flag_exact10_actual_replay/PublicAlias.lean",
+        "elapsed_seconds": 2.7249841860029846,
+        "returncode": 0
+      }
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "fresh_replay_sha256": "fab787235ac533ee88dd2ccbcd3ebc78ba5751b6386a896d9ec5423ba74112a6",
+  "parent_auditor_sha256": "f87fdb46066682e1cee44f8c6de8f0582e3e08c389d782424663907c231c3f32",
+  "all21_FLAG_inputs": true,
+  "actual_ordinary_length_at_most18": true,
+  "all_three_mode_lower10": true,
+  "zero_and_repeated_terms_allowed": true,
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+    "propext"
+  ],
+  "new_native_premises": 0,
+  "final_noFLAG5_Lean_pending": true,
+  "full_CNF_bridge_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

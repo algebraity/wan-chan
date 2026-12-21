@@ -1,0 +1,61 @@
+{
+  "status": "INDEPENDENT_CONDITIONAL_COUNT_CAPS_AND_COMPLETE_BOUNDED_INPUT_COVER_LEAN_REVIEW_PASS",
+  "audit_source_sha256": "d35808b3c556f659600ce7f14bd09ff1864c225b45e9ebedf839769e099c786a",
+  "subject_reviews": [
+    {
+      "receipt": "bounds_verification.json",
+      "receipt_sha256": "d67b6032a7bea817638c20398cc98bc9cf735d58149b4b14daf188bde510b15a",
+      "exact_axiom_gates": 2,
+      "fresh_sources": 1
+    },
+    {
+      "receipt": "composition_verification.json",
+      "receipt_sha256": "5246c4caa9398de35e7e94e91bef101b0fc13588610697a3e13c22707e638e78",
+      "exact_axiom_gates": 5,
+      "fresh_sources": 1
+    }
+  ],
+  "authenticated_unique_file_pins": 21,
+  "exact_public_axiom_gates": 7,
+  "new_native_premises": 0,
+  "conditional_total_equations": 2,
+  "explicit_pencil_inequalities": 35,
+  "additional_explicit_point_floors": 15,
+  "exact_integer_cap_vector": [
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+  ],
+  "helpers_using_only_totals_and_pencils": 15,
+  "unbounded_two_total_natural_tuples_independently_checked": 1585584,
+  "finite_pencil_only_calibration_valid_tuples": 853,
+  "multiplicity_caps_derived_without_assuming_them": true,
+  "odd_bounded_tuple_count": 483,
+  "even_bounded_tuple_count": 131,
+  "complete_conditional_candidate_pairs": 63273,
+  "all_candidate_pair_reconstructions_checked": true,
+  "generic_enumerator_completeness_reviewed": true,
+  "closed_Lean_size_gate_has_no_axioms": true,
+  "no_LP_or_solver_or_numerical_oracle_imported": true,
+  "actual_decomposition_to_count_premises_proved": false,
+  "actual_count853_or268_cover_proved": false,
+  "actual_selected_profile_normalization_proved": false,
+  "actual_whole_SEM12_point6_exclusion_proved": false,
+  "no_duplicate_Lean_build": true,
+  "all_frozen_bytes_preserved": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "seconds": 1.741153578972444
+}

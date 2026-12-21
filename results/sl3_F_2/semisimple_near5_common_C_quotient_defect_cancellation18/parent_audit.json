@@ -1,0 +1,49 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T14:19:53.802655+00:00",
+  "stopped_utc": "2026-10-16T14:20:00.933240+00:00",
+  "elapsed_s": 7.130585557082668,
+  "frozen_pins": {
+    "verify.py": "d5082b9dde9e7178f2ac5c97a85ef3f91e1bad56c05a8ebd410aa853f1c1c110",
+    "data.json": "70419de8959917c3e944f7caa64df7048ca14579fc55a2896c21c5149b0969b6",
+    "README.md": "39512a984a8ff43cbee0bb356c59deb5e7a8e556b28408e5000dc3eab77c9cfc",
+    "verification.json": "4f3cc9337a84a7e8becb2674942b4c0ece02e3f92485ae24d7b72d2c9451721e",
+    "independent_audit.py": "d2f819f06e29dc40c37d4601f2f712b226c059539bc1c62ca943af0175bedd3e",
+    "independent_audit.json": "bcc6697a8be72b4ae3d5dae709c1460977eef17d166b68d95c180722cdf2df1b",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_REVIEW.md": "9f49e8d3bea63438fb518f459982b125d3355f6ecc8982febaa35ae1e3842e9c"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "GENERIC_FULL_C_QUOTIENT_DEFECT_AND211_ACTUAL_S3_CANCELLATIONS_PASS",
+      "elapsed_s": 2.5942172778304666,
+      "semantic_receipt_match": true
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "INDEPENDENT_GENERIC_FULL_C_QUOTIENT_DEFECT_AND211_ACTUAL_ORIGINAL_CANCELLATIONS_PASS",
+      "elapsed_s": 4.515959539916366,
+      "semantic_receipt_match": true
+    }
+  ],
+  "full_primary_and_separate_mathematical_source_helper_review": true,
+  "historical_receipt_bytes_preserved": true,
+  "actual_S3_domains": 11811,
+  "complete_lower_J_domains": 309,
+  "complete_J6_rank_lower_covers": 246,
+  "complete_J4_rank_lower_covers": 1,
+  "actual_cancellation_contexts": 211,
+  "remaining_lower_J_contexts": 98,
+  "provided_pair_independence_assumed": false,
+  "all_hidden_full_C_quotient_lifts_retained": true,
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

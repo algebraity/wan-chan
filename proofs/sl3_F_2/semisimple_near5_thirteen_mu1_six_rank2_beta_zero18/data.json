@@ -1,0 +1,8687 @@
+{
+  "scope": "SEM13 near-five mu1 point-six P3/H3 with beta(x)=0 forces selected B(x)=10 and both active opposite W-ranks3; beta(x)=1 and this weight10 branch remain open.",
+  "source_sha256": "480bfa087a63b46e0b7404259780e5d3383d943820fc6d00b0d6aef4cf5a998c",
+  "immutable_dependencies": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_nonzero_relation_refinements18/data.json": "849d51bd0d340850e8a3424f32ce26584c448018f248af87f22b5d184a8c5861",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_nonzero_relation_refinements18/verify.py": "6b63e2261aaf0c04f87b8a291a85e5f3895de40603702bc48411ccc603ea8317",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_small_support18/data.json": "e4fddf21e71f38719601e2906dec467624ba6d908bd8c25902f5538668d8160c",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_small_support18/verify.py": "baec63b5f498c328e509b35940f75537366ce588ff19524b6b9b5ff852fcebbb",
+    "proofs/sl3_F_2/alt3_two_plane_block_rank3/data.json": "8ef94433ba27b32ab8ef4ab2a7027c3f737161ef402f051e545b389068d1a48b",
+    "proofs/sl3_F_2/alt3_two_plane_block_rank3/verify.py": "e6fdc02e3a58caa30e580e73eae15c6f09858dca873f3430e179d83ef9a7200e",
+    "proofs/sl3_F_2/binary_two_jordan_pencil_rank6/actual_data.json": "1682e0841cd7f39743e8b83036c9b06527f90021c30c4b584fd1dc7824562491",
+    "proofs/sl3_F_2/binary_two_jordan_pencil_rank6/actual_sem_action.py": "f764e51c35b61111643a1188e736a2eb572abd29e6c131acac1f2c1cf187a10e",
+    "proofs/sl3_F_2/binary_two_jordan_pencil_rank6/verify.py": "7eac5f726557e40ddf4764140103a6c2013f6d17a05bcb9c946b28fef4aa8e8c",
+    "proofs/sl3_F_2/binary_two_jordan_pencil_rank6/data.json": "b5e89938cc7a1e64e499ab09d2f4c3f0531fb733abcf44cc12a3ad88b46c730f",
+    "proofs/sl3_F_2/alternating_three_rank5_F2/data.json": "526ed0e0ba32ac83ddbf85d06f07528383604de687cd30cc223265286c562c52",
+    "proofs/sl3_F_2/alternating_three_rank5_F2/verify.py": "9018ec367a5b44683010e8c35774a513d4fca2d296035ca57d32d8dbc9a26a70"
+  },
+  "outside_P_size": 3,
+  "inside_H_size": 3,
+  "beta_at_x": 0,
+  "all_defect_admissible_point_rank_cases": [
+    {
+      "selected_point_weight": 6,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 4,
+      "reason": "minimal_five_double_W_forces_full_B_R_into_D_then_action_rank6"
+    },
+    {
+      "selected_point_weight": 7,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 3,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 7,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 2,
+      "remaining_R_slots": 3,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 7,
+      "active_A_W_rank": 2,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 3,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 8,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 2,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 8,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 2,
+      "remaining_R_slots": 2,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 8,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 3,
+      "remaining_R_slots": 2,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 8,
+      "active_A_W_rank": 2,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 2,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 8,
+      "active_A_W_rank": 2,
+      "active_C_W_rank": 2,
+      "remaining_R_slots": 2,
+      "reason": "two_plane_block_requires_three_outside_terms",
+      "required_outside_terms": 3
+    },
+    {
+      "selected_point_weight": 8,
+      "active_A_W_rank": 3,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 2,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 9,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 1,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 9,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 2,
+      "remaining_R_slots": 1,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 9,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 3,
+      "remaining_R_slots": 1,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 9,
+      "active_A_W_rank": 2,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 1,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 9,
+      "active_A_W_rank": 2,
+      "active_C_W_rank": 2,
+      "remaining_R_slots": 1,
+      "reason": "kernel_volume_rank",
+      "required_rank": 2
+    },
+    {
+      "selected_point_weight": 9,
+      "active_A_W_rank": 2,
+      "active_C_W_rank": 3,
+      "remaining_R_slots": 1,
+      "reason": "kernel_volume_rank",
+      "required_rank": 2
+    },
+    {
+      "selected_point_weight": 9,
+      "active_A_W_rank": 3,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 1,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 9,
+      "active_A_W_rank": 3,
+      "active_C_W_rank": 2,
+      "remaining_R_slots": 1,
+      "reason": "kernel_volume_rank",
+      "required_rank": 2
+    },
+    {
+      "selected_point_weight": 10,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 0,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 10,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 2,
+      "remaining_R_slots": 0,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 10,
+      "active_A_W_rank": 1,
+      "active_C_W_rank": 3,
+      "remaining_R_slots": 0,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 10,
+      "active_A_W_rank": 2,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 0,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 10,
+      "active_A_W_rank": 2,
+      "active_C_W_rank": 2,
+      "remaining_R_slots": 0,
+      "reason": "kernel_volume_rank",
+      "required_rank": 2
+    },
+    {
+      "selected_point_weight": 10,
+      "active_A_W_rank": 2,
+      "active_C_W_rank": 3,
+      "remaining_R_slots": 0,
+      "reason": "kernel_volume_rank",
+      "required_rank": 2
+    },
+    {
+      "selected_point_weight": 10,
+      "active_A_W_rank": 3,
+      "active_C_W_rank": 1,
+      "remaining_R_slots": 0,
+      "reason": "kernel_volume_rank",
+      "required_rank": 4
+    },
+    {
+      "selected_point_weight": 10,
+      "active_A_W_rank": 3,
+      "active_C_W_rank": 2,
+      "remaining_R_slots": 0,
+      "reason": "kernel_volume_rank",
+      "required_rank": 2
+    },
+    {
+      "selected_point_weight": 10,
+      "active_A_W_rank": 3,
+      "active_C_W_rank": 3,
+      "remaining_R_slots": 0,
+      "reason": "RETAINED_OPEN"
+    }
+  ],
+  "only_retained_open_case_k_p_q": [
+    10,
+    3,
+    3
+  ],
+  "all196_actual_kernel_hyperplane_action_contradictions": [
+    {
+      "SEM_input": 63,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        69,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        5,
+        18,
+        74,
+        131
+      ],
+      "chosen_FLAG_input": 69,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          12,
+          10,
+          7
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        5,
+        3,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line_kernel_E_basis3": [
+        25,
+        38,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        5,
+        18,
+        74,
+        131
+      ],
+      "chosen_FLAG_input": 168,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          12,
+          10,
+          7
+        ],
+        [
+          4,
+          4,
+          3,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        5,
+        3,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        7,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        92,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        5,
+        18,
+        74,
+        131
+      ],
+      "chosen_FLAG_input": 210,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          12,
+          10,
+          7
+        ],
+        [
+          12,
+          0,
+          9,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        5,
+        3,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        12,
+        5,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line_kernel_E_basis3": [
+        25,
+        38,
+        69
+      ],
+      "middle_and_third_O_basis4": [
+        5,
+        18,
+        74,
+        131
+      ],
+      "chosen_FLAG_input": 69,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          12,
+          10,
+          7
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        5,
+        3,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        69,
+        151
+      ],
+      "middle_and_third_O_basis4": [
+        5,
+        18,
+        74,
+        131
+      ],
+      "chosen_FLAG_input": 69,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          12,
+          10,
+          7
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        5,
+        3,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line_kernel_E_basis3": [
+        25,
+        38,
+        203
+      ],
+      "middle_and_third_O_basis4": [
+        5,
+        18,
+        74,
+        131
+      ],
+      "chosen_FLAG_input": 210,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          12,
+          10,
+          7
+        ],
+        [
+          12,
+          0,
+          9,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        5,
+        3,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        12,
+        5,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 63,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        92,
+        151
+      ],
+      "middle_and_third_O_basis4": [
+        5,
+        18,
+        74,
+        131
+      ],
+      "chosen_FLAG_input": 168,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          12,
+          10,
+          7
+        ],
+        [
+          4,
+          4,
+          3,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        5,
+        3,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        7,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        64,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        16,
+        32
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        64,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        16,
+        32
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line_kernel_E_basis3": [
+        5,
+        64,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        16,
+        32
+      ],
+      "chosen_FLAG_input": 69,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        4,
+        64
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        16,
+        32
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        64,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        16,
+        32
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        64,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        16,
+        32
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 64,
+      "active_A_line_kernel_E_basis3": [
+        5,
+        64,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        16,
+        32
+      ],
+      "chosen_FLAG_input": 69,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        66,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        33,
+        144
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          1,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        66,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        33,
+        144
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line_kernel_E_basis3": [
+        13,
+        66,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        33,
+        144
+      ],
+      "chosen_FLAG_input": 79,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        12,
+        66
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        33,
+        144
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        66,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        33,
+        144
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          1,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        66,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        33,
+        144
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 66,
+      "active_A_line_kernel_E_basis3": [
+        13,
+        66,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        33,
+        144
+      ],
+      "chosen_FLAG_input": 79,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        72,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        20,
+        160
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        72,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        20,
+        160
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          10,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        4,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line_kernel_E_basis3": [
+        7,
+        72,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        20,
+        160
+      ],
+      "chosen_FLAG_input": 79,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          11,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        7,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        4,
+        72
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        20,
+        160
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          10,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        4,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        72,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        20,
+        160
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        72,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        20,
+        160
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          10,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        4,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 72,
+      "active_A_line_kernel_E_basis3": [
+        7,
+        72,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        20,
+        160
+      ],
+      "chosen_FLAG_input": 79,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          11,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        7,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line_kernel_E_basis3": [
+        15,
+        69,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        53,
+        148
+      ],
+      "chosen_FLAG_input": 69,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          8,
+          8,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        11,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        70,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        53,
+        148
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          4,
+          0,
+          1,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        5,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        73,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        53,
+        148
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          0,
+          12,
+          10,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        12,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        12,
+        69
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        53,
+        148
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          0,
+          12,
+          10,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        12,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line_kernel_E_basis3": [
+        15,
+        69,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        53,
+        148
+      ],
+      "chosen_FLAG_input": 69,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          8,
+          8,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        11,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        70,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        53,
+        148
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          4,
+          0,
+          1,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        5,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 74,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        73,
+        141
+      ],
+      "middle_and_third_O_basis4": [
+        2,
+        8,
+        53,
+        148
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          0,
+          12,
+          10,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        12,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line_kernel_E_basis3": [
+        33,
+        80,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        16,
+        32,
+        130
+      ],
+      "chosen_FLAG_input": 33,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        80,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        16,
+        32,
+        130
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line_kernel_E_basis3": [
+        37,
+        80,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        16,
+        32,
+        130
+      ],
+      "chosen_FLAG_input": 117,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          6,
+          9,
+          9,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        6,
+        6,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        33,
+        80
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        16,
+        32,
+        130
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line_kernel_E_basis3": [
+        33,
+        80,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        16,
+        32,
+        130
+      ],
+      "chosen_FLAG_input": 33,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        80,
+        177
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        16,
+        32,
+        130
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 80,
+      "active_A_line_kernel_E_basis3": [
+        37,
+        80,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        16,
+        32,
+        130
+      ],
+      "chosen_FLAG_input": 117,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          6,
+          9,
+          9,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        6,
+        6,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        88,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        20,
+        38,
+        130
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        12,
+        8,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        12,
+        4,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line_kernel_E_basis3": [
+        59,
+        92,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        20,
+        38,
+        130
+      ],
+      "chosen_FLAG_input": 171,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          3,
+          2
+        ],
+        [
+          2,
+          5,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        12,
+        8,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        2,
+        7
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        92,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        20,
+        38,
+        130
+      ],
+      "chosen_FLAG_input": 243,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          3,
+          2
+        ],
+        [
+          6,
+          9,
+          9,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        12,
+        8,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        15,
+        6,
+        6,
+        15
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        59,
+        88
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        20,
+        38,
+        130
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        12,
+        8,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        12,
+        4,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line_kernel_E_basis3": [
+        4,
+        88,
+        171
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        20,
+        38,
+        130
+      ],
+      "chosen_FLAG_input": 4,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        12,
+        8,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        12,
+        4,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line_kernel_E_basis3": [
+        59,
+        92,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        20,
+        38,
+        130
+      ],
+      "chosen_FLAG_input": 243,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          3,
+          2
+        ],
+        [
+          6,
+          9,
+          9,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        12,
+        8,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        15,
+        6,
+        6,
+        15
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 92,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        92,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        12,
+        20,
+        38,
+        130
+      ],
+      "chosen_FLAG_input": 171,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          3,
+          2
+        ],
+        [
+          2,
+          5,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        12,
+        8,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        2,
+        7
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line_kernel_E_basis3": [
+        20,
+        96,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        16,
+        32,
+        136
+      ],
+      "chosen_FLAG_input": 20,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          12,
+          0,
+          1,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        12,
+        1,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        96,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        16,
+        32,
+        136
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line_kernel_E_basis3": [
+        21,
+        96,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        16,
+        32,
+        136
+      ],
+      "chosen_FLAG_input": 117,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          14,
+          9,
+          9,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        14,
+        7,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        20,
+        96
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        16,
+        32,
+        136
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line_kernel_E_basis3": [
+        20,
+        96,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        16,
+        32,
+        136
+      ],
+      "chosen_FLAG_input": 20,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          12,
+          0,
+          1,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        12,
+        1,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        96,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        16,
+        32,
+        136
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 96,
+      "active_A_line_kernel_E_basis3": [
+        21,
+        96,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        16,
+        32,
+        136
+      ],
+      "chosen_FLAG_input": 117,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          14,
+          9,
+          9,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        14,
+        7,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        92,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        25,
+        33,
+        137
+      ],
+      "chosen_FLAG_input": 222,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          5,
+          10,
+          4
+        ],
+        [
+          12,
+          12,
+          11,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        1,
+        8,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        12,
+        7,
+        7
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line_kernel_E_basis3": [
+        62,
+        93,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        25,
+        33,
+        137
+      ],
+      "chosen_FLAG_input": 188,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          5,
+          10,
+          4
+        ],
+        [
+          14,
+          1,
+          1,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        1,
+        8,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        14,
+        1,
+        15
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        98,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        25,
+        33,
+        137
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          5,
+          10,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        1,
+        8,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        62,
+        92
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        25,
+        33,
+        137
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          5,
+          10,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        1,
+        8,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        92,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        25,
+        33,
+        137
+      ],
+      "chosen_FLAG_input": 188,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          5,
+          10,
+          4
+        ],
+        [
+          14,
+          1,
+          1,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        1,
+        8,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        14,
+        1,
+        15
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line_kernel_E_basis3": [
+        62,
+        93,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        25,
+        33,
+        137
+      ],
+      "chosen_FLAG_input": 222,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          5,
+          10,
+          4
+        ],
+        [
+          12,
+          12,
+          11,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        1,
+        8,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        12,
+        7,
+        7
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 99,
+      "active_A_line_kernel_E_basis3": [
+        1,
+        98,
+        188
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        25,
+        33,
+        137
+      ],
+      "chosen_FLAG_input": 1,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          5,
+          10,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        1,
+        8,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line_kernel_E_basis3": [
+        53,
+        69,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        15,
+        16,
+        32,
+        131
+      ],
+      "chosen_FLAG_input": 69,
+      "actual_two_slice_matrices_rows4": [
+        [
+          14,
+          9,
+          1,
+          3
+        ],
+        [
+          0,
+          8,
+          8,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        11,
+        6
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        14,
+        14,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line_kernel_E_basis3": [
+        33,
+        81,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        15,
+        16,
+        32,
+        131
+      ],
+      "chosen_FLAG_input": 33,
+      "actual_two_slice_matrices_rows4": [
+        [
+          14,
+          9,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        11,
+        6
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line_kernel_E_basis3": [
+        20,
+        100,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        15,
+        16,
+        32,
+        131
+      ],
+      "chosen_FLAG_input": 20,
+      "actual_two_slice_matrices_rows4": [
+        [
+          14,
+          9,
+          1,
+          3
+        ],
+        [
+          12,
+          0,
+          9,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        11,
+        6
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        12,
+        9,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line_kernel_E_basis3": [
+        20,
+        33,
+        69
+      ],
+      "middle_and_third_O_basis4": [
+        15,
+        16,
+        32,
+        131
+      ],
+      "chosen_FLAG_input": 20,
+      "actual_two_slice_matrices_rows4": [
+        [
+          14,
+          9,
+          1,
+          3
+        ],
+        [
+          12,
+          0,
+          9,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        11,
+        6
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        12,
+        9,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line_kernel_E_basis3": [
+        53,
+        69,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        15,
+        16,
+        32,
+        131
+      ],
+      "chosen_FLAG_input": 69,
+      "actual_two_slice_matrices_rows4": [
+        [
+          14,
+          9,
+          1,
+          3
+        ],
+        [
+          0,
+          8,
+          8,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        11,
+        6
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        14,
+        14,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line_kernel_E_basis3": [
+        33,
+        81,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        15,
+        16,
+        32,
+        131
+      ],
+      "chosen_FLAG_input": 33,
+      "actual_two_slice_matrices_rows4": [
+        [
+          14,
+          9,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        11,
+        6
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 112,
+      "active_A_line_kernel_E_basis3": [
+        20,
+        100,
+        165
+      ],
+      "middle_and_third_O_basis4": [
+        15,
+        16,
+        32,
+        131
+      ],
+      "chosen_FLAG_input": 20,
+      "actual_two_slice_matrices_rows4": [
+        [
+          14,
+          9,
+          1,
+          3
+        ],
+        [
+          12,
+          0,
+          9,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        11,
+        6
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        12,
+        9,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line_kernel_E_basis3": [
+        32,
+        64,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        4,
+        16
+      ],
+      "chosen_FLAG_input": 32,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        64,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        4,
+        16
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line_kernel_E_basis3": [
+        40,
+        64,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        4,
+        16
+      ],
+      "chosen_FLAG_input": 168,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        32,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        4,
+        16
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line_kernel_E_basis3": [
+        32,
+        72,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        4,
+        16
+      ],
+      "chosen_FLAG_input": 32,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        96,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        4,
+        16
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 128,
+      "active_A_line_kernel_E_basis3": [
+        40,
+        72,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        4,
+        16
+      ],
+      "chosen_FLAG_input": 168,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line_kernel_E_basis3": [
+        32,
+        64,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        48,
+        68
+      ],
+      "chosen_FLAG_input": 32,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        64,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        48,
+        68
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line_kernel_E_basis3": [
+        42,
+        64,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        48,
+        68
+      ],
+      "chosen_FLAG_input": 171,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          12,
+          12,
+          11,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        11,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        32,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        48,
+        68
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line_kernel_E_basis3": [
+        32,
+        74,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        48,
+        68
+      ],
+      "chosen_FLAG_input": 32,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        96,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        48,
+        68
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 129,
+      "active_A_line_kernel_E_basis3": [
+        42,
+        74,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        48,
+        68
+      ],
+      "chosen_FLAG_input": 171,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          12,
+          12,
+          11,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        11,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line_kernel_E_basis3": [
+        33,
+        66,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        12,
+        80
+      ],
+      "chosen_FLAG_input": 33,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        66,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        12,
+        80
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line_kernel_E_basis3": [
+        41,
+        66,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        12,
+        80
+      ],
+      "chosen_FLAG_input": 171,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        33,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        12,
+        80
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line_kernel_E_basis3": [
+        33,
+        74,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        12,
+        80
+      ],
+      "chosen_FLAG_input": 33,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        99,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        12,
+        80
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 130,
+      "active_A_line_kernel_E_basis3": [
+        41,
+        74,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        12,
+        80
+      ],
+      "chosen_FLAG_input": 171,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line_kernel_E_basis3": [
+        33,
+        66,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        60,
+        76
+      ],
+      "chosen_FLAG_input": 33,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          0,
+          12,
+          2,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        14,
+        0,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        66,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        60,
+        76
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line_kernel_E_basis3": [
+        43,
+        66,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        60,
+        76
+      ],
+      "chosen_FLAG_input": 168,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          8,
+          8,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        11,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        33,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        60,
+        76
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line_kernel_E_basis3": [
+        33,
+        72,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        60,
+        76
+      ],
+      "chosen_FLAG_input": 33,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          0,
+          12,
+          2,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        14,
+        0,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        99,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        60,
+        76
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 131,
+      "active_A_line_kernel_E_basis3": [
+        43,
+        72,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        2,
+        60,
+        76
+      ],
+      "chosen_FLAG_input": 168,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          8,
+          8,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        11,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line_kernel_E_basis3": [
+        48,
+        64,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        10,
+        16,
+        65
+      ],
+      "chosen_FLAG_input": 48,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          2,
+          9,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        9,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        64,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        10,
+        16,
+        65
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line_kernel_E_basis3": [
+        56,
+        64,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        10,
+        16,
+        65
+      ],
+      "chosen_FLAG_input": 188,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          10,
+          13,
+          10,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        10,
+        13,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        48,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        10,
+        16,
+        65
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line_kernel_E_basis3": [
+        48,
+        72,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        10,
+        16,
+        65
+      ],
+      "chosen_FLAG_input": 48,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          2,
+          9,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        9,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        112,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        10,
+        16,
+        65
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 132,
+      "active_A_line_kernel_E_basis3": [
+        56,
+        72,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        10,
+        16,
+        65
+      ],
+      "chosen_FLAG_input": 188,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          10,
+          13,
+          10,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        10,
+        13,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        66,
+        134
+      ],
+      "middle_and_third_O_basis4": [
+        6,
+        10,
+        19,
+        67
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          10,
+          5
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        5,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        55,
+        134
+      ],
+      "middle_and_third_O_basis4": [
+        6,
+        10,
+        19,
+        67
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          10,
+          5
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        5,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line_kernel_E_basis3": [
+        8,
+        117,
+        134
+      ],
+      "middle_and_third_O_basis4": [
+        6,
+        10,
+        19,
+        67
+      ],
+      "chosen_FLAG_input": 8,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          10,
+          5
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        5,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line_kernel_E_basis3": [
+        55,
+        66,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        6,
+        10,
+        19,
+        67
+      ],
+      "chosen_FLAG_input": 117,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          10,
+          5
+        ],
+        [
+          2,
+          13,
+          2,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        5,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        15,
+        0,
+        13,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        66,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        6,
+        10,
+        19,
+        67
+      ],
+      "chosen_FLAG_input": 243,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          10,
+          5
+        ],
+        [
+          10,
+          9,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        5,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        10,
+        9,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line_kernel_E_basis3": [
+        55,
+        74,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        6,
+        10,
+        19,
+        67
+      ],
+      "chosen_FLAG_input": 243,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          10,
+          5
+        ],
+        [
+          10,
+          9,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        5,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        10,
+        9,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 142,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        74,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        6,
+        10,
+        19,
+        67
+      ],
+      "chosen_FLAG_input": 117,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          10,
+          5
+        ],
+        [
+          2,
+          13,
+          2,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        5,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        15,
+        0,
+        13,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line_kernel_E_basis3": [
+        32,
+        80,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 32,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        80,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line_kernel_E_basis3": [
+        44,
+        80,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 188,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        32,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line_kernel_E_basis3": [
+        32,
+        92,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 32,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        112,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 144,
+      "active_A_line_kernel_E_basis3": [
+        44,
+        92,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 188,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line_kernel_E_basis3": [
+        48,
+        80,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        43,
+        74
+      ],
+      "chosen_FLAG_input": 48,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          11,
+          6
+        ],
+        [
+          12,
+          0,
+          9,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        9,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        12,
+        9,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        80,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        43,
+        74
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          11,
+          6
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        9,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        6,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line_kernel_E_basis3": [
+        60,
+        80,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        43,
+        74
+      ],
+      "chosen_FLAG_input": 168,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          11,
+          6
+        ],
+        [
+          8,
+          8,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        9,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        11,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        48,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        43,
+        74
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          11,
+          6
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        9,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        6,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line_kernel_E_basis3": [
+        48,
+        92,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        43,
+        74
+      ],
+      "chosen_FLAG_input": 48,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          11,
+          6
+        ],
+        [
+          12,
+          0,
+          9,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        9,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        12,
+        9,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line_kernel_E_basis3": [
+        12,
+        96,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        43,
+        74
+      ],
+      "chosen_FLAG_input": 12,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          11,
+          6
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        9,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        6,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 148,
+      "active_A_line_kernel_E_basis3": [
+        60,
+        92,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        16,
+        43,
+        74
+      ],
+      "chosen_FLAG_input": 168,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          12,
+          11,
+          6
+        ],
+        [
+          8,
+          8,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        9,
+        1,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        11,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        79,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        7,
+        17,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 79,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line_kernel_E_basis3": [
+        31,
+        32,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        7,
+        17,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 32,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        80,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        7,
+        17,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 222,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line_kernel_E_basis3": [
+        32,
+        79,
+        145
+      ],
+      "middle_and_third_O_basis4": [
+        7,
+        17,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 32,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line_kernel_E_basis3": [
+        31,
+        79,
+        174
+      ],
+      "middle_and_third_O_basis4": [
+        7,
+        17,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 79,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line_kernel_E_basis3": [
+        32,
+        80,
+        145
+      ],
+      "middle_and_third_O_basis4": [
+        7,
+        17,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 32,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 177,
+      "active_A_line_kernel_E_basis3": [
+        31,
+        111,
+        174
+      ],
+      "middle_and_third_O_basis4": [
+        7,
+        17,
+        33,
+        66
+      ],
+      "chosen_FLAG_input": 222,
+      "actual_two_slice_matrices_rows4": [
+        [
+          4,
+          8,
+          1,
+          2
+        ],
+        [
+          12,
+          12,
+          3,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        8,
+        1,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        3,
+        3,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line_kernel_E_basis3": [
+        16,
+        64,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        4,
+        8,
+        32
+      ],
+      "chosen_FLAG_input": 16,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          4,
+          0,
+          1,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        4,
+        0,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        64,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        4,
+        8,
+        32
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line_kernel_E_basis3": [
+        18,
+        64,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        4,
+        8,
+        32
+      ],
+      "chosen_FLAG_input": 210,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          6,
+          9,
+          9,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        6,
+        6,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        16,
+        192
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        4,
+        8,
+        32
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line_kernel_E_basis3": [
+        16,
+        66,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        4,
+        8,
+        32
+      ],
+      "chosen_FLAG_input": 16,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          4,
+          0,
+          1,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        4,
+        0,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        80,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        4,
+        8,
+        32
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 192,
+      "active_A_line_kernel_E_basis3": [
+        18,
+        66,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        4,
+        8,
+        32
+      ],
+      "chosen_FLAG_input": 210,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          6,
+          9,
+          9,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        6,
+        6,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line_kernel_E_basis3": [
+        48,
+        64,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        10,
+        32,
+        68
+      ],
+      "chosen_FLAG_input": 48,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          2,
+          9,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        9,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        64,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        10,
+        32,
+        68
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line_kernel_E_basis3": [
+        50,
+        64,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        10,
+        32,
+        68
+      ],
+      "chosen_FLAG_input": 243,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          10,
+          13,
+          10,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        10,
+        13,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        48,
+        193
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        10,
+        32,
+        68
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line_kernel_E_basis3": [
+        48,
+        66,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        10,
+        32,
+        68
+      ],
+      "chosen_FLAG_input": 48,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          2,
+          9,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        9,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        112,
+        177
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        10,
+        32,
+        68
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 193,
+      "active_A_line_kernel_E_basis3": [
+        50,
+        66,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        10,
+        32,
+        68
+      ],
+      "chosen_FLAG_input": 243,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          10,
+          13,
+          10,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        10,
+        13,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line_kernel_E_basis3": [
+        16,
+        64,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        48,
+        65
+      ],
+      "chosen_FLAG_input": 16,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        64,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        48,
+        65
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line_kernel_E_basis3": [
+        26,
+        64,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        48,
+        65
+      ],
+      "chosen_FLAG_input": 222,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          12,
+          12,
+          11,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        11,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        16,
+        196
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        48,
+        65
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line_kernel_E_basis3": [
+        16,
+        74,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        48,
+        65
+      ],
+      "chosen_FLAG_input": 16,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        2,
+        0,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        80,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        48,
+        65
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 196,
+      "active_A_line_kernel_E_basis3": [
+        26,
+        74,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        48,
+        65
+      ],
+      "chosen_FLAG_input": 222,
+      "actual_two_slice_matrices_rows4": [
+        [
+          8,
+          4,
+          2,
+          1
+        ],
+        [
+          12,
+          12,
+          11,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        11,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line_kernel_E_basis3": [
+        20,
+        72,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        4,
+        8,
+        96
+      ],
+      "chosen_FLAG_input": 20,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          4,
+          0,
+          1,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        4,
+        0,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        72,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        4,
+        8,
+        96
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line_kernel_E_basis3": [
+        22,
+        72,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        4,
+        8,
+        96
+      ],
+      "chosen_FLAG_input": 222,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          6,
+          9,
+          9,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        6,
+        6,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        20,
+        200
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        4,
+        8,
+        96
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line_kernel_E_basis3": [
+        20,
+        74,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        4,
+        8,
+        96
+      ],
+      "chosen_FLAG_input": 20,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          4,
+          0,
+          1,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        4,
+        0,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        92,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        4,
+        8,
+        96
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        0,
+        2,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 200,
+      "active_A_line_kernel_E_basis3": [
+        22,
+        74,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        4,
+        8,
+        96
+      ],
+      "chosen_FLAG_input": 222,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          6,
+          9,
+          9,
+          6
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        6,
+        6,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        72,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        9,
+        37,
+        69
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          8,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        3,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        12,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line_kernel_E_basis3": [
+        61,
+        74,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        9,
+        37,
+        69
+      ],
+      "chosen_FLAG_input": 188,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          8,
+          1,
+          3
+        ],
+        [
+          14,
+          9,
+          9,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        3,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        14,
+        7,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        74,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        9,
+        37,
+        69
+      ],
+      "chosen_FLAG_input": 117,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          8,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        3,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line_kernel_E_basis3": [
+        61,
+        72,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        9,
+        37,
+        69
+      ],
+      "chosen_FLAG_input": 117,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          8,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        3,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        72,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        9,
+        37,
+        69
+      ],
+      "chosen_FLAG_input": 188,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          8,
+          1,
+          3
+        ],
+        [
+          14,
+          9,
+          9,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        3,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        9,
+        14,
+        7,
+        9
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        61,
+        201
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        9,
+        37,
+        69
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          8,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        3,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        12,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 203,
+      "active_A_line_kernel_E_basis3": [
+        2,
+        117,
+        188
+      ],
+      "middle_and_third_O_basis4": [
+        3,
+        9,
+        37,
+        69
+      ],
+      "chosen_FLAG_input": 2,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          8,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        4,
+        12,
+        3,
+        2
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        8,
+        12,
+        0,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        66,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        51,
+        67
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line_kernel_E_basis3": [
+        20,
+        72,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        51,
+        67
+      ],
+      "chosen_FLAG_input": 20,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          0,
+          12,
+          2,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        14,
+        0,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line_kernel_E_basis3": [
+        30,
+        72,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        51,
+        67
+      ],
+      "chosen_FLAG_input": 210,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          8,
+          8,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        11,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line_kernel_E_basis3": [
+        20,
+        66,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        51,
+        67
+      ],
+      "chosen_FLAG_input": 20,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          0,
+          12,
+          2,
+          2
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        14,
+        0,
+        12,
+        12
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line_kernel_E_basis3": [
+        30,
+        66,
+        142
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        51,
+        67
+      ],
+      "chosen_FLAG_input": 210,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          8,
+          8,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        11,
+        11,
+        8,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        20,
+        198
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        51,
+        67
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 204,
+      "active_A_line_kernel_E_basis3": [
+        10,
+        86,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        4,
+        8,
+        51,
+        67
+      ],
+      "chosen_FLAG_input": 10,
+      "actual_two_slice_matrices_rows4": [
+        [
+          12,
+          4,
+          11,
+          5
+        ],
+        [
+          4,
+          0,
+          9,
+          4
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        10,
+        13,
+        2,
+        3
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        9,
+        0,
+        4
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line_kernel_E_basis3": [
+        16,
+        96,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        20,
+        32,
+        72
+      ],
+      "chosen_FLAG_input": 16,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        8,
+        1,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        96,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        20,
+        32,
+        72
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        0,
+        0,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line_kernel_E_basis3": [
+        19,
+        96,
+        128
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        20,
+        32,
+        72
+      ],
+      "chosen_FLAG_input": 243,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          10,
+          5,
+          10,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        5,
+        10,
+        5,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        16,
+        224
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        20,
+        32,
+        72
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        0,
+        0,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line_kernel_E_basis3": [
+        16,
+        99,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        20,
+        32,
+        72
+      ],
+      "chosen_FLAG_input": 16,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        8,
+        1,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        112,
+        144
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        20,
+        32,
+        72
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        4,
+        0,
+        0,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 224,
+      "active_A_line_kernel_E_basis3": [
+        19,
+        99,
+        131
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        20,
+        32,
+        72
+      ],
+      "chosen_FLAG_input": 243,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          10,
+          5,
+          10,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        5,
+        10,
+        5,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line_kernel_E_basis3": [
+        48,
+        80,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        30,
+        32,
+        74
+      ],
+      "chosen_FLAG_input": 48,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          13,
+          10,
+          6
+        ],
+        [
+          10,
+          9,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        1,
+        9,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        10,
+        9,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        96,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        30,
+        32,
+        74
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          13,
+          10,
+          6
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        1,
+        9,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        6,
+        0,
+        0,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line_kernel_E_basis3": [
+        51,
+        83,
+        129
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        30,
+        32,
+        74
+      ],
+      "chosen_FLAG_input": 210,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          13,
+          10,
+          6
+        ],
+        [
+          8,
+          0,
+          8,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        1,
+        9,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        13,
+        8,
+        13,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        80,
+        177
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        30,
+        32,
+        74
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          13,
+          10,
+          6
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        1,
+        9,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        6,
+        0,
+        0,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line_kernel_E_basis3": [
+        51,
+        80,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        30,
+        32,
+        74
+      ],
+      "chosen_FLAG_input": 210,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          13,
+          10,
+          6
+        ],
+        [
+          8,
+          0,
+          8,
+          5
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        1,
+        9,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        13,
+        8,
+        13,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line_kernel_E_basis3": [
+        3,
+        48,
+        209
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        30,
+        32,
+        74
+      ],
+      "chosen_FLAG_input": 3,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          13,
+          10,
+          6
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        1,
+        9,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        6,
+        0,
+        0,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 225,
+      "active_A_line_kernel_E_basis3": [
+        48,
+        83,
+        130
+      ],
+      "middle_and_third_O_basis4": [
+        1,
+        30,
+        32,
+        74
+      ],
+      "chosen_FLAG_input": 48,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          13,
+          10,
+          6
+        ],
+        [
+          10,
+          9,
+          0,
+          3
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        14,
+        1,
+        9,
+        5
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        10,
+        10,
+        9,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        79,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        13,
+        20,
+        36,
+        69
+      ],
+      "chosen_FLAG_input": 79,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          9,
+          8,
+          6
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        6,
+        1,
+        9,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        6,
+        0,
+        0,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line_kernel_E_basis3": [
+        47,
+        95,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        13,
+        20,
+        36,
+        69
+      ],
+      "chosen_FLAG_input": 171,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          9,
+          8,
+          6
+        ],
+        [
+          10,
+          13,
+          10,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        6,
+        1,
+        9,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        10,
+        13,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line_kernel_E_basis3": [
+        16,
+        96,
+        132
+      ],
+      "middle_and_third_O_basis4": [
+        13,
+        20,
+        36,
+        69
+      ],
+      "chosen_FLAG_input": 16,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          9,
+          8,
+          6
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        6,
+        1,
+        9,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        8,
+        9,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line_kernel_E_basis3": [
+        47,
+        79,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        13,
+        20,
+        36,
+        69
+      ],
+      "chosen_FLAG_input": 79,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          9,
+          8,
+          6
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        6,
+        1,
+        9,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        6,
+        0,
+        0,
+        2
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line_kernel_E_basis3": [
+        16,
+        79,
+        171
+      ],
+      "middle_and_third_O_basis4": [
+        13,
+        20,
+        36,
+        69
+      ],
+      "chosen_FLAG_input": 16,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          9,
+          8,
+          6
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        6,
+        1,
+        9,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        8,
+        9,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line_kernel_E_basis3": [
+        16,
+        47,
+        203
+      ],
+      "middle_and_third_O_basis4": [
+        13,
+        20,
+        36,
+        69
+      ],
+      "chosen_FLAG_input": 16,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          9,
+          8,
+          6
+        ],
+        [
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        6,
+        1,
+        9,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        0,
+        8,
+        9,
+        0
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    },
+    {
+      "SEM_input": 244,
+      "active_A_line_kernel_E_basis3": [
+        63,
+        95,
+        148
+      ],
+      "middle_and_third_O_basis4": [
+        13,
+        20,
+        36,
+        69
+      ],
+      "chosen_FLAG_input": 171,
+      "actual_two_slice_matrices_rows4": [
+        [
+          2,
+          9,
+          8,
+          6
+        ],
+        [
+          10,
+          13,
+          10,
+          7
+        ]
+      ],
+      "invertible_x_slice_inverse_rows4": [
+        6,
+        1,
+        9,
+        4
+      ],
+      "relative_rank2_square_zero_matrix_rows4": [
+        7,
+        10,
+        13,
+        10
+      ],
+      "ordinary_action_pencil_rank_lower": 6,
+      "surviving_outside_I_terms_upper": 5
+    }
+  ],
+  "K_compressed_middle_factor_is_weighted_full_sum": true,
+  "full_B_R_in_D_follows_from_minimal_five_pair_independence": true,
+  "final_action_first_space_is_active_A_line_kernel_not_entire_W": true,
+  "uses_analytic_SEM12_closure_for_positive_active_ranks": true,
+  "uses_global_lower18_after_P3_H3_assumption": false,
+  "all_original_full_factor_lifts_retained": true,
+  "zero_and_repeated_full_factors_allowed": true,
+  "global_minimum_six_assumed": false,
+  "whole_mu1_point6_branch_excluded": false,
+  "solver_calls": 0,
+  "formal_pending": true,
+  "global_certified_interval": [
+    18,
+    19
+  ]
+}

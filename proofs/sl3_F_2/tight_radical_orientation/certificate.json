@@ -1,0 +1,4286 @@
+{
+  "status": "INDEPENDENT_FINITE_TWO_ZERO_SLOT_CERTIFICATES_CHECKED",
+  "not_a_global_rank_bound": true,
+  "trace_tensor_built_from_actual_commutators": true,
+  "source_files": [
+    {
+      "path": ".work/analytic/anneal18_family_checked.json",
+      "sha256": "18378a90a1eecd8588acae7aacb6f24dd95633b41d5abe94484f9d456e92c509"
+    },
+    {
+      "path": ".work/analytic/families18_batch.json",
+      "sha256": "01090671d881eeef5d8636239df52875d010fe1e4a51f2ed25ab7270c477bea9"
+    },
+    {
+      "path": ".work/analytic/families18_batch2.json",
+      "sha256": "b71d763338ff053e0eca1f1d684867aa6e0e15ace8b8b7114c0c99dbec6eee65"
+    }
+  ],
+  "reports": [
+    {
+      "A": [
+        128,
+        32,
+        120,
+        148,
+        140,
+        108,
+        60,
+        252,
+        210,
+        218,
+        246,
+        57,
+        165,
+        157,
+        123,
+        39,
+        175,
+        159
+      ],
+      "tight_directions": [
+        15,
+        24,
+        29,
+        43,
+        75,
+        85,
+        113,
+        116,
+        125,
+        141,
+        215,
+        219,
+        228,
+        255
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          1,
+          2,
+          3,
+          96,
+          97,
+          98,
+          99
+        ],
+        [
+          127,
+          128,
+          255
+        ],
+        [],
+        [],
+        [],
+        [
+          130
+        ],
+        [],
+        [
+          200
+        ],
+        [
+          5,
+          201,
+          204
+        ],
+        [],
+        [
+          108
+        ],
+        [],
+        []
+      ],
+      "zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        11,
+        14,
+        16,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 128,
+          "radical_basis": [
+            74,
+            141,
+            109,
+            186,
+            47,
+            219,
+            45,
+            210
+          ],
+          "constraints": [
+            {
+              "x": 141,
+              "radical_vector": 74,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 141,
+              "radical_vector": 141,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 215,
+              "radical_vector": 109,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 215,
+              "radical_vector": 186,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 219,
+              "radical_vector": 47,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 219,
+              "radical_vector": 219,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 255,
+              "radical_vector": 45,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 255,
+              "radical_vector": 210,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 32,
+          "radical_basis": [
+            43,
+            131,
+            33,
+            80,
+            20,
+            96,
+            125,
+            142
+          ],
+          "constraints": [
+            {
+              "x": 43,
+              "radical_vector": 43,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 43,
+              "radical_vector": 131,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 113,
+              "radical_vector": 33,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 113,
+              "radical_vector": 80,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 116,
+              "radical_vector": 20,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 116,
+              "radical_vector": 96,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 125,
+              "radical_vector": 125,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 125,
+              "radical_vector": 142,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 11,
+      "input": ".work/analytic/anneal18_family_checked.json"
+    },
+    {
+      "A": [
+        104,
+        120,
+        140,
+        108,
+        92,
+        74,
+        86,
+        142,
+        206,
+        238,
+        17,
+        249,
+        133,
+        141,
+        45,
+        189,
+        139,
+        251
+      ],
+      "tight_directions": [
+        7,
+        42,
+        76,
+        89,
+        109,
+        149,
+        153,
+        180,
+        181,
+        184,
+        198,
+        202,
+        230,
+        255
+      ],
+      "domain_dimensions": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [
+          149
+        ],
+        [
+          78,
+          149,
+          219
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          18,
+          130,
+          144
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          33,
+          208,
+          241
+        ],
+        [
+          36,
+          91,
+          127
+        ],
+        [
+          120
+        ],
+        []
+      ],
+      "zero_slots": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 104,
+          "radical_basis": [
+            109,
+            186,
+            46,
+            153,
+            48,
+            132,
+            181,
+            10
+          ],
+          "constraints": [
+            {
+              "x": 109,
+              "radical_vector": 109,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 109,
+              "radical_vector": 186,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 153,
+              "radical_vector": 46,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 153,
+              "radical_vector": 153,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 180,
+              "radical_vector": 48,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 180,
+              "radical_vector": 132,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 181,
+              "radical_vector": 181,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 198,
+              "radical_vector": 10,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "a": 108,
+          "radical_basis": [
+            7,
+            72,
+            4,
+            96,
+            149,
+            46,
+            153,
+            27
+          ],
+          "constraints": [
+            {
+              "x": 7,
+              "radical_vector": 7,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 7,
+              "radical_vector": 72,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 76,
+              "radical_vector": 4,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 149,
+              "radical_vector": 96,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 149,
+              "radical_vector": 149,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 153,
+              "radical_vector": 46,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 153,
+              "radical_vector": 153,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 230,
+              "radical_vector": 27,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 12,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        164,
+        180,
+        138,
+        106,
+        134,
+        166,
+        174,
+        126,
+        129,
+        145,
+        3,
+        203,
+        123,
+        135,
+        71,
+        119,
+        31,
+        159
+      ],
+      "tight_directions": [
+        30,
+        61,
+        62,
+        87,
+        116,
+        127,
+        133,
+        141,
+        146,
+        199,
+        207,
+        211,
+        231
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        4,
+        2,
+        1,
+        1
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [
+          145
+        ],
+        [],
+        [],
+        [],
+        [
+          62,
+          211,
+          237
+        ],
+        [
+          148
+        ],
+        [
+          45
+        ],
+        [
+          148
+        ],
+        [],
+        [
+          148
+        ],
+        [
+          148
+        ],
+        [],
+        [
+          4,
+          8,
+          12,
+          18,
+          22,
+          26,
+          30,
+          227,
+          231,
+          235,
+          239,
+          241,
+          245,
+          249,
+          253
+        ],
+        [
+          63,
+          211,
+          236
+        ],
+        [
+          138
+        ],
+        [
+          5
+        ]
+      ],
+      "zero_slots": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        10,
+        13
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 164,
+          "radical_basis": [
+            30,
+            204,
+            87,
+            173,
+            82,
+            146,
+            211,
+            188
+          ],
+          "constraints": [
+            {
+              "x": 30,
+              "radical_vector": 30,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 30,
+              "radical_vector": 204,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 87,
+              "radical_vector": 87,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 87,
+              "radical_vector": 173,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 146,
+              "radical_vector": 82,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 146,
+              "radical_vector": 146,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 211,
+              "radical_vector": 211,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 231,
+              "radical_vector": 188,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 180,
+          "radical_basis": [
+            61,
+            203,
+            62,
+            93,
+            20,
+            58,
+            69,
+            91
+          ],
+          "constraints": [
+            {
+              "x": 61,
+              "radical_vector": 61,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 61,
+              "radical_vector": 203,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 62,
+              "radical_vector": 62,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 62,
+              "radical_vector": 93,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 116,
+              "radical_vector": 20,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 127,
+              "radical_vector": 58,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 127,
+              "radical_vector": 69,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 231,
+              "radical_vector": 91,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 13,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        192,
+        80,
+        208,
+        24,
+        4,
+        140,
+        44,
+        172,
+        114,
+        42,
+        26,
+        17,
+        101,
+        141,
+        67,
+        243,
+        7,
+        231
+      ],
+      "tight_directions": [
+        14,
+        34,
+        38,
+        43,
+        57,
+        78,
+        81,
+        121,
+        125,
+        163,
+        184,
+        198,
+        217,
+        221,
+        234,
+        248
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [],
+        [
+          177
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          225
+        ],
+        [],
+        []
+      ],
+      "zero_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 192,
+          "radical_basis": [
+            12,
+            66,
+            33,
+            81,
+            121,
+            167,
+            125,
+            20
+          ],
+          "constraints": [
+            {
+              "x": 78,
+              "radical_vector": 12,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 78,
+              "radical_vector": 66,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 81,
+              "radical_vector": 33,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 81,
+              "radical_vector": 81,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 121,
+              "radical_vector": 121,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 121,
+              "radical_vector": 167,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 125,
+              "radical_vector": 125,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 184,
+              "radical_vector": 20,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 80,
+          "radical_basis": [
+            57,
+            159,
+            12,
+            66,
+            20,
+            172,
+            198,
+            131
+          ],
+          "constraints": [
+            {
+              "x": 57,
+              "radical_vector": 57,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 57,
+              "radical_vector": 159,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 78,
+              "radical_vector": 12,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 78,
+              "radical_vector": 66,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 184,
+              "radical_vector": 20,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 184,
+              "radical_vector": 172,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 198,
+              "radical_vector": 198,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 234,
+              "radical_vector": 131,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 14,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        112,
+        200,
+        164,
+        12,
+        76,
+        204,
+        236,
+        66,
+        202,
+        214,
+        54,
+        81,
+        141,
+        221,
+        51,
+        59,
+        15,
+        111
+      ],
+      "tight_directions": [
+        14,
+        17,
+        19,
+        82,
+        89,
+        91,
+        101,
+        108,
+        140,
+        173,
+        176,
+        185,
+        207,
+        229,
+        250
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [
+          38,
+          134,
+          160
+        ],
+        [],
+        [
+          54,
+          217,
+          239
+        ],
+        [],
+        [
+          245
+        ],
+        [],
+        [],
+        [
+          221
+        ],
+        [
+          134
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          6
+        ]
+      ],
+      "zero_slots": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 112,
+          "radical_basis": [
+            17,
+            32,
+            19,
+            224,
+            87,
+            173,
+            72,
+            135
+          ],
+          "constraints": [
+            {
+              "x": 17,
+              "radical_vector": 17,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 17,
+              "radical_vector": 32,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 19,
+              "radical_vector": 19,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 19,
+              "radical_vector": 224,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 173,
+              "radical_vector": 87,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 173,
+              "radical_vector": 173,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 207,
+              "radical_vector": 72,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 207,
+              "radical_vector": 135,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 200,
+          "radical_basis": [
+            6,
+            8,
+            82,
+            146,
+            48,
+            85,
+            32,
+            144
+          ],
+          "constraints": [
+            {
+              "x": 14,
+              "radical_vector": 6,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 14,
+              "radical_vector": 8,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 82,
+              "radical_vector": 82,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 82,
+              "radical_vector": 146,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 101,
+              "radical_vector": 48,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 101,
+              "radical_vector": 85,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 176,
+              "radical_vector": 32,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 176,
+              "radical_vector": 144,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 15,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        32,
+        240,
+        200,
+        24,
+        148,
+        244,
+        108,
+        252,
+        142,
+        46,
+        62,
+        97,
+        57,
+        185,
+        147,
+        83,
+        43,
+        27
+      ],
+      "tight_directions": [
+        30,
+        39,
+        54,
+        71,
+        75,
+        77,
+        90,
+        146,
+        152,
+        158,
+        199,
+        205,
+        229,
+        242,
+        248
+      ],
+      "domain_dimensions": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        3,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domains_BC": [
+        [
+          127
+        ],
+        [],
+        [],
+        [],
+        [
+          11,
+          116,
+          127
+        ],
+        [],
+        [
+          127
+        ],
+        [],
+        [
+          32,
+          148,
+          180
+        ],
+        [],
+        [
+          127
+        ],
+        [
+          43,
+          84,
+          127,
+          142,
+          165,
+          218,
+          241
+        ],
+        [
+          30
+        ],
+        [
+          127
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "zero_slots": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        14,
+        15,
+        16,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 1,
+          "a": 240,
+          "radical_basis": [
+            30,
+            204,
+            39,
+            89,
+            10,
+            3,
+            72,
+            181
+          ],
+          "constraints": [
+            {
+              "x": 30,
+              "radical_vector": 30,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 30,
+              "radical_vector": 204,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 39,
+              "radical_vector": 39,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 39,
+              "radical_vector": 89,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 71,
+              "radical_vector": 10,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 75,
+              "radical_vector": 3,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 75,
+              "radical_vector": 72,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 229,
+              "radical_vector": 181,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "a": 200,
+          "radical_basis": [
+            30,
+            204,
+            10,
+            71,
+            82,
+            146,
+            66,
+            108
+          ],
+          "constraints": [
+            {
+              "x": 30,
+              "radical_vector": 30,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 30,
+              "radical_vector": 204,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 71,
+              "radical_vector": 10,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 71,
+              "radical_vector": 71,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 146,
+              "radical_vector": 82,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 146,
+              "radical_vector": 146,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 205,
+              "radical_vector": 66,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 248,
+              "radical_vector": 108,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 16,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        232,
+        84,
+        244,
+        44,
+        114,
+        138,
+        90,
+        198,
+        197,
+        157,
+        253,
+        19,
+        147,
+        11,
+        135,
+        215,
+        55,
+        127
+      ],
+      "tight_directions": [
+        29,
+        43,
+        57,
+        78,
+        90,
+        100,
+        108,
+        118,
+        126,
+        146,
+        156,
+        162,
+        164,
+        170,
+        182,
+        199,
+        237,
+        247,
+        249
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 232,
+          "radical_basis": [
+            29,
+            102,
+            108,
+            148,
+            39,
+            89,
+            82,
+            146
+          ],
+          "constraints": [
+            {
+              "x": 29,
+              "radical_vector": 29,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 29,
+              "radical_vector": 102,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 108,
+              "radical_vector": 108,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 108,
+              "radical_vector": 148,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 126,
+              "radical_vector": 39,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 126,
+              "radical_vector": 89,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 146,
+              "radical_vector": 82,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 146,
+              "radical_vector": 146,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 84,
+          "radical_basis": [
+            57,
+            159,
+            118,
+            171,
+            39,
+            89,
+            82,
+            48
+          ],
+          "constraints": [
+            {
+              "x": 57,
+              "radical_vector": 57,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 57,
+              "radical_vector": 159,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 118,
+              "radical_vector": 118,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 118,
+              "radical_vector": 171,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 126,
+              "radical_vector": 39,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 126,
+              "radical_vector": 89,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 146,
+              "radical_vector": 82,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 164,
+              "radical_vector": 48,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 17,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        192,
+        88,
+        36,
+        116,
+        92,
+        226,
+        110,
+        129,
+        145,
+        241,
+        57,
+        121,
+        45,
+        147,
+        171,
+        251,
+        111,
+        95
+      ],
+      "tight_directions": [
+        21,
+        44,
+        47,
+        50,
+        52,
+        82,
+        104,
+        118,
+        139,
+        180,
+        201,
+        209,
+        235,
+        237,
+        240,
+        246
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [],
+        [
+          9
+        ],
+        [],
+        [],
+        [
+          2
+        ],
+        [],
+        [],
+        [
+          244
+        ],
+        [],
+        [],
+        [],
+        [
+          139
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "zero_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 192,
+          "radical_basis": [
+            82,
+            146,
+            104,
+            128,
+            118,
+            171,
+            10,
+            129
+          ],
+          "constraints": [
+            {
+              "x": 82,
+              "radical_vector": 82,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 82,
+              "radical_vector": 146,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 104,
+              "radical_vector": 104,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 104,
+              "radical_vector": 128,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 118,
+              "radical_vector": 118,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 118,
+              "radical_vector": 171,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 139,
+              "radical_vector": 10,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 139,
+              "radical_vector": 129,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 88,
+          "radical_basis": [
+            21,
+            96,
+            44,
+            144,
+            47,
+            219,
+            50,
+            16
+          ],
+          "constraints": [
+            {
+              "x": 21,
+              "radical_vector": 21,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 21,
+              "radical_vector": 96,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 44,
+              "radical_vector": 44,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 44,
+              "radical_vector": 144,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 47,
+              "radical_vector": 47,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 47,
+              "radical_vector": 219,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 50,
+              "radical_vector": 50,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 52,
+              "radical_vector": 16,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 18,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        128,
+        16,
+        136,
+        4,
+        244,
+        220,
+        18,
+        38,
+        153,
+        181,
+        13,
+        221,
+        51,
+        203,
+        107,
+        135,
+        215,
+        247
+      ],
+      "tight_directions": [
+        23,
+        34,
+        37,
+        51,
+        91,
+        94,
+        105,
+        107,
+        137,
+        140,
+        170,
+        187
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [],
+        [],
+        [
+          170
+        ],
+        [],
+        [
+          4,
+          16,
+          20
+        ],
+        [
+          112,
+          181,
+          197
+        ],
+        [
+          36,
+          138,
+          174
+        ],
+        [
+          166
+        ],
+        [
+          4,
+          51,
+          55,
+          75,
+          79,
+          120,
+          124,
+          131,
+          135,
+          176,
+          180,
+          200,
+          204,
+          251,
+          255
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          242
+        ],
+        [
+          4,
+          162,
+          166
+        ],
+        [
+          44
+        ]
+      ],
+      "zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        11,
+        12,
+        13,
+        14
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 128,
+          "radical_basis": [
+            10,
+            131,
+            8,
+            132,
+            3,
+            169,
+            79,
+            187
+          ],
+          "constraints": [
+            {
+              "x": 137,
+              "radical_vector": 10,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 137,
+              "radical_vector": 131,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 140,
+              "radical_vector": 8,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 140,
+              "radical_vector": 132,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 170,
+              "radical_vector": 3,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 170,
+              "radical_vector": 169,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 187,
+              "radical_vector": 79,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 187,
+              "radical_vector": 187,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 16,
+          "radical_basis": [
+            23,
+            168,
+            51,
+            210,
+            91,
+            188,
+            150,
+            187
+          ],
+          "constraints": [
+            {
+              "x": 23,
+              "radical_vector": 23,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 23,
+              "radical_vector": 168,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 51,
+              "radical_vector": 51,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 51,
+              "radical_vector": 210,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 91,
+              "radical_vector": 91,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 91,
+              "radical_vector": 188,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 94,
+              "radical_vector": 150,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 187,
+              "radical_vector": 187,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 19,
+      "input": ".work/analytic/families18_batch.json"
+    },
+    {
+      "A": [
+        160,
+        80,
+        48,
+        84,
+        92,
+        6,
+        225,
+        49,
+        25,
+        153,
+        13,
+        125,
+        3,
+        19,
+        243,
+        155,
+        135,
+        223
+      ],
+      "tight_directions": [
+        11,
+        55,
+        68,
+        83,
+        85,
+        120,
+        126,
+        175,
+        185,
+        190,
+        231,
+        240,
+        241,
+        247
+      ],
+      "domain_dimensions": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domains_BC": [
+        [
+          97,
+          175,
+          206
+        ],
+        [
+          184
+        ],
+        [
+          182
+        ],
+        [],
+        [],
+        [
+          57
+        ],
+        [],
+        [],
+        [
+          13,
+          197,
+          200
+        ],
+        [
+          113
+        ],
+        [],
+        [],
+        [
+          206
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "zero_slots": [
+        3,
+        4,
+        6,
+        7,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 3,
+          "a": 84,
+          "radical_basis": [
+            48,
+            85,
+            39,
+            89,
+            92,
+            175,
+            55,
+            142
+          ],
+          "constraints": [
+            {
+              "x": 85,
+              "radical_vector": 48,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 85,
+              "radical_vector": 85,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 126,
+              "radical_vector": 39,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 126,
+              "radical_vector": 89,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 175,
+              "radical_vector": 92,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 175,
+              "radical_vector": 175,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 185,
+              "radical_vector": 55,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 185,
+              "radical_vector": 142,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "a": 92,
+          "radical_basis": [
+            2,
+            9,
+            48,
+            85,
+            120,
+            132,
+            117,
+            190
+          ],
+          "constraints": [
+            {
+              "x": 11,
+              "radical_vector": 2,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 11,
+              "radical_vector": 9,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 85,
+              "radical_vector": 48,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 85,
+              "radical_vector": 85,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 120,
+              "radical_vector": 120,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 120,
+              "radical_vector": 132,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 190,
+              "radical_vector": 117,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 190,
+              "radical_vector": 190,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 20,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        172,
+        188,
+        2,
+        138,
+        26,
+        150,
+        246,
+        1,
+        129,
+        5,
+        197,
+        229,
+        181,
+        43,
+        219,
+        215,
+        15,
+        127
+      ],
+      "tight_directions": [
+        15,
+        18,
+        26,
+        36,
+        60,
+        102,
+        137,
+        140,
+        153,
+        162,
+        175,
+        229,
+        237,
+        248
+      ],
+      "domain_dimensions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "domains_BC": [
+        [
+          165
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          100,
+          129,
+          229
+        ],
+        [
+          20,
+          43,
+          63,
+          64,
+          84,
+          107,
+          127,
+          142,
+          154,
+          165,
+          177,
+          206,
+          218,
+          229,
+          241
+        ],
+        [],
+        [
+          99,
+          165,
+          198
+        ],
+        [
+          165
+        ],
+        [
+          229
+        ],
+        [
+          84
+        ],
+        [
+          242
+        ],
+        [],
+        [
+          165
+        ],
+        [
+          165
+        ],
+        [
+          237
+        ],
+        []
+      ],
+      "zero_slots": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        13,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 1,
+          "a": 188,
+          "radical_basis": [
+            18,
+            192,
+            8,
+            132,
+            46,
+            153,
+            80,
+            181
+          ],
+          "constraints": [
+            {
+              "x": 18,
+              "radical_vector": 18,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 18,
+              "radical_vector": 192,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 140,
+              "radical_vector": 8,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 140,
+              "radical_vector": 132,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 153,
+              "radical_vector": 46,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 153,
+              "radical_vector": 153,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 229,
+              "radical_vector": 80,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 229,
+              "radical_vector": 181,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "a": 2,
+          "radical_basis": [
+            15,
+            69,
+            18,
+            192,
+            26,
+            196,
+            102,
+            33
+          ],
+          "constraints": [
+            {
+              "x": 15,
+              "radical_vector": 15,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 15,
+              "radical_vector": 69,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 18,
+              "radical_vector": 18,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 18,
+              "radical_vector": 192,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 26,
+              "radical_vector": 26,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 26,
+              "radical_vector": 196,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 102,
+              "radical_vector": 102,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 162,
+              "radical_vector": 33,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 21,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        160,
+        152,
+        84,
+        180,
+        172,
+        28,
+        60,
+        170,
+        134,
+        214,
+        225,
+        17,
+        57,
+        197,
+        3,
+        7,
+        215,
+        223
+      ],
+      "tight_directions": [
+        23,
+        40,
+        65,
+        91,
+        100,
+        120,
+        121,
+        147,
+        149,
+        170,
+        172,
+        176,
+        182,
+        216,
+        251,
+        253
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          222
+        ],
+        [],
+        [
+          6,
+          57,
+          63,
+          67,
+          69,
+          122,
+          124
+        ],
+        [],
+        [
+          182
+        ],
+        [],
+        [],
+        [],
+        [
+          223
+        ],
+        []
+      ],
+      "zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        13,
+        14,
+        15,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 160,
+          "radical_basis": [
+            40,
+            128,
+            20,
+            100,
+            120,
+            132,
+            121,
+            167
+          ],
+          "constraints": [
+            {
+              "x": 40,
+              "radical_vector": 40,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 40,
+              "radical_vector": 128,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 100,
+              "radical_vector": 20,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 100,
+              "radical_vector": 100,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 120,
+              "radical_vector": 120,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 120,
+              "radical_vector": 132,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 121,
+              "radical_vector": 121,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 121,
+              "radical_vector": 167,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 152,
+          "radical_basis": [
+            23,
+            168,
+            40,
+            20,
+            204,
+            117,
+            142,
+            27
+          ],
+          "constraints": [
+            {
+              "x": 23,
+              "radical_vector": 23,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 23,
+              "radical_vector": 168,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 40,
+              "radical_vector": 40,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 216,
+              "radical_vector": 20,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 216,
+              "radical_vector": 204,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 251,
+              "radical_vector": 117,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 251,
+              "radical_vector": 142,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 253,
+              "radical_vector": 27,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 22,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        48,
+        112,
+        232,
+        20,
+        226,
+        190,
+        33,
+        209,
+        169,
+        133,
+        85,
+        213,
+        19,
+        167,
+        247,
+        15,
+        175,
+        191
+      ],
+      "tight_directions": [
+        5,
+        6,
+        97,
+        119,
+        122,
+        160,
+        163,
+        180,
+        181,
+        182,
+        185,
+        209,
+        220
+      ],
+      "domain_dimensions": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2,
+        1,
+        2,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [
+          76
+        ],
+        [
+          23,
+          195,
+          212
+        ],
+        [],
+        [],
+        [
+          138
+        ],
+        [],
+        [],
+        [
+          8,
+          167,
+          175
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          11,
+          48,
+          59,
+          64,
+          75,
+          112,
+          123,
+          133,
+          142,
+          181,
+          190,
+          197,
+          206,
+          245,
+          254
+        ],
+        [
+          120,
+          140,
+          244
+        ],
+        [
+          114
+        ],
+        [
+          73,
+          191,
+          246
+        ],
+        []
+      ],
+      "zero_slots": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 48,
+          "radical_basis": [
+            1,
+            96,
+            32,
+            128,
+            130,
+            48,
+            20,
+            200
+          ],
+          "constraints": [
+            {
+              "x": 97,
+              "radical_vector": 1,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 97,
+              "radical_vector": 96,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 160,
+              "radical_vector": 32,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 160,
+              "radical_vector": 128,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 163,
+              "radical_vector": 130,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 209,
+              "radical_vector": 48,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 220,
+              "radical_vector": 20,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 220,
+              "radical_vector": 200,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "a": 20,
+          "radical_basis": [
+            5,
+            64,
+            6,
+            8,
+            63,
+            142,
+            48,
+            209
+          ],
+          "constraints": [
+            {
+              "x": 5,
+              "radical_vector": 5,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 5,
+              "radical_vector": 64,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 6,
+              "radical_vector": 6,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 6,
+              "radical_vector": 8,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 122,
+              "radical_vector": 63,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 185,
+              "radical_vector": 142,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 209,
+              "radical_vector": 48,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 209,
+              "radical_vector": 209,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 23,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        208,
+        240,
+        116,
+        60,
+        34,
+        18,
+        178,
+        74,
+        42,
+        110,
+        113,
+        169,
+        197,
+        117,
+        243,
+        219,
+        15,
+        79
+      ],
+      "tight_directions": [
+        37,
+        84,
+        104,
+        115,
+        149,
+        156,
+        169,
+        178,
+        179,
+        186,
+        195,
+        216,
+        237,
+        246,
+        247,
+        255
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          113
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          93,
+          155,
+          198
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "zero_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 208,
+          "radical_basis": [
+            104,
+            128,
+            3,
+            169,
+            20,
+            204,
+            203,
+            171
+          ],
+          "constraints": [
+            {
+              "x": 104,
+              "radical_vector": 104,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 104,
+              "radical_vector": 128,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 169,
+              "radical_vector": 3,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 169,
+              "radical_vector": 169,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 216,
+              "radical_vector": 20,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 216,
+              "radical_vector": 204,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 246,
+              "radical_vector": 203,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 247,
+              "radical_vector": 171,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 240,
+          "radical_basis": [
+            37,
+            80,
+            115,
+            147,
+            83,
+            178,
+            109,
+            186
+          ],
+          "constraints": [
+            {
+              "x": 37,
+              "radical_vector": 37,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 37,
+              "radical_vector": 80,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 115,
+              "radical_vector": 115,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 115,
+              "radical_vector": 147,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 178,
+              "radical_vector": 83,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 178,
+              "radical_vector": 178,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 186,
+              "radical_vector": 109,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 186,
+              "radical_vector": 186,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 24,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        8,
+        36,
+        164,
+        52,
+        116,
+        76,
+        146,
+        6,
+        198,
+        38,
+        126,
+        97,
+        73,
+        153,
+        249,
+        157,
+        131,
+        7
+      ],
+      "tight_directions": [
+        9,
+        24,
+        30,
+        37,
+        47,
+        83,
+        100,
+        115,
+        150,
+        173,
+        176,
+        198,
+        209,
+        215,
+        230,
+        234
+      ],
+      "domain_dimensions": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [],
+        [],
+        [
+          186
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          208
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "zero_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 8,
+          "radical_basis": [
+            2,
+            9,
+            4,
+            24,
+            204,
+            47,
+            87,
+            173
+          ],
+          "constraints": [
+            {
+              "x": 9,
+              "radical_vector": 2,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 9,
+              "radical_vector": 9,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 24,
+              "radical_vector": 4,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 24,
+              "radical_vector": 24,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 30,
+              "radical_vector": 204,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 47,
+              "radical_vector": 47,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 173,
+              "radical_vector": 87,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 173,
+              "radical_vector": 173,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "a": 36,
+          "radical_basis": [
+            30,
+            204,
+            115,
+            147,
+            94,
+            150,
+            32,
+            144
+          ],
+          "constraints": [
+            {
+              "x": 30,
+              "radical_vector": 30,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 30,
+              "radical_vector": 204,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 115,
+              "radical_vector": 115,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 115,
+              "radical_vector": 147,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 150,
+              "radical_vector": 94,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 150,
+              "radical_vector": 150,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 176,
+              "radical_vector": 32,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 176,
+              "radical_vector": 144,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 25,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        176,
+        56,
+        12,
+        236,
+        66,
+        210,
+        102,
+        158,
+        137,
+        37,
+        221,
+        195,
+        19,
+        179,
+        171,
+        219,
+        223,
+        63
+      ],
+      "tight_directions": [
+        29,
+        44,
+        52,
+        89,
+        93,
+        97,
+        121,
+        163,
+        174,
+        195,
+        219,
+        223,
+        227,
+        231,
+        238,
+        246
+      ],
+      "domain_dimensions": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "domains_BC": [
+        [],
+        [
+          24
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          24,
+          135,
+          159
+        ],
+        [
+          104
+        ],
+        [
+          36
+        ],
+        [],
+        [
+          218
+        ],
+        [],
+        [],
+        [],
+        [
+          37
+        ],
+        [],
+        []
+      ],
+      "zero_slots": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 176,
+          "radical_basis": [
+            29,
+            102,
+            44,
+            144,
+            39,
+            89,
+            62,
+            96
+          ],
+          "constraints": [
+            {
+              "x": 29,
+              "radical_vector": 29,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 29,
+              "radical_vector": 102,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 44,
+              "radical_vector": 44,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 44,
+              "radical_vector": 144,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 89,
+              "radical_vector": 39,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 89,
+              "radical_vector": 89,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 93,
+              "radical_vector": 62,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 97,
+              "radical_vector": 96,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "a": 12,
+          "radical_basis": [
+            16,
+            36,
+            39,
+            89,
+            121,
+            167,
+            47,
+            219
+          ],
+          "constraints": [
+            {
+              "x": 52,
+              "radical_vector": 16,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 52,
+              "radical_vector": 36,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 89,
+              "radical_vector": 39,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 89,
+              "radical_vector": 89,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 121,
+              "radical_vector": 121,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 121,
+              "radical_vector": 167,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 219,
+              "radical_vector": 47,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 219,
+              "radical_vector": 219,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 26,
+      "input": ".work/analytic/families18_batch2.json"
+    },
+    {
+      "A": [
+        160,
+        132,
+        188,
+        124,
+        218,
+        150,
+        222,
+        1,
+        113,
+        137,
+        25,
+        153,
+        77,
+        45,
+        253,
+        3,
+        207,
+        159
+      ],
+      "tight_directions": [
+        24,
+        38,
+        50,
+        60,
+        73,
+        91,
+        113,
+        151,
+        167,
+        220,
+        228,
+        234,
+        236,
+        246,
+        248
+      ],
+      "domain_dimensions": [
+        0,
+        1,
+        0,
+        1,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "domains_BC": [
+        [],
+        [
+          87
+        ],
+        [],
+        [
+          39
+        ],
+        [
+          43,
+          70,
+          109,
+          152,
+          179,
+          222,
+          245
+        ],
+        [
+          33
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          99
+        ],
+        [
+          40
+        ]
+      ],
+      "zero_slots": [
+        0,
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "two_zero_slot_certificate": [
+        {
+          "slot": 0,
+          "a": 160,
+          "radical_basis": [
+            25,
+            38,
+            50,
+            193,
+            60,
+            148,
+            33,
+            80
+          ],
+          "constraints": [
+            {
+              "x": 38,
+              "radical_vector": 25,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 38,
+              "radical_vector": 38,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 50,
+              "radical_vector": 50,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 50,
+              "radical_vector": 193,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 60,
+              "radical_vector": 60,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 60,
+              "radical_vector": 148,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 113,
+              "radical_vector": 33,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 113,
+              "radical_vector": 80,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "a": 188,
+          "radical_basis": [
+            3,
+            73,
+            63,
+            151,
+            121,
+            16,
+            228,
+            131
+          ],
+          "constraints": [
+            {
+              "x": 73,
+              "radical_vector": 3,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 73,
+              "radical_vector": 73,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 151,
+              "radical_vector": 63,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 151,
+              "radical_vector": 151,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 167,
+              "radical_vector": 121,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 228,
+              "radical_vector": 16,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 228,
+              "radical_vector": 228,
+              "slice_rank": 6,
+              "weight": 6
+            },
+            {
+              "x": 234,
+              "radical_vector": 131,
+              "slice_rank": 6,
+              "weight": 6
+            }
+          ]
+        }
+      ],
+      "seed": 27,
+      "input": ".work/analytic/families18_batch2.json"
+    }
+  ],
+  "known19_positive_controls": [
+    {
+      "mode": 0,
+      "tight_directions": [
+        25,
+        69,
+        70,
+        73,
+        85,
+        133,
+        170,
+        182,
+        218
+      ],
+      "domain_sizes": [
+        255,
+        15,
+        31,
+        3,
+        15,
+        3,
+        3,
+        15,
+        3,
+        3,
+        3,
+        3,
+        15,
+        31,
+        15,
+        15,
+        15,
+        15,
+        3
+      ],
+      "actual_opposite_factors_retained": true
+    },
+    {
+      "mode": 1,
+      "tight_directions": [
+        30,
+        45,
+        65,
+        66,
+        82,
+        110,
+        114,
+        125
+      ],
+      "domain_sizes": [
+        255,
+        3,
+        7,
+        7,
+        15,
+        3,
+        3,
+        3,
+        255,
+        3,
+        255,
+        15,
+        3,
+        31,
+        31,
+        15,
+        3,
+        15,
+        3
+      ],
+      "actual_opposite_factors_retained": true
+    },
+    {
+      "mode": 2,
+      "tight_directions": [
+        4,
+        7,
+        52,
+        59,
+        75,
+        180,
+        244,
+        247,
+        248
+      ],
+      "domain_sizes": [
+        255,
+        7,
+        3,
+        3,
+        3,
+        255,
+        255,
+        3,
+        3,
+        3,
+        3,
+        7,
+        15,
+        7,
+        15,
+        3,
+        3,
+        15,
+        3
+      ],
+      "actual_opposite_factors_retained": true
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "status": "COMPLETE_PENDING_FORMAL_COVERAGE",
+  "started_utc": "2026-10-14T14:35:38.006747+00:00",
+  "holder_pid": 257400,
+  "source_sha256": "61e0856e46a5cb27a0b983ccb454ebbb87ffb930b4bab3d1825c6cf534e0ac3a",
+  "input_sha256": "f88eb6feffb4b0da4da905204dcf55dd479600afab18c4466f53a53bdcda8870",
+  "review_sha256": "db2ec4f5bb8969137a951572a2289775ffa2b9a26846e15190c8c164ff30a71a",
+  "driver_sha256": "192eda9416796d33ca1b217b409b75bb389604adc34a36ba86b2180e8f43cc89",
+  "stages": [
+    0,
+    1
+  ],
+  "formal_coverage_status": "PENDING",
+  "global_rank_claim": null,
+  "scope": "Only selected-family code19 anchors0/1; pure orientation, no tensor equations",
+  "release_file": ".work/sl3_F_2/release_orientation_stages01",
+  "proof_storage": "RAM only",
+  "records": [
+    {
+      "case_index": 1,
+      "stage": 1,
+      "status": "SAT_FEASIBLE_ORIENTATION_VERIFIED",
+      "variables": 3256,
+      "clauses": 16043,
+      "started_utc": "2026-10-14T14:35:40.113513+00:00",
+      "stopped_utc": "2026-10-14T14:35:40.578739+00:00",
+      "elapsed_s": 0.465,
+      "proof_bytes": null
+    },
+    {
+      "case_index": 1,
+      "stage": 0,
+      "status": "SAT_FEASIBLE_ORIENTATION_VERIFIED",
+      "variables": 2464,
+      "clauses": 11883,
+      "started_utc": "2026-10-14T14:35:40.067041+00:00",
+      "stopped_utc": "2026-10-14T14:35:40.621624+00:00",
+      "elapsed_s": 0.555,
+      "proof_bytes": null
+    },
+    {
+      "case_index": 0,
+      "stage": 0,
+      "status": "SAT_FEASIBLE_ORIENTATION_VERIFIED",
+      "variables": 2464,
+      "clauses": 11883,
+      "started_utc": "2026-10-14T14:35:39.983329+00:00",
+      "stopped_utc": "2026-10-14T14:35:40.639592+00:00",
+      "elapsed_s": 0.656,
+      "proof_bytes": null
+    },
+    {
+      "case_index": 0,
+      "stage": 1,
+      "status": "SAT_FEASIBLE_ORIENTATION_VERIFIED",
+      "variables": 3256,
+      "clauses": 16043,
+      "started_utc": "2026-10-14T14:35:40.093137+00:00",
+      "stopped_utc": "2026-10-14T14:35:41.076489+00:00",
+      "elapsed_s": 0.983,
+      "proof_bytes": null
+    }
+  ],
+  "controls_verified": 10,
+  "stopped_utc": "2026-10-14T14:35:41.118404+00:00",
+  "retained_proofs": 0
+}

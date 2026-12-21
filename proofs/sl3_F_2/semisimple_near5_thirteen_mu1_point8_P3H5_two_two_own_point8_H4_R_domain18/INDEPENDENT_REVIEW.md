@@ -1,0 +1,27 @@
+# Independent complete original R4 domain review
+
+The H4/G4 selected-B8 active-W-rank-(1,3) R4 necessary domain passes independent semantic, finite-cover and provenance review. The theorem is inside the precise SEM13 mu-one, source A(x)=5, selected B thirteen-W-live, other C(x)=8, P3/H5 active-(2,2) form. It keeps the same original K4/R4 split by B_i(x). This domain alone is not a negative theorem.
+
+The frozen subject source is `52d77cf8e896c9ad620232ed90b015cd2e32d645ca059253bb813e5583529613`, and data is `b1b988d4b02f3dff4d1b4290036327f218b74f2b24d97887809ac566bc43ecd4`. The independent audit uses a different actual trace-tensor implementation and an independent breadth-first dependency traversal, importing neither subject verifier. It passed in 21.810063 seconds. All primary source, data, graph and verification bytes were preserved.
+
+## Full original middle and third columns
+
+The active H four-span is S3, so the active first line is beta and every K first factor kills U. The R4 alone supply the actual U-by-V-by-W tensor, whose ordinary rank is four and full middle image is D3. Minimality therefore makes the projected four products independent and puts all full original B_R in D3, spanning D3. The separate actual U-by-W-by-V expression is also minimal of length four, so its full original C_R likewise lie in and span D3. This does not give an R-only U-by-V-by-V tensor identity or imply an original A_R restriction vanishes.
+
+Zero projected factors or repeated projected products would violate minimality here; their absence is derived from the original actual rank-four expression. It is not imposed as a search filter. The full middle and third N lifts are zero because of the two independent minimality conclusions, not because the finite cover silently fixes invisible factors. All full A_R shifts in S remain free.
+
+For each of the seven physical beta lines, the audit directly enumerates all four-subsets of the 21 nonzero rank-one products in the actual two-by-three ambient space. It checks rank four and containment of the actual three-space. This yields precisely 63 minimal bases per beta and all 441 original local prototypes. This enumeration differs from the subject's rank-one-generated-superspace procedure. Every full B coefficient is recovered from the actual tensor in the supplied product basis, every C column from its full D-valued W restriction, and both separate full-coordinate crosses are checked in 42,336 actual cells.
+
+## Valid paired-first cut and physical first lifts
+
+Full B_G rank seven and full B_R rank three force the four K directions to be independent modulo D. The unique original full G middle relation is therefore exactly the R relation, supported in R. Since K first factors vanish on U, the universal paired-first inequality applies to the original R first word alone. Its actual rank sums, self-product words, unique distinguished relation direction and all three physical U directions are independently checked for every prototype. The 378 rejected prototypes have a displayed positive inequality violation. Exactly 63 survive: 21 each at physical beta 1, 4 and 133. No uniform per-beta census is assumed, and no equality between the independent source-first and P-third forms is used.
+
+All 1,152 reviewed full-cross geometries are covered disjointly by 408 checked positive actual third-rank-three minors and 744 rank-two contexts. The latter uniquely determine the even third plane Gamma on W; no beta-incidence cut from the separate H2 problem is imported. The audit checks the actual S, Ann(S), T, U, Gamma, its two dual inputs in T, the one-dimensional T0 kernel, intrinsic Q2 and all N/Q generators as literal physical subspaces.
+
+For every one of the 5,922 retained context/local-prototype pairs, the original U values of A_R are fixed and both remaining physical first inputs are solved without omission. The audit independently enumerates all sixteen original first-bit words at each new input and verifies the full eight-coordinate R-only T0 equation. All 1,380 failures have a checked physical middle separator with supplied column values zero and actual target one. The other 4,542 pairs produce exactly 80,520 distinct original first-restriction controls. The audit reconstructs this entire set and compares it to the frozen records, rather than merely checking listed solutions. Their two known K Gamma coefficient matrices are recomputed directly from the actual tensor minus the same original R terms, and their first-U rows vanish as required.
+
+## Provenance and scope
+
+The complete dependency audit authenticates 480 file pins, 242 JSON payload vertices and 1,217 full edges, with all formats and aliases resolved, shortcut redundancy checked and no cycle. Ancillary review receipts, controls and query provenance are distinguished from logical negative theorem premises. No paired-third filter, K factor-basis restriction or guessed invisible lift is used.
+
+The executable review is [independent_audit.py](independent_audit.py), with complete [receipt](independent_audit.json). The first development run used the prior full-cross first basis for a stored minor whose indices instead use the U-completed H4 basis; that audit coordinate mismatch was corrected before any receipt was written. Every minor now matches its literal actual physical inputs. No primary source or mathematical assertion changed. The separate H4 negative, root replay, Lean composition and production admission remain separate gates. Global ordinary rank remains certified between 18 and 19.

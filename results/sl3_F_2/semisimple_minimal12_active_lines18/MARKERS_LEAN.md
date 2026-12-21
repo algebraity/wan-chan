@@ -1,0 +1,7 @@
+# Original marker support, full kernel lines and parity
+
+The actual SEM12 point-six marker theorem passed from 2026-10-16T07:05:07.646897+00:00 to 2026-10-16T07:05:12.241317+00:00 (4.594440 seconds). It constructs the two original marker words as actual radical-basis evaluation rows, proves they detect exactly the nonzero original active radical restrictions, proves both support sizes at least two, identifies the full opposite active kernel lines with their spans and proves their binary dot product is zero. Nonzero selected full factors are derived from ordinary minimality, with all original lifts and slots retained.
+
+The new source was rebuilt over38 authenticated earlier objects and four receipts, checking 109 transitive source pins and four exact public axiom gates. The actual theorem has exactly five inherited axioms (standard three plus E12/H1), no pencil/FLAG native premise or new native premise, and no solver or production mutation. Literal line parameterization, the point-seven marker wrapper and whole SEM12 exclusion remain later work; the certified global interval remains18–19.
+
+See [the receipt](markers_primary_verification.json), [semantics](../../../proofs/sl3_F_2/semisimple_minimal12_active_lines18/MARKERS_LEAN_SEMANTICS.md), [source](../../../lean/sl3_F_2/semisimple_minimal12_active_lines18/Markers.lean), and [reproducer](../../../code/sl3_F_2/verify_sem12_active_markers_lean.py). No CDCL variables or clauses were generated.

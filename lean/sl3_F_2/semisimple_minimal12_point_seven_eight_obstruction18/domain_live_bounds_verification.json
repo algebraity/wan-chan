@@ -1,0 +1,94 @@
+{
+  "status": "GENERIC_SAME_ORIGINAL_SELECTED_DEAD_FULL_LIVE_CAPACITY_LEAN_PASS",
+  "started_utc": "2026-10-16T17:47:46.929601+00:00",
+  "stopped_utc": "2026-10-16T17:47:50.025959+00:00",
+  "elapsed_seconds": 3.0963599430397153,
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/DomainLiveBounds.lean": "a2c90054e3a782be1e208efc120920a4204b5f44d62888274ded014f58d6c6d7",
+    "lean/sl3_F_2/minimal_restriction_live18/Active.lean": "219fe549193037bbbfc897b38b8cb3d6a47cbb114d7ea4786f68cd0943fe420b",
+    "lean/sl3_F_2/minimal_restriction_live18/Rows.lean": "0b06b6b4c393e64f13783d3562ea7c2aa15f518f8c3c9ad04b6260b9f177fde9",
+    "lean/sl3_F_2/minimal_restriction_live18/RankOne.lean": "af480a5353aeab1e3d25cf478d450b9a561f6c55aa1c1927352d1d950363881e",
+    "lean/sl3_F_2/plane65_radical_defect19/Binary.lean": "0144985ed9441d8127ad2aa7319227169b7e22e4ceca3bde711f9ac53ec17484",
+    "lean/Sl3Rank/Pencil.lean": "78440ca9e383cded7903de629e523650c1acd44c75149061e04f1f9b5f24e07e",
+    "lean/Sl3Rank/SliceRadical.lean": "ee743f7979ffcd5f920a1aa07380ace524b07cce9385f3e7091108d24b82c829",
+    "lean/Sl3Rank/Restrict.lean": "9100e5517db45112b48feefdb0f1747c21e6b848fa9d5a15e4f2e1b7fb693fdd",
+    "lean/Sl3Rank/Tensor.lean": "5e5c336a3826b50429c91af006c7cd2c115d4df985ff87e3feabe85bf857799c",
+    "lean/Sl3Rank/Basic.lean": "d704d04858566f85129f91be4dc6178f43f919126432401946a8d3e614e89e65",
+    "lean/sl3_F_2/plane65_radical_defect19/FiniteSum.lean": "4bb6dfa6ba186e3db064bc7d194f9d1221a81352ed591eac21fb955f0a133af3",
+    "lean/sl3_F_2/plane65_radical_defect19/Matrix.lean": "a13add3a8d113d6727aacee9cb156a6793dd8bbbc4d823721275a38385f90387",
+    "lean/sl3_F_2/plane65_radical_defect19/Linear.lean": "710f2e703399df4388a63182a32a5969b9ad9113ff6fc7646b3a2b90b311453e",
+    "lean/sl3_F_2/plane65_radical_defect19/Replacement.lean": "475c3e43231378ffc2604d84ee1d1da155b0b13fd5b4814ee46d56fb8aa49d1e",
+    "lean/sl3_F_2/minimal_restriction_live18/Strict.lean": "f85a8636e946b376b8a2c59df4156cbd74b75d717fc8f59ec241413ccb147d96",
+    "lean/Sl3Rank/Complement.lean": "d62cf972f85bd38f401706dff83146592bed5baf296f71da0694fc03b3461fa8"
+  },
+  "reproducer_source_hashes": {
+    "code/sl3_F_2/verify_sem12_domain_live_bounds_lean.py": "219f9508abde1ad7c0fc6dc5b2247cd0a79966ac53296e97616a093d5f951bb6",
+    "code/sl3_F_2/verify_cartan_graph_lean.py": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c"
+  },
+  "compiler_and_mathlib_manifest_hashes": {
+    "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "/tmp/sl3rank-mathlib-4.34.1/lake-manifest.json": "8f67b2cf24143ac091cdb425e886c2164b2fc2d6fbccd6db9454b697f9541a67"
+  },
+  "authenticated_prior_receipt_hashes": {
+    "lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/near_orientations_verification.json": "c31571fd9a897f64e3779bdb9e7681b32b1fa1dd10c3956ac8d0bc5920656778"
+  },
+  "inherited_dependency_olean_hashes": {
+    "lean/.lake/build/lib/lean/sl3_F_2/minimal_restriction_live18/Active.olean": "499daaf76b34b8ba9ed42c0cf77b42beb53920e6521a94c75d71f80d98a5289f",
+    "lean/.lake/build/lib/lean/sl3_F_2/minimal_restriction_live18/Rows.olean": "de716f6fe88972d95490d34afeb8bc520f667321707c89871ba83eac7d6caede",
+    "lean/.lake/build/lib/lean/sl3_F_2/minimal_restriction_live18/RankOne.olean": "9116c300bbe6c8817e0f70c79a23e7e117fc652d6502aa5ba6c59fdc58a4f41a",
+    "lean/.lake/build/lib/lean/sl3_F_2/plane65_radical_defect19/Binary.olean": "8a5913a6eb495d728a5fcff332546812ecc4811bd6e5c9051ad0214ac4b695d2",
+    "lean/.lake/build/lib/lean/Sl3Rank/Pencil.olean": "8123ba4c337880b77c254703798eedf0a8e901438d8af516b268ec2a7a742c71",
+    "lean/.lake/build/lib/lean/Sl3Rank/SliceRadical.olean": "9f3500f5b15ceee014a1bf1fe58785f10a087b8636665621d1f4f9b9f748bb19",
+    "lean/.lake/build/lib/lean/Sl3Rank/Restrict.olean": "e3243ee95e4df36c6d9b2a82f5f55a6fd6935b9af378ff0f36b95c629376f310",
+    "lean/.lake/build/lib/lean/Sl3Rank/Tensor.olean": "acc074f9a9f78b812abe417503b3d3db337875c84b9309337dabe7554a326b05",
+    "lean/.lake/build/lib/lean/Sl3Rank/Basic.olean": "caa76dddef23c609b9a37dd23a68a77ad6121764fd1d67378cf1a61cfa6fb687",
+    "lean/.lake/build/lib/lean/sl3_F_2/plane65_radical_defect19/FiniteSum.olean": "f48b72fe399a23ea46f8581ce144223d53b643b523f7a40e883cb1383a3e90ac",
+    "lean/.lake/build/lib/lean/sl3_F_2/plane65_radical_defect19/Matrix.olean": "dbc00052964df93d73c3d060256e8e451f9469748c8377d8264d1c0ee422fdef",
+    "lean/.lake/build/lib/lean/sl3_F_2/plane65_radical_defect19/Linear.olean": "a6990e77a2c43fb45ddcd3f216e33ff09662b49937c59ce6b4fa71ea3d2492fe",
+    "lean/.lake/build/lib/lean/sl3_F_2/plane65_radical_defect19/Replacement.olean": "c562ec5ffea371bfc5cba407fe0c6d79592a1e07ed01d44fd6cae3603a1b900c",
+    "lean/.lake/build/lib/lean/sl3_F_2/minimal_restriction_live18/Strict.olean": "8b958fcdd4addc572d5308811574fb3027be6e5f2bbb4b35401bcffbd350f86b",
+    "lean/.lake/build/lib/lean/Sl3Rank/Complement.olean": "bfeafee6f22525c5e7c9fc6be48283ba6d889ae56f7cb542d714c32b05ea31d7"
+  },
+  "rebuilt_objects_and_logs": {
+    "lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/DomainLiveBounds.lean": {
+      "source_sha256": "a2c90054e3a782be1e208efc120920a4204b5f44d62888274ded014f58d6c6d7",
+      "olean_path": ".work/agent3/sem12_domain_live_bounds_zero_span_fixed/lib/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/DomainLiveBounds.olean",
+      "olean_sha256": "adb7b664c6cafb33fd17a93b3ec43ac0855278b5b66e4b62085ca2e6d400422a",
+      "log_path": ".work/agent3/sem12_domain_live_bounds_zero_span_fixed/DomainLiveBounds.log",
+      "log_sha256": "c2573671411638f8c4e3b9eb284d4970cd10d687ab74646b48229ffe9597a386"
+    }
+  },
+  "exact_public_axiom_gates": {
+    "Sl3Rank.Sem12DomainLiveBounds.selected_dead_live_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sem12DomainLiveBounds.impossible_of_many_dead_selected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sem12DomainLiveBounds.pairing_zero_of_mem_full_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sem12DomainLiveBounds.zero_of_mem_zero_full_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "new_native_premises": 0,
+  "fresh_sources_compiled": 1,
+  "all_original_outside_slots_retained": true,
+  "full_original_basis_and_lift_coordinates_retained": true,
+  "arbitrary_field_for_two_span_lemmas": true,
+  "actual_finite_capacity_witnesses_and_lower_live_bounds_pending": true,
+  "whole_point7_8_proved": false,
+  "production_changed": false,
+  "solver_calls": 0,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": false
+}

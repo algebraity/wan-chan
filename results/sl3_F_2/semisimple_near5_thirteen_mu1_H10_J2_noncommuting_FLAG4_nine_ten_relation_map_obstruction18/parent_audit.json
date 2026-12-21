@@ -1,0 +1,103 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T20:37:09.395357+00:00",
+  "stopped_utc": "2026-10-16T20:37:40.216287+00:00",
+  "elapsed_s": 30.820941005833447,
+  "frozen_pins": {
+    "README.md": "f1e7a26e8254c2e7b9dad575207b62fcad56423e7e2082e7599272650259d16d",
+    "CALIBRATION_PLAN.md": "1f004bca8e4c1691b5f44319fedee43dfd49620bc7d20e9de3e64d68ef5851cf",
+    "SECOND_MATHEMATICAL_REVIEW.md": "0c86e413a20aba05416b30bb3c1ac8e442cb2f508d55a8f12b45d8ff14d82596",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "469a50df05c76f0f2002c79ac5876fa3b0512bee0f96d429d3680c3b05814f7a",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "ea0150406aeada1dc91ec3c6070de3f163a2135f2bbdcbf30a03c6f479a1fe80",
+    "PRE_FREEZE_SOURCE_REVIEW.json": "546617f162c97ab21614a5ea87982de6f4f79e334f4c118733546cf0c465711b",
+    "verify.py": "edcc8a3682ef513822893551e74bb04aa360f7de0804796cdbec029836bb3692",
+    "data.json": "88eaa18f5fd33704ce39b86fe28cb81ed57e7020d4d99c93540ea46716b412d3",
+    "verification.json": "7531d6ed2079826a343ed135af6c2fd4c8fe6ab03661670985161d6067722d89",
+    "ORDINARY_REPLAY.md": "9df1b0ec23c064b9c03f27561eb1f005c41f20ffec5b0adf84438141e42791ad",
+    "independent_audit.py": "53633ad1351823fd9df4dfb048c6eb790b6f67612d5b012350a6b4832ec8401a",
+    "independent_verification.json": "61f748ccfa67c3bc1dc4322a8e3679a123e5b825502da95b2e4daad43db73e68",
+    "INDEPENDENT_REVIEW.md": "9be27df48936e7182728176ab3ba7fae483d44f0e89affb9b46e58aafe760d23"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "PURE_BINARY_FLAG_NINE_TEN_POSITIVE_RELATION_MAP_OBSTRUCTION_PASS",
+      "elapsed_s": 3.2588073110673577,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "970f420484aef14c7fc06d53830ac78ff1f8a65a791a4e864f6cb341484ef0f9"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "SEPARATE_PURE_FLAG_NINE_TEN_RELATION_MAP_POSITIVE_AUDIT_PASS",
+      "elapsed_s": 27.532705143094063,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "000ca7157e9f8b5fb8afd8ce7cf5c21053c9c80ea437364bd716f2a5a06b6902"
+    }
+  ],
+  "root_replay_helper_sha256": "79287fe3fb33786ea00639ac8b470b3cde600d6e9412c442aadec0a2c227915a",
+  "peer_receipt_filename": "independent_verification.json",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "historical_primary_receipt_restored_before_peer": true,
+  "complete_peer_written_receipt_compared": true,
+  "peer_stdout_exact_projection_omitted_fields": [
+    "independent_support_and_positive_coefficients"
+  ],
+  "scope": "PURE binary displayed FLAG L5 nine-column and arbitrary ten-column relation-map obstructions only. Every nine nonzero B columns spanning four-space, with repeated columns allowed and arbitrary C, fail to give an isomorphism kerB5 onto L5. The only possible repeated direction is the exact two-dimensional rank-one fiber; all236 surviving cases force a proper image hyperplane. Any ten-column surjection would reduce by its arbitrary coefficient kernel to an impossible nine-column isomorphism, without parity or equal-C assumptions. Physical sl3 application, intrinsic/whole J2/H10, actual Lean/admission and global or extension-field rank are separate.",
+  "finite_census": {
+    "exact_counts": {
+      "scalar_matrices": 32,
+      "rankone_matrices": 3,
+      "ranktwo_column_lines": 7,
+      "possible_nonzero_triple_lines": 13,
+      "original_point_supports": 11440,
+      "positive_forbidden_support_witnesses": 11204,
+      "admitted_original_B_multisets": 236,
+      "distinct_cases": 17,
+      "exceptional_double_cases": 155,
+      "exceptional_triple_cases": 64,
+      "membership_rows_per_case": 55,
+      "arbitrary_C_coordinates": 36,
+      "positive55_row_XOR_masks": 1180,
+      "scalar_image_coefficient_equalities": 42480,
+      "general_kernel_quotients": 5120,
+      "full_original_coefficient_words": 5242880,
+      "full_original_BC_coordinate_discrepancy_identities": 819200
+    },
+    "independent_full_matrix_functionals": 65536,
+    "independent_full_D_vectors_per_admitted_case": 512,
+    "independent_explicit_domain_annihilator_basis_conversions": 12980,
+    "independent_new_positive55_row_masks": 1180,
+    "independent_written_positive_case_certificates": 236,
+    "independent_dense_bilinear_Bi_Cj_identities": 512000,
+    "original_C_assignments_enumerated": 0
+  },
+  "scope_flags": {
+    "pure_FLAG_nine_ten_relation_map_obstruction_complete": true,
+    "physical_sl3_application_complete": false,
+    "whole_noncommuting_J2_excluded": false,
+    "whole_J2_excluded": false,
+    "whole_H10_excluded": false,
+    "actual_Lean_assembly_complete": false,
+    "production_admitted": false,
+    "intrinsic_tensor_rank_claim": false,
+    "even_kernel_or_equal_C_assumed": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "pure_FLAG_nine_ten_relation_map_obstruction_complete": true,
+  "physical_sl3_application_complete": false,
+  "whole_noncommuting_J2_excluded": false,
+  "whole_J2_excluded": false,
+  "whole_H10_excluded": false,
+  "actual_Lean_assembly_complete": false,
+  "intrinsic_tensor_rank_claim": false,
+  "even_kernel_or_equal_C_assumed": false
+}

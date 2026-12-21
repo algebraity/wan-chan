@@ -1,0 +1,47 @@
+{
+  "package": "semisimple_near5_thirteen_mu1_P4H3_high_profile_translation18",
+  "status": "FROZEN_PRIMARY_AND_PEER_FINITE_ROOT_REPLAY_PASS",
+  "started_utc": "2026-10-16T04:53:11.706758+00:00",
+  "stopped_utc": "2026-10-16T04:53:14.547738+00:00",
+  "elapsed_s": 2.840984,
+  "pins": {
+    "data.json": "498cf85793808bd3a1e64a46eb8a425dd80e4fe3119edb7ae0a01cd6d517caa6",
+    "verify.py": "54f9187d36d4b22817eff834c0b70744bd41a432d0ddad651b9a57a56bf3b9d5",
+    "independent_audit.py": "b22c35659072443800f58906a6a89d4c28d1f42c1310484cb22743f3d419593a",
+    "verification.json": "3c866ebfda830a63c20f7e4d3f99ff01dea3b36982accae20a8348bbb92df605",
+    "independent_audit.json": "5aca21548158756f32af1f7e0a32b53c451da918a94916e4dcb1acd9e997f6c6"
+  },
+  "primary": {
+    "status": "P4H3_HIGH_PROFILE_FULL_TRANSLATION_DIAGONAL_PASS",
+    "source_sha256": "54f9187d36d4b22817eff834c0b70744bd41a432d0ddad651b9a57a56bf3b9d5",
+    "data_sha256": "498cf85793808bd3a1e64a46eb8a425dd80e4fe3119edb7ae0a01cd6d517caa6",
+    "actual_SEM_FLAG_pairs": 84,
+    "full_diagonal_factorizations": 504,
+    "ordinary_coefficient_comparisons": 774144,
+    "seconds": 0.4294910510070622
+  },
+  "independent": {
+    "status": "P4H3_HIGH_PROFILE_TRANSLATION_INDEPENDENT_PASS",
+    "subject_data_sha256": "498cf85793808bd3a1e64a46eb8a425dd80e4fe3119edb7ae0a01cd6d517caa6",
+    "subject_source_sha256": "54f9187d36d4b22817eff834c0b70744bd41a432d0ddad651b9a57a56bf3b9d5",
+    "audit_source_sha256": "b22c35659072443800f58906a6a89d4c28d1f42c1310484cb22743f3d419593a",
+    "actual_SEM_FLAG_pairs": 84,
+    "literal_actual_image_identities": 1344,
+    "physical_four_variable_ordinary_comparisons": 774144,
+    "full_factorizations": 504,
+    "full_translation_preimages": 2016,
+    "full_CH_pair_preimages": 64512,
+    "remainder_words": 64,
+    "exact_two_term_merge_controls": 256,
+    "seconds": 2.278623614925891,
+    "formal_pending": true,
+    "global_rank_claim": null
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "semantic_scope_reviewed_by_this_finite_driver": false,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

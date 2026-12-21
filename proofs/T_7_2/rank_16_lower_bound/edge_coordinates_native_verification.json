@@ -1,0 +1,22 @@
+{
+  "status": "ADDITIVE_EDGE_COORDINATE_IDENTITIES_PASS",
+  "scope": "Every original parent/local-edge address, coordinate length/bound, kernel-dot zero and actual P-column combination identity.",
+  "logical_boundary": "Support transfer additionally requires the actual tensor-preserving isotopy and the universal containment theorem; no rank claim is inferred by this native check.",
+  "parents": 200,
+  "edges": 2941,
+  "coordinate_entries": 10563,
+  "kernel_dot_checks": 10563,
+  "actual_combination_vector_checks": 10563,
+  "actual_combination_scalar_entries": 73941,
+  "sha256": {
+    "certificate.json": "33399dadc722527f849035a63260bec8576414089e7127905fdf3813a582a19c",
+    "edge_coordinates.json": "62a2aa062bf6b81850e717df524e514df027ce0b0e918c8fc6c1a3faf10a90cb",
+    "edge_containment.md": "d03e742803bfa6e78d7bbb4777647cfd0385074f924be3b79dca9d55a9928e42",
+    "verify_edge_coordinates.py": "42e2649bcde194af517fbd9e69d81d34c37b85a7b6b75c0cbb5aaf10a82fc371"
+  },
+  "command": [
+    "python3",
+    "proofs/T_7_2/rank_16_lower_bound/verify_edge_coordinates.py"
+  ],
+  "exit_code": 0
+}

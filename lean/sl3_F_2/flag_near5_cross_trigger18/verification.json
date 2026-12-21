@@ -1,0 +1,66 @@
+{
+  "status": "ACTUAL_COMMUTING_FLAG_CROSS_TRIGGER_PROFILES_AND_BLOCK_SETS_LEAN_VERIFIED",
+  "verified_utc": "2026-10-15T14:10:46.487756+00:00",
+  "scope": "Actual ordinary F2 decomposition r<=18, distinct commuting physical FLAGs x,y, firstfamily5 atboth and thirdfamily5atx: middle profiles switch and the sum profile is(10,5,5). Exact18 theorem exposes three disjoint five-supports and a three-slot remainder plus all six plane-active support identities. No independent full-lift/normal-form assumption. Full rank-four frame/image-projection and double-ten residual contradiction are separate subsequent obligations.",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_cross_trigger18/Blocks.lean": "ed0c73c75a3ce144cfb3719a4425095b2c5a5e42132150785c015e821378f6e3",
+    "lean/sl3_F_2/flag_near5_cross_trigger18/Common.lean": "21742da04065f212beb9977902b92013bf186bceabf4fd63a7414430e440016a",
+    "lean/sl3_F_2/flag_near5_cross_trigger18/Evaluations.lean": "9ddcff8b80505ae1087d550bf62107b81e1dceaaef209b9940cce23ee34bbdcf",
+    "lean/sl3_F_2/flag_near5_cross_trigger18/Geometry.lean": "76be3e079eca2dd04845a57bf5f51ef3a275e3fbfa602715cba9bb430653688f",
+    "lean/sl3_F_2/flag_near5_cross_trigger18/Main.lean": "e025e83184f2563e576fea9e613d6ab81b4d4e717df0fe364d34d20243f9066e"
+  },
+  "compile_sources": [
+    "Blocks",
+    "Common",
+    "Evaluations",
+    "Geometry",
+    "Main"
+  ],
+  "qualified_actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "qualified_generic_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_native_premises": 0,
+  "theorems": [
+    "Sl3Rank.Sl3.FlagCross.cross_trigger_profiles",
+    "Sl3Rank.Sl3.FlagCross.switched_profile",
+    "Sl3Rank.Sl3.FlagCross.cross_middle_active",
+    "Sl3Rank.Sl3.FlagCross.cross_block_sets",
+    "Sl3Rank.Sl3.FlagCross.commuting_sum_flag"
+  ],
+  "semantic_method": "Same-family two-minimum obstruction forces switched opposite role. Five switched-frame slots exceed the at-most-three remainder, so cross evaluation is1. Exactbinary support addition givescyclic profiles and three disjointfiveblocks; actual441FLAGpair checks prove commuting sum isFLAG. No newnative.",
+  "reproducer": "code/sl3_F_2/verify_flag_cross_trigger_lean.py",
+  "fresh_compile_receipt": ".work/agent3/flag_cross_trigger_fresh_source_replay/replay.json",
+  "production_admitted": false,
+  "global_tensor_rank_claim": null,
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_ACTUAL_CROSS_TRIGGER_PROFILE_REPLAY_PASS",
+    "started_utc": "2026-10-15T14:10:49.044590+00:00",
+    "stopped_utc": "2026-10-15T14:11:28.931856+00:00",
+    "elapsed_seconds": 39.887280981987715,
+    "new_sources_compiled": 5,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 5,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "347ffca428befd64bb23d5f8d60740166af9b02cdb2ab8b3ebc340f1745ef001"
+}

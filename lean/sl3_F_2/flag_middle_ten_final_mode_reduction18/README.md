@@ -1,0 +1,19 @@
+# Actual FLAG middle-ten representatives 0 and 10
+
+Status: all finite checks, final actual composition, and the exact reproducer public aliases compiled successfully on 2026-10-15 at 19:10:49 UTC. The primary replay used cached dependencies; the fresh isolated parent audit remains separate.
+
+The mathematical input is the frozen, independently reviewed [compact proof](../../../proofs/sl3_F_2/flag_middle_ten_final_mode_reduction18/README.md). The public input has SHA256 `d9aa88a8b48b65cc0970d0068ac704583e871f0ac5aa17552d5f88de72c130d6`; its 2,226-entry full-domain catalogue has SHA256 `a398eabc5a503f14441c12901b791ce5baa5f94f3059d6d2d35186f2c802ff63`.
+
+`DomainData` retains every exact raw-equation list and its complete seven-coordinate basis. `Geometry` and `Constraints` derive the near orientation and three independent global radical-line choices from the actual ordinary decomposition. No factor-coordinate change, nonzero-factor premise, or distinctness premise is added. The selected thirteen original terms and both opposite full Ann(x) lifts remain the same throughout.
+
+Each catalogue entry is checked on all 128 binary vectors. A verified Boolean dot-product test implies the original linear-domain completeness predicate. Eleven Boolean domain statistics are checked once per catalogue entry, then translated by the standard lemmas in `EncodedDomainStatistics` and `CachedDomainCapacities` into the original matrix point, live, and active-support capacities. The finite table indices are separately checked against their actual raw constraints.
+
+`Capacities` proves the three necessary bounds on the actual factors: seven inside point floors `[6,6,7,5,5,5,5]`, inside radical-live count at least eleven, and at least two nonzero active radical columns at each selected FLAG-six input. The activity bound is used only in sixteen mode cases. These lemmas use the earlier strict and commuting-trigger theorems, not the pending full no-FLAG-five result.
+
+`CaseData` and its checks cover both complete sets of 64 near orientations and all 28 selected tables of 343 line choices. In a mode separator, the other mode retains its full base near domain. The 9,412 SIMPLE leaves, 120 mode duals, and forty base duals are interpreted on the actual factors by `ActualSeparators`.
+
+Four remaining paired tables retain exactly the original literal line-choice sets. `ProductData` preserves their 224 pair duals and the original 32 single-minor leaves. Each minor witness has explicit original 196 coefficient rows, source-row XOR references, and four necessary ordinary rank-one readouts. Every actual solution supplies its own free coordinates. The ordinary source witnesses cover every product of the displayed full domain bases; the polynomial normalization uses the explicitly binary identity for squares.
+
+The final exports are `Sl3Rank.BinaryMinor.FinalModes.actual_rep0_impossible` and `actual_rep10_impossible`, each accepting only the corresponding actual `CompletionAt` object. Their qualified axiom set is exactly `propext`, `Classical.choice`, `Quot.sound`, and the inherited `Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1`. The finite interpreters and ordinary product theorem use the standard three axioms; one arithmetic helper uses a subset of them. No new native premise, solver certificate, production packet, or global rank bound is introduced.
+
+The 277 new-source replay set contains 276 files here plus the generic `EncodedDomainStatistics` helper. Five deterministic generators reproduce 270 Lean exports byte for byte. Run `python3 code/sl3_F_2/verify_flag_final_mode_actual_lean.py --jobs 3` for a fresh source replay with an isolated output library and pinned dependency sources. `verification.json` records the source/input hashes and the primary receipts. Three representatives, 1, 5 and 26, still require actual Lean closure before the full no-FLAG-five composition is complete.

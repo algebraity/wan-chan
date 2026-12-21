@@ -1,0 +1,27 @@
+# Independent review of the original-factor source and minor bridges
+
+The three scoped components pass read-only source, semantic, artifact and axiom review. The reviewed primary receipts are `ordinary_slot_verification.json` (`120fd40a546624a30fa511170ff34f12e19de41817a7d1a3e642997a173204ef`), `full_factor_source_verification.json` (`39e2b5cdc5c814c7b2c02141b869b64cac4a2f4e2e499d362df24e4aae9add6a`) and `forced_zero_verification.json` (`a93e11482712ab8e60c1ed12526c6a238a15d081b12b565f15355e64a23eea35`). No duplicate Lean build was requested or run.
+
+The independent [audit source](independent_original_source_bridges_lean_audit.py), SHA256 `60516e02fe36b2fd55dbb6222344df1ea5652d8a058231c616b3f6d372422bbb`, and its [receipt](independent_original_source_bridges_lean_audit.json) authenticate 266 unique source, tool, input, object, log and existing-engine pins. The audit passed in 0.065962 seconds. All four newly built objects and logs match their frozen primary receipts. Exactly thirteen public gates have precisely `propext`, `Classical.choice` and `Quot.sound`; no new native, tensor-rank or computational certificate axiom occurs. All frozen bytes remain unchanged.
+
+## Ordinary products remain the same source vector
+
+`OrdinarySlots.lean` defines the 300 coordinates as twelve ordinary five-by-five products of the same original coefficient vectors. The index `25*t+5*i+j` has the correct inverse on all 300 entries, including both endpoints. The four literal single-bit masks in a slot minor select four entries from that same original slot. Their determinant vanishes by commutativity and characteristic two. The proof requires no nonzero factor or distinct row, column or slot hypothesis; zero and repeated factors remain allowed.
+
+The step theorem supplies these actual product-minor identities to `SourceMinorStep.sound`. The chain theorem preserves one fixed original 300-coordinate vector through every appended consequence. Review of `SourceMinorStep`, `EncodedSourceStep` and `SourceEquationChain` confirms that free coordinates are read from that vector; source-row XORs recover its readouts and checked polynomial identities imply its next equation. There is no completeness-of-RREF premise and no replacement by an independently chosen affine matrix solution. The authenticated generic-engine inputs are provenance, not additional negative theorem assumptions. All five new public slot/minor/chain conclusions have the standard three axioms only.
+
+## Full original factors give all 256 source rows
+
+`ActualRestriction.lean` starts with an arbitrary ordinary full decomposition `D.eval=tau`, a specified original selected set, an exact equivalence from twelve indices to that set, four displayed physical middle input vectors and vanishing of every original outside B factor there. It sums exactly the twelve original selected contributions and derives every four-by-eight-by-eight actual coefficient. It neither discards full opposite-factor lifts nor assumes a projected candidate is a decomposition.
+
+Full original A/C factor membership in their supplied five-vector domains gives individual coordinate expansions. `CoefficientRows.lean` proves the product-index equivalence and expands those same original factors to show their 300 ordinary product coordinates satisfy every correctly matched literal coefficient row. `FullRowsGood` explicitly checks all 256 row indices, all 300 coefficients of each row, the right side and exact list lengths. No basis independence is needed for existence of an expansion; no arbitrary affine source solution is promoted to ordinary factors. Both new sources retain exact original slot identity and all eight opposite coordinates. Their five gates use only the standard three axioms.
+
+Displayed domain membership, exact twelve-slot enumeration, outside vanishing and literal row matching are explicit hypotheses. The generic source theorem does not by itself prove actual case normalization, count coverage, every additional common-point equation or a static certificate export.
+
+## Forced zero uses an actual nonzero opposite factor
+
+`ForcedZeroActiveLine.lean` correctly distinguishes a full zero from a quotient zero. If the opposite full original factor is nonzero and equals its displayed coordinate expansion, at least one of its five coefficients is nonzero even if the displayed domain vectors are dependent. A zero row of their ordinary product therefore forces the original active coefficient to vanish. If the other four full first-domain vectors annihilate the specified physical subspace, the complete original first factor then vanishes on that subspace. Applying this at the supplied original positive active witness yields the contradiction.
+
+The original full opposite nonzero premise, positive active restriction, full expansions and annihilator rows are explicit. They must still be supplied from the actual SEM12 chain for each literal forced-zero leaf. The three gates use only the standard three axioms; no quotient-zero-to-full-zero inference is hidden.
+
+No semantic, source-index or artifact gap was found in these components. Selected-profile normalization and finite case coverage, literal certificate matching, actual forced-zero leaf instantiations and the complete SEM12 point-six obstruction remain separate work. This review changes no production/search state and claims no SEM live-thirteen, global tensor rank or extension-field tensor rank result.

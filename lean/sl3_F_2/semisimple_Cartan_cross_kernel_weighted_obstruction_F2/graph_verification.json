@@ -1,0 +1,57 @@
+{
+  "status": "STANDALONE_BINARY_CARTAN_GL3_GRAPH_IMAGE_RANK_GE_THREE_LEAN_PASS",
+  "started_utc": "2026-10-16T05:09:05.063283+00:00",
+  "stopped_utc": "2026-10-16T05:10:14.480185+00:00",
+  "elapsed_seconds": 69.41690026503056,
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_Cartan_cross_kernel_weighted_obstruction_F2/Graph.lean": "2b241487e1d7253f3f8aee2838fb03bcbb16861bb95f3cb7cafc2073af67a000",
+    "lean/Sl3Rank/Finite.lean": "fe496f0efdf4c35c212177b5b989641114c1bc5f490ab478e6b6eb7cc5ae9c90",
+    "lean/Sl3Rank/FiniteData.lean": "d4418151d7aa7ed4058b8bd20aad5824a0617ecf4613173d641295d7562870a7",
+    "lean/Sl3Rank/Sl3.lean": "162bb467ee328c88844f720993788a75513f6ab4347b599ebbe2882ffdfec301",
+    "lean/Sl3Rank/Restrict.lean": "9100e5517db45112b48feefdb0f1747c21e6b848fa9d5a15e4f2e1b7fb693fdd",
+    "lean/Sl3Rank/Tensor.lean": "5e5c336a3826b50429c91af006c7cd2c115d4df985ff87e3feabe85bf857799c",
+    "lean/Sl3Rank/Basic.lean": "d704d04858566f85129f91be4dc6178f43f919126432401946a8d3e614e89e65",
+    "lean/Sl3Rank/Bits.lean": "d82db683ebe642fba0785e3360c6a6f565f71f76b27fe53f8e3fdd472a8b3b5b",
+    "lean/Sl3RankComp/Bits.lean": "f750280fef84fa81c83e5e6f557d7dd0e6b1d3e443c90a55b6457bce9c191964",
+    "lean/Sl3Rank/Transport.lean": "8fb91e5b30ef904e72564d5a4c686741cf216ece4e3d7620d91197ebacfc12ad",
+    "lean/Sl3Rank/Complement.lean": "d62cf972f85bd38f401706dff83146592bed5baf296f71da0694fc03b3461fa8",
+    "lean/Sl3Rank/SliceRadical.lean": "ee743f7979ffcd5f920a1aa07380ace524b07cce9385f3e7091108d24b82c829"
+  },
+  "reproducer": "code/sl3_F_2/verify_cartan_graph_lean.py",
+  "reproducer_sha256": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c",
+  "reviewed_data_sha256": "722725923339d31b575a3900be0f27ebf500c6501af1fd1372a94996e54aba0c",
+  "calibration": {
+    "all_binary_linear_maps_covered": 512,
+    "invertible_maps": 168,
+    "all_eight_inputs_in_Lean": true,
+    "seven_nonzero_inputs_calibrated": true,
+    "actual_reviewed_coordinate_order_matches": true,
+    "cross_image_rank_census": {
+      "3": 1,
+      "4": 18,
+      "5": 87,
+      "6": 62
+    }
+  },
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_native_premises": 0,
+  "theorem_names": [
+    "Sl3Rank.CartanGraph.graph_rank_ge_three",
+    "Sl3Rank.CartanGraph.graph_image_dimension_ge_three",
+    "Sl3Rank.CartanGraph.graph_not_in_dimension_two",
+    "Sl3Rank.CartanGraph.weighted_coordinate_product"
+  ],
+  "arbitrary_full_rank_binary_matrix": true,
+  "arbitrary_two_dimensional_target_subspace": true,
+  "complete_actual_Cartan_code_obstruction_formalized": false,
+  "actual_sl3_matching_axes_and_six_independent_images_bridge_formalized": false,
+  "extension_field_formalization": false,
+  "production_changed": false,
+  "global_rank_claim": null,
+  "rebuilt_olean_sha256": "47744e50c9223708af20a66e8a940967f24ad7e934bc36433690a2e859cb05cb",
+  "compile_log_sha256": "45573100ab638eea35ac0d034d84d0ac18ba3d07542bd7cb89186b02756d48be"
+}

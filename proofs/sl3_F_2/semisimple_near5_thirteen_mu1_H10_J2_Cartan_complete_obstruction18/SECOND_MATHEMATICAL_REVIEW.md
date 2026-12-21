@@ -1,0 +1,13 @@
+# Full mathematical review of the Cartan composition specification
+
+Reviewed every line of README SHA256 `93213c21148c808cdcbd24c2df4d6c51a5610ce5e03b1ab547d578d32f7bc2a5`. Mathematical PASS as a conditional proof-only composition. The tight-four child's finite and final root gates remain pending; this report supplies neither those gates nor an accepted negative Cartan theorem.
+
+The same original I5/H10/G3 roles, full AH rank six and restricted BH rank four agree with the exact children. The actual E is the full AH annihilator; its Cartan geometry makes all three nonzero points rank-four SEM inputs and gives the full two-dimensional Q output on y times Wx. Only the original first-active G slots supply that block, so g>=2, and AG(x)=0 makes the same g active at z. Thus g is exactly two or three, without assuming nonzero restrictions on any other G slot.
+
+The integer activity identity A(y)+A(z)=5+2g uses the five same original source-one I forms and no H contribution. The actual rank floors leave exactly4/5 for g2 and4/7 or5/6 for g3, with both physical point labels retained. The two-G, source-five and tight-four specifications are each applied to precisely these unchanged original factors and H ranks. No source-specific negative is transferred to another H count, no selected-own point floor is inserted, and no overlapping scope is claimed for the six noncommuting J2 planes.
+
+The required127-plane actual cover,13/36/78 small-image census,84 physical source/Cartan incidences and168 ordered roles are correctly separated. The full32-by8 original I/G word table covers zero/equal relaxed restrictions and fixes the actual support maps. Literal matrix idempotence/commutation and actual input/inverse/full-dual transports are the appropriate physical tests; arbitrary GL4 transformations are not tensor symmetries.
+
+The two completed parent anchors are explicit, and the pending tight-four source/data/primary/separate/root anchors are not fabricated or substituted. A clean composition must authenticate those completed interfaces and its transitive dependency graph without executing constituent negative verifiers. All new source and runtime gates are still required. The resulting scope, if completed, is all three Cartan J2 planes at AH6/BH4, with whole H10 and the global18–19 question separate.
+
+The parent authored the composition and contributed to its children. This reviewer authored or co-developed the two-G and tight-four proofs and supplied a source-five mathematical review. That shared development is disclosed; this is a full mathematical/interface check of the composition, not independent discovery or an independent finite audit.

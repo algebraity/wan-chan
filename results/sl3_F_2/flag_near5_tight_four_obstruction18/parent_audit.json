@@ -1,0 +1,42 @@
+{
+  "status": "ROOT_FROZEN_INDEPENDENT_REPLAY_PASS_LEAN_PENDING",
+  "recorded_utc": "2026-10-14T20:52:22.731759+00:00",
+  "data_sha256": "d60e3ef00388f58cc18dcbc6cffe3858121e768928cc564107f2faf15f15f2ed",
+  "primary_verifier_sha256": "ca6b6abe7df373d876b86eb0a18b7f544d35810cc2651f26c3d9eb54f0079b8e",
+  "independent_verifier_sha256": "f73b0b22b140c80d7bea9e7e3ae28863aab79651c728ea9693906d94c7842654",
+  "root_replay_exit_code": 0,
+  "root_replay": {
+    "status": "ANALYTIC_INDEPENDENT_FLAG_R9_OBSTRUCTION_PASS",
+    "primary_data_sha256": "d60e3ef00388f58cc18dcbc6cffe3858121e768928cc564107f2faf15f15f2ed",
+    "primary_source_sha256": "ca6b6abe7df373d876b86eb0a18b7f544d35810cc2651f26c3d9eb54f0079b8e",
+    "pairspace_dependency_sha256": "06f195ce5d1647b766435cc6f1f870c67d5cfb2e3e4cddd7875c9dd9409e2dbc",
+    "counts": {
+      "rank1_spanned_P5": 7,
+      "orientation_negatives": 9408,
+      "dual_scalar_hints": 94080,
+      "kernel_cases": 56,
+      "subset_sources": 6202,
+      "line_scalar_hints": 49168,
+      "point_rejections": 6146,
+      "AB_partial_controls": 32
+    },
+    "alternative_full_quotient_space_cover": true,
+    "nullspace_cover_method": "all512bitmasks",
+    "primary_artifacts_unchanged": true,
+    "full_unpadded_length18_projection_semantics_reviewed": true,
+    "global_interval": [
+      18,
+      19
+    ],
+    "global_rank19_claim": false,
+    "seconds": 1.5531669831834733
+  },
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "certified_rank_interval": [
+    18,
+    19
+  ],
+  "solver_calls": 0,
+  "formalization_status": "PENDING"
+}

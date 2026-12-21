@@ -1,6 +1,6 @@
 # Algebras to study using WAN-CHAN
 
-This is a list of 30 algebras that will be used both as a test of WAN-CHAN and as a primary research objective for the pipeline. Progress will be reported in the [README](README) file as it is made.
+This is a list of 30 algebras that will be used both as a test of WAN-CHAN and as a primary research objective for the pipeline. Progress will be reported in the [README](README.md) file as it is made.
 
 | Priority | Problem | Definition | Tensor format | Published rank interval | Assessment |
 | ---: | --- | --- | --- | --- | --- |
@@ -11,8 +11,8 @@ This is a list of 30 algebras that will be used both as a test of WAN-CHAN and a
 | 5 | \(T_7(2)\) | Truncated polynomial algebra \(\mathbb F_2[x]/(x^7)\) | \(7\times7\times7\) | 16–18 | Natural extension |
 | 6 | \(C_7(3)\) | Cyclic convolution algebra \(\mathbb F_3[x]/(x^7-1)\) | \(7\times7\times7\) | 13–16 | Useful ternary problem |
 | 7 | \(C_8(2)\) | Cyclic convolution algebra \(\mathbb F_2[x]/(x^8-1)\cong\mathbb F_2[t]/(t^8)\) | \(8\times8\times8\) | 19–22 | More ambitious |
-| 8 | \(\mathfrak{sl}_3(\mathbb F_2)\) | Trace-zero \(3\times3\) matrices over \(\mathbb F_2\), with Lie bracket \([X,Y]=XY-YX\) | \(8\times8\times8\) | Not located for specified field | More ambitious |
-| 9 | \(C_6(3)\) | Cyclic convolution algebra \(\mathbb F_3[x]/(x^6-1)\) | \(6\times6\times6\) | 12–14 | Small ternary cyclic target |
+| 8 | \(\mathfrak{sl}_3(\mathbb F_2)\) | Trace-zero \(3\times3\) matrices over \(\mathbb F_2\), with Lie bracket \([X,Y]=XY-YX\) | \(8\times8\times8\) | Not located for specified field | Local study certified 18–19. See the wind-down record in research checkouts with this study. |
+| 9 | \(C_6(3)\) | Cyclic convolution algebra \(\mathbb F_3[x]/(x^6-1)\) | \(6\times6\times6\) | 10 ([Wang, Table 5](https://arxiv.org/html/2603.07280v11)) | Exact rank known |
 | 10 | \(T_6(3)\) | Truncated polynomial algebra \(\mathbb F_3[x]/(x^6)\) | \(6\times6\times6\) | 12–14 | Small ternary local algebra |
 | 11 | \(T_7(3)\) | Truncated polynomial algebra \(\mathbb F_3[x]/(x^7)\) | \(7\times7\times7\) | 14–18 | Moderate ternary extension |
 | 12 | \(T_8(3)\) | Truncated polynomial algebra \(\mathbb F_3[x]/(x^8)\) | \(8\times8\times8\) | 17–22 | Larger ternary restriction problem |

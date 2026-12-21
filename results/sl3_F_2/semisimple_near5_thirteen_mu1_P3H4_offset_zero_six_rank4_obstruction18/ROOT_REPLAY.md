@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The written original-factor argument and the primary and independent checker sources were reviewed. Both fresh replays pass, with all frozen certificate and receipt bytes preserved. This is an analytic and finite-certificate review; complete Lean composition and production admission remain separate gates. The certified global ordinary tensor-rank interval remains **18–19**.
+
+Read complete full-factor proof and primary/peer sources/review. BK=D+Nt annihx gives Bx<=6 with Hnonzero. Tight4 fails CHx1; near5 forcesactiveA=Nx and at least2Z zeros beyondH4. At6 allZactive andH3spansS, activeArank5 forcesCspan5=Nx+oddCH, soallCZinNx contraryoccupiedinactiveP5point. All252physical spans,24wordcases and42positive thirdpoints checked. No global rank conclusion.
+
+The root replay began at 2026-10-16T05:55:16.177795+00:00 and finished at 2026-10-16T05:55:20.527923+00:00, taking 4.350145 seconds. It made no solver calls, so no CNF variable or clause counts apply. This packet was not admitted to the running searches, and it makes no global or extension-field rank claim.
+
+See the [complete mathematical proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_rank4_obstruction18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_rank4_obstruction18/INDEPENDENT_REVIEW.md), [frozen primary checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_rank4_obstruction18/verify.py), [independent checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_rank4_obstruction18/independent_audit.py), and [root receipt](parent_audit.json). The [root replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py) pins both sources and data and compares receipts apart from timing.

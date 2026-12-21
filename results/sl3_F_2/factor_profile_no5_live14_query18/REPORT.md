@@ -1,0 +1,7 @@
+# Necessary factor-profile query with the new FLAG guards
+
+The bounded query returned **UNKNOWN_TIMEOUT**, with no conclusive positive or negative result. It started at 2026-10-16T05:07:57.284597+00:00 and stopped at 2026-10-16T05:10:57.616876+00:00 after 180.332seconds. It had1,160,923variables and3,166,483clauses. See the [exact run record](first180_20261016/status.json).
+
+The full nineteen-packet formula was reconstructed in RAM from the eighteen admitted packets and the separately verified cached-counter no-five/live-fourteen suffix. Its full formula SHA256 is `d0e8ff1ef58b41bb0c1734a64f66bda3a2ff4b2548fe51c3cf24ab63a5718719`. The first66,432 tensor-cell clauses were omitted, producing the necessary-condition subformula SHA256 `8a9c55bcc9bec391f3486432e832b040edc5b99a457d3bc3464301d01bd29bb2`. Every actual tensor model would satisfy this subformula, but a positive subformula model alone would not be a tensor witness. No positive model was returned.
+
+The query is separate from production and used the [verified cached FLAG suffix](../../../proofs/sl3_F_2/flag_no5_live14_capacity18/README.md). The new suffix has not been admitted to the running production searches; fresh actual representative replay gates remain separate. No clause or proof history was written to disk. The normal timeout closed the query's transient RAM objects, and there is no retained negative certificate. The global tensor rank remains18–19.

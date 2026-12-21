@@ -1,0 +1,17 @@
+# Independent review
+
+The full outside preimage, unreduced formal diagonal and regular inside-count refinement pass independent mathematical and finite review. The proof retains all original full factors. It excludes neither balanced weight ten nor the nonzero-defect SEM13 branch.
+
+Both opposite point-five supports are the same outside set I. The two actual x contractions imply full outside B rank four with image Ann(W). Alternation makes its five-column kernel the all-ones vector. Symmetry of M_x gives B_I(C_I+A_I)^T=0, so every full difference C_i+A_i equals one common covector d, with d(x)=0. After a whole outside-term permutation, a chosen binary five-frame has its first four B columns independent. The equation M_x=sum u_i tensor B_i uniquely fixes four full u_i in Ann(W), with u_5=0. Every solution is exactly A_i=a+u_i and C_i=a+d+u_i, for arbitrary a(x)=1 and d(x)=0. These are fourteen free bits; no physical GL normalization or selected lift is fixed.
+
+Expanding the five full products proves the affine tensor identity directly: every raw quadratic coefficient in the a,d parameters has the common factor sum B_i=0. The fixed Q term has formal diagonal sum B_i u_i(Z)^2, whose eight square coefficients are the actual rows of M_x. It follows that F_I(Z,-,Z)=d(Z)M_x(Z,-)+M_x(Z^[2],-). The second term retains formal squares. No Boolean substitution in Z is used; evaluating this formula only at binary inputs would lose information and was not used to justify it.
+
+For the point-ten refinement, the earlier direct upper-ten theorem makes both selected regular weights eight and both opposite inside counts at least seven. The thirteen selected projections on their common radical have multiplicities five, five and three, all nonzero. An opposite inside count seven would have one common outside evaluation zero at one regular point. Its near-seven slice must either put all seven selected opposite columns in the radical annihilator, exceeding the three selected-x-zero inside slots, or put the other opposite family there, leaving its inside count at most six. Both contradict established counts. At inside count eight, every active eight-subset has selected radical rank two, while the other opposite restriction has rank at least one because its inside support has size at least eight and the complement has only five slots. Their sum three violates the rank-six eight-term defect bound two. Both opposite inside counts therefore reach nine.
+
+The independent audit uses a separate packed 3×3 actual tensor helper. It checks every one of the 28 actual SEM inputs and 4,704 complete five-frame records, the unique full matrix preimages, 70,560 full512-coordinate origin/unit controls, and 37,632 unreduced square positions. The symbolic cancellation of all raw parameter quadratic terms supplies the complete affine coverage. It also checks the exact 1,287 eight-subset set and all 1,716 seven-subsets. A fresh primary ordinary JSON round trip passes without changing the primary receipt.
+
+No no-FLAG-five, global minimum-six, ordinary lower-eighteen, new SEM12 point-six, or restricted thirteen-term minimality premise occurs. The global certified interval remains 18–19, and formal composition is pending.
+
+Primary data: `c256879e382fc70242e52741e416f65147050a0ce5bf1d74b18c66eaed45032c`.
+Primary verifier: `03f90aec8a5c16c4da45723cc16ec2b555f8b06087394d726d56f59df3ecc482`.
+Independent audit: `cbea4a2ee57b62519eab0ae1665fe3e7a92796fc75ab3c89d33efd291f9146c9`.

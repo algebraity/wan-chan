@@ -1,0 +1,9 @@
+# Independent Agent2 review
+
+PASS. The full-column argument is valid for the stated rank-seven branch. If one outer point support has size five, the other active full-column map has rank five: it contains the four-dimensional image annihilating the point and a column nonzero at the point. Injectivity of that map makes the selected active map exactly the rank-four image, forcing its point evaluation to be the single omitted slot. The alternating full-column relation excludes a different omission in the other outer mode. The actual paired point floors force selected weight four. The previously reviewed FLAG R9 or SEM12-own-four/balanced-SEM13 theorems then exclude that case, with no use of universal no-FLAG-five.
+
+The later tuple/list serialization correction was independently checked: restoring only the old source pin in the new JSON reconstructs the old data byte hash exactly. The audit now pins the corrected source5115e546/data73ea09b9 and reruns the unchanged mathematics. No full512 encoder dependency changed.
+
+The all-six conclusion gives the full selected relation, not merely a restricted XOR. A selected support of size two would repeat both opposite full columns, contradicting pair-product independence of the optimal twelve-term restriction. That independence follows by the usual exact absorption and requires no original distinctness assumption. Tight-four and near-five defect directly imply the selected point weight at least six. No rank-eight constraint or whole rank-seven exclusion is claimed.
+
+The separate audit imports no primary verifier. It reconstructs all1,008 actual point matrices by flat3×3 arithmetic, checks the full five-space/evaluation identity and point types, independently enumerates all support sets and the919 final selected support assignments, and verifies immutable dependency pins. Frozen primary data, source and receipt remain unchanged. Lean composition is pending; global interval remains18–19.

@@ -1,0 +1,49 @@
+{
+  "status": "FINITE_LINEAR_DOMAIN_COMPLETENESS_LEAN_VERIFIED",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_exclusion18/AffineRecovery.lean": "11aa8e02439c6e0b455614a737c33b5da7e5cd8e60e61972105f9e66b16621a1",
+    "lean/sl3_F_2/flag_near5_exclusion18/AffineTerms.lean": "d5e2d98e1f91ddae09ee66d0383b76a3b2ec52ffd784dc868116b0e04fbbb43f",
+    "lean/sl3_F_2/flag_near5_exclusion18/BooleanPolynomials.lean": "e57888bcc5c98fc8c9f78de4c596a43f7f2eb31aded5aeb353d0248df7ec0d8a",
+    "lean/sl3_F_2/flag_near5_exclusion18/CertificateRounds.lean": "a9e61d80c68ce3f77d2cea444c55d2beef60db3616146b45e63e9f6341daac5b",
+    "lean/sl3_F_2/flag_near5_exclusion18/CoefficientLeaf.lean": "92cc5a1197bae1762ccbfc0c9f7fb29f3a39e513530b2efeecd606084be3ba51",
+    "lean/sl3_F_2/flag_near5_exclusion18/MatrixMinors.lean": "07e8473890935fe4889aef5a60dcc503329666b18c932c66005635515e9f8601",
+    "lean/sl3_F_2/flag_near5_exclusion18/OrdinaryGenerators.lean": "428cca7dd71c24230afb298430fd208e6ef107de8aec0ae2fa7e16df37064e50",
+    "lean/sl3_F_2/flag_near5_exclusion18/LinearDomains.lean": "66c0b6f5377e4d0e074c1a096d62562bcd6f2b090e7853b695dbe5ff5a18752e"
+  },
+  "compile_sources": [
+    "LinearDomains"
+  ],
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_native_premises": 0,
+  "scope": "Any seven-coordinate ordinary factor satisfying explicitly listed binary linear equations belongs to the displayed basis span whenever the128-vector finite reduction check is true. No factor-domain membership premise or Gaussian completeness axiom.",
+  "actual_branch_tables_instantiated": false,
+  "production_changed": false,
+  "global_tensor_rank_claim": null,
+  "reproducer": "code/sl3_F_2/verify_flag_linear_domains_lean.py",
+  "fresh_compile_receipt": ".work/agent3/linear_domains_fresh_source_replay/replay.json",
+  "verified_utc": "2026-10-15T16:23:56.328012+00:00",
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_FINITE_LINEAR_DOMAIN_COMPLETENESS_REPLAY_PASS",
+    "started_utc": "2026-10-15T16:23:52.331895+00:00",
+    "stopped_utc": "2026-10-15T16:23:56.328012+00:00",
+    "elapsed_seconds": 3.9961309048812836,
+    "new_sources_compiled": 1,
+    "source_hashes_checked": 8,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T20:47:05.872224+00:00",
+  "stopped_utc": "2026-10-15T20:47:14.890521+00:00",
+  "elapsed_s": 9.018294,
+  "mathematical_scope_reviewed": "Read the full P4H3 necessity proof and both verifiers. All 3456 positive separators exclude a common regular full G kernel with every full factor lift retained; this does not exclude the R4 kernel or full rank8 alternatives and requires no G rank7 premise.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "a2deecffe5bed18e814e3ed97eddbcf957c705978f1546e3e1e9fbeaa64d3ebf",
+    "verify.py": "60cfd98532aa3633e7337fdba5fddb34b5d8b05ce6906e6b8fed15d5f57712bf",
+    "independent_audit.py": "fcdf09226b75a21d9c070df2b1aac0af1443366281eb05bf319a739a97b2fde4"
+  },
+  "primary": {
+    "status": "P4H3_REGULAR_FULL_G_KERNEL_OBSTRUCTION_PASS",
+    "data_sha256": "a2deecffe5bed18e814e3ed97eddbcf957c705978f1546e3e1e9fbeaa64d3ebf",
+    "source_sha256": "60cfd98532aa3633e7337fdba5fddb34b5d8b05ce6906e6b8fed15d5f57712bf",
+    "complete_frames": 216,
+    "positive_affine_separators": 3456,
+    "full_covector_free_bits_per_case": 42,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "seconds": 3.935280852019787
+  },
+  "independent": {
+    "status": "INDEPENDENT_ALL_REGULAR_G_KERNELS_EXCLUDED_PASS",
+    "subject_data_sha256": "a2deecffe5bed18e814e3ed97eddbcf957c705978f1546e3e1e9fbeaa64d3ebf",
+    "subject_source_sha256": "60cfd98532aa3633e7337fdba5fddb34b5d8b05ce6906e6b8fed15d5f57712bf",
+    "audit_source_sha256": "fcdf09226b75a21d9c070df2b1aac0af1443366281eb05bf319a739a97b2fde4",
+    "complete_frames": 216,
+    "complete_full_a_regular_cases": 3456,
+    "literal_original_factor_generator_pairings": 290304,
+    "literal_origins_and_partner_checks": 6912,
+    "unreduced_64_variable_matrix_coefficients": 768,
+    "full_normal_preimages": 79488,
+    "actual_transport_coefficients": 14336,
+    "all_full_factor_lifts_preserved": true,
+    "no_selected_G_rank_premise": true,
+    "seconds": 4.940231509972364
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

@@ -1,0 +1,53 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T20:31:04.200800+00:00",
+  "stopped_utc": "2026-10-15T20:31:05.876771+00:00",
+  "elapsed_s": 1.675975,
+  "mathematical_scope_reviewed": "P4H3 fullBG>=7:complete3920 commonkernelplanes,2688pencil10/224localminimal8 outsidecommonrad/1008regularall8 andtwo4tight-u0 radicalcontradictions; essentialfullJ8 retained, only30rank7plus1rank8fullspansremain, no point7globalnegative.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "606921842a76d6b087149499bda0ca015623a9efae65aed2830bc2f8252444b5",
+    "verify.py": "2523eea36d8fb8bc22e145f563e2263db2b839fb1916ecef66d8ebf67b8939e9",
+    "independent_audit.py": "27e02f416fab163ff8b3f67592b14dd69d0adec4137a697bc15fad0d8bfaac31"
+  },
+  "primary": {
+    "status": "P4H3_FULL_G_SELECTED_RANK_AT_LEAST7_PASS",
+    "data_sha256": "606921842a76d6b087149499bda0ca015623a9efae65aed2830bc2f8252444b5",
+    "source_sha256": "2523eea36d8fb8bc22e145f563e2263db2b839fb1916ecef66d8ebf67b8939e9",
+    "actual_common_kernel_planes": 3920,
+    "full_G_rank_lower": 7,
+    "case_census": {
+      "pencil10": 2688,
+      "regular_two_tight": 1008,
+      "common_radical": 224
+    },
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "seconds": 1.1939279879443347
+  },
+  "independent": {
+    "status": "INDEPENDENT_P4H3_FULL_G_RANK_AT_LEAST7_PASS",
+    "subject_data_sha256": "606921842a76d6b087149499bda0ca015623a9efae65aed2830bc2f8252444b5",
+    "subject_source_sha256": "2523eea36d8fb8bc22e145f563e2263db2b839fb1916ecef66d8ebf67b8939e9",
+    "audit_source_sha256": "27e02f416fab163ff8b3f67592b14dd69d0adec4137a697bc15fad0d8bfaac31",
+    "actual_inputs": 28,
+    "complete_plane_cases": 3920,
+    "case_census": {
+      "pencil10": 2688,
+      "regular_two_tight": 1008,
+      "common_radical": 224
+    },
+    "literal_outside_radical_coefficient_witnesses": 224,
+    "positive_eight_vector_witnesses": 1008,
+    "all_low_selected_ranks_covered": true,
+    "rank7_and_rank8_remain_open": true,
+    "seconds": 0.3588535129092634
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

@@ -1,0 +1,19 @@
+# Internal ordinary lower bound sixteen for the actual quotient
+
+The mathematical argument is the full [support induction](../../../proofs/T_7_2/rank_16_lower_bound/proof.md), with its [explicit containment witnesses](../../../proofs/T_7_2/rank_16_lower_bound/edge_containment.md). The actual algebra is `F₂[x]/(x⁷)`, in the basis `1,x,…,x⁶`. Products of degree at least seven vanish. The two families of input linear functionals are independent; arbitrary zero and repeated summands remain permitted.
+
+`Complete.lean` closes the universal ordinary coefficient lower bound and the corresponding genuine quotient statements. It supplies the entire finite certificate internally: no author bound, orbit census, search result, `NoThirteen` hypothesis or unverified native-checker axiom is a premise.
+
+`NumericMaps.lean` converts a Boolean sparse-natural coefficient test into the actual seven-dimensional tensor identity. The fourteen `MapChecks` modules check all 441 saved maps, hence all 151,263 coefficient identities. Their inverses are retained literal data and independently corroborated natively; the formal support transfer needs the checked tensor identity itself.
+
+The thirteen `EdgeChecks` modules check all 2,941 edges through actual `EdgeEquations`. For every saved child generator they check an explicit parent coordinate vector lying in the chosen coordinate kernel and the actual transported-vector equality. There are 10,563 such generators and 73,941 scalar transported-vector equations. This proves the active-child containment needed for support transfer. Equality of spans, independence of the basis arrays and a complete orbit classification are not assumed or required by this containment argument.
+
+All thirty actual plane leaves have universal support theorems. Twenty use the checked actual point contractions and the exact three-point count. Ten check reduced slice identities `I,N`, `N²=0` and the supplied inverse minor; the closed generic square-zero-pencil theorem is applied to the equivalent slice pair `I,I+N`.
+
+The literal node rules then enumerate all nonzero coordinate covectors in each of 167 hyperplane-average rules, or all covectors evaluating to one on the selected nonzero actual point in each of three injectivity rules. Every child index is strictly earlier. The numeric rule inequalities are accepted in the kernel. Choice from explicit nonempty cover witnesses only uses the standard `Classical.choice` axiom. Strong induction proves all 200 actual support bounds. At node 199 the 127 child bounds sum to 1,897, exceeding `126 * 15`, so its support is at least sixteen. Active support is at most the formula length, giving the lower bound for every length.
+
+The actual quotient-functional completeness theorem converts all arbitrary quotient linear functionals to coordinate dot products. Consequently the final lower bound applies to genuine ordinary bilinear algorithms, without any fixed-term, normalization or CNF assumption.
+
+The complete audit pins Lean 4.34.1 (commit `5045d0056413266e57c625dcd7c365b10e377c52`) and mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`. It authenticates the entire public project dependency closure, reuses only exact successful original source/object versions, and freshly checks the final assemblies. Each new compiler command retains its actual before-command input tuples and rehashes them afterwards. The separate exact-type guard module uses direct `@` references, ensuring that no hidden certificate or finite-acceptance premise remains. Only `propext`, `Classical.choice` and `Quot.sound` occur.
+
+The [complete accepted audit](formal_verification.json) has 108 public source/object records, 1 new checks and 107 authenticated reuses. The [exact endpoint-type audit](endpoint_types_verification.json) checks the full 109-source closure and the four direct unconditional aliases. [Reproduction instructions](reproduce.md) use a fresh build with no retained objects.

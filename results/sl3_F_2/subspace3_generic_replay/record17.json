@@ -1,0 +1,63 @@
+{
+  "started_utc": "2026-10-13T18:43:02.707083+00:00",
+  "variables": 37743,
+  "clauses": 112652,
+  "cnf_sha256": "0cd902350070c00cf3cd047ccc664756175c44616a4652de042c6614a6698fc3",
+  "seed": 0,
+  "proof_storage": "anonymous RAM pipe; no proof file",
+  "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+  "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "solver_pid": 855667,
+  "checker_pid": 855666,
+  "stopped_utc": "2026-10-13T18:43:21.681730+00:00",
+  "elapsed_s": 18.964,
+  "solver_exit": 20,
+  "checker_exit": 0,
+  "solver_output": "s UNSATISFIABLE\n",
+  "checker_output": "c parsed a formula with 37743 variables and 112652 clauses\nc VERIFIED\nc allocated 1024 1710901 377430\nc Added clauses = 754598.  Deleted clauses = 693431.  Max live clauses = 296986\nc verification time = 18.96 secs\n",
+  "status": "UNSAT_VERIFIED",
+  "record": 17,
+  "rank_lower_bound": 12,
+  "basis": [
+    4,
+    42,
+    129
+  ],
+  "shape": [
+    3,
+    8,
+    8
+  ],
+  "table": [
+    [
+      8,
+      4,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      16,
+      32,
+      32,
+      16,
+      9,
+      6,
+      128,
+      64
+    ],
+    [
+      32,
+      16,
+      16,
+      32,
+      134,
+      9,
+      0,
+      16
+    ]
+  ]
+}

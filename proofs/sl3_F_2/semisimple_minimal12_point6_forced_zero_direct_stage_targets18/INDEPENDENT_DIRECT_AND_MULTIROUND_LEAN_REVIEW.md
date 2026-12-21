@@ -1,0 +1,13 @@
+# Independent review of two bounded-memory literal certificates
+
+The grouped read-only audit passed in 0.387727 s. It authenticated 341 unique pins, both fresh objects and logs, and all eight exact public axiom gates. Each certificate has three standard-three gates and one pure RHS identity using only `propext`. No new native premise, compiler, exporter, subject verifier or solver was used. All frozen bytes were preserved.
+
+For forced-zero case [0,1,8], I independently reconstructed the canonical profile, both full original factor-domain bases, all 256 coefficient rows and RHS bits from the actual tensor. I replayed all 114 necessary original-coordinate stages, 390 ordinary slot minors, 1,560 cell readouts and 30 final active-coordinate unit readouts. The original target, 114 stage definitions and stage list are byte-identical to the preserved old source. The direct prefix arrays are exactly the initial source followed by the preceding necessary equations. The separate checked-stage and final-unit theorems assemble the unchanged original `good` condition by definitional equality. The same 300 original product coordinates remain in use throughout.
+
+This forced-zero ordinary theorem still requires the stated full-factor nonzero, radical-annihilating basis and positive active-restriction hypotheses. The frozen actual bridge can supply them after its exact metadata is matched, but this certificate does not itself assert an actual raw-case theorem or all 76 forced-zero cases.
+
+The same audit also checks genuine multi-round case [24,0,1], documented in the matching literal-row directory. It independently reconstructs its 256 source rows and replays 28 stages, comprising 27 necessary equations followed by a constant-one original-minor contradiction. Its 72 slot minors and 288 source-cell readouts all pass. The ordinary theorem uses the original full-domain memberships and tensor coefficients and adds no diagonal or positivity premise. Both chains retain the same original vector; affine forms are derived source readouts rather than replacement factors or parameterization assumptions.
+
+Audit files: `independent_direct_and_multiround_lean_audit.py` and its complete JSON receipt. Audit source SHA256: `6dee0657f35dd8848dbb833b5401c04269ab5ad99f0b9233c81429278c602751`. The primary receipt hashes are `9d74e238af0567071f7f5d49f9216bfd2b970f33a53f33911ec8621d553119ac` and `dba0fd17e244cff6227c97b1edbcbd730fb89b4147eac16cb382dc27dda28ee3`.
+
+These are two scoped literal certificates. They do not establish either complete target family, whole SEM12 completion exclusion, production admission, a new global rank bound or an extension-field result.

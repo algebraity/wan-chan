@@ -1,0 +1,5 @@
+# Middle-ten necessary-completion query
+
+Case 3: UNSAT_STATIC_STRICT_VERIFIED_PENDING_LEAN_AND_COVER. The query ran from 2026-10-14T22:35:50.710385+00:00 to 2026-10-14T22:35:59.449272+00:00 with 3307 variables and 11763 clauses (8.739 seconds).
+
+Every positive model is checked on all 196 actual coefficients, scalar guards and common-line bits. Negative histories remain in RAM for Lean replay and case-cover composition. The certified global rank interval remains 18–19. See [status.json](status.json).

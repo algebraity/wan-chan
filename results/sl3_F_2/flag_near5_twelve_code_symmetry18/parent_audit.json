@@ -1,0 +1,112 @@
+{
+  "status": "COMPLETE_MIDDLE12_THREE_ACTUAL_ORBITS_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-14T21:59:14.614558+00:00",
+  "pins": {
+    "data.json": "fc23e30a242f5f342b10d38a705d6bf1040ccc0662e9868cb7da65b9d776d1b4",
+    "verify.py": "9448d277be39348e0193cc467d7e41b7a3c33d2112c8c652bdf55a07f74cee88",
+    "independent_audit.py": "792b0aed826f5a21526e0ae711e269fd8d5bd10222e645200908add8d43142eb"
+  },
+  "global_rank_claim": null,
+  "production_admitted": false,
+  "formal_status": "PENDING",
+  "full_simultaneous_transport_proof_reviewed": true,
+  "primary": {
+    "elapsed_s": 1.2671739561483264,
+    "result": {
+      "status": "COMPLETE_MIDDLE12_THREE_ACTUAL_ORBITS_PASS",
+      "data_sha256": "fc23e30a242f5f342b10d38a705d6bf1040ccc0662e9868cb7da65b9d776d1b4",
+      "source_sha256": "9448d277be39348e0193cc467d7e41b7a3c33d2112c8c652bdf55a07f74cee88",
+      "actual_stabilizer": 16,
+      "actual_tensor_cells": 8192,
+      "inverse_full_input_checks": 4096,
+      "full_annx_factor_couplings": 14336,
+      "all_twenty_whole_term_transports": 20,
+      "orbits": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          12,
+          13
+        ],
+        [
+          6,
+          7,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "representatives": [
+        0,
+        6,
+        8
+      ],
+      "synthetic_transported_coefficient_cells": 14700,
+      "solver_calls": 0,
+      "formal_pending": true,
+      "global_rank19_claim": false,
+      "seconds": 1.216312708100304
+    }
+  },
+  "independent": {
+    "elapsed_s": 0.49711082596331835,
+    "result": {
+      "status": "INDEPENDENT_COMPLETE_TWENTY_TO_THREE_ACTUAL_TRANSPORT_PASS",
+      "data_sha256": "fc23e30a242f5f342b10d38a705d6bf1040ccc0662e9868cb7da65b9d776d1b4",
+      "primary_source_sha256": "9448d277be39348e0193cc467d7e41b7a3c33d2112c8c652bdf55a07f74cee88",
+      "audit_sha256": "792b0aed826f5a21526e0ae711e269fd8d5bd10222e645200908add8d43142eb",
+      "actual_stabilizer": 16,
+      "actual_tensor_cells": 8192,
+      "full_input_inverse_checks": 4096,
+      "selected_covector_identities": 4096,
+      "opposite_full_covector_evaluation_identities": 14336,
+      "whole_term_transport_witnesses": 20,
+      "inverse_whole_term_transports": 20,
+      "representatives": [
+        0,
+        6,
+        8
+      ],
+      "orbit_sizes": [
+        8,
+        8,
+        4
+      ],
+      "all_182_opposite_bits_remain_free": true,
+      "primary_verifier_imported": false,
+      "solver_outcomes_used": false,
+      "formal_pending": true,
+      "global_rank19_claim": false,
+      "seconds": 0.4540458859410137
+    }
+  },
+  "stopped_utc": "2026-10-14T21:59:16.379467+00:00",
+  "elapsed_s": 1.7649231529794633,
+  "case_count": 20,
+  "representatives": [
+    0,
+    6,
+    8
+  ],
+  "orbit_sizes": [
+    8,
+    8,
+    4
+  ],
+  "all_opposite_factor_coordinates_free": true,
+  "whole_term_permutations_only": true,
+  "branch_exclusion_claim": false
+}

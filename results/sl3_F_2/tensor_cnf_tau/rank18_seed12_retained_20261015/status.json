@@ -1,0 +1,30 @@
+{
+  "rank": 18,
+  "started_utc": "2026-10-15T13:28:23.897616+00:00",
+  "variables": 1143112,
+  "clauses": 3185989,
+  "cnf_sha256": "11a72989544b889e1744c30281c8f690f32f4dd86203e2568a35d5ea0570f020",
+  "formalization": "lean/sl3_F_2/tensor_cnf_tau/Main.lean",
+  "status": "DRIVER_REJECTED_CACHED_COUNTER_UPDATE",
+  "epoch": 17,
+  "proof_storage": "compressed anonymous RAM; strict LRAT replay on negative result",
+  "new_rank_claim": null,
+  "seed": 12,
+  "base_cnf_sha256": "a481a7e09218e6e3e31bfb5d6473f0629e9191c1da4abae60ec00d9a0992656f",
+  "controller_pid": 56264,
+  "solver_pid": 56376,
+  "checker_pid": 56375,
+  "observed_utc": "2026-10-15T14:53:33.955474+00:00",
+  "elapsed_s": 5110.0,
+  "solver_tail": "50 816621\nresult 0 17 8873513 50786155 841709\nstats 17 8873513 50786155 841709\nresult 0 17 8898837 50916606 865645\nstats 17 8898837 50916606 865645\nresult 0 17 8929216 51081532 893977\nstats 17 8929216 51081532 893977\nresult 0 17 8953210 51202512 916765\nstats 17 8953210 51202512 916765\nresult 0 17 8970655 51389395 560939\nstats 17 8970655 51389395 560939\nresult 0 17 9006602 51800291 592289\nstats 17 9006602 51800291 592289\nresult 0 17 9027640 51947302 612015\nstats 17 9027640 51947302 612015\nresult 0 17 9055570 52062969 637921\nstats 17 9055570 52062969 637921\nresult 0 17 9083126 52208874 664023\nstats 17 9083126 52208874 664023\nresult 0 17 9106773 52341671 686289\nstats 17 9106773 52341671 686289\n",
+  "stopped_observed_utc": "2026-10-15T14:54:22+00:00",
+  "terminal_time_interval_utc": [
+    "2026-10-15T14:53:34.964042+00:00",
+    "2026-10-15T14:54:22+00:00"
+  ],
+  "error": "AssertionError at tensor_rank_search.py:97: existing auxiliary counter references rejected before leaf.add_packet; solver stopped in finally.",
+  "root_observed_utc": "2026-10-15T14:57:10.653959+00:00",
+  "completed_unsat_certificate": false,
+  "partial_capture_closed": true,
+  "global_rank_claim": null
+}

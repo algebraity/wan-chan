@@ -1,0 +1,4814 @@
+{
+  "scope": "Standalone ordinary binary local restriction theorem: every3-space E inside the radical of a SEM point x and containing x has tensor rank>=10.",
+  "source_sha256": "c4de390d969db55ee95023a43e1aeff514bf935d5a74b90fdd6fee9de413651d",
+  "immutable_dependencies": {
+    "proofs/sl3_F_2/sem12_three_FLAG4_obstruction18/independent_audit.py": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "proofs/sl3_F_2/pencil_capacity18/data.json": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788",
+    "code/search/packets/pencil_ranks.json": "9afa46a0c01de0c5d85ca2617b6fad7686df44e087582d801a2eee4b6c271ccf",
+    "code/search/packets/pencil_weights17.py": "4ff7d867b9b7fa77001190c661e1c2fa97eef1e24dab138880de44a0a94ae49b",
+    "code/sat/check_centralizer.py": "c87be223795d3141136a27b055bd24dc63af1922ea2851770a4c92d86124c49d",
+    "code/search/symmetry.py": "ff90385129fe7706c01765b17af16e015830541fff072c75449f54e7d09c018b",
+    "code/verification/sl3.py": "4eb1af0f8a26daec4d2cd15d607b8a6d2180212371b5d54fd3521b46baf515c7",
+    "lean/Sl3RankComp/AutData.lean": "4b8a2c97494f91455313debb257f5f5662151b253600900acc33c10b0ce97279",
+    "lean/Sl3RankComp/PencilData.lean": "8f0baa4806129f4bb05af49f8371a80b61e5eee9b94a7c45e96b6b2db2579b8f"
+  },
+  "transports_sha256": "cfba27141f4fede7ea8d2001a5eaea7eb90408d735a182778870129b7d5ee3ad",
+  "canonical_five_case_proof": {
+    "canonical_E_basis": [
+      4,
+      64,
+      128
+    ],
+    "actual_point_ranks": [
+      4,
+      4,
+      6,
+      4,
+      4,
+      4,
+      4
+    ],
+    "actual_pencil_ranks_by_normal": [
+      6,
+      8,
+      8,
+      8,
+      6,
+      8,
+      8
+    ],
+    "all_five_nine_term_first_lists": [
+      {
+        "first_multiplicities_q1_to7": [
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1
+        ],
+        "whole_term_sorted_first_list": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          5,
+          6,
+          7
+        ],
+        "point_weights": [
+          6,
+          4,
+          6,
+          6,
+          4,
+          6,
+          4
+        ],
+        "tight_inputs": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "full_opposite_domain_bases": [
+          [
+            1
+          ],
+          [
+            10,
+            32
+          ],
+          [
+            2,
+            48
+          ],
+          [
+            1,
+            132
+          ],
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            2,
+            48
+          ],
+          [
+            10,
+            32
+          ]
+        ],
+        "proof": {
+          "kind": "ONE_ORDINARY_MINOR_EQUALS_ONE",
+          "slot_with_first_covector4": 3,
+          "full_physical_minor_rows_and_columns": [
+            0,
+            2
+          ],
+          "three_literal_original_equations": [
+            {
+              "physical_equation": 130,
+              "opposite_indices": [
+                0,
+                2
+              ],
+              "forced_value": 1
+            },
+            {
+              "physical_equation": 144,
+              "opposite_indices": [
+                2,
+                0
+              ],
+              "forced_value": 1
+            },
+            {
+              "physical_equation": 146,
+              "opposite_indices": [
+                2,
+                2
+              ],
+              "forced_value": 0
+            }
+          ],
+          "forced_physical_matrix_pattern": [
+            [
+              "free",
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "boolean_square_reduction_used": false
+        }
+      },
+      {
+        "first_multiplicities_q1_to7": [
+          2,
+          1,
+          1,
+          0,
+          3,
+          1,
+          1
+        ],
+        "whole_term_sorted_first_list": [
+          1,
+          1,
+          2,
+          3,
+          5,
+          5,
+          5,
+          6,
+          7
+        ],
+        "point_weights": [
+          7,
+          4,
+          7,
+          5,
+          4,
+          5,
+          4
+        ],
+        "tight_inputs": [
+          2,
+          5,
+          7
+        ],
+        "full_opposite_domain_bases": [
+          [
+            1,
+            132
+          ],
+          [
+            1,
+            132
+          ],
+          [
+            10,
+            32
+          ],
+          [
+            2,
+            48
+          ],
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          [
+            2,
+            48
+          ],
+          [
+            10,
+            32
+          ]
+        ],
+        "proof": {
+          "kind": "COMPLETE_REGULAR_SEVEN_TWO_ZERO_SIDES",
+          "local_input": 3,
+          "physical_input": 68,
+          "actual_matrix_rank": 6,
+          "active_terms": 7,
+          "radical_basis": [
+            4,
+            64
+          ],
+          "children": [
+            {
+              "zero_radical_side": 0,
+              "opposite_full_domains": [
+                [
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  10,
+                  32
+                ],
+                [
+                  2,
+                  48
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  2,
+                  48
+                ],
+                [
+                  10,
+                  32
+                ]
+              ],
+              "literal_impossible_original_equation": 144
+            },
+            {
+              "zero_radical_side": 1,
+              "opposite_full_domains": [
+                [
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  10,
+                  32
+                ],
+                [
+                  2,
+                  48
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  2,
+                  48
+                ],
+                [
+                  10,
+                  32
+                ]
+              ],
+              "literal_impossible_original_equation": 130
+            }
+          ]
+        }
+      },
+      {
+        "first_multiplicities_q1_to7": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "whole_term_sorted_first_list": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          6,
+          7
+        ],
+        "point_weights": [
+          6,
+          4,
+          6,
+          5,
+          5,
+          5,
+          5
+        ],
+        "tight_inputs": [
+          2,
+          3
+        ],
+        "full_opposite_domain_bases": [
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            2,
+            8,
+            16,
+            32
+          ],
+          [
+            2,
+            8,
+            16,
+            32
+          ],
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            2,
+            8,
+            16,
+            32
+          ],
+          [
+            2,
+            8,
+            16,
+            32
+          ]
+        ],
+        "proof": {
+          "kind": "ONE_ORDINARY_MINOR_EQUALS_ONE",
+          "slot_with_first_covector4": 4,
+          "full_physical_minor_rows_and_columns": [
+            0,
+            2
+          ],
+          "three_literal_original_equations": [
+            {
+              "physical_equation": 130,
+              "opposite_indices": [
+                0,
+                2
+              ],
+              "forced_value": 1
+            },
+            {
+              "physical_equation": 144,
+              "opposite_indices": [
+                2,
+                0
+              ],
+              "forced_value": 1
+            },
+            {
+              "physical_equation": 146,
+              "opposite_indices": [
+                2,
+                2
+              ],
+              "forced_value": 0
+            }
+          ],
+          "forced_physical_matrix_pattern": [
+            [
+              "free",
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "boolean_square_reduction_used": false
+        }
+      },
+      {
+        "first_multiplicities_q1_to7": [
+          3,
+          1,
+          1,
+          0,
+          2,
+          1,
+          1
+        ],
+        "whole_term_sorted_first_list": [
+          1,
+          1,
+          1,
+          2,
+          3,
+          5,
+          5,
+          6,
+          7
+        ],
+        "point_weights": [
+          7,
+          4,
+          7,
+          4,
+          5,
+          4,
+          5
+        ],
+        "tight_inputs": [
+          2,
+          4,
+          6
+        ],
+        "full_opposite_domain_bases": [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128
+          ],
+          [
+            8,
+            32
+          ],
+          [
+            8,
+            32
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            2,
+            16
+          ]
+        ],
+        "proof": {
+          "kind": "COMPLETE_REGULAR_SEVEN_TWO_ZERO_SIDES",
+          "local_input": 3,
+          "physical_input": 68,
+          "actual_matrix_rank": 6,
+          "active_terms": 7,
+          "radical_basis": [
+            4,
+            64
+          ],
+          "children": [
+            {
+              "zero_radical_side": 0,
+              "opposite_full_domains": [
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  8,
+                  32
+                ],
+                [
+                  8,
+                  32
+                ],
+                [
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  2,
+                  16
+                ],
+                [
+                  2,
+                  16
+                ]
+              ],
+              "literal_impossible_original_equation": 144
+            },
+            {
+              "zero_radical_side": 1,
+              "opposite_full_domains": [
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  1,
+                  2,
+                  8,
+                  16,
+                  32,
+                  128
+                ],
+                [
+                  8,
+                  32
+                ],
+                [
+                  8,
+                  32
+                ],
+                [
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  2,
+                  16
+                ],
+                [
+                  2,
+                  16
+                ]
+              ],
+              "literal_impossible_original_equation": 130
+            }
+          ]
+        }
+      },
+      {
+        "first_multiplicities_q1_to7": [
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "whole_term_sorted_first_list": [
+          1,
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "point_weights": [
+          6,
+          4,
+          6,
+          4,
+          6,
+          4,
+          6
+        ],
+        "tight_inputs": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "full_opposite_domain_bases": [
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            1,
+            2,
+            8,
+            16,
+            32,
+            128
+          ],
+          [
+            8,
+            32
+          ],
+          [
+            8,
+            32
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            2,
+            16
+          ]
+        ],
+        "proof": {
+          "kind": "ONE_ORDINARY_MINOR_EQUALS_ONE",
+          "slot_with_first_covector4": 5,
+          "full_physical_minor_rows_and_columns": [
+            0,
+            2
+          ],
+          "three_literal_original_equations": [
+            {
+              "physical_equation": 130,
+              "opposite_indices": [
+                0,
+                2
+              ],
+              "forced_value": 1
+            },
+            {
+              "physical_equation": 144,
+              "opposite_indices": [
+                2,
+                0
+              ],
+              "forced_value": 1
+            },
+            {
+              "physical_equation": 146,
+              "opposite_indices": [
+                2,
+                2
+              ],
+              "forced_value": 0
+            }
+          ],
+          "forced_physical_matrix_pattern": [
+            [
+              "free",
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "boolean_square_reduction_used": false
+        }
+      }
+    ]
+  },
+  "all196_actual_central_E_records": [
+    {
+      "SEM_input": 63,
+      "central_E_points": [
+        0,
+        25,
+        38,
+        63,
+        69,
+        92,
+        99,
+        122
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          25,
+          99,
+          122
+        ],
+        "pencil_witness": 20856,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 63,
+      "central_E_points": [
+        0,
+        25,
+        38,
+        63,
+        142,
+        151,
+        168,
+        177
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          25,
+          142,
+          151
+        ],
+        "pencil_witness": 20848,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 63,
+      "central_E_points": [
+        0,
+        25,
+        38,
+        63,
+        203,
+        210,
+        237,
+        244
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          25,
+          237,
+          244
+        ],
+        "pencil_witness": 20880,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 63,
+      "central_E_points": [
+        0,
+        63,
+        69,
+        122,
+        142,
+        177,
+        203,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 63,
+      "central_E_points": [
+        0,
+        63,
+        69,
+        122,
+        151,
+        168,
+        210,
+        237
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          122,
+          151,
+          237
+        ],
+        "pencil_witness": 21386,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 63,
+      "central_E_points": [
+        0,
+        63,
+        92,
+        99,
+        142,
+        177,
+        210,
+        237
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 63,
+      "central_E_points": [
+        0,
+        63,
+        92,
+        99,
+        151,
+        168,
+        203,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 64,
+      "central_E_points": [
+        0,
+        1,
+        4,
+        5,
+        64,
+        65,
+        68,
+        69
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          5,
+          65,
+          68
+        ],
+        "pencil_witness": 21194,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 64,
+      "central_E_points": [
+        0,
+        1,
+        64,
+        65,
+        128,
+        129,
+        192,
+        193
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 64,
+      "central_E_points": [
+        0,
+        1,
+        64,
+        65,
+        132,
+        133,
+        196,
+        197
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          65,
+          132,
+          197
+        ],
+        "pencil_witness": 21083,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 64,
+      "central_E_points": [
+        0,
+        4,
+        64,
+        68,
+        128,
+        132,
+        192,
+        196
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 64,
+      "central_E_points": [
+        0,
+        4,
+        64,
+        68,
+        129,
+        133,
+        193,
+        197
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          68,
+          129,
+          197
+        ],
+        "pencil_witness": 21087,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 64,
+      "central_E_points": [
+        0,
+        5,
+        64,
+        69,
+        128,
+        133,
+        192,
+        197
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          5,
+          128,
+          133
+        ],
+        "pencil_witness": 21103,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 64,
+      "central_E_points": [
+        0,
+        5,
+        64,
+        69,
+        129,
+        132,
+        193,
+        196
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 66,
+      "central_E_points": [
+        0,
+        1,
+        12,
+        13,
+        66,
+        67,
+        78,
+        79
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          13,
+          67,
+          78
+        ],
+        "pencil_witness": 21192,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 66,
+      "central_E_points": [
+        0,
+        1,
+        66,
+        67,
+        130,
+        131,
+        192,
+        193
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 66,
+      "central_E_points": [
+        0,
+        1,
+        66,
+        67,
+        142,
+        143,
+        204,
+        205
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          67,
+          142,
+          205
+        ],
+        "pencil_witness": 21010,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 66,
+      "central_E_points": [
+        0,
+        12,
+        66,
+        78,
+        130,
+        142,
+        192,
+        204
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 66,
+      "central_E_points": [
+        0,
+        12,
+        66,
+        78,
+        131,
+        143,
+        193,
+        205
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          78,
+          131,
+          205
+        ],
+        "pencil_witness": 20967,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 66,
+      "central_E_points": [
+        0,
+        13,
+        66,
+        79,
+        130,
+        143,
+        192,
+        205
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          13,
+          130,
+          143
+        ],
+        "pencil_witness": 21058,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 66,
+      "central_E_points": [
+        0,
+        13,
+        66,
+        79,
+        131,
+        142,
+        193,
+        204
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 72,
+      "central_E_points": [
+        0,
+        3,
+        4,
+        7,
+        72,
+        75,
+        76,
+        79
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          7,
+          75,
+          76
+        ],
+        "pencil_witness": 21195,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 72,
+      "central_E_points": [
+        0,
+        3,
+        72,
+        75,
+        128,
+        131,
+        200,
+        203
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 72,
+      "central_E_points": [
+        0,
+        3,
+        72,
+        75,
+        132,
+        135,
+        204,
+        207
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          75,
+          132,
+          207
+        ],
+        "pencil_witness": 20987,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 72,
+      "central_E_points": [
+        0,
+        4,
+        72,
+        76,
+        128,
+        132,
+        200,
+        204
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 72,
+      "central_E_points": [
+        0,
+        4,
+        72,
+        76,
+        131,
+        135,
+        203,
+        207
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          76,
+          131,
+          207
+        ],
+        "pencil_witness": 20991,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 72,
+      "central_E_points": [
+        0,
+        7,
+        72,
+        79,
+        128,
+        135,
+        200,
+        207
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          7,
+          128,
+          135
+        ],
+        "pencil_witness": 21002,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 72,
+      "central_E_points": [
+        0,
+        7,
+        72,
+        79,
+        131,
+        132,
+        203,
+        204
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 74,
+      "central_E_points": [
+        0,
+        3,
+        12,
+        15,
+        69,
+        70,
+        73,
+        74
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          15,
+          70,
+          73
+        ],
+        "pencil_witness": 21193,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 74,
+      "central_E_points": [
+        0,
+        3,
+        73,
+        74,
+        129,
+        130,
+        200,
+        203
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 74,
+      "central_E_points": [
+        0,
+        3,
+        73,
+        74,
+        141,
+        142,
+        196,
+        199
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          73,
+          141,
+          196
+        ],
+        "pencil_witness": 20973,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 74,
+      "central_E_points": [
+        0,
+        12,
+        70,
+        74,
+        129,
+        141,
+        199,
+        203
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          70,
+          129,
+          199
+        ],
+        "pencil_witness": 20951,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 74,
+      "central_E_points": [
+        0,
+        12,
+        70,
+        74,
+        130,
+        142,
+        196,
+        200
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 74,
+      "central_E_points": [
+        0,
+        15,
+        69,
+        74,
+        129,
+        142,
+        196,
+        203
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 74,
+      "central_E_points": [
+        0,
+        15,
+        69,
+        74,
+        130,
+        141,
+        199,
+        200
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          15,
+          130,
+          141
+        ],
+        "pencil_witness": 20983,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 80,
+      "central_E_points": [
+        0,
+        4,
+        33,
+        37,
+        80,
+        84,
+        113,
+        117
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          37,
+          84,
+          113
+        ],
+        "pencil_witness": 21275,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 80,
+      "central_E_points": [
+        0,
+        4,
+        80,
+        84,
+        144,
+        148,
+        192,
+        196
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 80,
+      "central_E_points": [
+        0,
+        4,
+        80,
+        84,
+        177,
+        181,
+        225,
+        229
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          84,
+          177,
+          229
+        ],
+        "pencil_witness": 20914,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 80,
+      "central_E_points": [
+        0,
+        33,
+        80,
+        113,
+        144,
+        177,
+        192,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 80,
+      "central_E_points": [
+        0,
+        33,
+        80,
+        113,
+        148,
+        181,
+        196,
+        229
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          113,
+          148,
+          229
+        ],
+        "pencil_witness": 20871,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 80,
+      "central_E_points": [
+        0,
+        37,
+        80,
+        117,
+        144,
+        181,
+        192,
+        229
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          37,
+          144,
+          181
+        ],
+        "pencil_witness": 21041,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 80,
+      "central_E_points": [
+        0,
+        37,
+        80,
+        117,
+        148,
+        177,
+        196,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 92,
+      "central_E_points": [
+        0,
+        4,
+        59,
+        63,
+        88,
+        92,
+        99,
+        103
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          59,
+          88,
+          99
+        ],
+        "pencil_witness": 20860,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 92,
+      "central_E_points": [
+        0,
+        4,
+        88,
+        92,
+        144,
+        148,
+        200,
+        204
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 92,
+      "central_E_points": [
+        0,
+        4,
+        88,
+        92,
+        171,
+        175,
+        243,
+        247
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          88,
+          175,
+          247
+        ],
+        "pencil_witness": 21273,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 92,
+      "central_E_points": [
+        0,
+        59,
+        92,
+        103,
+        144,
+        171,
+        204,
+        247
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          59,
+          204,
+          247
+        ],
+        "pencil_witness": 20849,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 92,
+      "central_E_points": [
+        0,
+        59,
+        92,
+        103,
+        148,
+        175,
+        200,
+        243
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          59,
+          148,
+          175
+        ],
+        "pencil_witness": 20977,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 92,
+      "central_E_points": [
+        0,
+        63,
+        92,
+        99,
+        144,
+        175,
+        204,
+        243
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 92,
+      "central_E_points": [
+        0,
+        63,
+        92,
+        99,
+        148,
+        171,
+        200,
+        247
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 96,
+      "central_E_points": [
+        0,
+        1,
+        20,
+        21,
+        96,
+        97,
+        116,
+        117
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          21,
+          97,
+          116
+        ],
+        "pencil_witness": 21211,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 96,
+      "central_E_points": [
+        0,
+        1,
+        96,
+        97,
+        128,
+        129,
+        224,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 96,
+      "central_E_points": [
+        0,
+        1,
+        96,
+        97,
+        148,
+        149,
+        244,
+        245
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          97,
+          148,
+          245
+        ],
+        "pencil_witness": 20907,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 96,
+      "central_E_points": [
+        0,
+        20,
+        96,
+        116,
+        128,
+        148,
+        224,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 96,
+      "central_E_points": [
+        0,
+        20,
+        96,
+        116,
+        129,
+        149,
+        225,
+        245
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          116,
+          129,
+          245
+        ],
+        "pencil_witness": 20911,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 96,
+      "central_E_points": [
+        0,
+        21,
+        96,
+        117,
+        128,
+        149,
+        224,
+        245
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          21,
+          128,
+          149
+        ],
+        "pencil_witness": 20927,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 96,
+      "central_E_points": [
+        0,
+        21,
+        96,
+        117,
+        129,
+        148,
+        225,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 99,
+      "central_E_points": [
+        0,
+        1,
+        62,
+        63,
+        92,
+        93,
+        98,
+        99
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          62,
+          92,
+          98
+        ],
+        "pencil_witness": 20904,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 99,
+      "central_E_points": [
+        0,
+        1,
+        98,
+        99,
+        130,
+        131,
+        224,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 99,
+      "central_E_points": [
+        0,
+        1,
+        98,
+        99,
+        188,
+        189,
+        222,
+        223
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          98,
+          189,
+          223
+        ],
+        "pencil_witness": 21209,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 99,
+      "central_E_points": [
+        0,
+        62,
+        93,
+        99,
+        130,
+        188,
+        223,
+        225
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          62,
+          223,
+          225
+        ],
+        "pencil_witness": 20945,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 99,
+      "central_E_points": [
+        0,
+        62,
+        93,
+        99,
+        131,
+        189,
+        222,
+        224
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          62,
+          131,
+          189
+        ],
+        "pencil_witness": 20901,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 99,
+      "central_E_points": [
+        0,
+        63,
+        92,
+        99,
+        130,
+        189,
+        222,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 99,
+      "central_E_points": [
+        0,
+        63,
+        92,
+        99,
+        131,
+        188,
+        223,
+        224
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 112,
+      "central_E_points": [
+        0,
+        20,
+        33,
+        53,
+        69,
+        81,
+        100,
+        112
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          53,
+          81,
+          100
+        ],
+        "pencil_witness": 21289,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 112,
+      "central_E_points": [
+        0,
+        20,
+        100,
+        112,
+        132,
+        144,
+        224,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 112,
+      "central_E_points": [
+        0,
+        20,
+        100,
+        112,
+        165,
+        177,
+        193,
+        213
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          100,
+          165,
+          193
+        ],
+        "pencil_witness": 20876,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 112,
+      "central_E_points": [
+        0,
+        33,
+        81,
+        112,
+        132,
+        165,
+        213,
+        244
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          81,
+          132,
+          213
+        ],
+        "pencil_witness": 20855,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 112,
+      "central_E_points": [
+        0,
+        33,
+        81,
+        112,
+        144,
+        177,
+        193,
+        224
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 112,
+      "central_E_points": [
+        0,
+        53,
+        69,
+        112,
+        132,
+        177,
+        193,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 112,
+      "central_E_points": [
+        0,
+        53,
+        69,
+        112,
+        144,
+        165,
+        213,
+        224
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          53,
+          144,
+          165
+        ],
+        "pencil_witness": 20899,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 128,
+      "central_E_points": [
+        0,
+        8,
+        32,
+        40,
+        128,
+        136,
+        160,
+        168
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          40,
+          136,
+          160
+        ],
+        "pencil_witness": 21170,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 128,
+      "central_E_points": [
+        0,
+        8,
+        64,
+        72,
+        128,
+        136,
+        192,
+        200
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 128,
+      "central_E_points": [
+        0,
+        8,
+        96,
+        104,
+        128,
+        136,
+        224,
+        232
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          96,
+          136,
+          232
+        ],
+        "pencil_witness": 21035,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 128,
+      "central_E_points": [
+        0,
+        32,
+        64,
+        96,
+        128,
+        160,
+        192,
+        224
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 128,
+      "central_E_points": [
+        0,
+        32,
+        72,
+        104,
+        128,
+        160,
+        200,
+        232
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          72,
+          160,
+          232
+        ],
+        "pencil_witness": 21039,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 128,
+      "central_E_points": [
+        0,
+        40,
+        64,
+        104,
+        128,
+        168,
+        192,
+        232
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          40,
+          64,
+          104
+        ],
+        "pencil_witness": 21055,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 128,
+      "central_E_points": [
+        0,
+        40,
+        72,
+        96,
+        128,
+        168,
+        200,
+        224
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 129,
+      "central_E_points": [
+        0,
+        10,
+        32,
+        42,
+        129,
+        139,
+        161,
+        171
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          42,
+          139,
+          161
+        ],
+        "pencil_witness": 21168,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 129,
+      "central_E_points": [
+        0,
+        10,
+        64,
+        74,
+        129,
+        139,
+        193,
+        203
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 129,
+      "central_E_points": [
+        0,
+        10,
+        96,
+        106,
+        129,
+        139,
+        225,
+        235
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          96,
+          139,
+          235
+        ],
+        "pencil_witness": 20887,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 129,
+      "central_E_points": [
+        0,
+        32,
+        64,
+        96,
+        129,
+        161,
+        193,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 129,
+      "central_E_points": [
+        0,
+        32,
+        74,
+        106,
+        129,
+        161,
+        203,
+        235
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          74,
+          161,
+          235
+        ],
+        "pencil_witness": 20895,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 129,
+      "central_E_points": [
+        0,
+        42,
+        64,
+        106,
+        129,
+        171,
+        193,
+        235
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          42,
+          64,
+          106
+        ],
+        "pencil_witness": 20939,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 129,
+      "central_E_points": [
+        0,
+        42,
+        74,
+        96,
+        129,
+        171,
+        203,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 130,
+      "central_E_points": [
+        0,
+        8,
+        33,
+        41,
+        130,
+        138,
+        163,
+        171
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          41,
+          138,
+          163
+        ],
+        "pencil_witness": 21171,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 130,
+      "central_E_points": [
+        0,
+        8,
+        66,
+        74,
+        130,
+        138,
+        192,
+        200
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 130,
+      "central_E_points": [
+        0,
+        8,
+        99,
+        107,
+        130,
+        138,
+        225,
+        233
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          99,
+          138,
+          233
+        ],
+        "pencil_witness": 20966,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 130,
+      "central_E_points": [
+        0,
+        33,
+        66,
+        99,
+        130,
+        163,
+        192,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 130,
+      "central_E_points": [
+        0,
+        33,
+        74,
+        107,
+        130,
+        163,
+        200,
+        233
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          74,
+          163,
+          233
+        ],
+        "pencil_witness": 21011,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 130,
+      "central_E_points": [
+        0,
+        41,
+        66,
+        107,
+        130,
+        171,
+        192,
+        233
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          41,
+          66,
+          107
+        ],
+        "pencil_witness": 21030,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 130,
+      "central_E_points": [
+        0,
+        41,
+        74,
+        99,
+        130,
+        171,
+        200,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 131,
+      "central_E_points": [
+        0,
+        10,
+        33,
+        43,
+        131,
+        137,
+        162,
+        168
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          43,
+          137,
+          162
+        ],
+        "pencil_witness": 21169,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 131,
+      "central_E_points": [
+        0,
+        10,
+        66,
+        72,
+        131,
+        137,
+        193,
+        203
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 131,
+      "central_E_points": [
+        0,
+        10,
+        99,
+        105,
+        131,
+        137,
+        224,
+        234
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          99,
+          137,
+          234
+        ],
+        "pencil_witness": 20929,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 131,
+      "central_E_points": [
+        0,
+        33,
+        66,
+        99,
+        131,
+        162,
+        193,
+        224
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 131,
+      "central_E_points": [
+        0,
+        33,
+        72,
+        105,
+        131,
+        162,
+        203,
+        234
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          72,
+          162,
+          234
+        ],
+        "pencil_witness": 20941,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 131,
+      "central_E_points": [
+        0,
+        43,
+        66,
+        105,
+        131,
+        168,
+        193,
+        234
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          43,
+          66,
+          105
+        ],
+        "pencil_witness": 20891,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 131,
+      "central_E_points": [
+        0,
+        43,
+        72,
+        99,
+        131,
+        168,
+        203,
+        224
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 132,
+      "central_E_points": [
+        0,
+        8,
+        48,
+        56,
+        132,
+        140,
+        180,
+        188
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          56,
+          140,
+          180
+        ],
+        "pencil_witness": 21224,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 132,
+      "central_E_points": [
+        0,
+        8,
+        64,
+        72,
+        132,
+        140,
+        196,
+        204
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 132,
+      "central_E_points": [
+        0,
+        8,
+        112,
+        120,
+        132,
+        140,
+        244,
+        252
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          112,
+          140,
+          252
+        ],
+        "pencil_witness": 20839,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 132,
+      "central_E_points": [
+        0,
+        48,
+        64,
+        112,
+        132,
+        180,
+        196,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 132,
+      "central_E_points": [
+        0,
+        48,
+        72,
+        120,
+        132,
+        180,
+        204,
+        252
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          72,
+          180,
+          252
+        ],
+        "pencil_witness": 20847,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 132,
+      "central_E_points": [
+        0,
+        56,
+        64,
+        120,
+        132,
+        188,
+        196,
+        252
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          56,
+          64,
+          120
+        ],
+        "pencil_witness": 20879,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 132,
+      "central_E_points": [
+        0,
+        56,
+        72,
+        112,
+        132,
+        188,
+        204,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 142,
+      "central_E_points": [
+        0,
+        8,
+        55,
+        63,
+        134,
+        142,
+        177,
+        185
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          55,
+          134,
+          177
+        ],
+        "pencil_witness": 20836,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 142,
+      "central_E_points": [
+        0,
+        8,
+        66,
+        74,
+        134,
+        142,
+        196,
+        204
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 142,
+      "central_E_points": [
+        0,
+        8,
+        117,
+        125,
+        134,
+        142,
+        243,
+        251
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          125,
+          134,
+          251
+        ],
+        "pencil_witness": 21256,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 142,
+      "central_E_points": [
+        0,
+        55,
+        66,
+        117,
+        142,
+        185,
+        204,
+        251
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          55,
+          204,
+          251
+        ],
+        "pencil_witness": 20953,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 142,
+      "central_E_points": [
+        0,
+        55,
+        74,
+        125,
+        142,
+        185,
+        196,
+        243
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          55,
+          74,
+          125
+        ],
+        "pencil_witness": 20841,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 142,
+      "central_E_points": [
+        0,
+        63,
+        66,
+        125,
+        142,
+        177,
+        204,
+        243
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 142,
+      "central_E_points": [
+        0,
+        63,
+        74,
+        117,
+        142,
+        177,
+        196,
+        251
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 144,
+      "central_E_points": [
+        0,
+        12,
+        32,
+        44,
+        144,
+        156,
+        176,
+        188
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          44,
+          156,
+          176
+        ],
+        "pencil_witness": 21227,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 144,
+      "central_E_points": [
+        0,
+        12,
+        80,
+        92,
+        144,
+        156,
+        192,
+        204
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 144,
+      "central_E_points": [
+        0,
+        12,
+        112,
+        124,
+        144,
+        156,
+        224,
+        236
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          112,
+          156,
+          236
+        ],
+        "pencil_witness": 20915,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 144,
+      "central_E_points": [
+        0,
+        32,
+        80,
+        112,
+        144,
+        176,
+        192,
+        224
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 144,
+      "central_E_points": [
+        0,
+        32,
+        92,
+        124,
+        144,
+        176,
+        204,
+        236
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          92,
+          176,
+          236
+        ],
+        "pencil_witness": 20870,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 144,
+      "central_E_points": [
+        0,
+        44,
+        80,
+        124,
+        144,
+        188,
+        192,
+        236
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          44,
+          80,
+          124
+        ],
+        "pencil_witness": 21025,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 144,
+      "central_E_points": [
+        0,
+        44,
+        92,
+        112,
+        144,
+        188,
+        204,
+        224
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 148,
+      "central_E_points": [
+        0,
+        12,
+        48,
+        60,
+        148,
+        152,
+        164,
+        168
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          60,
+          152,
+          164
+        ],
+        "pencil_witness": 21225,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 148,
+      "central_E_points": [
+        0,
+        12,
+        80,
+        92,
+        148,
+        152,
+        196,
+        200
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 148,
+      "central_E_points": [
+        0,
+        12,
+        96,
+        108,
+        148,
+        152,
+        244,
+        248
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          96,
+          152,
+          248
+        ],
+        "pencil_witness": 20863,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 148,
+      "central_E_points": [
+        0,
+        48,
+        80,
+        96,
+        148,
+        164,
+        196,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 148,
+      "central_E_points": [
+        0,
+        48,
+        92,
+        108,
+        148,
+        164,
+        200,
+        248
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          92,
+          164,
+          248
+        ],
+        "pencil_witness": 20993,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 148,
+      "central_E_points": [
+        0,
+        60,
+        80,
+        108,
+        148,
+        168,
+        196,
+        248
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          60,
+          80,
+          108
+        ],
+        "pencil_witness": 20835,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 148,
+      "central_E_points": [
+        0,
+        60,
+        92,
+        96,
+        148,
+        168,
+        200,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 177,
+      "central_E_points": [
+        0,
+        31,
+        32,
+        63,
+        142,
+        145,
+        174,
+        177
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          31,
+          142,
+          145
+        ],
+        "pencil_witness": 20852,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 177,
+      "central_E_points": [
+        0,
+        31,
+        79,
+        80,
+        174,
+        177,
+        225,
+        254
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          31,
+          225,
+          254
+        ],
+        "pencil_witness": 20857,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 177,
+      "central_E_points": [
+        0,
+        31,
+        111,
+        112,
+        174,
+        177,
+        193,
+        222
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          31,
+          111,
+          112
+        ],
+        "pencil_witness": 20881,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 177,
+      "central_E_points": [
+        0,
+        32,
+        79,
+        111,
+        145,
+        177,
+        222,
+        254
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          111,
+          145,
+          254
+        ],
+        "pencil_witness": 21336,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 177,
+      "central_E_points": [
+        0,
+        32,
+        80,
+        112,
+        145,
+        177,
+        193,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 177,
+      "central_E_points": [
+        0,
+        63,
+        79,
+        112,
+        142,
+        177,
+        193,
+        254
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 177,
+      "central_E_points": [
+        0,
+        63,
+        80,
+        111,
+        142,
+        177,
+        222,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 192,
+      "central_E_points": [
+        0,
+        2,
+        16,
+        18,
+        192,
+        194,
+        208,
+        210
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          18,
+          194,
+          208
+        ],
+        "pencil_witness": 21178,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 192,
+      "central_E_points": [
+        0,
+        2,
+        64,
+        66,
+        128,
+        130,
+        192,
+        194
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 192,
+      "central_E_points": [
+        0,
+        2,
+        80,
+        82,
+        144,
+        146,
+        192,
+        194
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          80,
+          146,
+          194
+        ],
+        "pencil_witness": 21034,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 192,
+      "central_E_points": [
+        0,
+        16,
+        64,
+        80,
+        128,
+        144,
+        192,
+        208
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 192,
+      "central_E_points": [
+        0,
+        16,
+        66,
+        82,
+        130,
+        146,
+        192,
+        208
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          66,
+          146,
+          208
+        ],
+        "pencil_witness": 21038,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 192,
+      "central_E_points": [
+        0,
+        18,
+        64,
+        82,
+        128,
+        146,
+        192,
+        210
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          18,
+          64,
+          82
+        ],
+        "pencil_witness": 21051,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 192,
+      "central_E_points": [
+        0,
+        18,
+        66,
+        80,
+        130,
+        144,
+        192,
+        210
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 193,
+      "central_E_points": [
+        0,
+        2,
+        48,
+        50,
+        193,
+        195,
+        241,
+        243
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          50,
+          195,
+          241
+        ],
+        "pencil_witness": 21176,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 193,
+      "central_E_points": [
+        0,
+        2,
+        64,
+        66,
+        129,
+        131,
+        193,
+        195
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 193,
+      "central_E_points": [
+        0,
+        2,
+        112,
+        114,
+        177,
+        179,
+        193,
+        195
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          112,
+          179,
+          195
+        ],
+        "pencil_witness": 20886,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 193,
+      "central_E_points": [
+        0,
+        48,
+        64,
+        112,
+        129,
+        177,
+        193,
+        241
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 193,
+      "central_E_points": [
+        0,
+        48,
+        66,
+        114,
+        131,
+        179,
+        193,
+        241
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          66,
+          179,
+          241
+        ],
+        "pencil_witness": 20894,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 193,
+      "central_E_points": [
+        0,
+        50,
+        64,
+        114,
+        129,
+        179,
+        193,
+        243
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          50,
+          64,
+          114
+        ],
+        "pencil_witness": 20943,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 193,
+      "central_E_points": [
+        0,
+        50,
+        66,
+        112,
+        131,
+        177,
+        193,
+        243
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 196,
+      "central_E_points": [
+        0,
+        10,
+        16,
+        26,
+        196,
+        206,
+        212,
+        222
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          26,
+          206,
+          212
+        ],
+        "pencil_witness": 21216,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 196,
+      "central_E_points": [
+        0,
+        10,
+        64,
+        74,
+        132,
+        142,
+        196,
+        206
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 196,
+      "central_E_points": [
+        0,
+        10,
+        80,
+        90,
+        148,
+        158,
+        196,
+        206
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          80,
+          158,
+          206
+        ],
+        "pencil_witness": 20838,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 196,
+      "central_E_points": [
+        0,
+        16,
+        64,
+        80,
+        132,
+        148,
+        196,
+        212
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 196,
+      "central_E_points": [
+        0,
+        16,
+        74,
+        90,
+        142,
+        158,
+        196,
+        212
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          74,
+          158,
+          212
+        ],
+        "pencil_witness": 20846,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 196,
+      "central_E_points": [
+        0,
+        26,
+        64,
+        90,
+        132,
+        158,
+        196,
+        222
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          26,
+          64,
+          90
+        ],
+        "pencil_witness": 20875,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 196,
+      "central_E_points": [
+        0,
+        26,
+        74,
+        80,
+        142,
+        148,
+        196,
+        222
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 200,
+      "central_E_points": [
+        0,
+        2,
+        20,
+        22,
+        200,
+        202,
+        220,
+        222
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          22,
+          202,
+          220
+        ],
+        "pencil_witness": 21210,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 200,
+      "central_E_points": [
+        0,
+        2,
+        72,
+        74,
+        128,
+        130,
+        200,
+        202
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 200,
+      "central_E_points": [
+        0,
+        2,
+        92,
+        94,
+        148,
+        150,
+        200,
+        202
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          92,
+          150,
+          202
+        ],
+        "pencil_witness": 20998,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 200,
+      "central_E_points": [
+        0,
+        20,
+        72,
+        92,
+        128,
+        148,
+        200,
+        220
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 200,
+      "central_E_points": [
+        0,
+        20,
+        74,
+        94,
+        130,
+        150,
+        200,
+        220
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          74,
+          150,
+          220
+        ],
+        "pencil_witness": 21015,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 200,
+      "central_E_points": [
+        0,
+        22,
+        72,
+        94,
+        128,
+        150,
+        200,
+        222
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          22,
+          72,
+          94
+        ],
+        "pencil_witness": 21031,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 200,
+      "central_E_points": [
+        0,
+        22,
+        74,
+        92,
+        130,
+        148,
+        200,
+        222
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 203,
+      "central_E_points": [
+        0,
+        2,
+        61,
+        63,
+        201,
+        203,
+        244,
+        246
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          61,
+          201,
+          244
+        ],
+        "pencil_witness": 20884,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 203,
+      "central_E_points": [
+        0,
+        2,
+        72,
+        74,
+        129,
+        131,
+        201,
+        203
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 203,
+      "central_E_points": [
+        0,
+        2,
+        117,
+        119,
+        188,
+        190,
+        201,
+        203
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          119,
+          190,
+          201
+        ],
+        "pencil_witness": 21208,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 203,
+      "central_E_points": [
+        0,
+        61,
+        72,
+        117,
+        131,
+        190,
+        203,
+        246
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          61,
+          131,
+          190
+        ],
+        "pencil_witness": 20981,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 203,
+      "central_E_points": [
+        0,
+        61,
+        74,
+        119,
+        129,
+        188,
+        203,
+        246
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          61,
+          74,
+          119
+        ],
+        "pencil_witness": 20889,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 203,
+      "central_E_points": [
+        0,
+        63,
+        72,
+        119,
+        131,
+        188,
+        203,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 203,
+      "central_E_points": [
+        0,
+        63,
+        74,
+        117,
+        129,
+        190,
+        203,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 204,
+      "central_E_points": [
+        0,
+        10,
+        20,
+        30,
+        198,
+        204,
+        210,
+        216
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          30,
+          198,
+          216
+        ],
+        "pencil_witness": 21217,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 204,
+      "central_E_points": [
+        0,
+        10,
+        66,
+        72,
+        132,
+        142,
+        198,
+        204
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 204,
+      "central_E_points": [
+        0,
+        10,
+        86,
+        92,
+        144,
+        154,
+        198,
+        204
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          86,
+          144,
+          198
+        ],
+        "pencil_witness": 20837,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 204,
+      "central_E_points": [
+        0,
+        20,
+        66,
+        86,
+        142,
+        154,
+        204,
+        216
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          66,
+          154,
+          216
+        ],
+        "pencil_witness": 20877,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 204,
+      "central_E_points": [
+        0,
+        20,
+        72,
+        92,
+        132,
+        144,
+        204,
+        216
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 204,
+      "central_E_points": [
+        0,
+        30,
+        66,
+        92,
+        142,
+        144,
+        204,
+        210
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 204,
+      "central_E_points": [
+        0,
+        30,
+        72,
+        86,
+        132,
+        154,
+        204,
+        210
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          30,
+          72,
+          86
+        ],
+        "pencil_witness": 20843,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 224,
+      "central_E_points": [
+        0,
+        3,
+        16,
+        19,
+        224,
+        227,
+        240,
+        243
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          19,
+          227,
+          240
+        ],
+        "pencil_witness": 21179,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 224,
+      "central_E_points": [
+        0,
+        3,
+        96,
+        99,
+        128,
+        131,
+        224,
+        227
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 224,
+      "central_E_points": [
+        0,
+        3,
+        112,
+        115,
+        144,
+        147,
+        224,
+        227
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          112,
+          147,
+          227
+        ],
+        "pencil_witness": 20919,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 224,
+      "central_E_points": [
+        0,
+        16,
+        96,
+        112,
+        128,
+        144,
+        224,
+        240
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 224,
+      "central_E_points": [
+        0,
+        16,
+        99,
+        115,
+        131,
+        147,
+        224,
+        240
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          99,
+          147,
+          240
+        ],
+        "pencil_witness": 20934,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 224,
+      "central_E_points": [
+        0,
+        19,
+        96,
+        115,
+        128,
+        147,
+        224,
+        243
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          19,
+          96,
+          115
+        ],
+        "pencil_witness": 21027,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 224,
+      "central_E_points": [
+        0,
+        19,
+        99,
+        112,
+        131,
+        144,
+        224,
+        243
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 225,
+      "central_E_points": [
+        0,
+        3,
+        48,
+        51,
+        209,
+        210,
+        225,
+        226
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          51,
+          209,
+          226
+        ],
+        "pencil_witness": 21177,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 225,
+      "central_E_points": [
+        0,
+        3,
+        80,
+        83,
+        177,
+        178,
+        225,
+        226
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          80,
+          178,
+          226
+        ],
+        "pencil_witness": 20906,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 225,
+      "central_E_points": [
+        0,
+        3,
+        96,
+        99,
+        129,
+        130,
+        225,
+        226
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 225,
+      "central_E_points": [
+        0,
+        48,
+        80,
+        96,
+        129,
+        177,
+        209,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 225,
+      "central_E_points": [
+        0,
+        48,
+        83,
+        99,
+        130,
+        178,
+        209,
+        225
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          83,
+          130,
+          209
+        ],
+        "pencil_witness": 20893,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 225,
+      "central_E_points": [
+        0,
+        51,
+        80,
+        99,
+        130,
+        177,
+        210,
+        225
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 225,
+      "central_E_points": [
+        0,
+        51,
+        83,
+        96,
+        129,
+        178,
+        210,
+        225
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          51,
+          83,
+          96
+        ],
+        "pencil_witness": 20883,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 244,
+      "central_E_points": [
+        0,
+        16,
+        47,
+        63,
+        203,
+        219,
+        228,
+        244
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          47,
+          203,
+          228
+        ],
+        "pencil_witness": 20844,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 244,
+      "central_E_points": [
+        0,
+        16,
+        79,
+        95,
+        171,
+        187,
+        228,
+        244
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          95,
+          187,
+          228
+        ],
+        "pencil_witness": 21304,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 244,
+      "central_E_points": [
+        0,
+        16,
+        96,
+        112,
+        132,
+        148,
+        228,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 244,
+      "central_E_points": [
+        0,
+        47,
+        79,
+        96,
+        148,
+        187,
+        219,
+        244
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          47,
+          148,
+          187
+        ],
+        "pencil_witness": 20897,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 244,
+      "central_E_points": [
+        0,
+        47,
+        95,
+        112,
+        132,
+        171,
+        219,
+        244
+      ],
+      "obstruction": {
+        "kind": "INHERITED_PENCIL10",
+        "pencil_points": [
+          47,
+          95,
+          112
+        ],
+        "pencil_witness": 20833,
+        "ordinary_rank_lower": 10
+      }
+    },
+    {
+      "SEM_input": 244,
+      "central_E_points": [
+        0,
+        63,
+        79,
+        112,
+        132,
+        187,
+        203,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    },
+    {
+      "SEM_input": 244,
+      "central_E_points": [
+        0,
+        63,
+        95,
+        96,
+        148,
+        171,
+        203,
+        244
+      ],
+      "obstruction": {
+        "kind": "ACTUAL_TRANSPORT_OF_CANONICAL_NINE_OBSTRUCTION"
+      }
+    }
+  ],
+  "inherited_pencil10_cases": 112,
+  "new_full_coordinate_canonical_transports": 84,
+  "transport_tensor_coefficients_checked": 43008,
+  "actual_mode_permutations": 6,
+  "three_modes_local_instances": 588,
+  "complete_canonical_case_nodes": 9,
+  "linear_leaves": 4,
+  "ordinary_single_minor_leaves": 3,
+  "full_opposite_covectors_zero_products_and_repeats_retained": true,
+  "boolean_square_reduction_used": false,
+  "uses_SEM12_FLAG_live_floor_or_global_r18": false,
+  "solver_result_used_as_premise": false,
+  "solver_calls": 0,
+  "ordinary_field": "F2",
+  "extension_field_claim": false,
+  "formal_pending": true,
+  "global_rank_claim": null,
+  "global_certified_interval": [
+    18,
+    19
+  ]
+}

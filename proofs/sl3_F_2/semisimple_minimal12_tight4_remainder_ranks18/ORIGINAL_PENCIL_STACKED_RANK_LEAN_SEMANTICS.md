@@ -1,0 +1,11 @@
+# Same-original pencil stacking and exact pair/kernel ranks
+
+The completed `OriginalPencilRank.lean` proves three elementary matrix lemmas over an arbitrary field. For a family `N(u)[i,j]=sum_t a[i,t] b[t,u] c[j,t]`, the whole horizontal stack factors as `a*H` with `H[t,(u,j)]=b[t,u]*c[j,t]`. The vertical stack factors as `V*c.transpose` with `V[(u,i),t]=a[i,t]*b[t,u]`. Thus their ranks are at most the ranks of the same supplied first/third matrices. Every original term is retained; zero/repeated columns and dependent products are allowed. There is no minimality or full rank-six assumption.
+
+The third lemma is a matrix-kernel squeeze: for a four-by-eight matrix Z and eight-by-nine matrix P, if ZP=0, rank(P)>=5 and rank(Z)>=3, then rank(P)=5 and rank(Z)=3. It follows from the standard bound rank(Z)+rank(P)<=8. All dimensions and assumptions are explicit.
+
+These generic lemmas will transfer a later actual finite residual-pencil lower bound to the original projected rows and the rank-five pair span needed by P5Generic. They do not supply the actual residual equation, a finite pencil lower-bound cover, frame normalization, full lift classification or an outside completion contradiction. In particular, arbitrary-field linear algebra here is not an extension-field tensor rank claim.
+
+The completed receipt is [`original_pencil_rank_verification.json`](../../../lean/sl3_F_2/semisimple_minimal12_tight4_remainder_ranks18/original_pencil_rank_verification.json), SHA256 `63b8d18b0c8d47c78d72c61e93fd5d62e2b4aaa90c81f50ca4526dbace71368b`, stopped `2026-10-16T21:21:34.520235+00:00`. Its single fresh source passed three exact STD3 gates (`propext`, `Classical.choice`, `Quot.sound`); new native assumptions zero. The accepted source SHA256 is `4e84f8f3c1ad4e59b56a19b8e44f1de5f6c061ac50a969fe4c42e3decdea6967`. The4GB/24GiB direct-availability bounded stage records 269.225233 seconds including waits; compiler time is 2.474426 seconds.
+
+All earlier2GB import-memory and unaccepted implicit-product/simplification failures are preserved in separate `.work/agent3/sem12_original_pencil_rank_*_rejected` directories, with sorryAx artifacts excluded. The accepted source, verifier, object, log and receipt are frozen; peer review is requested without a duplicate build. Global rank remains18–19 and production unchanged.

@@ -1,0 +1,1320 @@
+{
+  "status": "INDEPENDENT_T7_NORMALIZATION_PACKET_BINDING_PASSED",
+  "ordinary_formula_term_bound": 17,
+  "tensor_dimensions": [
+    7,
+    7,
+    7
+  ],
+  "field": 2,
+  "input_variables": 12166,
+  "variables": 12292,
+  "clauses": 634,
+  "literal_count": 1722,
+  "fresh_variables": 126,
+  "mathematical_packet_sha256": "b986d26c16ea81be165aee376aeadaf779d3360edfbf977eb53f426082768a1c",
+  "mathematical_hash_convention": "SHA-256 of the exact public packet_literal_certificate.json object encoded by json.dumps(sort_keys=True,separators=(comma,colon)). Metadata outside those nine keys is excluded.",
+  "original_unapproved_candidate_sha256": "533ad2c1c4e7e49c3d8f91733d9d4381153ae15b89985b604136c7321bcc08a6",
+  "candidate_mathematical_fields_exactly_match_public_certificate": true,
+  "fresh_root_source_object_import_closure": {
+    "audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+    "audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+    "recursive_public_project_sources": 20,
+    "fresh_commands": 20,
+    "authenticated_exact_object_reuses": 0,
+    "physical_before_manifest_checks": 20,
+    "physical_import_pairs": 88,
+    "standard_axiom_reports": 66,
+    "records": [
+      {
+        "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+        "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+        "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "2e400a3fbfca7b3c5169f4863be29ae12ec4e6ade4d6254f207ae402481fe359",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 0,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/contraction_support/Contraction.lean",
+        "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+        "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "f6bc4d3d52d50684ca326a362c108fcbf8ab48829f9166eb30d81a337c52ea36",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 1,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+        "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+        "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "6b0af9956e049ac1aba396fecdd58c8c50c802de13f55f15edcf3b756d5ded3b",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 1,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+        "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+        "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "c9992387853a85db17907cf5679b822bc10b5271d1ade4e4541a8b84687dc709",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 3,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+        "source_sha256": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+        "object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "0f25ab511b23c6a461fdb12ae568054ea157e2ad9abbeab6c8ddea88e849cbc3",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 4,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+        "source_sha256": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+        "object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "1667cc7844a270579b4b5c580d02289dd3c505e6b930a59528eb1258db43d6c5",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 5,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean",
+        "source_sha256": "51f4c691c61f5ea2fd32d5244fcaad8fbba01d47a878cf8e52dc6719a92029b6",
+        "object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "bb5a59a98f2a8b8a775454736c4291b06bc4786132d2994a175107d16fc5f004",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 6,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+        "source_sha256": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+        "object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "2ac142f7c23947442953cc2ccd55a11468845fc79ed8a484a6b2fab7ce5c85a2",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 1,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/Sorting.lean",
+        "source_sha256": "b60e4cbdb0f436336b70e5a9adc008a6b04c9d6d73bcc6ce46f9aba6435a86cd",
+        "object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "a4ebbabc91ff70e4c3047b6634e22beddea955514ffcb07eb685ba417270f09d",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 5,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/Existence.lean",
+        "source_sha256": "096666a941a154c2d4352e9e59a1c3e8b168a394875ff757fee317a661a4e38b",
+        "object_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "f1f7d8ae6fbfae86ba9e5ed081fe53af3c8569243c59c9c59ffcd2d29f56150e",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 9,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+        "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+        "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "e45503a7339ee321a06aa26f9b829063f7a66b7fe002aaff11a3b48fd43a69a8",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 0,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/Comparator.lean",
+        "source_sha256": "322b70a2cc2e785a0c01136af6a25d3dd5258e099edab9a5467ffc6d03cb65d3",
+        "object_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "b059dca493b01fb339bd84e53cb3d38bbfa447caa042c8ce5b1966ae5867a1dc",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 1,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+        "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+        "object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "dc072870de111f01236cffd2932bbd90e424cb60beb18934592d1f78875374e4",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 1,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+        "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+        "object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "4bd8db16f44040acc19503dbdc28cbec3d885ec66256760fda6c37f3d035f15b",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 1,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/Circuit.lean",
+        "source_sha256": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+        "object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "18c4bd2d2e8c882d24914e2498f90b6fd8257d4c652d47495b1aaf44932ac5eb",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 4,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/ZeroPadding.lean",
+        "source_sha256": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+        "object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "cda3ff35825c6cd5ff7e9b5127f1a641e7c01a8a101590a46aa69402171d4627",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 1,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/LinearForms.lean",
+        "source_sha256": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+        "object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "90f02f4deca59a3ee18e8b16f0b2a09e7e8afd6ac2faf7afa83107dff2d4ec2f",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 1,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/Complete.lean",
+        "source_sha256": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+        "object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "408bef5f309d6d8d81638b7958084fb8f58f866606e7c2a8d09f7eef8c9fd9ed",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 7,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/Packet.lean",
+        "source_sha256": "7e9eead37a160485e07824c743afb9f84dbad1b1176cdea95bd574375f1435a7",
+        "object_sha256": "ea6e1b88f357953df25b380c24a130f3aca441dc6c26aa080bd933ac9e4371bd",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "9c74506c7c50821c57894544042483053896606ab5d4dd77c29838c084c5d349",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 18,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/bilateral_socle_normalization/ClauseMeanings.lean",
+        "source_sha256": "2a73d3308911e2ee1388623d52eaebd20227bc179f88c2802b39d533b29bd166",
+        "object_sha256": "46e976e5b23cea87446d951ae797d3e9d9a0a97d0a3af8b7ec9fdff528950e7a",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "0d362f08d31975e52cac770b75e36f668fd52ef143c20f3be41f678561b14077",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 19,
+        "actual_compiler_command_preserved": true
+      }
+    ],
+    "exact_source_object_rehash_passed": true,
+    "exact_public_import_closure_passed": true,
+    "exact_original_embedded_import_tuples_physically_matched": true,
+    "external_manifest_provenance_limits": []
+  },
+  "clean_contraction_source_object_import_closure": {
+    "audit": "lean/T_7_2/contraction_support/manifest_fresh_verification.json",
+    "audit_sha256": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+    "recursive_public_project_sources": 4,
+    "fresh_commands": 4,
+    "authenticated_exact_object_reuses": 0,
+    "physical_before_manifest_checks": 4,
+    "physical_import_pairs": 6,
+    "standard_axiom_reports": 19,
+    "records": [
+      {
+        "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+        "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+        "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "0041c735414074b90c8659bcd86a0852e4a5f7db0222ea5771813fbc6ab17320",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 0,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/contraction_support/Contraction.lean",
+        "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+        "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "c575fcd8a1407b0d4614a2cb27054ebbffce64c2d1a73caf56c0ecb115576932",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 1,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/contraction_support/Data.lean",
+        "source_sha256": "933fc400bfe8501adc5cb80db09cc67b50df90ec099ab141589a89c52b2aa5de",
+        "object_sha256": "d15304aeb76313aa1307288af5bd60379e4a4e79b23ea833233d9dd696877329",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "d67a17f186e02034b19973b54af2e5d3e1c7636db8c879de23b2b91e537e6d31",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 2,
+        "actual_compiler_command_preserved": true
+      },
+      {
+        "source": "lean/T_7_2/contraction_support/Minors.lean",
+        "source_sha256": "ef38f71c635ecff2824bebf606163fe38c83ce56a5c3dcf5265d3e482798cca2",
+        "object_sha256": "7c04ffe1d61680f5c144303dbb595115f8da3c86e14b3f1aed87b157360376ff",
+        "authenticated_reuse": false,
+        "before_import_manifest_sha256": "ae19c06bbfc8e847bd1c96dd557af17cabbd6ae96f48bbedfacf0c0a7014029d",
+        "historical_external_manifest_currently_matches": true,
+        "imported_source_object_pairs": 3,
+        "actual_compiler_command_preserved": true
+      }
+    ],
+    "exact_source_object_rehash_passed": true,
+    "exact_public_import_closure_passed": true,
+    "exact_original_embedded_import_tuples_physically_matched": true,
+    "external_manifest_provenance_limits": []
+  },
+  "historical_component_scopes": [
+    {
+      "audit": "lean/T_7_2/contraction_support/verification.json",
+      "audit_sha256": "3d194555b55a461f2266d90df57136d87d08ab7e2387a384514ccc6f9df63c09",
+      "recursive_public_project_sources": 4,
+      "fresh_commands": 4,
+      "authenticated_exact_object_reuses": 0,
+      "physical_before_manifest_checks": 2,
+      "physical_import_pairs": 6,
+      "standard_axiom_reports": 19,
+      "records": [
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "128d4b44c89515aeeed007e33930fbf0ab4afa38af4de0313752069de68cb462",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 0,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "0b8c2e5f089db4541ae718e4fb740d3c26b2e0e7a002b97e319d54c82db4da98",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Data.lean",
+          "source_sha256": "933fc400bfe8501adc5cb80db09cc67b50df90ec099ab141589a89c52b2aa5de",
+          "object_sha256": "d15304aeb76313aa1307288af5bd60379e4a4e79b23ea833233d9dd696877329",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "a0c7f323b87f39773baf49b6b7aac43bad2c30a0694bc1665b8a49995c3fd786",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 2,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Minors.lean",
+          "source_sha256": "ef38f71c635ecff2824bebf606163fe38c83ce56a5c3dcf5265d3e482798cca2",
+          "object_sha256": "7c04ffe1d61680f5c144303dbb595115f8da3c86e14b3f1aed87b157360376ff",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "cecfc3edfe44f6ed35cccc46d396106f893c8aeda871a2b7ce63a40398c1497e",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 3,
+          "actual_compiler_command_preserved": true
+        }
+      ],
+      "exact_source_object_rehash_passed": true,
+      "exact_public_import_closure_passed": true,
+      "exact_original_embedded_import_tuples_physically_matched": true,
+      "external_manifest_provenance_limits": [
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "historical_manifest_sha256": "128d4b44c89515aeeed007e33930fbf0ab4afa38af4de0313752069de68cb462",
+          "current_different_manifest_sha256": "3c3ad66d51099757700218fef64d35d156fd8c5d135907ac254f4f60db2b5343",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "historical_manifest_sha256": "0b8c2e5f089db4541ae718e4fb740d3c26b2e0e7a002b97e319d54c82db4da98",
+          "current_different_manifest_sha256": "d89e47a461cb7504823c6ae3cc36ca16f3755b25ce2e77fd8e991c441b2112de",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        }
+      ]
+    },
+    {
+      "audit": "lean/T_7_2/bilateral_socle_normalization/unit_verification.json",
+      "audit_sha256": "b6706fc8201dd38e36d32e6e45d61ae2fe14631e5b13fde326d533ce88a60bac",
+      "recursive_public_project_sources": 4,
+      "fresh_commands": 4,
+      "authenticated_exact_object_reuses": 0,
+      "physical_before_manifest_checks": 0,
+      "physical_import_pairs": 5,
+      "standard_axiom_reports": 25,
+      "records": [
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "4db28cdbf518e7a48c40210fd65ade3f61a62f1539a00c207c067dd87d71df8f",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 0,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "7cbcc4473eda75c04af00daa88701909fba97acd050b579864be7f09de5adfcb",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "120930012389f83cea7a8ac79b8c54a1ff6fc570148bae4f851b845eaf279770",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "8243393358bdb9c10b8f5bafe2a05681d2a9a40f7b0d153add8c1c6e5d1e8090",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 3,
+          "actual_compiler_command_preserved": true
+        }
+      ],
+      "exact_source_object_rehash_passed": true,
+      "exact_public_import_closure_passed": true,
+      "exact_original_embedded_import_tuples_physically_matched": true,
+      "external_manifest_provenance_limits": [
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "historical_manifest_sha256": "4db28cdbf518e7a48c40210fd65ade3f61a62f1539a00c207c067dd87d71df8f",
+          "current_different_manifest_sha256": "3c3ad66d51099757700218fef64d35d156fd8c5d135907ac254f4f60db2b5343",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "historical_manifest_sha256": "7cbcc4473eda75c04af00daa88701909fba97acd050b579864be7f09de5adfcb",
+          "current_different_manifest_sha256": "d89e47a461cb7504823c6ae3cc36ca16f3755b25ce2e77fd8e991c441b2112de",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "historical_manifest_sha256": "120930012389f83cea7a8ac79b8c54a1ff6fc570148bae4f851b845eaf279770",
+          "current_different_manifest_sha256": "c78ada288a28b51d28e154f07fd019a1181bf3b94f778c231cf8dd0ca35e6bbf",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "historical_manifest_sha256": "8243393358bdb9c10b8f5bafe2a05681d2a9a40f7b0d153add8c1c6e5d1e8090",
+          "current_different_manifest_sha256": "df5df2fca33f321e5a6170406fc9cc395b2830f2e4c6ace6238e8d0fa851eee8",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        }
+      ]
+    },
+    {
+      "audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "audit_sha256": "f0784a647b635a0e088e07afd08eeffbbcacd3f1b7168b77ca9791968879a7ce",
+      "recursive_public_project_sources": 19,
+      "fresh_commands": 15,
+      "authenticated_exact_object_reuses": 4,
+      "physical_before_manifest_checks": 15,
+      "physical_import_pairs": 69,
+      "standard_axiom_reports": 62,
+      "records": [
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+          "source_sha256": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+          "object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "10676b5f8dfb4f5d4526bfb422b76f7e9ded6d224b4cafe3eeb4f0b1f06b2a57",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 4,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+          "source_sha256": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+          "object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "bf181e25955169a95eef82add64335a99849e37963c95a1e4e9b75c8b8f9df81",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 5,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean",
+          "source_sha256": "51f4c691c61f5ea2fd32d5244fcaad8fbba01d47a878cf8e52dc6719a92029b6",
+          "object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "7e90d36766948e4437c93b5beb9581354245ab3d799ad388f26dd04fa56d6505",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 6,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+          "source_sha256": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+          "object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "4b241c034bacde6affcd77e5de03a36276a44b8b6858432e6a7ff74c72899685",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Sorting.lean",
+          "source_sha256": "b60e4cbdb0f436336b70e5a9adc008a6b04c9d6d73bcc6ce46f9aba6435a86cd",
+          "object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "a29009ca6e736a0bb13363b722713ffb7454ed753884f03d38501bb56828e9cd",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 5,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Existence.lean",
+          "source_sha256": "096666a941a154c2d4352e9e59a1c3e8b168a394875ff757fee317a661a4e38b",
+          "object_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "53f6acaaa14f9ecc9e8af62afb29206ff1d99286debbc78a97daccec083a4e1e",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 9,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+          "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+          "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "8f66eef7fa832fbc5d366f5e6f9fdc1dd2cedaca93be5101301e5ffa4772f646",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 0,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Comparator.lean",
+          "source_sha256": "322b70a2cc2e785a0c01136af6a25d3dd5258e099edab9a5467ffc6d03cb65d3",
+          "object_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "d893073457788edc2c6a37096b861c177a2462541bf45526fe86f8086d953bdd",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+          "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+          "object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "2738376165e292c473cd3e88e5fdb7e4683e13c7142a4e5c6d360202cd1d9ec8",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+          "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+          "object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "9897d8cc3f33a3bd2877024ad2f4711941f63eceed0ff4481e48c0f05ce88d07",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Circuit.lean",
+          "source_sha256": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+          "object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "b3ab4abc66202f933fb20d2c626a28c8e788c22c38464b66e6bd25f5a05d07b3",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 4,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/ZeroPadding.lean",
+          "source_sha256": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+          "object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "d1d80241342dc0886e9b5aa674c643bbe0876f86bc02050a39433e7e49319497",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/LinearForms.lean",
+          "source_sha256": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+          "object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "a264ab9f8e2368185baa33e51e839cc6c1c639a58c727e2f587b31f063dd5e99",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Complete.lean",
+          "source_sha256": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+          "object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "c38daeeff27152446bc69f30f2f9738abcf9bfb5c74d6272351ff1512cfb6fb9",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 7,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Packet.lean",
+          "source_sha256": "7e9eead37a160485e07824c743afb9f84dbad1b1176cdea95bd574375f1435a7",
+          "object_sha256": "ea6e1b88f357953df25b380c24a130f3aca441dc6c26aa080bd933ac9e4371bd",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "4716866d50053145a7c1a42b4c2d4862b2070de38820507b74be06013f6308b6",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 18,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "4db28cdbf518e7a48c40210fd65ade3f61a62f1539a00c207c067dd87d71df8f",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 0,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "7cbcc4473eda75c04af00daa88701909fba97acd050b579864be7f09de5adfcb",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "120930012389f83cea7a8ac79b8c54a1ff6fc570148bae4f851b845eaf279770",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "8243393358bdb9c10b8f5bafe2a05681d2a9a40f7b0d153add8c1c6e5d1e8090",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 3,
+          "actual_compiler_command_preserved": true
+        }
+      ],
+      "exact_source_object_rehash_passed": true,
+      "exact_public_import_closure_passed": true,
+      "exact_original_embedded_import_tuples_physically_matched": true,
+      "external_manifest_provenance_limits": [
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "historical_manifest_sha256": "4db28cdbf518e7a48c40210fd65ade3f61a62f1539a00c207c067dd87d71df8f",
+          "current_different_manifest_sha256": "3c3ad66d51099757700218fef64d35d156fd8c5d135907ac254f4f60db2b5343",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "historical_manifest_sha256": "7cbcc4473eda75c04af00daa88701909fba97acd050b579864be7f09de5adfcb",
+          "current_different_manifest_sha256": "d89e47a461cb7504823c6ae3cc36ca16f3755b25ce2e77fd8e991c441b2112de",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "historical_manifest_sha256": "120930012389f83cea7a8ac79b8c54a1ff6fc570148bae4f851b845eaf279770",
+          "current_different_manifest_sha256": "c78ada288a28b51d28e154f07fd019a1181bf3b94f778c231cf8dd0ca35e6bbf",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "historical_manifest_sha256": "8243393358bdb9c10b8f5bafe2a05681d2a9a40f7b0d153add8c1c6e5d1e8090",
+          "current_different_manifest_sha256": "df5df2fca33f321e5a6170406fc9cc395b2830f2e4c6ace6238e8d0fa851eee8",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        }
+      ]
+    },
+    {
+      "audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "audit_sha256": "3c0810e030a8d31ea7bbb6aef38feebf4666e30d264c0ae9b6be597f01b03e20",
+      "recursive_public_project_sources": 20,
+      "fresh_commands": 1,
+      "authenticated_exact_object_reuses": 19,
+      "physical_before_manifest_checks": 16,
+      "physical_import_pairs": 88,
+      "standard_axiom_reports": 66,
+      "records": [
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/ClauseMeanings.lean",
+          "source_sha256": "2a73d3308911e2ee1388623d52eaebd20227bc179f88c2802b39d533b29bd166",
+          "object_sha256": "46e976e5b23cea87446d951ae797d3e9d9a0a97d0a3af8b7ec9fdff528950e7a",
+          "authenticated_reuse": false,
+          "before_import_manifest_sha256": "91d6b8310ecc66e0d533540c13beaf59e28f3f736136d27ed99bcd19968a29e1",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 19,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "4db28cdbf518e7a48c40210fd65ade3f61a62f1539a00c207c067dd87d71df8f",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 0,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "7cbcc4473eda75c04af00daa88701909fba97acd050b579864be7f09de5adfcb",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "120930012389f83cea7a8ac79b8c54a1ff6fc570148bae4f851b845eaf279770",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+          "object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "8243393358bdb9c10b8f5bafe2a05681d2a9a40f7b0d153add8c1c6e5d1e8090",
+          "historical_external_manifest_currently_matches": false,
+          "imported_source_object_pairs": 3,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+          "source_sha256": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+          "object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "10676b5f8dfb4f5d4526bfb422b76f7e9ded6d224b4cafe3eeb4f0b1f06b2a57",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 4,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+          "source_sha256": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+          "object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "bf181e25955169a95eef82add64335a99849e37963c95a1e4e9b75c8b8f9df81",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 5,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean",
+          "source_sha256": "51f4c691c61f5ea2fd32d5244fcaad8fbba01d47a878cf8e52dc6719a92029b6",
+          "object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "7e90d36766948e4437c93b5beb9581354245ab3d799ad388f26dd04fa56d6505",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 6,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+          "source_sha256": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+          "object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "4b241c034bacde6affcd77e5de03a36276a44b8b6858432e6a7ff74c72899685",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Sorting.lean",
+          "source_sha256": "b60e4cbdb0f436336b70e5a9adc008a6b04c9d6d73bcc6ce46f9aba6435a86cd",
+          "object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "a29009ca6e736a0bb13363b722713ffb7454ed753884f03d38501bb56828e9cd",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 5,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Existence.lean",
+          "source_sha256": "096666a941a154c2d4352e9e59a1c3e8b168a394875ff757fee317a661a4e38b",
+          "object_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "53f6acaaa14f9ecc9e8af62afb29206ff1d99286debbc78a97daccec083a4e1e",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 9,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+          "source_sha256": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+          "object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "8f66eef7fa832fbc5d366f5e6f9fdc1dd2cedaca93be5101301e5ffa4772f646",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 0,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Comparator.lean",
+          "source_sha256": "322b70a2cc2e785a0c01136af6a25d3dd5258e099edab9a5467ffc6d03cb65d3",
+          "object_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "d893073457788edc2c6a37096b861c177a2462541bf45526fe86f8086d953bdd",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+          "source_sha256": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+          "object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "2738376165e292c473cd3e88e5fdb7e4683e13c7142a4e5c6d360202cd1d9ec8",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+          "source_sha256": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+          "object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "9897d8cc3f33a3bd2877024ad2f4711941f63eceed0ff4481e48c0f05ce88d07",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Circuit.lean",
+          "source_sha256": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+          "object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "b3ab4abc66202f933fb20d2c626a28c8e788c22c38464b66e6bd25f5a05d07b3",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 4,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/ZeroPadding.lean",
+          "source_sha256": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+          "object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "d1d80241342dc0886e9b5aa674c643bbe0876f86bc02050a39433e7e49319497",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/LinearForms.lean",
+          "source_sha256": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+          "object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "a264ab9f8e2368185baa33e51e839cc6c1c639a58c727e2f587b31f063dd5e99",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 1,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Complete.lean",
+          "source_sha256": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+          "object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "c38daeeff27152446bc69f30f2f9738abcf9bfb5c74d6272351ff1512cfb6fb9",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 7,
+          "actual_compiler_command_preserved": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Packet.lean",
+          "source_sha256": "7e9eead37a160485e07824c743afb9f84dbad1b1176cdea95bd574375f1435a7",
+          "object_sha256": "ea6e1b88f357953df25b380c24a130f3aca441dc6c26aa080bd933ac9e4371bd",
+          "authenticated_reuse": true,
+          "before_import_manifest_sha256": "4716866d50053145a7c1a42b4c2d4862b2070de38820507b74be06013f6308b6",
+          "historical_external_manifest_currently_matches": true,
+          "imported_source_object_pairs": 18,
+          "actual_compiler_command_preserved": true
+        }
+      ],
+      "exact_source_object_rehash_passed": true,
+      "exact_public_import_closure_passed": true,
+      "exact_original_embedded_import_tuples_physically_matched": true,
+      "external_manifest_provenance_limits": [
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "historical_manifest_sha256": "4db28cdbf518e7a48c40210fd65ade3f61a62f1539a00c207c067dd87d71df8f",
+          "current_different_manifest_sha256": "3c3ad66d51099757700218fef64d35d156fd8c5d135907ac254f4f60db2b5343",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "historical_manifest_sha256": "7cbcc4473eda75c04af00daa88701909fba97acd050b579864be7f09de5adfcb",
+          "current_different_manifest_sha256": "d89e47a461cb7504823c6ae3cc36ca16f3755b25ce2e77fd8e991c441b2112de",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "historical_manifest_sha256": "120930012389f83cea7a8ac79b8c54a1ff6fc570148bae4f851b845eaf279770",
+          "current_different_manifest_sha256": "c78ada288a28b51d28e154f07fd019a1181bf3b94f778c231cf8dd0ca35e6bbf",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        },
+        {
+          "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+          "historical_manifest_sha256": "8243393358bdb9c10b8f5bafe2a05681d2a9a40f7b0d153add8c1c6e5d1e8090",
+          "current_different_manifest_sha256": "df5df2fca33f321e5a6170406fc9cc395b2830f2e4c6ace6238e8d0fa851eee8",
+          "original_external_manifest_bytes_not_retained": true,
+          "actual_original_import_tuples_preserved_in_public_compiler_record": true
+        }
+      ]
+    }
+  ],
+  "historical_vs_fresh_root_object_versions": [
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "historical_audit": "lean/T_7_2/contraction_support/verification.json",
+      "historical_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "fresh_root_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/contraction_support/Contraction.lean",
+      "historical_audit": "lean/T_7_2/contraction_support/verification.json",
+      "historical_object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "fresh_root_object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/unit_verification.json",
+      "historical_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "fresh_root_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/contraction_support/Contraction.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/unit_verification.json",
+      "historical_object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "fresh_root_object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/unit_verification.json",
+      "historical_object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "fresh_root_object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/unit_verification.json",
+      "historical_object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+      "fresh_root_object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4",
+      "fresh_root_object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9",
+      "fresh_root_object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf",
+      "fresh_root_object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833",
+      "fresh_root_object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Sorting.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0",
+      "fresh_root_object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Existence.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967",
+      "fresh_root_object_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+      "fresh_root_object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Comparator.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702",
+      "fresh_root_object_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+      "fresh_root_object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+      "fresh_root_object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Circuit.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+      "fresh_root_object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/ZeroPadding.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+      "fresh_root_object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/LinearForms.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+      "fresh_root_object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Complete.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+      "fresh_root_object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Packet.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "ea6e1b88f357953df25b380c24a130f3aca441dc6c26aa080bd933ac9e4371bd",
+      "fresh_root_object_sha256": "ea6e1b88f357953df25b380c24a130f3aca441dc6c26aa080bd933ac9e4371bd",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "fresh_root_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/contraction_support/Contraction.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "fresh_root_object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "fresh_root_object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/verification.json",
+      "historical_object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+      "fresh_root_object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/ClauseMeanings.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "46e976e5b23cea87446d951ae797d3e9d9a0a97d0a3af8b7ec9fdff528950e7a",
+      "fresh_root_object_sha256": "46e976e5b23cea87446d951ae797d3e9d9a0a97d0a3af8b7ec9fdff528950e7a",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "fresh_root_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/contraction_support/Contraction.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "fresh_root_object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "fresh_root_object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+      "fresh_root_object_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4",
+      "fresh_root_object_sha256": "16e7e984ac99a087ccba57bd705ef4cca21d5d7553c941bc99c0cbc67c8b3ca4",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Core.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9",
+      "fresh_root_object_sha256": "d47fad3ef00ebe6149b7fff06bfb9bf49a39d78e91145ad0a37d3a0b2797a4c9",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf",
+      "fresh_root_object_sha256": "a96c165206c07fd1c11dcbe06021d8e2514c99fe621a811709255dd22bdd1cbf",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833",
+      "fresh_root_object_sha256": "05c6453b49fe8145261908bac6c75975d904f60ab92a62b39adcd39774f20833",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Sorting.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0",
+      "fresh_root_object_sha256": "f43d2c2338956ea66d5f3b9a179a0d9d67d425e159a24cc06bf6195fbecfeca0",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Existence.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967",
+      "fresh_root_object_sha256": "4027be378cca782beed350eb63786dcd17bbb2f88bc7543d47b8720c46a64967",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Gates.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+      "fresh_root_object_sha256": "68d97052a5529b0853b06e97d757c72ec9a781fbfc5c7d1fbe8c37eacc5d3392",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Comparator.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702",
+      "fresh_root_object_sha256": "02e0567980f08a0300e4d226a3dcf2858cfa8628077fce12ea904de188851702",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Parity.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+      "fresh_root_object_sha256": "ae8496b17bdded7a9b20a02ad7799df61d34dfc7c4ff9081c41931ce9261a532",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/BooleanField.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+      "fresh_root_object_sha256": "38d9f0f79e6325b5396b225a3380ebe4a6175e4c8ed6432a99e735da12e36011",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Circuit.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+      "fresh_root_object_sha256": "4582311e88d8b00b0c65975e34c6ec6e17c0292ef8983e41e528fdd4a4ad58b8",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/ZeroPadding.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+      "fresh_root_object_sha256": "572dd7747db869f2887a612e055436c0b41cbce4790c658f57a2203069984dfb",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/LinearForms.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+      "fresh_root_object_sha256": "f5375ece45f4949631d698fb5e217245e6df5696e814b0a6bd2c8d0471c3feac",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Complete.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+      "fresh_root_object_sha256": "38766aed7a968b4fa929d2698829f80157fe10c86a76f94f60eb4c7a7e2829fa",
+      "same_serialized_object": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Packet.lean",
+      "historical_audit": "lean/T_7_2/bilateral_socle_normalization/clause_verification.json",
+      "historical_object_sha256": "ea6e1b88f357953df25b380c24a130f3aca441dc6c26aa080bd933ac9e4371bd",
+      "fresh_root_object_sha256": "ea6e1b88f357953df25b380c24a130f3aca441dc6c26aa080bd933ac9e4371bd",
+      "same_serialized_object": true
+    }
+  ],
+  "all_previous_versions_separately_authenticated": true,
+  "literal_review": {
+    "status": "INDEPENDENT_ALL_SHAPE_LITERALS_PASSED",
+    "packet_sha256": "4328ea4c393fbd1ebce46b0fa41539f077a263172f3449c69a7e4d08ef5c11ec",
+    "baseline_variables": 12166,
+    "maximum_variable": 12292,
+    "fresh_auxiliaries": 126,
+    "primary_bits": 357,
+    "ordered_clauses": 634,
+    "literals": 1722,
+    "fixed_prefix_units": 42,
+    "tail_top_zero_units": 30,
+    "tail_low_nonzero_clauses": 30,
+    "adjacent_comparators": 14,
+    "comparison_pairs_per_comparator": 4096,
+    "all_literal_comparison_checks": 57344,
+    "exact_gate_truth_cases": 24,
+    "tail_word_clause_checks": 3840,
+    "old_auxiliary_literals_used": false,
+    "output_nonzero_clauses": false,
+    "scope": "Literal and Boolean extension binding only. Ordinary completeness comes from the separately accepted same-final-formula Lean theorem."
+  },
+  "all_ordinary_input_factors_independently_quantified": true,
+  "arbitrary_outputs_and_zero_output_terms_permitted": true,
+  "all_natural_lengths_zero_padded_to_seventeen": true,
+  "same_final_formula_baseline_auxiliary_reconstruction_required": true,
+  "shape_packet_existential_equivalence_semantically_reviewed": true,
+  "source_pin_and_actual_before_after_import_receipts_physically_checked": true,
+  "historical_overwritten_external_manifest_bodies_not_retroattributed": true,
+  "rank_exclusion_claimed": false,
+  "artifact_sha256": {
+    "lean/T_7_2/bilateral_socle_normalization/ClauseMeanings.lean": "2a73d3308911e2ee1388623d52eaebd20227bc179f88c2802b39d533b29bd166",
+    "lean/T_7_2/bilateral_socle_normalization/Cleanup.lean": "51f4c691c61f5ea2fd32d5244fcaad8fbba01d47a878cf8e52dc6719a92029b6",
+    "lean/T_7_2/bilateral_socle_normalization/Comparator.lean": "322b70a2cc2e785a0c01136af6a25d3dd5258e099edab9a5467ffc6d03cb65d3",
+    "lean/T_7_2/bilateral_socle_normalization/Core.lean": "840a9172c303e3544f427e07de37d0d767b676f5e603313e46b5a1b825fa580c",
+    "lean/T_7_2/bilateral_socle_normalization/Existence.lean": "096666a941a154c2d4352e9e59a1c3e8b168a394875ff757fee317a661a4e38b",
+    "lean/T_7_2/bilateral_socle_normalization/FirstSocle.lean": "62be70f81d905a8889ec66f833cad4cbf5873f4bd8d84b8008d52408afabf8bc",
+    "lean/T_7_2/bilateral_socle_normalization/Packet.lean": "7e9eead37a160485e07824c743afb9f84dbad1b1176cdea95bd574375f1435a7",
+    "lean/T_7_2/bilateral_socle_normalization/Sorting.lean": "b60e4cbdb0f436336b70e5a9adc008a6b04c9d6d73bcc6ce46f9aba6435a86cd",
+    "lean/T_7_2/bilateral_socle_normalization/TailSorting.lean": "622f8feab565ef3583877746a78655f5949fbe7ea5a51c7e3b48dcdcccd76ef9",
+    "lean/T_7_2/bilateral_socle_normalization/Unit.lean": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+    "lean/T_7_2/bilateral_socle_normalization/clause_semantics.md": "f626d20b08990a835ee8642bbce37e2c8b441687d201093f0e8a348f92dc804c",
+    "lean/T_7_2/bilateral_socle_normalization/clause_verification.json": "3c0810e030a8d31ea7bbb6aef38feebf4666e30d264c0ae9b6be597f01b03e20",
+    "lean/T_7_2/bilateral_socle_normalization/semantics.md": "f50a5994c8e23352c8add361811b03e44a917646beb82d02f1c2ff14745b0f0b",
+    "lean/T_7_2/bilateral_socle_normalization/unit_verification.json": "b6706fc8201dd38e36d32e6e45d61ae2fe14631e5b13fde326d533ce88a60bac",
+    "lean/T_7_2/bilateral_socle_normalization/verification.json": "f0784a647b635a0e088e07afd08eeffbbcacd3f1b7168b77ca9791968879a7ce",
+    "lean/T_7_2/contraction_support/Contraction.lean": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+    "lean/T_7_2/contraction_support/Data.lean": "933fc400bfe8501adc5cb80db09cc67b50df90ec099ab141589a89c52b2aa5de",
+    "lean/T_7_2/contraction_support/Minors.lean": "ef38f71c635ecff2824bebf606163fe38c83ce56a5c3dcf5265d3e482798cca2",
+    "lean/T_7_2/contraction_support/manifest_fresh_verification.json": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+    "lean/T_7_2/contraction_support/manifest_provenance.md": "e6254e6e1c730ae33200db322e77eded9299b31e3888fcbadac0b6ebb302f9d5",
+    "lean/T_7_2/contraction_support/verification.json": "3d194555b55a461f2266d90df57136d87d08ab7e2387a384514ccc6f9df63c09",
+    "lean/T_7_2/encoding_semantics/ActualForms.lean": "ad30cb7216ad1998cec2a196dabf17f26abd79288bea8308ff6dc8918654a504",
+    "lean/T_7_2/encoding_semantics/BooleanField.lean": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+    "lean/T_7_2/encoding_semantics/Circuit.lean": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+    "lean/T_7_2/encoding_semantics/Complete.lean": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+    "lean/T_7_2/encoding_semantics/Gates.lean": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+    "lean/T_7_2/encoding_semantics/LinearForms.lean": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+    "lean/T_7_2/encoding_semantics/Masks.lean": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+    "lean/T_7_2/encoding_semantics/Parity.lean": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+    "lean/T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "lean/T_7_2/encoding_semantics/ZeroPadding.lean": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c",
+    "proofs/T_7_2/bilateral_socle_normalization/comparator.md": "88c799987f24839daa8ee117340eb773ed2c74e3d39394484ee83352b6a19655",
+    "proofs/T_7_2/bilateral_socle_normalization/packet_literal_certificate.json": "4328ea4c393fbd1ebce46b0fa41539f077a263172f3449c69a7e4d08ef5c11ec",
+    "proofs/T_7_2/bilateral_socle_normalization/proof.md": "78b4d8e3af464169bdd9420ca61da40c082d43ce7433a6e1bed987a32c27db80",
+    "proofs/T_7_2/bilateral_socle_normalization/unit_table.json": "1d7633bfd9eaae2548f0b9471fd97bb4fca2ea7aeb9e4851e2908967632c1768",
+    "proofs/T_7_2/bilateral_socle_normalization/verify_component_bindings.py": "add5a2281fd59edfd1078d1e31b7102fdb6995063ae3e8f18de07d23fe6dc730",
+    "proofs/T_7_2/bilateral_socle_normalization/verify_shape_literals.py": "41f257abe0a2411085baa38b25b35e7b6d1661cf5fa147e6f5b0f36602b6be6b",
+    "proofs/T_7_2/contraction_support/agent4_native_review.json": "ded4712d8cbb8d3a04fef0d42f07ec5cf1a03d7e0f5c85cca2cb3681897f7bc4",
+    "proofs/T_7_2/contraction_support/agent4_native_review.md": "1c7c4ae8dd1c24f42cc66116a67c141b18b27030eadddd94fe70b4a010cbc795",
+    "proofs/T_7_2/contraction_support/independent_verify.py": "319c5ccf615022351f093e7484f188cb648d45dbf7faca8120ea2ac5cc831986",
+    "proofs/T_7_2/encoding_semantics/agent4_baseline_binding.json": "7a8e8968c0af1551e5883f30bac574143e39ca2bb14c3c2db757241451780a44",
+    "results/T_7_2/rank17/normalization_formal_verification.json": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9"
+  }
+}

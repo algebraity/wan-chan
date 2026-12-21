@@ -1,0 +1,7 @@
+# FLAG weight-five profiles
+
+`Main.all_profiles` proves that at every actual FLAG direction and for every ordinary decomposition of length at most eighteen, the three factor weights contain either zero or exactly two fives. When two weights are five, the remaining weight is at most thirteen. `minimal_second_profile` also proves that a thirteen-live second family has both opposite weights five, its own weight different from five and at most thirteen, and both opposite live counts at least fourteen.
+
+`Basic` proves the support-counting and own-point/live inequalities. `Floors.five_opposite_live_le` uses the existing near-tight slice theorem to place one opposite live count at most thirteen. The existing FLAG restriction floor, strict-tight and high-weight bounds, and radical-live pair theorem then identify the unique thirteen-live mode and the two fives. Whole-term minimality, factor nonzero, factor distinctness, minimum code distance, and the lower bound eighteen are unnecessary.
+
+The actual profile uses only Lean's standard three axioms and the already admitted FLAG centralizer certificate `Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1`. It adds no native premise. Exact CNF semantics and admission are separate in `flag_near5_profile_capacity18`. These statements constrain full tensor decompositions and do not assert that the bare thirteen-term restriction has rank fourteen. The certified ordinary rank interval remains eighteen through nineteen.

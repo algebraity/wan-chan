@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The complete original-factor argument, primary checker, independent checker and independent semantic review have been read and reviewed. Fresh primary and independent replays pass with all frozen data, source and receipt bytes preserved. The certified global ordinary tensor-rank interval remains **18–19**.
+
+Root-authored corrected P4/H4 kernel-zero necessity, independently reviewed by Agent4: exact full S2/shared-d frame with U0 in S, F<=7 and F|Wx rank4, original IH kernel T2. Complete84 canonical and2352 actual zero-map contexts; positive W-cross excludes72, remaining12 fail original P0 rank3/P2 six distinct radical-zero slots/P4 nonzero Alt2. Root read independent audit and semantic review. Full extraction and nonzero branch separate; all original lifts/repeats/zero slots retained.
+
+The replay began at 2026-10-16T06:54:56.578032+00:00 and finished at 2026-10-16T06:55:00.304684+00:00, taking 3.726667 seconds. No solver was called; variable and clause counts do not apply. This is a scoped analytic proof and finite-certificate result. Full actual Lean composition and production admission remain pending, and no global exact-rank or algebraic-closure conclusion is made.
+
+See the [complete proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P4H4_kernel_zero_obstruction18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P4H4_kernel_zero_obstruction18/INDEPENDENT_REVIEW.md), [primary source](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P4H4_kernel_zero_obstruction18/verify.py), [independent source](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P4H4_kernel_zero_obstruction18/independent_audit.py), [root receipt](parent_audit.json), and [fresh replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py).

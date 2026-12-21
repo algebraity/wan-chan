@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETE_THREE_MORE_MIDDLE10_OBSTRUCTIONS_PASS",
+  "scope": "Only first-code representatives1,2,26; no global bound",
+  "data_sha256": "b8e9fab65e2acf19d2e440d4cd5cdbbae08086f63e17d07bdcd68f44d8dd2309",
+  "verifier_sha256": "4fc8864d89fcccd88be716e4c5a91241149e46d6538c09ccede655c7454dbe6a",
+  "cases": [
+    {
+      "index": 1,
+      "single_mode_choices": 343,
+      "capacity_survivors": 130,
+      "ordered_pairs": 16900,
+      "linear_negative_pairs": 16164,
+      "separator_pool": 256,
+      "generator_separator_pairings": 2131064,
+      "positive_pairs": 736,
+      "product_representatives": 196,
+      "minor_polynomials": 1203930,
+      "linear_xor_identities": 320,
+      "round_histogram": {
+        "1": 188,
+        "2": 2,
+        "3": 6
+      },
+      "actual_aut_cells": 1024,
+      "full_covector_action_checks": 1792
+    },
+    {
+      "index": 2,
+      "single_mode_choices": 343,
+      "capacity_survivors": 0,
+      "kind": "COMPLETE_SINGLE_MODE_CAPACITY_OBSTRUCTION"
+    },
+    {
+      "index": 26,
+      "single_mode_choices": 343,
+      "capacity_survivors": 132,
+      "ordered_pairs": 17424,
+      "linear_negative_pairs": 17384,
+      "separator_pool": 256,
+      "generator_separator_pairings": 1494584,
+      "positive_pairs": 40,
+      "product_representatives": 10,
+      "minor_polynomials": 68796,
+      "linear_xor_identities": 28,
+      "round_histogram": {
+        "1": 8,
+        "2": 2
+      },
+      "actual_aut_cells": 2048,
+      "full_covector_action_checks": 3584
+    }
+  ],
+  "solver_calls": 0,
+  "seconds": 36.70165202021599
+}

@@ -1,0 +1,25 @@
+{
+  "status": "INDEPENDENT_ALL_206_PREMISES_CHECKED",
+  "source_sha256": "480ceef50970321f501a8b522437e2814204084bbbb086c339f54b24106b3c62",
+  "tensor_source": "packed actual3x3 commutators and trace",
+  "rank_method": "exhaustive row spans, no Gaussian elimination",
+  "x_self_radical_checked": true,
+  "xy_direct_commutation_checked": true,
+  "all_y_rank_at_least4_and_distinct_checked": true,
+  "all_x_plus_y_contractions_nonzero_checked": true,
+  "all_rank_y_plus_rank_x_plus_y_greater_than6_checked": true,
+  "rank6_with_suitable_independent_radical_direction_exact_count": 206,
+  "characteristic_polynomial_counts": {
+    "t^3+1*t+0": 84,
+    "t^3+0*t+0": 42,
+    "t^3+0*t+1": 56,
+    "t^3+1*t+1": 24
+  },
+  "rank_sum_counts": {
+    "8": 84,
+    "10": 98,
+    "12": 24
+  },
+  "proof_review": "No missing distinctness, nonzero-factor, minimality, or prior lower-bound premise; length18 and binary evaluations are essential.",
+  "new_rank_bound_admitted": false
+}

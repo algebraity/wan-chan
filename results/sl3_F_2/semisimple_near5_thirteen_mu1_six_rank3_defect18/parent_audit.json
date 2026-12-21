@@ -1,0 +1,60 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T17:38:00.899278+00:00",
+  "stopped_utc": "2026-10-15T17:38:01.429543+00:00",
+  "elapsed_s": 0.530289,
+  "mathematical_scope_reviewed": "Precise mu-one opposite6 P2/H4 defect3: opposite live14strict, selected H-line evaluates1 atx and selectedpoint at least7; whole beta0 subcase excluded, beta1 and P3/H3 open; no global rank claim",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "3dc13b77ad5b4755695ae743556049ba931c571a97be3793e2062a2ba2fbb548",
+    "verify.py": "d7ac10005114631a4f18ef5d19e25112fe999fcebc8f005508ae7578feac83d4",
+    "independent_audit.py": "b2f8a129cd664e36f7801ed4190ff45a70c7a543233db08ccb26b0c92c443031"
+  },
+  "primary": {
+    "status": "MU1_CX6_P2_H4_STRICT_LIVE14_AND_BETA_X_ONE_PASS",
+    "data_sha256": "3dc13b77ad5b4755695ae743556049ba931c571a97be3793e2062a2ba2fbb548",
+    "source_sha256": "d7ac10005114631a4f18ef5d19e25112fe999fcebc8f005508ae7578feac83d4",
+    "beta_x_zero_rank_cases": 18,
+    "beta_x_one_small_weight_cases": 3,
+    "A_radical_live_exact": 14,
+    "C_radical_live_lower": 14,
+    "common_B_H_line_at_x": 1,
+    "selected_B_point_weight_lower": 7,
+    "uses_global_lower18": false,
+    "formal_pending": true,
+    "solver_calls": 0,
+    "seconds": 0.024969811085611582
+  },
+  "independent": {
+    "status": "INDEPENDENT_MU1_CX6_P2_H4_STRICT_LIVE14_BETA1_AND_BX7_PASS",
+    "data_sha256": "3dc13b77ad5b4755695ae743556049ba931c571a97be3793e2062a2ba2fbb548",
+    "primary_source_sha256": "d7ac10005114631a4f18ef5d19e25112fe999fcebc8f005508ae7578feac83d4",
+    "independent_source_sha256": "b2f8a129cd664e36f7801ed4190ff45a70c7a543233db08ccb26b0c92c443031",
+    "complete_zero_beta_rank_cases": 18,
+    "complete_beta_one_small_weight_cases": 3,
+    "formal_two_slot_absorption_identities": 2,
+    "two_slot_scalar_full_factor_checks": 32,
+    "actual_SEM_points": 28,
+    "strict_A_live": 14,
+    "strict_C_live_lower": 14,
+    "beta_x": 1,
+    "B_point_weight_lower": 7,
+    "explicit_P2_H4_hypothesis_no_optimality_needed": true,
+    "other_mu1_cases_open": true,
+    "primary_files_and_receipt_unchanged": true,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 0.4071890541817993
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

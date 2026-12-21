@@ -1,0 +1,70 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T16:53:30.248063+00:00",
+  "stopped_utc": "2026-10-15T16:53:34.382919+00:00",
+  "elapsed_s": 4.134864,
+  "mathematical_scope_reviewed": "Zero-mu SEM13 opposite point support at least8; complete h5/6/7 exclusions using analytic SEM12closure, fullAlt3 formal determinant and allphysicalplane floors; orientationtwo-cycle retained.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "e4fddf21e71f38719601e2906dec467624ba6d908bd8c25902f5538668d8160c",
+    "verify.py": "baec63b5f498c328e509b35940f75537366ce588ff19524b6b9b5ff852fcebbb",
+    "independent_audit.py": "6cf67ee2e2c6cf72d9e55497fad58f7788888ab36c9523aa8aa66a44d46fdbf8"
+  },
+  "primary": {
+    "status": "SEM13_ZERO_MU_OTHER_POINT_LOWER8_PASS",
+    "data_sha256": "e4fddf21e71f38719601e2906dec467624ba6d908bd8c25902f5538668d8160c",
+    "source_sha256": "baec63b5f498c328e509b35940f75537366ce588ff19524b6b9b5ff852fcebbb",
+    "actual_SEM_inputs": 28,
+    "avoiding_pencils": 784,
+    "avoiding_hyperplane_rank10_witnesses": 224,
+    "two_plane_nonzero_actual_volume_witnesses": 1372,
+    "formal_alternating_determinants": 7,
+    "formal_nonzero_linear_products": 27,
+    "excluded_other_point_weights": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "uses_analytic_SEM12_closure": true,
+    "inherits_analytic_FLAG_no5": true,
+    "uses_global_lower18": false,
+    "formal_pending": true,
+    "seconds": 0.4159423219971359
+  },
+  "independent": {
+    "status": "INDEPENDENT_SEM13_ZERO_MU_OTHER_POINT_LOWER8_PASS",
+    "data_sha256": "e4fddf21e71f38719601e2906dec467624ba6d908bd8c25902f5538668d8160c",
+    "primary_source_sha256": "baec63b5f498c328e509b35940f75537366ce588ff19524b6b9b5ff852fcebbb",
+    "independent_source_sha256": "6cf67ee2e2c6cf72d9e55497fad58f7788888ab36c9523aa8aa66a44d46fdbf8",
+    "actual_SEM_inputs": 28,
+    "full_output_quotient_pair_checks": 7168,
+    "complete_avoiding_pencils": 784,
+    "complete_avoiding_H3_rank10_witnesses": 224,
+    "all_nonzero_q_multiplicity_kernel_checks": 420,
+    "two_plane_nonzero_volume_witnesses": 1372,
+    "formal_alt3_determinants": 7,
+    "formal_nonzero_linear_products": 27,
+    "squares_reduced": false,
+    "weight5_rank_cases": 11,
+    "weight7_rank_cases_including_A_K_zero": 7,
+    "analytic_SEM12_master_premise_explicit": true,
+    "arbitrary_two_fives_balanced_corollary": false,
+    "all_original_full_lifts_retained": true,
+    "primary_normal_roundtrip_pass": true,
+    "primary_receipt_unchanged": true,
+    "solver_calls": 0,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 3.5293007059954107
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

@@ -1,0 +1,7 @@
+# Unified P4/P5 H5 rank-three J7 root review
+
+The precise original-factor rank-seven branch passes mathematical review, clean primary and ordinary replay, separate complete finite review, and final fresh root replay. Root read the full [proof specification](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H5_Hrank3_J7_obstruction18/README.md), primary implementation and helpers, and the full [independent review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H5_Hrank3_J7_obstruction18/INDEPENDENT_REVIEW.md), audit and helpers before this final run.
+
+Both implementations independently passed fresh replay in 78.340247 seconds wall time. Their complete semantic receipts matched the historical receipts, with timing excluded from the comparison; every frozen byte and historical receipt was restored and authenticated. Exact pins and run times are in [the root receipt](parent_audit.json).
+
+The cover includes all11,811 actual three-planes,11,502 rank-seven contexts,822 possible eight-spaces, and675,186 independent original bases. Full original third readouts, first-S lifts, all32 G middle-N coordinates and the P4 missing-slot corrections are retained. The309 lower-image contexts remain separate. This does not exclude whole P4/H5 or P5/H5. Actual Lean composition and production admission remain pending; the global interval remains18–19. No extension-field rank claim follows.

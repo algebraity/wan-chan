@@ -1,0 +1,23 @@
+# Separate original point-five MAX-nine composition review
+
+PASS in 38.420648 seconds for source `71889628a19e6f3d27250c31fa18d523ad52a876c3cbd0a4eca243031345a903`, data `f78bf0bf96214f3a1d9f4078f81f9c96a6dc8fcb9b26b19bc60e199e24f52fc9`, and complete specification `fc1818ed85675c77b4625f450118a5b64d7b21c605e99459933b71c97299f369`. No gap was found in this new composition. The repeatable separate audit and full receipt are `independent_audit.py/json`; stdout equals the whole receipt. No subject actual helper, verifier, exporter, compiler or solver is run, and all frozen bytes remain unchanged.
+
+There is an authorship boundary: this reviewer authored the older point-five/MAX-eight extraction predecessor. That old source already has the completed separate Agent2 review and root mathematical/fresh checks. This audit authenticates that independently reviewed predecessor; it does not claim to provide a new independent proof of its own old primary. The current MAX-nine composition is a separate Agent2 primary. Its new actual matrices, scalar alternatives, exact role maps and symmetry checks are independently rebuilt here, and the parent has a separate full mathematical review responsibility.
+
+## Actual original-factor extraction and the two mu alternatives
+
+The old completed extraction starts with the actual original five-term point slice, whose symmetric matrix rank is4. Both full opposite column spans contain its actual image N and have rank4 or5. Five-term Sylvester excludes the [5,5] pair, so at least one span has rank4 and equals N. Every original column in that selected family kills the actual radical W. The completed live13 floor and term limit make the five original source slots exactly its radical-zero set, with no extra selected zero slot. When both spans have rank4, both orientations are available.
+
+In either selected orientation, the original full selected five-column kernel is one-dimensional. The actual zero slice on W gives the other restrictions as the same kernel word times one restriction c. Its outside point word is exactly mu times that kernel, with mu in {0,1}. The old extraction includes the full-defect conditions needed by the precise near-five inputs. No local replacement expression or independently chosen original-factor lift is substituted.
+
+The completed zero-mu C8 exclusion and its old small-support bound give other point at least9 when mu=0. The completed mu-one common-H/C8 composition and its old lower-eight predecessor give the same other lower9 when mu=1. The latter predecessor includes the exact balanced/inside-relation-zero case, so it is not omitted from this extraction. Both conclusions apply to the same full original factors and precise source/selected/other roles.
+
+Thus every available zero-radical orientation has its **other** point at least9. At least one exists, proving MAX of the two opposite weights at least9. If B(x) is at most8, it cannot be the other family of a selected-C orientation; consequently every available orientation selects B and C(x) is at least9. The converse statement for low C is identical. This does not prove that both opposite weights are individually at least9, nor a lower9 for the selected own point.
+
+## Separate finite and provenance checks
+
+The audit reconstructs all28 semisimple point matrices with a separate sparse matrix-trace primitive, checking1,792 literal coefficients, every actual radical/image space and all28 positive rank-four minors. It independently checks all four opposite-span rank pairs and every available orientation, all76 selected-family/mu/other-weight cases and all361 opposite profiles. All25 profiles with both weights between4 and8 are excluded; the additional profiles below4 are distinguished by the actual rank floor. The guard deliberately leaves profiles (5,4,9) and (5,9,4) unexcluded; these are scope controls, not asserted tensor decompositions.
+
+All six permutations of the original complete factor families are checked on all3,072 basis coefficients using the same independently rebuilt tensor. All conditional orientation maps keep the original source/selected/other labels. The audit authenticates680 file pins and independently resolves the314-vertex/1,380-edge graph, keeping ancillary controls separate from negative theorem inputs.
+
+The conclusion is only the stated ordinary at-most-eighteen, actual semisimple source-point-five MAX-nine condition and its exact orientation consequence. Lean composition and production admission remain separate. There is no whole SEM13 or global rank exclusion, FLAG assertion or extension-field conclusion; the certified global interval remains18–19.

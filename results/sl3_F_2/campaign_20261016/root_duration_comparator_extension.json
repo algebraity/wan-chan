@@ -1,0 +1,15 @@
+{
+  "status": "EXACT_TIMING_ONLY_COMPARATOR_EXTENSION_PASS",
+  "original_source": "code/sl3_F_2/verify_sem_finite_parent_receipt.py",
+  "original_sha256": "ee976604aaa092a36cd67e56114ef95a7179e1d2bedec30310675552653ebdb2",
+  "replacement_source": "code/sl3_F_2/verify_sem_finite_parent_durations.py",
+  "replacement_sha256": "48de6d0a67e1b37e67542d61c1d9eb564773d8bd828d3c39ee51dd44b68e4497",
+  "only_additional_ignored_fields": [
+    "total_seconds",
+    "independent_complete_cover_total_seconds"
+  ],
+  "original_frozen_source_preserved": true,
+  "primary_and_peer_frozen_bytes_unchanged": true,
+  "mathematical_fields_normalized_or_ignored": false,
+  "reason": "Corrected H3 independent receipts report two named runtime durations; semantic case/column/mask/source hashes remain exact. No failed root replay was run with the incompatible reporting comparator."
+}

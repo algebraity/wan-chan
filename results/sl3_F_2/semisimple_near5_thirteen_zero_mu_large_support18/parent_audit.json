@@ -1,0 +1,56 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T17:14:57.929651+00:00",
+  "stopped_utc": "2026-10-15T17:14:59.929212+00:00",
+  "elapsed_s": 1.999576,
+  "mathematical_scope_reviewed": "Reviewed zero-mu support profiles, full-factor h8 transfer to mu-one SEM13 and h9 rank-three exclusions; remaining profiles explicitly open, no global rank claim",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "20709a6741392e58b544d5f8d75631f05fe22d6ff797b9239805d80f25504030",
+    "verify.py": "a9b06311fe9683a0e369aa55188f41ab7076c6d1298215f16d559d49187967b5",
+    "analytic_independent_audit.py": "8ff0f5a1a6e9e769c9f119b9c41fc7cda28306d039ad2c736a9bdd27d9a92e0c"
+  },
+  "primary": {
+    "status": "SEM13_ZERO_MU_LARGE_SUPPORT_PROFILES_AND_H8_MU1_TRANSFER_PASS",
+    "data_sha256": "20709a6741392e58b544d5f8d75631f05fe22d6ff797b9239805d80f25504030",
+    "source_sha256": "a9b06311fe9683a0e369aa55188f41ab7076c6d1298215f16d559d49187967b5",
+    "actual_SEM_inputs": 28,
+    "all_actual_pencil_records": 980,
+    "active_line_H3_records": 196,
+    "noncentral_R4_kernel_points": 252,
+    "plane_and_line_contraction_rank_records": 3528,
+    "central_kernel_point_cases": 5,
+    "remaining_rank_profiles": 7,
+    "h8_forced_B_v_weight": 5,
+    "h8_mu1_orientation_transfer": true,
+    "h9_only_radical_ranks": [
+      1,
+      4
+    ],
+    "whole_zero_mu_branch_excluded": false,
+    "solver_calls": 0,
+    "seconds": 1.4824818989727646
+  },
+  "independent": {
+    "status": "INDEPENDENT_ZERO_MU_LARGE_SUPPORT_AND_H8_TRANSFER_PASS",
+    "data_sha256": "20709a6741392e58b544d5f8d75631f05fe22d6ff797b9239805d80f25504030",
+    "primary_source_sha256": "a9b06311fe9683a0e369aa55188f41ab7076c6d1298215f16d559d49187967b5",
+    "audit_source_sha256": "8ff0f5a1a6e9e769c9f119b9c41fc7cda28306d039ad2c736a9bdd27d9a92e0c",
+    "actual_SEM_inputs": 28,
+    "literal_pencil_records": 980,
+    "literal_plane_line_contraction_ranks": 3528,
+    "full_D3_partial_images": 196,
+    "remaining_rank_profiles": 7,
+    "central_rank_zero_inclusive_cases": 5,
+    "h8_orientation_transfer_reviewed": true,
+    "no_weight_lower_on_transferred_kernel_without_optimality": true,
+    "seconds": 0.312064218102023
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

@@ -1,0 +1,60 @@
+{
+  "status": "PARENT_BOTH_INTRINSIC_CODE_THEOREMS_STANDARD_ONLY_VERIFIED",
+  "started_utc": "2026-10-14T16:56:22.612580+00:00",
+  "stopped_utc": "2026-10-14T16:56:24.872587+00:00",
+  "elapsed_s": 2.26,
+  "parent_source_sha256": "03cb4b658b87f9b695e394adaaa3ed52221e629e0f38a46057e3d92a5af5806b",
+  "auditor_sha256": "1ddb8005c5909fa76fb1bfcd460e0d68d3780235eb72e0b144cdcb0104963b2f",
+  "lean_exit_code": 0,
+  "lean_output": "Sl3Rank.CodeTightDomains.Code19.impossible {\u03c4 : Sl3Rank.Tensor3 (Fin 8) (Fin 8) (Fin 8)} (hS : \u03c4.IsSymm)\n  (hAlt : \u2200 (x z : Fin 8 \u2192 Sl3Rank.F2), \u03c4.form x x z = 0) (D : Sl3Rank.Decomp (Fin 8) (Fin 8) (Fin 8) 18)\n  (hD : D.eval = \u03c4) (hA : D.a = Sl3Rank.CodeTightDomains.Code19.q)\n  (hLow : \u2200 y \u2208 Sl3Rank.CodeTightDomains.Code19.lowInputs, 6 \u2264 (\u03c4.contract1 (Sl3Rank.Bits.vec 8 y)).rank)\n  (hFloor : \u2200 (x : Fin 8 \u2192 Sl3Rank.F2), x \u2260 0 \u2192 4 \u2264 (\u03c4.contract1 x).rank) : False\nSl3Rank.CodeTightDomains.Code20.impossible {\u03c4 : Sl3Rank.Tensor3 (Fin 8) (Fin 8) (Fin 8)} (hS : \u03c4.IsSymm)\n  (hAlt : \u2200 (x z : Fin 8 \u2192 Sl3Rank.F2), \u03c4.form x x z = 0) (D : Sl3Rank.Decomp (Fin 8) (Fin 8) (Fin 8) 18)\n  (hD : D.eval = \u03c4) (hA : D.a = Sl3Rank.CodeTightDomains.Code20.q)\n  (hLow : \u2200 y \u2208 Sl3Rank.CodeTightDomains.Code20.lowInputs, 6 \u2264 (\u03c4.contract1 (Sl3Rank.Bits.vec 8 y)).rank)\n  (hFloor : \u2200 (x : Fin 8 \u2192 Sl3Rank.F2), x \u2260 0 \u2192 4 \u2264 (\u03c4.contract1 x).rank) : False\n'Sl3Rank.CodeTightDomains.Code19.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.CodeTightDomains.Code20.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_count_per_theorem": 3,
+  "theorems": {
+    "19": {
+      "verification_sha256": "3b626c313002f7904531558281489b0059159c2efc712ad751a2020528a0cb77",
+      "main_olean_sha256": "5b56e5b5349a27e342e3dcd3fa12aebda31f52c5ed392d1e3f880c24dc0f5d4c",
+      "source_hashes": {
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/Affine.lean": "8d343128129227495e24ec5eee0d463ce3a914fe130ed7925b2f4b2952d6bb09",
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/Certificates.lean": "21edc1ffc11eb7e5aa85846d91af6e05498a3e11da8f3f8b8a0846eaa0804cf5",
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/Data.lean": "de242f1e99d2cda1098d727504df9aae73a2bdaf24d169feab19599a01029322",
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/Delta.lean": "7a9bceada9416d5ee29989486260dca1c0cb441192dd1cfc50cbf38956f22a3c",
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/Domains.lean": "626a878bcc80ff60e4510a66f2994651b411c6a84bfb4b98322cd839812095ab",
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/DomainsData.lean": "110974cfc6c7524088370ef88622aed55771613cf9b12b4658d79bc3ff0cd725",
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/Main.lean": "475eeebb4e56e9e5fd3cebee10584f1efefb684708f92ddb9bffe4d58ee7a61b",
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/Pairs.lean": "f18c9c837c3968f22f532aceeb4c75d73513e44b7ae690f76f4513f35c8f3566",
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/Relations.lean": "68d03309545fad9241f520e761cd5593ed79d3cd41f7eba34e09b6527e787b23",
+        "lean/sl3_F_2/code19_tight_domain_obstruction18/Tight.lean": "ef49a3bafa0a6346de5584edc5e0e65b025e58cfe6e734f658fa375c2f5faa3e"
+      }
+    },
+    "20": {
+      "verification_sha256": "bcc6d94e7fbb8fe1591c92feb6b1e14633e46ae01a6f784afbb3829c29901435",
+      "main_olean_sha256": "5847906a81c9c62034059d8f89d6b103cff599d9a315b3f9f423d081565bee29",
+      "source_hashes": {
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Affine.lean": "0b59eee1d5ea80d5ae84a5084e31ad897a3f52ff9a95b6eb81db72a3ebda411c",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Certificates.lean": "4deb9ba0946e2017e08bdb039230760bef6e53294c0de1a5eaffeb4148b89e6b",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Choices.lean": "a5a38730ec013593c9e5efed4d1144edd6cfb56e1926308554ff775873cd4590",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Coordinates.lean": "b4bfb58ab73d1dcd777a541444aab2f92684757c3d1ec9396c2ece1084cf31c5",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Diagonal.lean": "fb1305cb40860b036d3b1a323f45e63c1474abe955e73412265d797d92cf640d",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/DiagonalData.lean": "f5831ae855b20492be59fbea8879280833ff08f7634a74447ba88b3b5fe45f93",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Domains.lean": "b9844f1693bca0a76a464a3d26fa09ab7ada136260495ad15380c0d6a7fbb872",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/DomainsData.lean": "ac3650f419560e9139946279148d16ee5fee53d65b0f25d74af84772d1b97323",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Exceptional.lean": "1d61deb54bacfca369bdbf4dc1bd9a51de2accb61248006ede84bde25d9d7ba0",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Main.lean": "0bcebbd6629fa6bd5f618737c735cdf25e9b91a545e50262c47741d77211cebc",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Matrices.lean": "dc8b2bca14fcf0f57544a947e338b22a0560825ee44804bd848b63b04c612db6",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/MatrixData.lean": "942ae42071f977cdb67687e858c26f0a87b57adfcc519dc4a9de71eabcfbbafa",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Patterns.lean": "432b8be8d2c74729f1345ebcfe0b9877be2a976374660c4b711291feaf0502bf",
+        "lean/sl3_F_2/code20_tight_domain_obstruction18/Polar.lean": "cce688e66519b81933d99f89abee57fbf0e127c1847e2b9b54f212b5bc31766e"
+      }
+    }
+  },
+  "complete_actual_classification_instantiated": false,
+  "global_rank_claim": null,
+  "certified_rank_interval": [
+    18,
+    19
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "T72_low_four_native_projection_v1",
+  "native_basis": [
+    "1",
+    "theta",
+    "epsilon",
+    "theta epsilon"
+  ],
+  "theta_relation": "theta^2=1+theta",
+  "epsilon_relation": "epsilon^2=0",
+  "output_projection_rows": [
+    109,
+    54,
+    10,
+    40
+  ],
+  "input_change_columns": [
+    1,
+    6,
+    3,
+    13
+  ],
+  "input_inverse_columns": [
+    1,
+    5,
+    7,
+    14
+  ],
+  "actual_seven_monomial_images": [
+    1,
+    6,
+    3,
+    13,
+    2,
+    11,
+    1
+  ],
+  "scope": "Only low-four input restriction; P is not an algebra homomorphism on the full T7 quotient."
+}

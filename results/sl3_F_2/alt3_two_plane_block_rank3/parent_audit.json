@@ -1,0 +1,44 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T18:02:05.660514+00:00",
+  "stopped_utc": "2026-10-15T18:02:06.491132+00:00",
+  "elapsed_s": 0.830631,
+  "mathematical_scope_reviewed": "Nonzero alternating three-volume needs at least three ordinary terms outside every two-plane opposite block; generic any-field hand proof and complete binary quotient calibration, no global rank claim",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "8ef94433ba27b32ab8ef4ab2a7027c3f737161ef402f051e545b389068d1a48b",
+    "verify.py": "e6fdc02e3a58caa30e580e73eae15c6f09858dca873f3430e179d83ef9a7200e",
+    "independent_audit.py": "5547b9ad15766c39ce4dd01c5dae65102d37c10129ae173afc03600e3c21dd3d"
+  },
+  "primary": {
+    "status": "ALT3_TWO_PLANE_BLOCK_REQUIRES3_OUTSIDE_ORDINARY_TERMS_PASS",
+    "data_sha256": "8ef94433ba27b32ab8ef4ab2a7027c3f737161ef402f051e545b389068d1a48b",
+    "source_sha256": "e6fdc02e3a58caa30e580e73eae15c6f09858dca873f3430e179d83ef9a7200e",
+    "complete_binary_plane_pairs": 49,
+    "rank_one_products_per_pair": 343,
+    "quotient_pair_membership_checks": 7595,
+    "three_outside_equal_plane_positive_control": true,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 0.08028349210508168
+  },
+  "independent": {
+    "status": "INDEPENDENT_CONTRACTION_QUOTIENT_PASS",
+    "data_sha256": "8ef94433ba27b32ab8ef4ab2a7027c3f737161ef402f051e545b389068d1a48b",
+    "primary_source_sha256": "e6fdc02e3a58caa30e580e73eae15c6f09858dca873f3430e179d83ef9a7200e",
+    "audit_source_sha256": "5547b9ad15766c39ce4dd01c5dae65102d37c10129ae173afc03600e3c21dd3d",
+    "ordered_plane_pairs": 49,
+    "ordinary_products_per_pair": 343,
+    "complement_membership_checks": 7595,
+    "generic_any_field_subspace_argument_reviewed": true,
+    "three_term_sharpness_control_checked": true,
+    "seconds": 0.6326073398813605
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

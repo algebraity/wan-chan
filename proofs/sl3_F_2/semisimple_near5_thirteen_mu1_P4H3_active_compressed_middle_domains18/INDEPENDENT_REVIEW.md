@@ -1,0 +1,15 @@
+# Independent review: PASS
+
+The exact compressed-middle span theorem and its seven-domain covers are sound over F2. Primary data `64ff9d79a045694aad889e9066aa6391678a3b74d2a84a4d37ba5c56c019d748` and source `ccc65c34e789f94d55ad4e71267ed3e3a13df85dc7c86d2ea494634f48ae8fc5` were preserved, along with the primary receipt.
+
+The full-coordinate argument has the required scope. K is compressed only through the two opposite W restriction bases. Its supplied full middle coefficients are the exact original weighted sums `Q_uv`; every full coordinate is retained. Vanishing of the selected x-slice on W times W forces each `Q_uv(x)=0` by independence of those outer basis products. Individual original `B_K` columns need not belong to the resulting small span, and neither the proof nor the finite audit imposes that stronger statement.
+
+The supplied columns are the two exact I/H outer products, the `p*q` active-basis outer products, and the `10-k` original R products. They give an exact factorization with `n=12-k+p*q` columns, including zero or repeated columns. Its outer span contains actual Alt3, its full middle image is D3, and the actual flattening has rank three. The rank inequality therefore gives `dim(S_B)<=n-2`. The supplied nonzero full `dv` is retained even if its outer product vanishes, so `D+span(dv)` still provides the valid four-dimensional lower bound on the supplied coefficient span.
+
+The stronger `n-3` bound under independent H second factors is valid: two nonzero rank-one outer columns then share their first factor. Such a pair cannot occur in a rank-one-spanned five-space containing Alt3. The separate audit reconstructed all 651 quotient two-planes, recovered the exact seven positive P5 spaces and checked their six distinct first and third factors. It also checked all 63 possible quotient lines, giving a separate ordinary rank-five obstruction without invoking the subject classifier's code.
+
+The independent checker imports no subject verifier. With the separately pinned flat-array actual tensor helper it reconstructs all twenty-eight SEM radicals, actual D and N, and all 2,016 full-middle slice coefficients. It exhaustively rebuilds the 5,880 physical full upper domains and 9,660 extension multiplicities, including lower-dimensional N summands. All ten positive active-rank cases and 2,144 universal one-slot compression scalar identities are checked. Every original `B_R`, b, and weighted K coefficient belongs to the same supplied span; all original active B lifts remain free.
+
+The analytic SEM live-thirteen predecessor is explicitly needed for positive active ranks. The theorem introduces no own-four, selected-G rank, global optimality or minimum-six premise. It is a necessary cover, not a completion or a whole remaining-weight exclusion. The own-eight `p=q=2` lemma is a separate strengthening and is not needed for this safe over-cover. Lean composition remains pending and no global rank claim follows.
+
+Separate replay passed in 0.735 seconds. Independent source SHA256: `f3bf6b3900bfd635f4cd66b47fca3ea660220cd384f97862ecb2bab1ce9b8d87`. The exact receipt is `independent_audit.json`.

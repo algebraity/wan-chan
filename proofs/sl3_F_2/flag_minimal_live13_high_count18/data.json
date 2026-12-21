@@ -1,0 +1,1358 @@
+{
+  "scope": "Any actual family W-live13 at a FLAG input has ownpoint<=12; more generally point+2special_even_multiplicity<=12. No near5 orterm18 neededforlocalcount.",
+  "dependencies": {
+    "pencil_data": {
+      "path": "proofs/sl3_F_2/pencil_capacity18/data.json",
+      "sha256": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788"
+    },
+    "aut_data": {
+      "path": "lean/Sl3RankComp/AutData.lean",
+      "sha256": "4b8a2c97494f91455313debb257f5f5662151b253600900acc33c10b0ce97279"
+    },
+    "flag_records": {
+      "path": "proofs/sl3_F_2/flag_near5_live_profile18/data.json",
+      "sha256": "cddf743cd135e897bd610af81cd663e3592e7b3752138de8395f3915275d2b50"
+    }
+  },
+  "canonical_x": 1,
+  "W_basis": [
+    1,
+    2,
+    32,
+    64
+  ],
+  "canonical_four_pencils": [
+    {
+      "points": [
+        34,
+        64,
+        98
+      ],
+      "rank": 10,
+      "witness": 13695,
+      "local_points": [
+        6,
+        8,
+        14
+      ],
+      "zero_covectors": [
+        1,
+        6,
+        7
+      ],
+      "odd_zero_covectors": [
+        1,
+        7
+      ]
+    },
+    {
+      "points": [
+        35,
+        67,
+        96
+      ],
+      "rank": 10,
+      "witness": 13519,
+      "local_points": [
+        7,
+        11,
+        12
+      ],
+      "zero_covectors": [
+        3,
+        13,
+        14
+      ],
+      "odd_zero_covectors": [
+        3,
+        13
+      ]
+    },
+    {
+      "points": [
+        35,
+        66,
+        97
+      ],
+      "rank": 10,
+      "witness": 13558,
+      "local_points": [
+        7,
+        10,
+        13
+      ],
+      "zero_covectors": [
+        5,
+        11,
+        14
+      ],
+      "odd_zero_covectors": [
+        5,
+        11
+      ]
+    },
+    {
+      "points": [
+        34,
+        65,
+        99
+      ],
+      "rank": 10,
+      "witness": 13509,
+      "local_points": [
+        6,
+        9,
+        15
+      ],
+      "zero_covectors": [
+        6,
+        9,
+        15
+      ],
+      "odd_zero_covectors": [
+        9,
+        15
+      ]
+    }
+  ],
+  "zero_incidence_for_covectors1to15": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    2,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    2,
+    1
+  ],
+  "all_FLAG_transports": [
+    {
+      "x": 1,
+      "automorphism_index": 0,
+      "basis_images": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "radical_coordinate_basis": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            34,
+            64,
+            98
+          ],
+          "rank": 10,
+          "witness": 13695
+        },
+        {
+          "points": [
+            35,
+            67,
+            96
+          ],
+          "rank": 10,
+          "witness": 13519
+        },
+        {
+          "points": [
+            35,
+            66,
+            97
+          ],
+          "rank": 10,
+          "witness": 13558
+        },
+        {
+          "points": [
+            34,
+            65,
+            99
+          ],
+          "rank": 10,
+          "witness": 13509
+        }
+      ]
+    },
+    {
+      "x": 2,
+      "automorphism_index": 16,
+      "basis_images": [
+        2,
+        1,
+        16,
+        32,
+        4,
+        8,
+        192,
+        128
+      ],
+      "radical_coordinate_basis": [
+        2,
+        1,
+        8,
+        192
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            9,
+            192,
+            201
+          ],
+          "rank": 10,
+          "witness": 13646
+        },
+        {
+          "points": [
+            11,
+            195,
+            200
+          ],
+          "rank": 10,
+          "witness": 13597
+        },
+        {
+          "points": [
+            11,
+            193,
+            202
+          ],
+          "rank": 10,
+          "witness": 13502
+        },
+        {
+          "points": [
+            9,
+            194,
+            203
+          ],
+          "rank": 10,
+          "witness": 13497
+        }
+      ]
+    },
+    {
+      "x": 3,
+      "automorphism_index": 32,
+      "basis_images": [
+        3,
+        1,
+        16,
+        32,
+        20,
+        168,
+        224,
+        128
+      ],
+      "radical_coordinate_basis": [
+        3,
+        1,
+        168,
+        224
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            73,
+            169,
+            224
+          ],
+          "rank": 10,
+          "witness": 13517
+        },
+        {
+          "points": [
+            72,
+            170,
+            226
+          ],
+          "rank": 10,
+          "witness": 13599
+        },
+        {
+          "points": [
+            75,
+            170,
+            225
+          ],
+          "rank": 10,
+          "witness": 13511
+        },
+        {
+          "points": [
+            74,
+            169,
+            227
+          ],
+          "rank": 10,
+          "witness": 13573
+        }
+      ]
+    },
+    {
+      "x": 4,
+      "automorphism_index": 48,
+      "basis_images": [
+        4,
+        8,
+        1,
+        2,
+        32,
+        16,
+        64,
+        192
+      ],
+      "radical_coordinate_basis": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            24,
+            64,
+            88
+          ],
+          "rank": 10,
+          "witness": 13691
+        },
+        {
+          "points": [
+            28,
+            76,
+            80
+          ],
+          "rank": 10,
+          "witness": 13462
+        },
+        {
+          "points": [
+            28,
+            72,
+            84
+          ],
+          "rank": 10,
+          "witness": 13595
+        },
+        {
+          "points": [
+            24,
+            68,
+            92
+          ],
+          "rank": 10,
+          "witness": 13457
+        }
+      ]
+    },
+    {
+      "x": 8,
+      "automorphism_index": 64,
+      "basis_images": [
+        8,
+        2,
+        32,
+        1,
+        16,
+        4,
+        128,
+        64
+      ],
+      "radical_coordinate_basis": [
+        8,
+        2,
+        4,
+        128
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            6,
+            128,
+            134
+          ],
+          "rank": 10,
+          "witness": 13647
+        },
+        {
+          "points": [
+            14,
+            132,
+            138
+          ],
+          "rank": 10,
+          "witness": 13455
+        },
+        {
+          "points": [
+            14,
+            130,
+            140
+          ],
+          "rank": 10,
+          "witness": 13565
+        },
+        {
+          "points": [
+            6,
+            136,
+            142
+          ],
+          "rank": 10,
+          "witness": 13449
+        }
+      ]
+    },
+    {
+      "x": 10,
+      "automorphism_index": 80,
+      "basis_images": [
+        10,
+        2,
+        32,
+        1,
+        48,
+        69,
+        129,
+        64
+      ],
+      "radical_coordinate_basis": [
+        10,
+        2,
+        69,
+        129
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            71,
+            129,
+            198
+          ],
+          "rank": 10,
+          "witness": 13503
+        },
+        {
+          "points": [
+            77,
+            137,
+            196
+          ],
+          "rank": 10,
+          "witness": 13454
+        },
+        {
+          "points": [
+            77,
+            131,
+            206
+          ],
+          "rank": 10,
+          "witness": 13499
+        },
+        {
+          "points": [
+            71,
+            139,
+            204
+          ],
+          "rank": 10,
+          "witness": 13451
+        }
+      ]
+    },
+    {
+      "x": 12,
+      "automorphism_index": 96,
+      "basis_images": [
+        12,
+        4,
+        32,
+        16,
+        33,
+        210,
+        144,
+        192
+      ],
+      "radical_coordinate_basis": [
+        12,
+        4,
+        210,
+        144
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            70,
+            144,
+            214
+          ],
+          "rank": 10,
+          "witness": 13461
+        },
+        {
+          "points": [
+            66,
+            152,
+            218
+          ],
+          "rank": 10,
+          "witness": 13566
+        },
+        {
+          "points": [
+            78,
+            148,
+            218
+          ],
+          "rank": 10,
+          "witness": 13459
+        },
+        {
+          "points": [
+            74,
+            156,
+            214
+          ],
+          "rank": 10,
+          "witness": 13563
+        }
+      ]
+    },
+    {
+      "x": 16,
+      "automorphism_index": 112,
+      "basis_images": [
+        16,
+        4,
+        2,
+        8,
+        1,
+        32,
+        192,
+        128
+      ],
+      "radical_coordinate_basis": [
+        16,
+        4,
+        32,
+        192
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            36,
+            192,
+            228
+          ],
+          "rank": 10,
+          "witness": 13642
+        },
+        {
+          "points": [
+            52,
+            212,
+            224
+          ],
+          "rank": 10,
+          "witness": 13513
+        },
+        {
+          "points": [
+            52,
+            196,
+            240
+          ],
+          "rank": 10,
+          "witness": 13446
+        },
+        {
+          "points": [
+            36,
+            208,
+            244
+          ],
+          "rank": 10,
+          "witness": 13441
+        }
+      ]
+    },
+    {
+      "x": 20,
+      "automorphism_index": 128,
+      "basis_images": [
+        20,
+        4,
+        2,
+        8,
+        3,
+        168,
+        200,
+        128
+      ],
+      "radical_coordinate_basis": [
+        20,
+        4,
+        168,
+        200
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            100,
+            172,
+            200
+          ],
+          "rank": 10,
+          "witness": 13593
+        },
+        {
+          "points": [
+            96,
+            184,
+            216
+          ],
+          "rank": 10,
+          "witness": 13515
+        },
+        {
+          "points": [
+            116,
+            184,
+            204
+          ],
+          "rank": 10,
+          "witness": 13473
+        },
+        {
+          "points": [
+            112,
+            172,
+            220
+          ],
+          "rank": 10,
+          "witness": 13477
+        }
+      ]
+    },
+    {
+      "x": 32,
+      "automorphism_index": 144,
+      "basis_images": [
+        32,
+        1,
+        8,
+        2,
+        4,
+        16,
+        128,
+        192
+      ],
+      "radical_coordinate_basis": [
+        32,
+        1,
+        16,
+        128
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            17,
+            128,
+            145
+          ],
+          "rank": 10,
+          "witness": 13643
+        },
+        {
+          "points": [
+            49,
+            144,
+            161
+          ],
+          "rank": 10,
+          "witness": 13469
+        },
+        {
+          "points": [
+            49,
+            129,
+            176
+          ],
+          "rank": 10,
+          "witness": 13495
+        },
+        {
+          "points": [
+            17,
+            160,
+            177
+          ],
+          "rank": 10,
+          "witness": 13465
+        }
+      ]
+    },
+    {
+      "x": 33,
+      "automorphism_index": 160,
+      "basis_images": [
+        33,
+        1,
+        8,
+        2,
+        12,
+        210,
+        130,
+        192
+      ],
+      "radical_coordinate_basis": [
+        33,
+        1,
+        210,
+        130
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            81,
+            130,
+            211
+          ],
+          "rank": 10,
+          "witness": 13557
+        },
+        {
+          "points": [
+            80,
+            162,
+            242
+          ],
+          "rank": 10,
+          "witness": 13470
+        },
+        {
+          "points": [
+            113,
+            131,
+            242
+          ],
+          "rank": 10,
+          "witness": 13537
+        },
+        {
+          "points": [
+            112,
+            163,
+            211
+          ],
+          "rank": 10,
+          "witness": 13467
+        }
+      ]
+    },
+    {
+      "x": 48,
+      "automorphism_index": 176,
+      "basis_images": [
+        48,
+        16,
+        8,
+        4,
+        10,
+        69,
+        132,
+        64
+      ],
+      "radical_coordinate_basis": [
+        48,
+        16,
+        69,
+        132
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            85,
+            132,
+            209
+          ],
+          "rank": 10,
+          "witness": 13447
+        },
+        {
+          "points": [
+            101,
+            164,
+            193
+          ],
+          "rank": 10,
+          "witness": 13494
+        },
+        {
+          "points": [
+            101,
+            148,
+            241
+          ],
+          "rank": 10,
+          "witness": 13443
+        },
+        {
+          "points": [
+            85,
+            180,
+            225
+          ],
+          "rank": 10,
+          "witness": 13491
+        }
+      ]
+    },
+    {
+      "x": 69,
+      "automorphism_index": 192,
+      "basis_images": [
+        69,
+        10,
+        1,
+        2,
+        32,
+        48,
+        64,
+        193
+      ],
+      "radical_coordinate_basis": [
+        69,
+        10,
+        48,
+        64
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            58,
+            64,
+            122
+          ],
+          "rank": 10,
+          "witness": 13707
+        },
+        {
+          "points": [
+            15,
+            112,
+            127
+          ],
+          "rank": 10,
+          "witness": 13463
+        },
+        {
+          "points": [
+            53,
+            74,
+            127
+          ],
+          "rank": 10,
+          "witness": 13559
+        },
+        {
+          "points": [
+            5,
+            58,
+            63
+          ],
+          "rank": 10,
+          "witness": 13456
+        }
+      ]
+    },
+    {
+      "x": 79,
+      "automorphism_index": 208,
+      "basis_images": [
+        79,
+        10,
+        1,
+        2,
+        33,
+        243,
+        66,
+        193
+      ],
+      "radical_coordinate_basis": [
+        79,
+        10,
+        243,
+        66
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            66,
+            187,
+            249
+          ],
+          "rank": 10,
+          "witness": 13575
+        },
+        {
+          "points": [
+            7,
+            177,
+            182
+          ],
+          "rank": 10,
+          "witness": 13460
+        },
+        {
+          "points": [
+            72,
+            182,
+            254
+          ],
+          "rank": 10,
+          "witness": 13607
+        },
+        {
+          "points": [
+            13,
+            244,
+            249
+          ],
+          "rank": 10,
+          "witness": 13458
+        }
+      ]
+    },
+    {
+      "x": 117,
+      "automorphism_index": 224,
+      "basis_images": [
+        117,
+        48,
+        1,
+        32,
+        3,
+        171,
+        96,
+        129
+      ],
+      "radical_coordinate_basis": [
+        117,
+        48,
+        171,
+        96
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            96,
+            155,
+            251
+          ],
+          "rank": 10,
+          "witness": 13526
+        },
+        {
+          "points": [
+            37,
+            203,
+            238
+          ],
+          "rank": 10,
+          "witness": 13536
+        },
+        {
+          "points": [
+            80,
+            190,
+            238
+          ],
+          "rank": 10,
+          "witness": 13479
+        },
+        {
+          "points": [
+            21,
+            142,
+            155
+          ],
+          "rank": 10,
+          "witness": 13472
+        }
+      ]
+    },
+    {
+      "x": 168,
+      "automorphism_index": 240,
+      "basis_images": [
+        168,
+        3,
+        8,
+        2,
+        4,
+        20,
+        128,
+        200
+      ],
+      "radical_coordinate_basis": [
+        168,
+        3,
+        20,
+        128
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            23,
+            128,
+            151
+          ],
+          "rank": 10,
+          "witness": 13655
+        },
+        {
+          "points": [
+            43,
+            148,
+            191
+          ],
+          "rank": 10,
+          "witness": 13453
+        },
+        {
+          "points": [
+            60,
+            131,
+            191
+          ],
+          "rank": 10,
+          "witness": 13493
+        },
+        {
+          "points": [
+            23,
+            40,
+            63
+          ],
+          "rank": 10,
+          "witness": 13448
+        }
+      ]
+    },
+    {
+      "x": 171,
+      "automorphism_index": 256,
+      "basis_images": [
+        171,
+        3,
+        8,
+        2,
+        12,
+        222,
+        130,
+        200
+      ],
+      "radical_coordinate_basis": [
+        171,
+        3,
+        222,
+        130
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            95,
+            130,
+            221
+          ],
+          "rank": 10,
+          "witness": 13574
+        },
+        {
+          "points": [
+            42,
+            92,
+            118
+          ],
+          "rank": 10,
+          "witness": 13450
+        },
+        {
+          "points": [
+            118,
+            129,
+            247
+          ],
+          "rank": 10,
+          "witness": 13539
+        },
+        {
+          "points": [
+            41,
+            221,
+            244
+          ],
+          "rank": 10,
+          "witness": 13452
+        }
+      ]
+    },
+    {
+      "x": 188,
+      "automorphism_index": 272,
+      "basis_images": [
+        188,
+        20,
+        8,
+        4,
+        10,
+        79,
+        132,
+        72
+      ],
+      "radical_coordinate_basis": [
+        188,
+        20,
+        79,
+        132
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            91,
+            132,
+            223
+          ],
+          "rank": 10,
+          "witness": 13474
+        },
+        {
+          "points": [
+            44,
+            203,
+            231
+          ],
+          "rank": 10,
+          "witness": 13492
+        },
+        {
+          "points": [
+            119,
+            144,
+            231
+          ],
+          "rank": 10,
+          "witness": 13478
+        },
+        {
+          "points": [
+            56,
+            91,
+            99
+          ],
+          "rank": 10,
+          "witness": 13490
+        }
+      ]
+    },
+    {
+      "x": 210,
+      "automorphism_index": 288,
+      "basis_images": [
+        210,
+        12,
+        2,
+        8,
+        1,
+        33,
+        192,
+        130
+      ],
+      "radical_coordinate_basis": [
+        210,
+        12,
+        33,
+        192
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            45,
+            192,
+            237
+          ],
+          "rank": 10,
+          "witness": 13654
+        },
+        {
+          "points": [
+            30,
+            225,
+            255
+          ],
+          "rank": 10,
+          "witness": 13501
+        },
+        {
+          "points": [
+            51,
+            204,
+            255
+          ],
+          "rank": 10,
+          "witness": 13445
+        },
+        {
+          "points": [
+            18,
+            45,
+            63
+          ],
+          "rank": 10,
+          "witness": 13440
+        }
+      ]
+    },
+    {
+      "x": 222,
+      "automorphism_index": 304,
+      "basis_images": [
+        222,
+        12,
+        2,
+        8,
+        3,
+        171,
+        200,
+        130
+      ],
+      "radical_coordinate_basis": [
+        222,
+        12,
+        171,
+        200
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            111,
+            167,
+            200
+          ],
+          "rank": 10,
+          "witness": 13606
+        },
+        {
+          "points": [
+            26,
+            99,
+            121
+          ],
+          "rank": 10,
+          "witness": 13498
+        },
+        {
+          "points": [
+            121,
+            189,
+            196
+          ],
+          "rank": 10,
+          "witness": 13475
+        },
+        {
+          "points": [
+            22,
+            167,
+            177
+          ],
+          "rank": 10,
+          "witness": 13476
+        }
+      ]
+    },
+    {
+      "x": 243,
+      "automorphism_index": 320,
+      "basis_images": [
+        243,
+        33,
+        2,
+        1,
+        10,
+        79,
+        193,
+        66
+      ],
+      "radical_coordinate_basis": [
+        243,
+        33,
+        79,
+        193
+      ],
+      "four_pencils": [
+        {
+          "points": [
+            110,
+            175,
+            193
+          ],
+          "rank": 10,
+          "witness": 13538
+        },
+        {
+          "points": [
+            19,
+            142,
+            157
+          ],
+          "rank": 10,
+          "witness": 13444
+        },
+        {
+          "points": [
+            125,
+            157,
+            224
+          ],
+          "rank": 10,
+          "witness": 13527
+        },
+        {
+          "points": [
+            50,
+            92,
+            110
+          ],
+          "rank": 10,
+          "witness": 13442
+        }
+      ]
+    }
+  ],
+  "global_rank19_claim": false,
+  "formal_pending": true,
+  "production_admitted": false
+}

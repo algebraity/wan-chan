@@ -1,0 +1,5 @@
+Balanced SEM13 selected weight eight is impossible. The same five selected remainder columns would contain two actual rank-four matrix images whose sum has dimension at least six. All 1,008 physical point pairs have explicit positive independence witnesses.
+
+The complete written necessity argument, primary finite checks and independent implementation have been reviewed and freshly replayed by root. The parent replay ran from 2026-10-15T16:23:36.435158+00:00 to 2026-10-15T16:23:37.298141+00:00, in 0.862994 seconds, preserving every frozen receipt byte. No solver was used; CDCL variables and clauses do not apply. Lean composition is pending, no production clauses are admitted from this package, and the certified global interval remains 18–19.
+
+See the [written proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_balanced_point8_obstruction18/README.md), [independent review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_balanced_point8_obstruction18/INDEPENDENT_REVIEW.md), and [parent audit](parent_audit.json).

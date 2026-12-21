@@ -1,0 +1,13 @@
+# Independent raw-only Python emitter review
+
+The fresh no-FLAG-five/live-fourteen emitter passes independent Python preparation review. Every suffix literal references raw variables 1 through432 or fresh variables strictly above1,143,112; no cached auxiliary variable occurs. This review does not certify the actual Lean build, exact exported complete CNF or production admission, which have separate gates.
+
+The reviewed source SHA256 is `18d187fb719423473e33328f5b20fcd91f30596a7f6c07c1433e843850e9ac62`. The in-RAM suffix adds35,919 variables and84,708 clauses, ending at1,179,031. There are84,582 circuit clauses plus63 fresh point guards and63 fresh live units. The independently rebuilt DIMACS SHA256 is `fb9f6d1ecef676e477f9a1b52645ee3737b61f5cd04890b52f49e5a9a0b06caf`.
+
+The independent checker derives every final point and live literal address from raw XOR gate counts, AND gate counts and the exact sequential threshold allocation formula. It does not rely on cached stage-seventeen counters. The positive low-four/high-six disjunction is exactly the exclusion of point weight five at eighteen slots. The positive live-fourteen unit has the sound direction because a true one-direction counter output implies at least fourteen actual live slots. A direct induction calibration checks9,954 local threshold truth cases through eighteen inputs and threshold fourteen; exact intended count assignments satisfy the gate clauses.
+
+All21 actual FLAG inputs and their full four-dimensional radicals are verified in the separately pinned packed tensor model. The19 original emitter controls include a positive intended extension satisfying all126guards. A further84 targeted mode/FLAG controls check point weights four/five/six, live thresholds thirteen/fourteen, and zero/eighteen endpoints. Every fresh circuit clause is checked on each intended extension, and every selected guard agrees with direct original-factor counting. Failure of an intended guard is not claimed as CNF unsatisfiability.
+
+The actual nineteen-term tensor witness is checked separately on all512coefficients with a separate nineteen-slot circuit allocation. Its two false no-five guards and zero false live-fourteen guards are recorded, with no eighteen-slot theorem applied to nineteen terms.
+
+Run `PYTHONDONTWRITEBYTECODE=1 python independent_audit.py`. Initial independent replay passed in15.996seconds; audit SHA256 is `c44049710efd0b6d7871f723e994af55a0b6cdb4a54fdcebddc1131d07ff386f`. The production manifest and source were unchanged. CNF clauses existed only in RAM and no solver proof history was written. Actual Lean/source inventory/export checks and root admission remain separate; this review makes no global rank claim.

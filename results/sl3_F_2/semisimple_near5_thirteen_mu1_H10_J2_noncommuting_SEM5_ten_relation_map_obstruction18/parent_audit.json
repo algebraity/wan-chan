@@ -1,0 +1,90 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T20:15:25.559279+00:00",
+  "stopped_utc": "2026-10-16T20:15:42.197659+00:00",
+  "elapsed_s": 16.6383830930572,
+  "frozen_pins": {
+    "README.md": "9584e5f5701c50479f5e302babe50955c66cca7626b099463009f3b13cd62c27",
+    "SECOND_MATHEMATICAL_REVIEW.md": "b8240a9f1f951b6f04ccc20d4bc535185fc5780bdb41655425cc85b63fe73f74",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "5aa18facc473d60cd24b4239911b786af377d91dd43fbaf37168b0ab2c6719f1",
+    "PRE_FREEZE_SOURCE_REVIEW.json": "4ef0f67bbb41e729ad43cef17332374159d00d86264dda4abddabe285c013da5",
+    "verify.py": "e3c9404fb5696846284085b5ba7c794cf9c498a40858e1d20c5d18d239dcce06",
+    "data.json": "68be8fb33f1b32d439709731149cc00a6b17f0e37b89f347a874a8c67fe46f68",
+    "verification.json": "3c8cbe5f8515bb9f628adeeb372ee786893deb6cad687d5aed2028e96a7b8cd5",
+    "ORDINARY_REPLAY.md": "d761b2427faf8614a0009eac7518f944fe9a6cf8874bb9efff30c9108adca563",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "901c4fa4c43b07059f528108fc6aa1683bd60ed8f30c8c3ac57b3c1ad8329111",
+    "independent_audit.py": "64148d74e9afb42059df91ed1fba1dc89d4d940344fb02aa5f152023233b64fb",
+    "independent_verification.json": "4e26f005318ae8441385a5fa613125d91fe97f0eca59bc38d241c6ac014a9b82",
+    "INDEPENDENT_REVIEW.md": "6ad01bc63af531a9b166858ea394ff89d7e83e4ba256d6703de6332bd66efc47"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "PURE_BINARY_L5_TEN_TO_NINE_POSITIVE_RELATION_QUOTIENT_CERTIFICATES_PASS",
+      "elapsed_s": 9.966717544011772,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "d591716cc7afc3f054caf44576cf271c2f75bbff8666cbba48e5b0a0e14c4d43"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "INDEPENDENT_PURE_BINARY_TEN_TO_NINE_COMPLETE_ORIGINAL_COEFFICIENT_QUOTIENT_PASS",
+      "elapsed_s": 6.640603824984282,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "1d169f2461c4274b11204992d09ba1e036efb148f2432249d0a8287f28f9f163"
+    }
+  ],
+  "root_replay_helper_sha256": "725bd4d31a3c78b5be303311a565237f0957c3810e5c18e6dc6d458d63e29c68",
+  "peer_receipt_filename": "independent_verification.json",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "historical_primary_receipt_restored_before_peer": true,
+  "scope": "PURE binary displayed L5 ten-column relation-map obstruction only. Ten nonzero B columns spanning F2^4 and arbitrary C cannot give a surjection kerB6 onto L5. No parity premise is used. Repeated pairs or a positive forbidden triple give the sole coefficient kernel, and the exact coefficient quotient produces the completed impossible nine-column map. All restricted C columns and invisible full covector lifts remain arbitrary. Physical sl3 original-factor extraction and calibration, intrinsic rank, whole J2/H10, actual Lean and global or extension-field conclusions are separate.",
+  "finite_census": {
+    "exact_counts": {
+      "scalar_matrices": 32,
+      "ranktwo_middle_lines": 13,
+      "multiplicity_partitions": 42,
+      "zero_pair_readouts": 15,
+      "zero_triple_readouts": 210,
+      "positive_C_difference_XOR_masks": 1740,
+      "full_C_difference_coefficients": 20640,
+      "pair_slot_quotients": 90,
+      "triple_slot_quotients": 360,
+      "generic_full_bilinear_coefficient_identities": 72000,
+      "ten_distinct_supports": 3003,
+      "positive_forbidden_line_witnesses": 3003,
+      "actual_distinct_triple_quotients": 9009,
+      "complete_original_D6_word_checks": 576576
+    },
+    "independent_dense_bilinear_scalar_coefficients": 332100,
+    "full_universal_coefficient_word_checks": 460800,
+    "independently_changed_D6_bases": 3003,
+    "original_C_assignments_enumerated": 0
+  },
+  "scope_flags": {
+    "pure_ten_relation_map_obstruction_complete": true,
+    "physical_sl3_application_complete": false,
+    "even_kernel_hypothesis_used": false,
+    "whole_J2_excluded": false,
+    "whole_H10_excluded": false,
+    "actual_Lean_assembly_complete": false,
+    "production_admitted": false,
+    "intrinsic_tensor_rank_claim": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "pure_ten_relation_map_obstruction_complete": true,
+  "physical_sl3_application_complete": false,
+  "even_kernel_hypothesis_used": false,
+  "whole_J2_excluded": false,
+  "whole_H10_excluded": false,
+  "actual_Lean_assembly_complete": false,
+  "intrinsic_tensor_rank_claim": false
+}

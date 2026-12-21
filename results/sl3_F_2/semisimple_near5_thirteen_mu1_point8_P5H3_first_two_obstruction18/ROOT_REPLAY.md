@@ -1,0 +1,13 @@
+# Complete common-H active-first-two original-factor obstruction
+
+The primary, ordinary, separate mathematical/finite and fresh root gates all pass. Root read the complete [mathematical specification](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P5H3_first_two_obstruction18/README.md), primary implementation and helpers, [independent review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P5H3_first_two_obstruction18/INDEPENDENT_REVIEW.md), and every independent source/helper. Exact source/data pins and the full semantic comparisons are in the [root receipt](parent_audit.json).
+
+All840 full S planes meeting N in a line are covered. The complete quotient cover has5,521,770,054 candidates and44,301 provided ten-spaces. Complete two-first-map compatibility leaves186 controls, whose102,036 ten-subsets contain27,978 original bases. Each original basis fails one of25,998 first-live bounds,1,800 third-live bounds or180 basic paired matrix floors. All full original middle-N lifts remain arbitrary; the same original pair basis determines both full first lifts and every full third coefficient. No own-point-five reorientation, zero-mu transfer or extra relation slack is used.
+
+The independent computation changes the sparse actual primitive, physical bases, quotient pivots and the canonical occupied-direction order. It matches every physical ten-space, every retained full first map and every original full A/B|W/C basis bijectively. Changing the two missing first inputs changes the intermediate individual/joint failure split, so those labels are compared in sum; complete physical survivors and final positive witnesses match exactly.
+
+Primary verification took201.206792 seconds, ordinary replay176.288971 seconds and the independent gate173.810677 seconds. The final root replay reran both implementations in308.101405 seconds, compared every semantic receipt field and restored every historical nondata JSON receipt byte-for-byte. The reproducer is [verify_sem_finite_parent_budget.py](../../../code/sl3_F_2/verify_sem_finite_parent_budget.py). Zero solver calls were used.
+
+This excludes only the precise common-H P5/H3 other-C8 active-(2,1) branch. The active-first-three common-H branch, larger other-point values and general SEM13/zero-mu forms are separate. Actual Lean composition and production admission are pending. The certified global ordinary rank interval remains18–19. No global rank-nineteen theorem, algebraic-closure bound or WAN-CHAN transfer is claimed.
+
+The final replay ran from2026-10-16T13:05:57.058042+00:00 to2026-10-16T13:11:05.159445+00:00. CDCL variable/clause counts are not applicable to this solver-free finite verification.

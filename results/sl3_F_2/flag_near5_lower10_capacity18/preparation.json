@@ -1,0 +1,118 @@
+{
+  "rank": 18,
+  "start_var": 1085998,
+  "variables": 1106752,
+  "counts": {
+    "circuit_clauses": 43452,
+    "positive_lower10_guards": 63,
+    "flag_inputs": 21,
+    "new_variables": 20754,
+    "appended_clauses": 43515,
+    "minimum_remaining_weight": 10
+  },
+  "status": "PREPARED_NOT_ADMITTED",
+  "actual_Lean_lower10_bridge_pending": true,
+  "full_CNF_Lean_bridge_pending": true,
+  "source_sha256": {
+    "code/sl3_F_2/flag_near5_lower10_capacity18.py": "86711ca96bc62a1e0e8e7a64ee6c1854dc867f2950f18627a9c209b08de53c4c",
+    "code/sl3_F_2/pencil_capacity18.py": "8ea7fcc381b47eb76d9c3c4349ec14828fd611b722d6f31707849d1a46896806",
+    "code/sl3_F_2/flag_near5_live_profile18.py": "089ec330a9640ad5db0d3febbb33ee76fa1ab3ead8bb4f4ffb0ed7554ac9ddf9",
+    "code/sl3_F_2/flag_six_common_lines_capacity18.py": "0eb0800a723adb581bd2d5de234ee551ab02fb66a86de143ba1e6ba0ebc53c7d",
+    "code/sat/check_centralizer.py": "c87be223795d3141136a27b055bd24dc63af1922ea2851770a4c92d86124c49d"
+  },
+  "packet_sha256": "2fb8f64ae681c23e801d2d428edc087306ba0cab115551c917cb6580cea0520a",
+  "synthetic_intended_controls": [
+    {
+      "point1_weights": [
+        10,
+        5,
+        5
+      ],
+      "clauses_checked": 43515,
+      "all_variables_assigned": true,
+      "intended_extension_satisfies_tail": true,
+      "expected": true,
+      "failed_guard_count": 0,
+      "solver_called": false,
+      "actual_full_tensor_witness_claim": false,
+      "negative_CNF_UNSAT_claim": false
+    },
+    {
+      "point1_weights": [
+        5,
+        10,
+        5
+      ],
+      "clauses_checked": 43515,
+      "all_variables_assigned": true,
+      "intended_extension_satisfies_tail": true,
+      "expected": true,
+      "failed_guard_count": 0,
+      "solver_called": false,
+      "actual_full_tensor_witness_claim": false,
+      "negative_CNF_UNSAT_claim": false
+    },
+    {
+      "point1_weights": [
+        5,
+        5,
+        10
+      ],
+      "clauses_checked": 43515,
+      "all_variables_assigned": true,
+      "intended_extension_satisfies_tail": true,
+      "expected": true,
+      "failed_guard_count": 0,
+      "solver_called": false,
+      "actual_full_tensor_witness_claim": false,
+      "negative_CNF_UNSAT_claim": false
+    },
+    {
+      "point1_weights": [
+        6,
+        7,
+        8
+      ],
+      "clauses_checked": 43515,
+      "all_variables_assigned": true,
+      "intended_extension_satisfies_tail": true,
+      "expected": true,
+      "failed_guard_count": 0,
+      "solver_called": false,
+      "actual_full_tensor_witness_claim": false,
+      "negative_CNF_UNSAT_claim": false
+    },
+    {
+      "point1_weights": [
+        4,
+        5,
+        6
+      ],
+      "clauses_checked": 43515,
+      "all_variables_assigned": true,
+      "intended_extension_satisfies_tail": true,
+      "expected": true,
+      "failed_guard_count": 0,
+      "solver_called": false,
+      "actual_full_tensor_witness_claim": false,
+      "negative_CNF_UNSAT_claim": false
+    },
+    {
+      "point1_weights": [
+        9,
+        5,
+        5
+      ],
+      "clauses_checked": 43515,
+      "all_variables_assigned": true,
+      "intended_extension_satisfies_tail": false,
+      "expected": false,
+      "failed_guard_count": 8,
+      "solver_called": false,
+      "actual_full_tensor_witness_claim": false,
+      "negative_CNF_UNSAT_claim": false
+    }
+  ],
+  "production_admitted": false,
+  "global_rank_claim": null
+}

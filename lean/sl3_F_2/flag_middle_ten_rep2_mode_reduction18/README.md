@@ -1,0 +1,13 @@
+The full actual rep2 ordinary completion is impossible.
+
+`Sl3Rank.BinaryMinor.Rep2Domains.actual_rep2_impossible (C : CompletionAt 2) : False` takes only the actual completion interface. It derives ordinary-factor domain membership and rejects every one of the343 line choices in one opposite family. The other factor family remains unrestricted in the separator arguments. No basis, capacity, coefficient, point-floor, or nonzero assumption is added.
+
+The three FLAG-six lines have all seven literal choices each. Actual tight slices at quotient inputs11,13,15 and the chosen line kernels produce the raw constraints. The complete kernel-checked238 linear-domain records turn these constraints into membership of the actual ordinary opposite factors in the exact frozen slot bases, including zero and dependent basis vectors and all full Ann(FLAG) lifts.
+
+For315 choices, an explicit196-cell functional is one on the actual target and zero on every tensor product with the prescribed first factor and an allowed vector in the chosen family. The other family is completely unrestricted. The standard3 one-mode separator theorem derives the contradiction by linearity. The kernel verifies every literal identity in22 chunks.
+
+The remaining28 choices have displayed inside-radical live capacities7 (four cases),9 (twelve), or10 (twelve). The generic matrix-span capacity theorem bounds the actual ordinary projected live count by that capacity. The frozen actual `CompletionAt.insideB_live_ge_eleven` theorem gives the contradictory lower11 from full own-radical live16 and only five outside whole terms. It preserves the exact selected-term bijection. No common outside line split, marker-support bound, slot minor, or extra pencil/point capacity is required.
+
+The frozen `verification.json` records42 new sources,165 source pins,39 byte-exact regenerated exports, actual four/generic three qualified axioms, and no new native premise. The isolated replay completed after a targeted type annotation in Main identified the same let-bound choice in two capacity inequalities; all41 other sources were unchanged and already passed. Its final explicit aliases passed17:17:37.679448–17:17:42.880382 UTC. The receipt records that correction instead of describing the failed Main attempt as a successful compile. Reproduce the complete clean build with `python3 code/sl3_F_2/verify_flag_rep2_actual_lean.py --jobs 4`.
+
+This closes rep2 only. Rep14 is independently complete in its matching directory; the eight other representatives and full no-FLAG-five composition remain open. No production or global tensor-rank claim changes.

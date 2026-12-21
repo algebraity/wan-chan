@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "source_data_sha256": "1e43bae7be4c73e8d01ea316b95de4a2c972bcee1c8d20ad72045c29526777d7",
+  "pair_cover_sha256": "2a335c660bd87ac4d68139e42b2cfdce6322621470dca123afc5e00958269cf3",
+  "frozen_generator_sha256": "a8d809063086a5d63b80df9014ec620353762f03360172bbc4e1e31261e5dff0",
+  "independent_verifier_sha256": "c25e436f2440064d39b43c31f6b0888fe5e0fccbc5b79ee2fc8d61197bbf8657",
+  "checks": {
+    "codeword_transport_identities": 92416,
+    "pair_transport_witnesses": 361,
+    "polar_unit_certificates": 144,
+    "diagonal_row_certificates": 308,
+    "fixed_contraction_entry_certificates": 1152,
+    "rank_at_most_two_patterns": 18,
+    "nonzero_diagonal_patterns": 28,
+    "relaxed_zero_product_slots": 100,
+    "affine_inconsistency_certificates": 10
+  },
+  "cases": [
+    {
+      "code_index": 0,
+      "exceptional_pair": [
+        1,
+        6
+      ],
+      "polar_coefficients": 10,
+      "diagonal_coefficients": 28,
+      "diagonal_kernel_dimension": 1,
+      "nonzero_patterns": 1
+    },
+    {
+      "code_index": 0,
+      "exceptional_pair": [
+        6,
+        11
+      ],
+      "polar_coefficients": 10,
+      "diagonal_coefficients": 26,
+      "diagonal_kernel_dimension": 1,
+      "nonzero_patterns": 1
+    },
+    {
+      "code_index": 0,
+      "exceptional_pair": [
+        6,
+        24
+      ],
+      "polar_coefficients": 10,
+      "diagonal_coefficients": 28,
+      "diagonal_kernel_dimension": 3,
+      "nonzero_patterns": 7
+    },
+    {
+      "code_index": 0,
+      "exceptional_pair": [
+        6,
+        35
+      ],
+      "polar_coefficients": 10,
+      "diagonal_coefficients": 26,
+      "diagonal_kernel_dimension": 1,
+      "nonzero_patterns": 1
+    },
+    {
+      "code_index": 0,
+      "exceptional_pair": [
+        6,
+        64
+      ],
+      "polar_coefficients": 10,
+      "diagonal_coefficients": 27,
+      "diagonal_kernel_dimension": 1,
+      "nonzero_patterns": 1
+    },
+    {
+      "code_index": 0,
+      "exceptional_pair": [
+        6,
+        84
+      ],
+      "polar_coefficients": 10,
+      "diagonal_coefficients": 27,
+      "diagonal_kernel_dimension": 1,
+      "nonzero_patterns": 1
+    },
+    {
+      "code_index": 0,
+      "exceptional_pair": [
+        6,
+        193
+      ],
+      "polar_coefficients": 8,
+      "diagonal_coefficients": 26,
+      "diagonal_kernel_dimension": 1,
+      "nonzero_patterns": 1
+    },
+    {
+      "code_index": 1,
+      "exceptional_pair": [
+        1,
+        3
+      ],
+      "polar_coefficients": 28,
+      "diagonal_coefficients": 34,
+      "diagonal_kernel_dimension": 3,
+      "nonzero_patterns": 7
+    },
+    {
+      "code_index": 1,
+      "exceptional_pair": [
+        1,
+        4
+      ],
+      "polar_coefficients": 16,
+      "diagonal_coefficients": 28,
+      "diagonal_kernel_dimension": 2,
+      "nonzero_patterns": 3
+    },
+    {
+      "code_index": 1,
+      "exceptional_pair": [
+        1,
+        44
+      ],
+      "polar_coefficients": 16,
+      "diagonal_coefficients": 28,
+      "diagonal_kernel_dimension": 2,
+      "nonzero_patterns": 3
+    },
+    {
+      "code_index": 1,
+      "exceptional_pair": [
+        4,
+        6
+      ],
+      "polar_coefficients": 8,
+      "diagonal_coefficients": 24,
+      "diagonal_kernel_dimension": 1,
+      "nonzero_patterns": 1
+    },
+    {
+      "code_index": 1,
+      "exceptional_pair": [
+        4,
+        44
+      ],
+      "polar_coefficients": 8,
+      "diagonal_coefficients": 24,
+      "diagonal_kernel_dimension": 1,
+      "nonzero_patterns": 1
+    }
+  ],
+  "pattern_statuses": {
+    "RANK_AT_MOST_TWO": 18,
+    "INCONSISTENT": 10
+  },
+  "scope": "each selected odd code requires>=3 rank4 low6 inputs",
+  "zero_product_slots_relaxed": true,
+  "external_gaussian_completeness_assumed": false,
+  "global_rank18_excluded": false,
+  "formal_composition_pending": true,
+  "solver_calls": 0,
+  "seconds": 1.017892
+}

@@ -1,0 +1,56 @@
+{
+  "status": "FIVE_SAMPLED_LOCAL10_INPUTS_THREE_DIRECT_POSITIVES_TWO_ORIGINAL_RAM_NEGATIVES_ROOT_PASS",
+  "observed_utc": "2026-10-15T19:56:30.200278+00:00",
+  "holder_pid": 988387,
+  "observed_holder_start_ticks": 188581097,
+  "cases": [
+    {
+      "profile": 0,
+      "variables": 583,
+      "clauses": 1969,
+      "cnf_sha256": "097192c0a3de3c64609452eb77bd039d95365c2b390136993d5094dd9cdd0059",
+      "actual192_coefficients_rechecked": true
+    },
+    {
+      "profile": 1,
+      "variables": 1236,
+      "clauses": 4211,
+      "cnf_sha256": "90957317a644c17e3709ccde970b02d71c72a054b8e31ac7c294ee4f2a317e75",
+      "actual192_coefficients_rechecked": true
+    },
+    {
+      "profile": 2,
+      "variables": 740,
+      "clauses": 2411,
+      "cnf_sha256": "a17a999fcd7a2fb8dc95c927a0c24820f7f9c2308dd2ace702c2ceb6bc3130c5",
+      "actual192_coefficients_rechecked": true
+    },
+    {
+      "profile": 3,
+      "variables": 980,
+      "clauses": 3303,
+      "cnf_sha256": "c0a2a0da2d7efec558a9b0b029863e97bf2053a36a42befe784d1b50ef11d775",
+      "proof_sha256": "dd108d65d6bfe4de64cc24013ac71620b0debd31de15505f22e7619748a90172",
+      "proof_bytes": 5626765,
+      "strict_replay": "c VERIFIED_POSITIVE_LRAT original=3303 derived=44982 deleted=40276"
+    },
+    {
+      "profile": 4,
+      "variables": 818,
+      "clauses": 2701,
+      "cnf_sha256": "6c9dd431cbc75ee1f4262d7b6746f868360b32ee3a669897bf87f021a23353b2",
+      "proof_sha256": "8cef36a8007d388dc8f4674045c7241c0f0804a8c459a342b692e37c39bfcedf",
+      "proof_bytes": 1145311,
+      "strict_replay": "c VERIFIED_POSITIVE_LRAT original=2701 derived=13577 deleted=13390"
+    }
+  ],
+  "negative_cases": 2,
+  "positive_cases": 3,
+  "total_retained_proof_bytes": 6772076,
+  "release_marker_absent": true,
+  "complete_profile_cover_claim": false,
+  "formal_encoder_pending": true,
+  "all196_exact10_witness_proof_uses_these_negative_certificates": false,
+  "global_rank_claim": null,
+  "elapsed_s": 0.6736760011408478
+}

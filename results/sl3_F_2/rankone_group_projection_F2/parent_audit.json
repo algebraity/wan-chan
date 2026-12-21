@@ -1,0 +1,86 @@
+{
+  "status": "NINE_SLOT_GROUPED_PRODUCT_RANK_SIX_DISTINCTNESS_FRESH_STANDARD3_PARENT_PASS",
+  "started_utc": "2026-10-14T21:42:06.341650+00:00",
+  "global_rank_claim": null,
+  "formal_verification_sha256": "8cf55fd8f912aea44c0c5b58d4e4fc3dd5db55634555e625add7014c0e8c0138",
+  "parent_source_sha256": "5fdbe10c2dc2e29f5fa04d947edee363791a6d4d3eb06ad2130c70e55cde7ef4",
+  "parent_auditor_sha256": "e27f185ab8de1001caa1cc1fdfd63cd5b6fe2992544cb22afcdc390c63b4749c",
+  "ram_directory": "/dev/shm/sl3-group-nine-parent-g9l1l6sk",
+  "fresh_source_compilations": [
+    {
+      "name": "Incidence",
+      "Lean_exit_code": 0,
+      "source_sha256": "5bb517edc26ca3915eca31bd4daf7eae39ba6fc05b3cfe04d7129618345e09b5",
+      "Lean_output": "'Sl3Rank.AltThree.GroupProjection.incidence_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.AltThree.GroupProjection.rank_le_of_group_sums_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "Groups",
+      "Lean_exit_code": 0,
+      "source_sha256": "4cbd7813d443fe5f09baff9a8e7d929bd96d4bf971e5fe91d714731c17f4ad8d",
+      "Lean_output": "/dev/shm/sl3-group-nine-parent-g9l1l6sk/sl3_F_2/rankone_group_projection_F2/Groups.lean:17:0: warning: automatically included section variable(s) unused in theorem `Sl3Rank.AltThree.GroupProjection.columns_mul_incidence_eq_zero`:\n  [Fintype \u03ba]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype \u03ba] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n/dev/shm/sl3-group-nine-parent-g9l1l6sk/sl3_F_2/rankone_group_projection_F2/Groups.lean:36:0: warning: automatically included section variable(s) unused in theorem `Sl3Rank.AltThree.GroupProjection.product_group_sum_zero`:\n  [Fintype \u03ba]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype \u03ba] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'Sl3Rank.AltThree.GroupProjection.product_span_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "LinearGroups",
+      "Lean_exit_code": 0,
+      "source_sha256": "05d008bd77f5c89a5a337d37c7e8aaf9e4cf8e82f49d7b1da880c00a0fca3d62",
+      "Lean_output": "'Sl3Rank.AltThree.GroupProjection.linear_group_span_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "Sums",
+      "Lean_exit_code": 0,
+      "source_sha256": "ddd1c1ddb86e9c227f06421de8c54caebe61408810f1be40d8cfeef0d511836a",
+      "Lean_output": "/dev/shm/sl3-group-nine-parent-g9l1l6sk/sl3_F_2/rankone_group_projection_F2/Sums.lean:39:0: warning: automatically included section variable(s) unused in theorem `Sl3Rank.AltThree.GroupProjection.grouped_span`:\n  [Fintype \u03b9]\n  [Fintype \u03ba]\n  [DecidableEq \u03ba]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype \u03b9] [Fintype \u03ba] [DecidableEq \u03ba] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'Sl3Rank.AltThree.GroupProjection.groupSums_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.AltThree.GroupProjection.slot_pair_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "Products",
+      "Lean_exit_code": 0,
+      "source_sha256": "c91a5684bf0407199088445c18d4aa004dc1483e9ecf871d4a6894c568c24ed6",
+      "Lean_output": "'Sl3Rank.AltThree.GroupProjection.product_factors_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.AltThree.GroupProjection.projected_product_span_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "name": "Projections",
+      "Lean_exit_code": 0,
+      "source_sha256": "385a851cf4061345974e83c0f493478f198dd9f4c513c1ca179f48d05bb12d49",
+      "Lean_output": "'Sl3Rank.AltThree.GroupProjection.two_image_span_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.AltThree.GroupProjection.one_image_span_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "Annihilators",
+      "Lean_exit_code": 0,
+      "source_sha256": "cdc0a20e5ce0f544fd5e1d525886a34b6e383d73356b95747da81d71d49dc80e",
+      "Lean_output": "'Sl3Rank.AltThree.GroupProjection.two_annihilating_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.AltThree.GroupProjection.one_annihilating_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "Nine",
+      "Lean_exit_code": 0,
+      "source_sha256": "6dbf85cc0d6d9b64d0d63514119d714920ad6d310d108d1494db6a9708bfc679",
+      "Lean_output": "'Sl3Rank.AltThree.GroupProjection.nine_groups' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "Main",
+      "Lean_exit_code": 0,
+      "source_sha256": "14e60109b34c54f9bef85fe4cd1849fc7c1b70b8c3da8b5b75eae70e6b993462",
+      "Lean_output": "/dev/shm/sl3-group-nine-parent-g9l1l6sk/sl3_F_2/rankone_group_projection_F2/Main.lean:19:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'Sl3Rank.AltThree.GroupProjection.pair_rank_six_and_injective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "name": "ParentNineSlotGrouping",
+      "Lean_exit_code": 0,
+      "source_sha256": "5fdbe10c2dc2e29f5fa04d947edee363791a6d4d3eb06ad2130c70e55cde7ef4",
+      "Lean_output": "'Sl3Rank.ParentNineSlotGrouping.full_nine_slot_statement' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ],
+  "slot_count": 9,
+  "pair_span_dimension": 6,
+  "pair_products_distinct": true,
+  "distinctness_is_premise": false,
+  "factor_uniqueness_proved": true,
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_native_premises": 0,
+  "full_actual_FLAG_completion_pending": true,
+  "production_admitted": false,
+  "stopped_utc": "2026-10-14T21:42:29.771089+00:00",
+  "elapsed_s": 23.429334
+}

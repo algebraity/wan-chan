@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "scope": "Two complete conditional canonical-code full-tensor orientation queries; Lean and solver outcomes pending",
+  "encoder_sha256": "f9367e65ac093af22845db9f54641bfc103382631578e487e3aad2e1f61faf70",
+  "input_sha256": "18df89db76e56d8b2cee58f01db5cd20a0b5fca886970d7276e1c26796bd1e0a",
+  "actual_cases": [
+    {
+      "code_index": 0,
+      "variables": 225472,
+      "clauses": 669480,
+      "cnf_sha256": "e004a4684f00c7da9a9f09f61f3fcbf517774fea18cf1302bb8825805d53e050",
+      "tensor_polynomials": 512,
+      "code_coupling_polynomials": 144,
+      "branch_forbidden_inputs": 931,
+      "all64_orientation_bits_free": true,
+      "all288_opposite_bits_free": true,
+      "no_term_order_clauses": true
+    },
+    {
+      "code_index": 1,
+      "variables": 225480,
+      "clauses": 669561,
+      "cnf_sha256": "36f54f5781d2a048cc1bf600598e76f0231d4017cbabea90f44e38ca393bada9",
+      "tensor_polynomials": 512,
+      "code_coupling_polynomials": 144,
+      "branch_forbidden_inputs": 980,
+      "all64_orientation_bits_free": true,
+      "all288_opposite_bits_free": true,
+      "no_term_order_clauses": true
+    }
+  ],
+  "synthetic_controls": [
+    {
+      "code_index": 0,
+      "variables": 230213,
+      "clauses": 628407,
+      "cnf_sha256": "b6993158009dfaecc4ee53a3f93aded8203938b75f579a16748cf176bbc06852",
+      "all_clauses_checked": true,
+      "full_tensor_cells_checked": 512,
+      "control_raw_values": 496,
+      "actual_branch_and_packets_omitted": true
+    },
+    {
+      "code_index": 1,
+      "variables": 231961,
+      "clauses": 644087,
+      "cnf_sha256": "7177338aa8257db10bf5cc91143eefe1876508ff34834282a29a11f17e01fb9a",
+      "all_clauses_checked": true,
+      "full_tensor_cells_checked": 512,
+      "control_raw_values": 496,
+      "actual_branch_and_packets_omitted": true
+    }
+  ],
+  "packet_suffix_allocation_checked": true,
+  "dependencies_checked": 4,
+  "seconds": 11.699291706085205,
+  "no_solver_launched": true,
+  "no_global_rank_claim": true
+}

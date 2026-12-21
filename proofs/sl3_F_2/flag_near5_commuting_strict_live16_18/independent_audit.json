@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "data_sha256": "a1dc73a559a05982e1db4feff471b7e2dec1e96d430c027c59ed41f0ec283d0f",
+  "primary_verifier_sha256": "4e09e234f3096f8ec0d930e29d4d184d04ddd2b335f057eb7d8d85d5f7608492",
+  "independent_audit_sha256": "0b33e461a91194f837126160a8510705a01d8d8fff17638e9156823ab4fd0686",
+  "actual_helper_sha256": "452a627e44b705946038d8876c4fad843a0cc03eff8893b9068c86600de18053",
+  "actual_nonzero_contractions": 255,
+  "commuting_geometry": {
+    "commuting_points": 315,
+    "rank4": 189,
+    "rank6": 126
+  },
+  "excess_patterns": 84,
+  "linear_parity_cases": 7,
+  "common_line_negatives": 56,
+  "tight_support_cases": [
+    {
+      "rank": 4,
+      "I_eval": 0,
+      "contradiction": "all-active-in-R-of-size-at-most-three"
+    },
+    {
+      "rank": 4,
+      "I_eval": 1,
+      "contradiction": "five-active-exceeds-four"
+    },
+    {
+      "rank": 6,
+      "I_eval": 0,
+      "contradiction": "all-active-in-R-of-size-at-most-three"
+    },
+    {
+      "rank": 6,
+      "I_eval": 1,
+      "contradiction": "five-frame-relation-violates-six-column-independence"
+    }
+  ],
+  "partial_live16_code_all15points": true,
+  "radical_intersection_dimension_used": false,
+  "full_tensor_control_claim": false,
+  "generic_support_proof_reviewed": true,
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank19_claim": false,
+  "solver_calls": 0,
+  "seconds": 0.36127135599963367
+}

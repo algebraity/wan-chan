@@ -1,0 +1,39 @@
+{
+  "status": "GENERIC_MINIMAL_ORDINARY_BINARY_ALL_PAIR_COLUMNS_LINEAR_INDEPENDENCE_LEAN_PASS",
+  "started_utc": "2026-10-16T05:19:35.815640+00:00",
+  "stopped_utc": "2026-10-16T05:19:39.124992+00:00",
+  "elapsed_seconds": 3.309354091063142,
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18/MinimalPairs.lean": "68e745ab164afcd5c74d2fb0305523cf0554ac1d40fa420165924ed71fca184e",
+    "lean/sl3_F_2/minimal_pair_products18/Basic.lean": "faaba009a29b11c4f1708c31c958d5ced0da5c73a1da68fe825e3e3fe7108ea8",
+    "lean/Sl3Rank/Complement.lean": "d62cf972f85bd38f401706dff83146592bed5baf296f71da0694fc03b3461fa8",
+    "lean/Sl3Rank/SliceRadical.lean": "ee743f7979ffcd5f920a1aa07380ace524b07cce9385f3e7091108d24b82c829",
+    "lean/Sl3Rank/Restrict.lean": "9100e5517db45112b48feefdb0f1747c21e6b848fa9d5a15e4f2e1b7fb693fdd",
+    "lean/Sl3Rank/Tensor.lean": "5e5c336a3826b50429c91af006c7cd2c115d4df985ff87e3feabe85bf857799c",
+    "lean/Sl3Rank/Basic.lean": "d704d04858566f85129f91be4dc6178f43f919126432401946a8d3e614e89e65"
+  },
+  "reproducer_source_hashes": {
+    "code/sl3_F_2/verify_minimal_pair_independence_lean.py": "e47aec2ea4b51e2fcd48f5bc6e38c14a782b9104c8467a1abaed0fddb0f78efb",
+    "code/sl3_F_2/verify_cartan_graph_lean.py": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c"
+  },
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_native_premises": 0,
+  "theorems": [
+    "Sl3Rank.Decomp.pairColumns_linearIndependent_of_le_rank",
+    "Sl3Rank.Decomp.pair13Columns_linearIndependent_of_le_rank",
+    "Sl3Rank.Decomp.pair23Columns_linearIndependent_of_le_rank"
+  ],
+  "hypothesis": "arbitrary ordinary binary decomposition D of length r with r<=rank(D.eval)",
+  "conclusion": "all full AB, AC and BC pair-product families are linearly independent",
+  "complete_actual_P3H4_obstruction_formalized": false,
+  "original_nine_to_eight_absorption_model_bridge_formalized": false,
+  "production_changed": false,
+  "extension_field_formalization": false,
+  "global_rank_claim": null,
+  "rebuilt_olean_sha256": "53f29b7471078010f33bd9b7b30673c7efa64d153df3c692e6fbe884a39ced2b",
+  "compile_log_sha256": "bbbd59a800b41de47efaa505db60ff104246bea1cd8449a6a3e54599fb598141"
+}

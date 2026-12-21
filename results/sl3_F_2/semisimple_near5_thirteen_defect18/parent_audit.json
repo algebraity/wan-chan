@@ -1,0 +1,48 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T14:19:41.323879+00:00",
+  "stopped_utc": "2026-10-15T14:19:42.487211+00:00",
+  "elapsed_s": 1.163349,
+  "mathematical_scope_reviewed": "SEM13 near-five full correction has rank at most4; rank1 reduces exactly to SEM12 at length18; ranks2-4 remain open; uses inherited global lower18.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "abf9bbe0ce4b2846aff391db240b4ddcaf69cf9e9c1c9bbb1d4977c605aa93ae",
+    "verify.py": "d50c48a02c6941442a4a221e0f0bf9dd2ae07c80d31335b7e3125e9a1707b6b0",
+    "analytic_independent_audit.py": "51202d631c1a1e95e75b63c97d2f15ef85ef8d6c0abe42d12ef1e2b4097f301f"
+  },
+  "primary": {
+    "status": "SEM13_FULL_LIFT_DEFECT_NORMAL_FORM_PASS",
+    "data_sha256": "abf9bbe0ce4b2846aff391db240b4ddcaf69cf9e9c1c9bbb1d4977c605aa93ae",
+    "verifier_sha256": "d50c48a02c6941442a4a221e0f0bf9dd2ae07c80d31335b7e3125e9a1707b6b0",
+    "actual_sem_radicals": 28,
+    "rank4_five_column_forms": 26,
+    "scalar_kernel_checks": 832,
+    "full_absorption_identities": 8191,
+    "rank_one_SEM12_support_cases": 6,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "SEM13_excluded": false,
+    "global_rank19_claim": false,
+    "seconds": 0.5425959238782525
+  },
+  "independent": {
+    "status": "AGENT2_INDEPENDENT_SEM13_PASS",
+    "primary_data_sha256": "abf9bbe0ce4b2846aff391db240b4ddcaf69cf9e9c1c9bbb1d4977c605aa93ae",
+    "primary_source_sha256": "d50c48a02c6941442a4a221e0f0bf9dd2ae07c80d31335b7e3125e9a1707b6b0",
+    "audit_source_sha256": "51202d631c1a1e95e75b63c97d2f15ef85ef8d6c0abe42d12ef1e2b4097f301f",
+    "actual_SEM_radicals": 28,
+    "five_column_kernel_forms": 26,
+    "kernel_scalar_checks": 832,
+    "full_packed_absorptions": 8191,
+    "SEM13_exclusion_claimed": false,
+    "solver_calls": 0,
+    "seconds": 0.328187600011006
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

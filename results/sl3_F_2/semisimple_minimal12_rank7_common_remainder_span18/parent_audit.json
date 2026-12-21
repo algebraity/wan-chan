@@ -1,0 +1,60 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T15:35:16.981233+00:00",
+  "stopped_utc": "2026-10-15T15:35:26.875914+00:00",
+  "elapsed_s": 9.894691,
+  "mathematical_scope_reviewed": "Selected full rank-seven SEM12 point six: outside square block and ordinary quadratic coefficients force full B_R rank at most five; full images identify all three remainder spans as same actual S_y, same physical point and equal U-line restrictions; all336 geometries and full lifts retained, not rank-seven exclusion.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "243fc889578984cf62568831fb6bf9118f10efd981c8c3bf7452d60d6d61e77e",
+    "verify.py": "0526acb15ca53c447b7a7a6cc653b6269d05a5d5b247607f00bcd01253b1151c",
+    "analytic_independent_audit.py": "179514cd0bf62927e61425616f6068917d367853e0a2bf839287f1ab29dee825"
+  },
+  "primary": {
+    "status": "SEM12_RANK7_ALL_THREE_REMAINDERS_COMMON_FULL_RANK5_SPAN_PASS",
+    "data_sha256": "243fc889578984cf62568831fb6bf9118f10efd981c8c3bf7452d60d6d61e77e",
+    "source_sha256": "0526acb15ca53c447b7a7a6cc653b6269d05a5d5b247607f00bcd01253b1151c",
+    "actual_rank7_geometries": 336,
+    "active_line_full_partial_images": 2016,
+    "compatible_ordered_active_line_pairs": 4032,
+    "outer_support_truth_cases": 16,
+    "ordinary_square_factor_checks": 48,
+    "all_three_full_R_ranks": [
+      5,
+      5,
+      5
+    ],
+    "uses_noFLAG5": false,
+    "uses_global_lower18": false,
+    "global_minimum_six_assumed": false,
+    "solver_calls": 0,
+    "whole_rank7_branch_excluded": false,
+    "formal_pending": true,
+    "seconds": 9.329137642169371
+  },
+  "independent": {
+    "status": "AGENT2_INDEPENDENT_RANK7_COMMON_FULL_SPAN_PASS",
+    "primary_data_sha256": "243fc889578984cf62568831fb6bf9118f10efd981c8c3bf7452d60d6d61e77e",
+    "primary_source_sha256": "0526acb15ca53c447b7a7a6cc653b6269d05a5d5b247607f00bcd01253b1151c",
+    "audit_source_sha256": "179514cd0bf62927e61425616f6068917d367853e0a2bf839287f1ab29dee825",
+    "actual_geometries": 336,
+    "full_partial_images": 2016,
+    "coupled_line_pairs": 4032,
+    "ordinary_square_products": 48,
+    "all_three_full_R_ranks": [
+      5,
+      5,
+      5
+    ],
+    "solver_calls": 0,
+    "rank7_excluded": false,
+    "seconds": 0.44446419016458094
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

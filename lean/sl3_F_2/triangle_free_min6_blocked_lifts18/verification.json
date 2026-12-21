@@ -1,0 +1,114 @@
+{
+  "status": "NORMALIZED_336_LIFT_COVER_AND_EXACT_BLOCKED_CNFS_LEAN_VERIFIED_EQUIVALENCE_PENDING",
+  "started_utc": "2026-10-14T19:34:18.284447+00:00",
+  "queries": [
+    {
+      "kind": 0,
+      "certificate": {
+        "proof_path": "/proc/639103/fd/14",
+        "proof_bytes": 1521700,
+        "proof_sha256": "2c380b5b25d01a14c999739fb3651172c026a3790beb2b066889d545b6ede21a",
+        "cnf_sha256": "3283b8ccc0d3cb6b53e4d1f260ac9513816b09735fac2743ff0c02f4f5dd15ef"
+      },
+      "attempts": [
+        {
+          "mode": "kernel",
+          "elapsed_s": 30.291,
+          "status": "TIMEOUT",
+          "lean_output": ""
+        },
+        {
+          "mode": "native",
+          "elapsed_s": 2.356,
+          "exit_code": 0,
+          "lean_output": "'Sl3Rank.RamBlockedLifts0.unsat' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1]\n",
+          "source_sha256": "c0d32ae50b88909240f53891fb3fb2154c66f347019d76ae739e44882971fee2"
+        }
+      ],
+      "replay_mode": "native",
+      "module": "BlockedLiftsNative0",
+      "ram_artifact": "/dev/shm/sl3rank18-unconditional-iu39_n4t/BlockedLiftsNative0.olean",
+      "lean_output": "'Sl3Rank.RamBlockedLifts0.unsat' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1]\n",
+      "new_native_premises": 1,
+      "variables": 1122,
+      "clauses": 9867,
+      "lean_python_byte_identical": true
+    },
+    {
+      "kind": 1,
+      "certificate": {
+        "proof_path": "/proc/639103/fd/4",
+        "proof_bytes": 1661815,
+        "proof_sha256": "ad239000cd3e68b61ac6a3cb53e106dd99a1400f740e36aa58f22525851762e6",
+        "cnf_sha256": "9363d38afbfbc38c00c16de01eec36167bbb8c708753e075896bd8b6d56986d0"
+      },
+      "attempts": [
+        {
+          "mode": "kernel",
+          "elapsed_s": 30.294,
+          "status": "TIMEOUT",
+          "lean_output": ""
+        },
+        {
+          "mode": "native",
+          "elapsed_s": 2.405,
+          "exit_code": 0,
+          "lean_output": "'Sl3Rank.RamBlockedLifts1.unsat' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1]\n",
+          "source_sha256": "81e5eb7fef114b26622ad709a79e79bbedbf870880f786e078256d71ddfc5b72"
+        }
+      ],
+      "replay_mode": "native",
+      "module": "BlockedLiftsNative1",
+      "ram_artifact": "/dev/shm/sl3rank18-unconditional-iu39_n4t/BlockedLiftsNative1.olean",
+      "lean_output": "'Sl3Rank.RamBlockedLifts1.unsat' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1]\n",
+      "new_native_premises": 1,
+      "variables": 1144,
+      "clauses": 10081,
+      "lean_python_byte_identical": true
+    }
+  ],
+  "classification_complete": false,
+  "actual_rank4_low_direction_complete": false,
+  "production_admitted": false,
+  "final_exit": 0,
+  "final_output": "'Sl3Rank.RamBlockedLifts18.normalized_lifts' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1,\n Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1,\n Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1]\n",
+  "ram_final_source_sha256": "83a276f76e761a2d27d8810f804a83f453c233ad6d17eea045ca5cc43ce68e4c",
+  "ram_final_artifact": "/dev/shm/sl3rank18-unconditional-iu39_n4t/BlockedLiftsFinal.olean",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1",
+    "Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1",
+    "Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1"
+  ],
+  "new_native_premises": 2,
+  "total_classification_native_premises": 3,
+  "normalized_336_lift_cover_complete": true,
+  "formal_source_hashes": {
+    "lean/sl3_F_2/triangle_free_min6_blocked_lifts18/CNF.lean": "b593c0c8fd7195b0a2e0fef36c33efa3948a3cebd11666af3c80de87b580e37e",
+    "lean/sl3_F_2/triangle_free_min6_blocked_lifts18/Clauses.lean": "ba4489ab662c38e282b736c33e822c14260386365cb76ec5e84769754f077e75",
+    "lean/sl3_F_2/triangle_free_min6_blocked_lifts18/Data.lean": "427a10932dd38b8f43f2481f9b69c416c1c74225667e2778d8a85e0e493a4cd8",
+    "lean/sl3_F_2/triangle_free_min6_blocked_lifts18/Directions.lean": "4fb3436d77a9ee85c5417f3d40a1508876b4623c9d9aabbc86e6d052e6219c45",
+    "lean/sl3_F_2/triangle_free_min6_blocked_lifts18/Flags.lean": "840269f3de1b0ecdbc1f52ec59ae8541a017b622c87325d936fac251430dde0b",
+    "lean/sl3_F_2/triangle_free_min6_blocked_lifts18/Inputs.lean": "44ca4e8052493d7af2f3a59e807058ddd2e04b381961a86c40dd605187b40fb2",
+    "lean/sl3_F_2/triangle_free_min6_blocked_lifts18/Lookup.lean": "600222c525139cbbeecf3eef5be764e99e26942f63ceeb41a5773637010f62fa",
+    "lean/sl3_F_2/triangle_free_min6_blocked_lifts18/Main.lean": "e372166a055895b220b960e759e310c35343d889f7606e485ab52b4020c70253",
+    "lean/sl3_F_2/triangle_free_min6_blocked_lifts18/Values.lean": "389b92da6a3a11f30e6f2aed2e3e4993346a9f1e93de6c419d0e9440c02e1e2d",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Basis.lean": "5729861a6d6177c09b94425929808a9d86e1f9b22a5c335b4b008d799d72bc9d",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Conditions.lean": "7ec8a762d8357a3a695880a43cc1fcfc432c5072a113813de8bf164bad5b6212",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Coordinates.lean": "6485ca195cd8f87c14e43b3d0432e7ed221d9e494c43f524c2cec721d95e9290",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Forms.lean": "bf1d4417cc574a865e4e4b5a6b84ab6eea1f3457160863edba76991fdc5d6ea3",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Messages.lean": "e4ae22aee96bdf419641e332fecbf931ba8c000d2b5f5e7c0f83f5b11198e4ab",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Normalization.lean": "2514e5f1305b56c6899295860aacc7bd829a1041731c08bb7472c85a56fcd674",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Numeric.lean": "f6ed7d23b6650c42a1fb232aab8db3d2eb155383fd2130cf30768e207bfccd47",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Odd.lean": "846c2dbbde44820b812924f288b5423ae36cbd21015f31d5c5baf3322badd775",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Parameters.lean": "4a6145ac8ab73569f4f5144e4c9bf0dd8921b8ba48fd795652d4224cb67fa7dc",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Projective.lean": "910cb409875bdaee6cf50a78178a61ddd120b516a36578382a77829a302c9cf5",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Section.lean": "64f07049d66697a22f22a1b4d5cd6da8e39942abdf9a340a38b5ef82fa5bb053",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/TruthTables.lean": "db57b3f1f48f9e2df062bc45b7c60f2542945b41476bb010b01b3dff4d853687",
+    "lean/sl3_F_2/triangle_free_min6_lifts18/Weights.lean": "b25b36d0a7cd6e7998613982dd96fb9f8413a08727d6e657bf87c2cfbb5f4717"
+  },
+  "stopped_utc": "2026-10-14T19:35:25.710685+00:00",
+  "elapsed_s": 67.426
+}

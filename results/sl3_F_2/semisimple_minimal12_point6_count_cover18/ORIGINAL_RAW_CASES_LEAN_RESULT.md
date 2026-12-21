@@ -1,0 +1,3 @@
+The complete actual all28 SEM own-six/live-twelve to29,160 original raw-case cover passes Lean verification in23.485596 seconds. One new source, two exact gates (STD3 generic;76 inherited actual), no new native premise, no solver or production change. Receipt: `lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/original_raw_cases_verification.json`, SHA256 `4beae090a5562938aaca4ba547509f194369bf2e1b0dcafc4001a0cc53c383ee`.
+
+[Full semantic proof and remaining scope](../../../proofs/sl3_F_2/semisimple_minimal12_point6_count_cover18/ORIGINAL_RAW_CASES_LEAN_SEMANTICS.md). Pair symmetry and remaining certificate coverage are separate. Certified global rank remains18–19.

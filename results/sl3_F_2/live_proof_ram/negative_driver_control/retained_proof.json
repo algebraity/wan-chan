@@ -1,0 +1,40 @@
+{
+  "started_utc": "2026-10-14T18:57:39.039676+00:00",
+  "holder_pid": 1046567,
+  "release_file": "/hdd/math/sl3_tensor_rank/.work/sl3_F_2/release_live_proof_negative_control",
+  "formal_status": "PENDING_LEAN_REPLAY",
+  "global_rank_claim": null,
+  "proof_path": "/proc/1046567/fd/3",
+  "proof_format": "gzip authenticated incremental live events",
+  "compressed_bytes": 244110,
+  "compressed_sha256": "4190415d5b66193f3f50988e5e60960822dbadd1620623c0ea30c8623c2d020b",
+  "stream_bytes": 818592,
+  "stream_sha256": "c8194abc65be1330d6ab0d0ee0566587303169b01638612303788b951a6bd917",
+  "final_cnf_path": "/proc/1046567/fd/7",
+  "final_cnf_sha256": "8df54f4b3f4ae6994ad5b858f016266273f1479bc902e5b3c2929a4dec181185",
+  "normalized_lrat_path": "/proc/1046567/fd/8",
+  "final_variables": 8040,
+  "final_clauses": 26527,
+  "authenticated_original_events": 26527,
+  "unused_final_originals": 0,
+  "events": {
+    "o": 26527,
+    "a": 35,
+    "d": 26234,
+    "z": 1
+  },
+  "normalized_lrat_bytes": 410197,
+  "normalized_lrat_sha256": "d3b11404f5b3fec1ee1d192c73a13b97f585f0eb4747283363f4681b7766e6b0",
+  "strict_checker_exit": 0,
+  "strict_checker_output": "c VERIFIED_POSITIVE_LRAT original=26527 derived=35 deleted=26234\n",
+  "status": "COMPRESSED_STREAM_AND_EXACT_STATIC_LRAT_REPLAY_VERIFIED",
+  "stopped_utc": "2026-10-14T18:57:39.363050+00:00",
+  "sources": {
+    "code/sl3_F_2/tensor_rank_search_ram.py": "cad62bc8645f06f453247f8c7c9f5f185f4e23563f0da2b46e6f2216e9d9eaa6",
+    "code/sl3_F_2/live_proof_ram.py": "470b8b10619fb560fa060a5c428fbf404adee7f71f94100e1b9d58e9c21d5b32",
+    "code/sl3_F_2/tensor_rank_search.py": "3d5337a1601cf24a4cefd35d7a010c4a43da26cad6bcb81cd403107567471942",
+    "code/sl3_F_2/check_positive_lrat.cpp": "5d329027ee08e8827698f3495d7f6787e4034bd46bd05f128604482d5f99137b",
+    "code/search/live_rup_check.cpp": "d678d47bb77cb4cbff880812bf9f857ccbf32a8289e9222bcb2280cd4a449866",
+    ".work/sl3_F_2/check_positive_lrat": "3ab378b24de5f68200f4d1ae413c0bac200f1b7850523fbeb0af7a258d5ea04d"
+  }
+}

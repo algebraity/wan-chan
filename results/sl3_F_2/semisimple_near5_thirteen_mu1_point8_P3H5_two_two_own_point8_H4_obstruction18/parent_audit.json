@@ -1,0 +1,86 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T10:24:13.072047+00:00",
+  "stopped_utc": "2026-10-16T10:25:00.100575+00:00",
+  "elapsed_s": 47.028531,
+  "mathematical_scope_reviewed": "Precise selected B8 H4 A1C3: full cover80520 original first controls,80232 positive actual AnnQ XOR contradictions,288 positive rank4 minors contradicting original K4 pair relation. All original invisible lifts retained. Scoped H4 exclusion only; no wholeB8, wholebranch, production or global rank conclusion.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "98bc9b40d668d7905098c138b15b754aaf2050782304f92dc0f926b1b488c6f9",
+    "verify.py": "d0f4bee651ab91737194109beb1423b7841aa62bb425f71b7edfb963eb8c18b8",
+    "independent_audit.py": "37146bfdaf6a48c5d9235a66c77e9be063be61f8b6a23b0cebc4e6db1ce71a9c"
+  },
+  "primary": {
+    "status": "COMPLETE_PRECISE_B8_H4_A1C3_ORIGINAL_FACTOR_OBSTRUCTION_PASS",
+    "source_sha256": "d0f4bee651ab91737194109beb1423b7841aa62bb425f71b7edfb963eb8c18b8",
+    "data_sha256": "98bc9b40d668d7905098c138b15b754aaf2050782304f92dc0f926b1b488c6f9",
+    "positive_AnnQ_affine_contradictions": 80232,
+    "positive_original_pair_relation_rank4_minors": 288,
+    "dependency_JSON_vertices": 243,
+    "file_pins": 483,
+    "seconds": 24.93619033205323,
+    "complete_B8_H4_A1C3_excluded": true,
+    "selected_B8_excluded": false,
+    "formal_pending": true,
+    "global_rank_claim": null
+  },
+  "independent": {
+    "status": "INDEPENDENT_COMPLETE_B8_H4_A1C3_ANNQ_AND_EXACT_ORIGINAL_PAIR_RELATION_OBSTRUCTION_PASS",
+    "subject_source_sha256": "d0f4bee651ab91737194109beb1423b7841aa62bb425f71b7edfb963eb8c18b8",
+    "subject_data_sha256": "98bc9b40d668d7905098c138b15b754aaf2050782304f92dc0f926b1b488c6f9",
+    "audit_source_sha256": "37146bfdaf6a48c5d9235a66c77e9be063be61f8b6a23b0cebc4e6db1ce71a9c",
+    "independent_domain_audit_source_sha256": "332e1a8391148f034a7e509e5b2a43f55f26a00e79f7456f5d13d36e5d900695",
+    "independent_domain_audit_receipt_sha256": "09dd854933ca28ced4542f59cb53a81e3db2627a0513b4ed8f1639d85dee7dd4",
+    "authenticated_file_pins": 483,
+    "complete_JSON_vertices": 243,
+    "complete_full_edges": 1220,
+    "complete_original_first_controls": 80520,
+    "independently_rebuilt_positive96_row_masks": 80232,
+    "direct_positive_equation_pairings": 401160,
+    "separate_descending_AnnQ_column_elimination_census": [
+      {
+        "coefficient_rank": 0,
+        "inconsistent": true,
+        "count": 1890
+      },
+      {
+        "coefficient_rank": 2,
+        "inconsistent": true,
+        "count": 17784
+      },
+      {
+        "coefficient_rank": 4,
+        "inconsistent": false,
+        "count": 288
+      },
+      {
+        "coefficient_rank": 4,
+        "inconsistent": true,
+        "count": 60558
+      }
+    ],
+    "all4_common_K_full_N_mod_Q_bits_retained": true,
+    "exact_original_K_all_ones_relation_controls": 288,
+    "positive_actual_full_middle_four_by_four_minors": 288,
+    "original_pair_relation_uses_BK_x1_BR_x0_actual_slice_zero": true,
+    "zero_and_repeated_original_K_pair_products_retained": true,
+    "no_subject_verifier_imported": true,
+    "primary_bytes_preserved": true,
+    "complete_B8_H4_A1C3_excluded": true,
+    "selected_B8_excluded": false,
+    "whole_P3H5_branch_excluded": false,
+    "formal_pending": true,
+    "production_admitted": false,
+    "global_rank_claim": null,
+    "seconds": 21.787994826911017
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "41903ecc385eff07bcf35833ae220d36e45293a46a3951e56ff8fc5be30f033d",
+  "cpu": 20,
+  "per_gate_timeout_s": 300
+}

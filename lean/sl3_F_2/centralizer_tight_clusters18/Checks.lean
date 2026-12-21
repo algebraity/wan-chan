@@ -1,0 +1,14 @@
+import sl3_F_2.centralizer_tight_clusters18.Check00
+import sl3_F_2.centralizer_tight_clusters18.Check01
+import sl3_F_2.centralizer_tight_clusters18.Check02
+import sl3_F_2.centralizer_tight_clusters18.Check03
+import sl3_F_2.centralizer_tight_clusters18.Check04
+import sl3_F_2.centralizer_tight_clusters18.Check05
+import sl3_F_2.centralizer_tight_clusters18.Check06
+import sl3_F_2.centralizer_tight_clusters18.Check07
+import sl3_F_2.centralizer_tight_clusters18.Check08
+namespace Sl3Rank.Sl3.CommonPlanes
+theorem commonPlanes_ready : commonPlanes.all Rec.ready = true := by
+  simp only [commonPlanes,List.all_flatten,List.all_cons,List.all_nil,common_chunk_0_checked,common_chunk_1_checked,common_chunk_2_checked,common_chunk_3_checked,common_chunk_4_checked,common_chunk_5_checked,common_chunk_6_checked,common_chunk_7_checked,common_chunk_8_checked,Bool.true_and]
+end Sl3Rank.Sl3.CommonPlanes
+#print axioms Sl3Rank.Sl3.CommonPlanes.commonPlanes_ready

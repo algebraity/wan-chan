@@ -1,0 +1,9 @@
+# Actual SEM point-five maximum-opposite-nine root verification
+
+For an ordinary binary expression of at most eighteen terms, any actual semisimple point with original A(x)=5 satisfies max(B(x),C(x))>=9. Every derived zero-radical near-five orientation has selected live count13 and other point at least9. This is a maximum condition; neither an individual opposite lower9 nor a selected-own-point lower9 is claimed. The statement also holds under each whole-factor permutation. The global certified ordinary rank interval remains18–19.
+
+The [complete original-factor proof](../../../proofs/sl3_F_2/semisimple_point5_opposite_point_lower9_18/README.md), primary/peer sources and full [separate review](../../../proofs/sl3_F_2/semisimple_point5_opposite_point_lower9_18/INDEPENDENT_REVIEW.md) were read and reviewed. The separate reviewer disclosed authorship of the old MAX8 extraction and authenticated its completed independent Agent2 review; no new independent proof of that old primary was claimed. The parent independently read the old extraction, balanced relation-zero coverage and both new precise lower-nine branches.
+
+Primary47.156654seconds, ordinary47.428800seconds and separate38.420648seconds passed. Fresh root replay ran both frozen implementations in64.733314seconds, from2026-10-16T13:56:34.614022+00:00 to2026-10-16T13:57:39.347334+00:00. The [root receipt](parent_audit.json) confirms every semantic field matched, frozen historical receipts were restored and current source/data/specification pins reauthenticated. All28 actual matrices/four-minors, four rank pairs,76 orientation/mu/weight cases,361 opposite profiles and3072 full permutation coefficients are covered.
+
+Actual Lean composition and production admission remain pending. No CDCL clauses or running searches changed; CDCL variable/clause counts do not apply to this finite verification. No global or extension-field rank claim follows.

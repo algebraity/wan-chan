@@ -1,0 +1,10753 @@
+{
+  "scope": "ActualF2 minimum contraction rank4 calibrates generic tight-slice complementary spans; no tensor rank bound",
+  "source_sha256": "90ca14cf23feabde4ba93b859cdfce3b75b4bd8da353b9525a7ba729c22aa5dd",
+  "actual_helper_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+  "all255_nonzero_contraction_rank_certificates": [
+    {
+      "input": 1,
+      "matrix_rows": [
+        0,
+        0,
+        128,
+        16,
+        8,
+        0,
+        0,
+        4
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        0,
+        0,
+        1,
+        2,
+        4,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "input": 2,
+      "matrix_rows": [
+        0,
+        0,
+        32,
+        0,
+        192,
+        4,
+        16,
+        16
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        4,
+        8,
+        8
+      ]
+    },
+    {
+      "input": 3,
+      "matrix_rows": [
+        0,
+        0,
+        160,
+        16,
+        200,
+        4,
+        16,
+        20
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        0,
+        0,
+        1,
+        2,
+        4,
+        8,
+        2,
+        10
+      ]
+    },
+    {
+      "input": 4,
+      "matrix_rows": [
+        128,
+        32,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        4,
+        0,
+        8
+      ]
+    },
+    {
+      "input": 5,
+      "matrix_rows": [
+        128,
+        32,
+        128,
+        16,
+        8,
+        2,
+        0,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        1,
+        4,
+        8,
+        16,
+        0,
+        32
+      ]
+    },
+    {
+      "input": 6,
+      "matrix_rows": [
+        128,
+        32,
+        32,
+        0,
+        192,
+        6,
+        16,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        2,
+        0,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 7,
+      "matrix_rows": [
+        128,
+        32,
+        160,
+        16,
+        200,
+        6,
+        16,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        16,
+        4,
+        32
+      ]
+    },
+    {
+      "input": 8,
+      "matrix_rows": [
+        16,
+        0,
+        0,
+        0,
+        1,
+        64,
+        32,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        4,
+        8,
+        0
+      ]
+    },
+    {
+      "input": 9,
+      "matrix_rows": [
+        16,
+        0,
+        128,
+        16,
+        9,
+        64,
+        32,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        1,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 10,
+      "matrix_rows": [
+        16,
+        0,
+        32,
+        0,
+        193,
+        68,
+        48,
+        16
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        0,
+        4,
+        8,
+        3,
+        1
+      ]
+    },
+    {
+      "input": 11,
+      "matrix_rows": [
+        16,
+        0,
+        160,
+        16,
+        201,
+        68,
+        48,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        1,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 12,
+      "matrix_rows": [
+        144,
+        32,
+        0,
+        0,
+        1,
+        66,
+        32,
+        1
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        0,
+        4,
+        8,
+        2,
+        4
+      ]
+    },
+    {
+      "input": 13,
+      "matrix_rows": [
+        144,
+        32,
+        128,
+        16,
+        9,
+        66,
+        32,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        16,
+        2,
+        32
+      ]
+    },
+    {
+      "input": 14,
+      "matrix_rows": [
+        144,
+        32,
+        32,
+        0,
+        193,
+        70,
+        48,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        2,
+        0,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 15,
+      "matrix_rows": [
+        144,
+        32,
+        160,
+        16,
+        201,
+        70,
+        48,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        16,
+        5,
+        32
+      ]
+    },
+    {
+      "input": 16,
+      "matrix_rows": [
+        8,
+        192,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        0,
+        0,
+        8,
+        8
+      ]
+    },
+    {
+      "input": 17,
+      "matrix_rows": [
+        8,
+        192,
+        128,
+        17,
+        8,
+        0,
+        2,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        1,
+        0,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 18,
+      "matrix_rows": [
+        8,
+        192,
+        32,
+        1,
+        192,
+        4,
+        18,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        2,
+        16,
+        32,
+        32
+      ]
+    },
+    {
+      "input": 19,
+      "matrix_rows": [
+        8,
+        192,
+        160,
+        17,
+        200,
+        4,
+        18,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        3,
+        16,
+        32,
+        48
+      ]
+    },
+    {
+      "input": 20,
+      "matrix_rows": [
+        136,
+        224,
+        0,
+        1,
+        0,
+        2,
+        2,
+        3
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        0,
+        8,
+        8,
+        12
+      ]
+    },
+    {
+      "input": 21,
+      "matrix_rows": [
+        136,
+        224,
+        128,
+        17,
+        8,
+        2,
+        2,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        5,
+        16,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 22,
+      "matrix_rows": [
+        136,
+        224,
+        32,
+        1,
+        192,
+        6,
+        18,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        6,
+        16,
+        32,
+        40
+      ]
+    },
+    {
+      "input": 23,
+      "matrix_rows": [
+        136,
+        224,
+        160,
+        17,
+        200,
+        6,
+        18,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        7,
+        16,
+        32,
+        24
+      ]
+    },
+    {
+      "input": 24,
+      "matrix_rows": [
+        24,
+        192,
+        0,
+        1,
+        1,
+        64,
+        34,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 25,
+      "matrix_rows": [
+        24,
+        192,
+        128,
+        17,
+        9,
+        64,
+        34,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        9,
+        6,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 26,
+      "matrix_rows": [
+        24,
+        192,
+        32,
+        1,
+        193,
+        68,
+        50,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        10,
+        16,
+        32,
+        36
+      ]
+    },
+    {
+      "input": 27,
+      "matrix_rows": [
+        24,
+        192,
+        160,
+        17,
+        201,
+        68,
+        50,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        11,
+        16,
+        32,
+        54
+      ]
+    },
+    {
+      "input": 28,
+      "matrix_rows": [
+        152,
+        224,
+        0,
+        1,
+        1,
+        66,
+        34,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 29,
+      "matrix_rows": [
+        152,
+        224,
+        128,
+        17,
+        9,
+        66,
+        34,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        13,
+        16,
+        22,
+        32
+      ]
+    },
+    {
+      "input": 30,
+      "matrix_rows": [
+        152,
+        224,
+        32,
+        1,
+        193,
+        70,
+        50,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        32,
+        44
+      ]
+    },
+    {
+      "input": 31,
+      "matrix_rows": [
+        152,
+        224,
+        160,
+        17,
+        201,
+        70,
+        50,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        16,
+        32,
+        30
+      ]
+    },
+    {
+      "input": 32,
+      "matrix_rows": [
+        0,
+        4,
+        2,
+        64,
+        0,
+        0,
+        8,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        0,
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "input": 33,
+      "matrix_rows": [
+        0,
+        4,
+        130,
+        80,
+        8,
+        0,
+        8,
+        4
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        0,
+        8,
+        1
+      ]
+    },
+    {
+      "input": 34,
+      "matrix_rows": [
+        0,
+        4,
+        34,
+        64,
+        192,
+        4,
+        24,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        1,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 35,
+      "matrix_rows": [
+        0,
+        4,
+        162,
+        80,
+        200,
+        4,
+        24,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        1,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 36,
+      "matrix_rows": [
+        128,
+        36,
+        2,
+        64,
+        0,
+        2,
+        8,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        0,
+        4,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 37,
+      "matrix_rows": [
+        128,
+        36,
+        130,
+        80,
+        8,
+        2,
+        8,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        5,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 38,
+      "matrix_rows": [
+        128,
+        36,
+        34,
+        64,
+        192,
+        6,
+        24,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        9,
+        6,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 39,
+      "matrix_rows": [
+        128,
+        36,
+        162,
+        80,
+        200,
+        6,
+        24,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        7,
+        25,
+        32
+      ]
+    },
+    {
+      "input": 40,
+      "matrix_rows": [
+        16,
+        4,
+        2,
+        64,
+        1,
+        64,
+        40,
+        0
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        8,
+        32,
+        0
+      ]
+    },
+    {
+      "input": 41,
+      "matrix_rows": [
+        16,
+        4,
+        130,
+        80,
+        9,
+        64,
+        40,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        9,
+        32,
+        2
+      ]
+    },
+    {
+      "input": 42,
+      "matrix_rows": [
+        16,
+        4,
+        34,
+        64,
+        193,
+        68,
+        56,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        10,
+        32,
+        1
+      ]
+    },
+    {
+      "input": 43,
+      "matrix_rows": [
+        16,
+        4,
+        162,
+        80,
+        201,
+        68,
+        56,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        11,
+        32,
+        3
+      ]
+    },
+    {
+      "input": 44,
+      "matrix_rows": [
+        144,
+        36,
+        2,
+        64,
+        1,
+        66,
+        40,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        12,
+        32,
+        16
+      ]
+    },
+    {
+      "input": 45,
+      "matrix_rows": [
+        144,
+        36,
+        130,
+        80,
+        9,
+        66,
+        40,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        13,
+        32,
+        50
+      ]
+    },
+    {
+      "input": 46,
+      "matrix_rows": [
+        144,
+        36,
+        34,
+        64,
+        193,
+        70,
+        56,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        14,
+        32,
+        25
+      ]
+    },
+    {
+      "input": 47,
+      "matrix_rows": [
+        144,
+        36,
+        162,
+        80,
+        201,
+        70,
+        56,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        15,
+        32,
+        59
+      ]
+    },
+    {
+      "input": 48,
+      "matrix_rows": [
+        8,
+        196,
+        2,
+        65,
+        0,
+        0,
+        10,
+        2
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        0,
+        0,
+        5,
+        4
+      ]
+    },
+    {
+      "input": 49,
+      "matrix_rows": [
+        8,
+        196,
+        130,
+        81,
+        8,
+        0,
+        10,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        1,
+        0,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 50,
+      "matrix_rows": [
+        8,
+        196,
+        34,
+        65,
+        192,
+        4,
+        26,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        18,
+        32,
+        33
+      ]
+    },
+    {
+      "input": 51,
+      "matrix_rows": [
+        8,
+        196,
+        162,
+        81,
+        200,
+        4,
+        26,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        19,
+        32,
+        50
+      ]
+    },
+    {
+      "input": 52,
+      "matrix_rows": [
+        136,
+        228,
+        2,
+        65,
+        0,
+        2,
+        10,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        0,
+        4,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 53,
+      "matrix_rows": [
+        136,
+        228,
+        130,
+        81,
+        8,
+        2,
+        10,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        21,
+        5,
+        32
+      ]
+    },
+    {
+      "input": 54,
+      "matrix_rows": [
+        136,
+        228,
+        34,
+        65,
+        192,
+        6,
+        26,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        22,
+        32,
+        57
+      ]
+    },
+    {
+      "input": 55,
+      "matrix_rows": [
+        136,
+        228,
+        162,
+        81,
+        200,
+        6,
+        26,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        23,
+        32,
+        14
+      ]
+    },
+    {
+      "input": 56,
+      "matrix_rows": [
+        24,
+        196,
+        2,
+        65,
+        1,
+        64,
+        42,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        24,
+        32,
+        4
+      ]
+    },
+    {
+      "input": 57,
+      "matrix_rows": [
+        24,
+        196,
+        130,
+        81,
+        9,
+        64,
+        42,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        25,
+        32,
+        31
+      ]
+    },
+    {
+      "input": 58,
+      "matrix_rows": [
+        24,
+        196,
+        34,
+        65,
+        193,
+        68,
+        58,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        26,
+        5,
+        32
+      ]
+    },
+    {
+      "input": 59,
+      "matrix_rows": [
+        24,
+        196,
+        162,
+        81,
+        201,
+        68,
+        58,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        27,
+        28,
+        32
+      ]
+    },
+    {
+      "input": 60,
+      "matrix_rows": [
+        152,
+        228,
+        2,
+        65,
+        1,
+        66,
+        42,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        28,
+        32,
+        20
+      ]
+    },
+    {
+      "input": 61,
+      "matrix_rows": [
+        152,
+        228,
+        130,
+        81,
+        9,
+        66,
+        42,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        29,
+        32,
+        43
+      ]
+    },
+    {
+      "input": 62,
+      "matrix_rows": [
+        152,
+        228,
+        34,
+        65,
+        193,
+        70,
+        58,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        30,
+        29,
+        32
+      ]
+    },
+    {
+      "input": 63,
+      "matrix_rows": [
+        152,
+        228,
+        162,
+        81,
+        201,
+        70,
+        58,
+        23
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        9,
+        6,
+        5,
+        14
+      ]
+    },
+    {
+      "input": 64,
+      "matrix_rows": [
+        0,
+        16,
+        0,
+        32,
+        2,
+        8,
+        0,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        0,
+        2,
+        4,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "input": 65,
+      "matrix_rows": [
+        0,
+        16,
+        128,
+        48,
+        10,
+        8,
+        0,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        0,
+        32
+      ]
+    },
+    {
+      "input": 66,
+      "matrix_rows": [
+        0,
+        16,
+        32,
+        32,
+        194,
+        12,
+        16,
+        16
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        2,
+        4,
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "input": 67,
+      "matrix_rows": [
+        0,
+        16,
+        160,
+        48,
+        202,
+        12,
+        16,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        1,
+        32
+      ]
+    },
+    {
+      "input": 68,
+      "matrix_rows": [
+        128,
+        48,
+        0,
+        32,
+        2,
+        10,
+        0,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        8,
+        16,
+        0,
+        32
+      ]
+    },
+    {
+      "input": 69,
+      "matrix_rows": [
+        128,
+        48,
+        128,
+        48,
+        10,
+        10,
+        0,
+        5
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        1,
+        2,
+        4,
+        4,
+        0,
+        8
+      ]
+    },
+    {
+      "input": 70,
+      "matrix_rows": [
+        128,
+        48,
+        32,
+        32,
+        194,
+        14,
+        16,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        8,
+        16,
+        6,
+        32
+      ]
+    },
+    {
+      "input": 71,
+      "matrix_rows": [
+        128,
+        48,
+        160,
+        48,
+        202,
+        14,
+        16,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        8,
+        16,
+        7,
+        32
+      ]
+    },
+    {
+      "input": 72,
+      "matrix_rows": [
+        16,
+        16,
+        0,
+        32,
+        3,
+        72,
+        32,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        0,
+        2,
+        4,
+        8,
+        2,
+        0
+      ]
+    },
+    {
+      "input": 73,
+      "matrix_rows": [
+        16,
+        16,
+        128,
+        48,
+        11,
+        72,
+        32,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        16,
+        5,
+        32
+      ]
+    },
+    {
+      "input": 74,
+      "matrix_rows": [
+        16,
+        16,
+        32,
+        32,
+        195,
+        76,
+        48,
+        16
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        8,
+        3,
+        1
+      ]
+    },
+    {
+      "input": 75,
+      "matrix_rows": [
+        16,
+        16,
+        160,
+        48,
+        203,
+        76,
+        48,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        16,
+        4,
+        32
+      ]
+    },
+    {
+      "input": 76,
+      "matrix_rows": [
+        144,
+        48,
+        0,
+        32,
+        3,
+        74,
+        32,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        8,
+        16,
+        4,
+        32
+      ]
+    },
+    {
+      "input": 77,
+      "matrix_rows": [
+        144,
+        48,
+        128,
+        48,
+        11,
+        74,
+        32,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        8,
+        16,
+        7,
+        32
+      ]
+    },
+    {
+      "input": 78,
+      "matrix_rows": [
+        144,
+        48,
+        32,
+        32,
+        195,
+        78,
+        48,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        8,
+        16,
+        2,
+        32
+      ]
+    },
+    {
+      "input": 79,
+      "matrix_rows": [
+        144,
+        48,
+        160,
+        48,
+        203,
+        78,
+        48,
+        21
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        3,
+        2,
+        4,
+        8,
+        2,
+        13
+      ]
+    },
+    {
+      "input": 80,
+      "matrix_rows": [
+        8,
+        208,
+        0,
+        33,
+        2,
+        8,
+        2,
+        2
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        8,
+        1,
+        8,
+        8
+      ]
+    },
+    {
+      "input": 81,
+      "matrix_rows": [
+        8,
+        208,
+        128,
+        49,
+        10,
+        8,
+        2,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        1,
+        17,
+        32
+      ]
+    },
+    {
+      "input": 82,
+      "matrix_rows": [
+        8,
+        208,
+        32,
+        33,
+        194,
+        12,
+        18,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        18,
+        18
+      ]
+    },
+    {
+      "input": 83,
+      "matrix_rows": [
+        8,
+        208,
+        160,
+        49,
+        202,
+        12,
+        18,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        19,
+        50
+      ]
+    },
+    {
+      "input": 84,
+      "matrix_rows": [
+        136,
+        240,
+        0,
+        33,
+        2,
+        10,
+        2,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        8,
+        16,
+        8,
+        32
+      ]
+    },
+    {
+      "input": 85,
+      "matrix_rows": [
+        136,
+        240,
+        128,
+        49,
+        10,
+        10,
+        2,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        16,
+        21,
+        32
+      ]
+    },
+    {
+      "input": 86,
+      "matrix_rows": [
+        136,
+        240,
+        32,
+        33,
+        194,
+        14,
+        18,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        22,
+        26
+      ]
+    },
+    {
+      "input": 87,
+      "matrix_rows": [
+        136,
+        240,
+        160,
+        49,
+        202,
+        14,
+        18,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        23,
+        45
+      ]
+    },
+    {
+      "input": 88,
+      "matrix_rows": [
+        24,
+        208,
+        0,
+        33,
+        3,
+        72,
+        34,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        8,
+        16,
+        12,
+        32
+      ]
+    },
+    {
+      "input": 89,
+      "matrix_rows": [
+        24,
+        208,
+        128,
+        49,
+        11,
+        72,
+        34,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        7,
+        25,
+        32
+      ]
+    },
+    {
+      "input": 90,
+      "matrix_rows": [
+        24,
+        208,
+        32,
+        33,
+        195,
+        76,
+        50,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        26,
+        30
+      ]
+    },
+    {
+      "input": 91,
+      "matrix_rows": [
+        24,
+        208,
+        160,
+        49,
+        203,
+        76,
+        50,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        27,
+        60
+      ]
+    },
+    {
+      "input": 92,
+      "matrix_rows": [
+        152,
+        240,
+        0,
+        33,
+        3,
+        74,
+        34,
+        3
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        0,
+        4,
+        8,
+        15,
+        12,
+        8
+      ]
+    },
+    {
+      "input": 93,
+      "matrix_rows": [
+        152,
+        240,
+        128,
+        49,
+        11,
+        74,
+        34,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        30,
+        29,
+        32
+      ]
+    },
+    {
+      "input": 94,
+      "matrix_rows": [
+        152,
+        240,
+        32,
+        33,
+        195,
+        78,
+        50,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        30,
+        22
+      ]
+    },
+    {
+      "input": 95,
+      "matrix_rows": [
+        152,
+        240,
+        160,
+        49,
+        203,
+        78,
+        50,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        31,
+        43
+      ]
+    },
+    {
+      "input": 96,
+      "matrix_rows": [
+        0,
+        20,
+        2,
+        96,
+        2,
+        8,
+        8,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        2,
+        8,
+        8,
+        0
+      ]
+    },
+    {
+      "input": 97,
+      "matrix_rows": [
+        0,
+        20,
+        130,
+        112,
+        10,
+        8,
+        8,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 98,
+      "matrix_rows": [
+        0,
+        20,
+        34,
+        96,
+        194,
+        12,
+        24,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        17,
+        32
+      ]
+    },
+    {
+      "input": 99,
+      "matrix_rows": [
+        0,
+        20,
+        162,
+        112,
+        202,
+        12,
+        24,
+        20
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "determinant_one_column_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "all_row_combination_masks": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        14,
+        1
+      ]
+    },
+    {
+      "input": 100,
+      "matrix_rows": [
+        128,
+        52,
+        2,
+        96,
+        2,
+        10,
+        8,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        4,
+        16,
+        20,
+        32
+      ]
+    },
+    {
+      "input": 101,
+      "matrix_rows": [
+        128,
+        52,
+        130,
+        112,
+        10,
+        10,
+        8,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        16,
+        21,
+        32
+      ]
+    },
+    {
+      "input": 102,
+      "matrix_rows": [
+        128,
+        52,
+        34,
+        96,
+        194,
+        14,
+        24,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        13,
+        16,
+        22,
+        32
+      ]
+    },
+    {
+      "input": 103,
+      "matrix_rows": [
+        128,
+        52,
+        162,
+        112,
+        202,
+        14,
+        24,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        27,
+        28,
+        32
+      ]
+    },
+    {
+      "input": 104,
+      "matrix_rows": [
+        16,
+        20,
+        2,
+        96,
+        3,
+        72,
+        40,
+        0
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        40,
+        0
+      ]
+    },
+    {
+      "input": 105,
+      "matrix_rows": [
+        16,
+        20,
+        130,
+        112,
+        11,
+        72,
+        40,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        41,
+        3
+      ]
+    },
+    {
+      "input": 106,
+      "matrix_rows": [
+        16,
+        20,
+        34,
+        96,
+        195,
+        76,
+        56,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        42,
+        1
+      ]
+    },
+    {
+      "input": 107,
+      "matrix_rows": [
+        16,
+        20,
+        162,
+        112,
+        203,
+        76,
+        56,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        43,
+        2
+      ]
+    },
+    {
+      "input": 108,
+      "matrix_rows": [
+        144,
+        52,
+        2,
+        96,
+        3,
+        74,
+        40,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        44,
+        20
+      ]
+    },
+    {
+      "input": 109,
+      "matrix_rows": [
+        144,
+        52,
+        130,
+        112,
+        11,
+        74,
+        40,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        45,
+        58
+      ]
+    },
+    {
+      "input": 110,
+      "matrix_rows": [
+        144,
+        52,
+        34,
+        96,
+        195,
+        78,
+        56,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        46,
+        29
+      ]
+    },
+    {
+      "input": 111,
+      "matrix_rows": [
+        144,
+        52,
+        162,
+        112,
+        203,
+        78,
+        56,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        47,
+        49
+      ]
+    },
+    {
+      "input": 112,
+      "matrix_rows": [
+        8,
+        212,
+        2,
+        97,
+        2,
+        8,
+        10,
+        2
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        4,
+        1,
+        5,
+        4
+      ]
+    },
+    {
+      "input": 113,
+      "matrix_rows": [
+        8,
+        212,
+        130,
+        113,
+        10,
+        8,
+        10,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        1,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 114,
+      "matrix_rows": [
+        8,
+        212,
+        34,
+        97,
+        194,
+        12,
+        26,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        50,
+        51
+      ]
+    },
+    {
+      "input": 115,
+      "matrix_rows": [
+        8,
+        212,
+        162,
+        113,
+        202,
+        12,
+        26,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        51,
+        19
+      ]
+    },
+    {
+      "input": 116,
+      "matrix_rows": [
+        136,
+        244,
+        2,
+        97,
+        2,
+        10,
+        10,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        4,
+        16,
+        16,
+        32
+      ]
+    },
+    {
+      "input": 117,
+      "matrix_rows": [
+        136,
+        244,
+        130,
+        113,
+        10,
+        10,
+        10,
+        7
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        5,
+        5,
+        5,
+        14
+      ]
+    },
+    {
+      "input": 118,
+      "matrix_rows": [
+        136,
+        244,
+        34,
+        97,
+        194,
+        14,
+        26,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        54,
+        43
+      ]
+    },
+    {
+      "input": 119,
+      "matrix_rows": [
+        136,
+        244,
+        162,
+        113,
+        202,
+        14,
+        26,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        55,
+        60
+      ]
+    },
+    {
+      "input": 120,
+      "matrix_rows": [
+        24,
+        212,
+        2,
+        97,
+        3,
+        72,
+        42,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        56,
+        4
+      ]
+    },
+    {
+      "input": 121,
+      "matrix_rows": [
+        24,
+        212,
+        130,
+        113,
+        11,
+        72,
+        42,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        57,
+        39
+      ]
+    },
+    {
+      "input": 122,
+      "matrix_rows": [
+        24,
+        212,
+        34,
+        97,
+        195,
+        76,
+        58,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        31,
+        5,
+        32
+      ]
+    },
+    {
+      "input": 123,
+      "matrix_rows": [
+        24,
+        212,
+        162,
+        113,
+        203,
+        76,
+        58,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        13,
+        16,
+        22,
+        32
+      ]
+    },
+    {
+      "input": 124,
+      "matrix_rows": [
+        152,
+        244,
+        2,
+        97,
+        3,
+        74,
+        42,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        60,
+        16
+      ]
+    },
+    {
+      "input": 125,
+      "matrix_rows": [
+        152,
+        244,
+        130,
+        113,
+        11,
+        74,
+        42,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        61,
+        14
+      ]
+    },
+    {
+      "input": 126,
+      "matrix_rows": [
+        152,
+        244,
+        34,
+        97,
+        195,
+        78,
+        58,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        7,
+        25,
+        32
+      ]
+    },
+    {
+      "input": 127,
+      "matrix_rows": [
+        152,
+        244,
+        162,
+        113,
+        203,
+        78,
+        58,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        26,
+        5,
+        32
+      ]
+    },
+    {
+      "input": 128,
+      "matrix_rows": [
+        4,
+        16,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": 129,
+      "matrix_rows": [
+        4,
+        16,
+        129,
+        16,
+        10,
+        0,
+        0,
+        4
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        8,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "input": 130,
+      "matrix_rows": [
+        4,
+        16,
+        33,
+        0,
+        194,
+        4,
+        16,
+        16
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        0,
+        8,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "input": 131,
+      "matrix_rows": [
+        4,
+        16,
+        161,
+        16,
+        202,
+        4,
+        16,
+        20
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        8,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "input": 132,
+      "matrix_rows": [
+        132,
+        48,
+        1,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        0,
+        8,
+        8,
+        0,
+        4
+      ]
+    },
+    {
+      "input": 133,
+      "matrix_rows": [
+        132,
+        48,
+        129,
+        16,
+        10,
+        2,
+        0,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        0,
+        5
+      ]
+    },
+    {
+      "input": 134,
+      "matrix_rows": [
+        132,
+        48,
+        33,
+        0,
+        194,
+        6,
+        16,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        0,
+        8,
+        16,
+        32,
+        6
+      ]
+    },
+    {
+      "input": 135,
+      "matrix_rows": [
+        132,
+        48,
+        161,
+        16,
+        202,
+        6,
+        16,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        8,
+        7
+      ]
+    },
+    {
+      "input": 136,
+      "matrix_rows": [
+        20,
+        16,
+        1,
+        0,
+        3,
+        64,
+        32,
+        0
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        0,
+        8,
+        16,
+        32,
+        0
+      ]
+    },
+    {
+      "input": 137,
+      "matrix_rows": [
+        20,
+        16,
+        129,
+        16,
+        11,
+        64,
+        32,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        8,
+        16,
+        32,
+        3
+      ]
+    },
+    {
+      "input": 138,
+      "matrix_rows": [
+        20,
+        16,
+        33,
+        0,
+        195,
+        68,
+        48,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        0,
+        8,
+        16,
+        32,
+        2
+      ]
+    },
+    {
+      "input": 139,
+      "matrix_rows": [
+        20,
+        16,
+        161,
+        16,
+        203,
+        68,
+        48,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        8,
+        16,
+        32,
+        1
+      ]
+    },
+    {
+      "input": 140,
+      "matrix_rows": [
+        148,
+        48,
+        1,
+        0,
+        3,
+        66,
+        32,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        0,
+        8,
+        16,
+        32,
+        4
+      ]
+    },
+    {
+      "input": 141,
+      "matrix_rows": [
+        148,
+        48,
+        129,
+        16,
+        11,
+        66,
+        32,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        10,
+        13
+      ]
+    },
+    {
+      "input": 142,
+      "matrix_rows": [
+        148,
+        48,
+        33,
+        0,
+        195,
+        70,
+        48,
+        17
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        0,
+        8,
+        15,
+        2,
+        6
+      ]
+    },
+    {
+      "input": 143,
+      "matrix_rows": [
+        148,
+        48,
+        161,
+        16,
+        203,
+        70,
+        48,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        2,
+        15
+      ]
+    },
+    {
+      "input": 144,
+      "matrix_rows": [
+        12,
+        208,
+        1,
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        8,
+        0,
+        8,
+        8
+      ]
+    },
+    {
+      "input": 145,
+      "matrix_rows": [
+        12,
+        208,
+        129,
+        17,
+        10,
+        0,
+        2,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        0,
+        32,
+        17
+      ]
+    },
+    {
+      "input": 146,
+      "matrix_rows": [
+        12,
+        208,
+        33,
+        1,
+        194,
+        4,
+        18,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        18,
+        18
+      ]
+    },
+    {
+      "input": 147,
+      "matrix_rows": [
+        12,
+        208,
+        161,
+        17,
+        202,
+        4,
+        18,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        51,
+        19
+      ]
+    },
+    {
+      "input": 148,
+      "matrix_rows": [
+        140,
+        240,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        8,
+        8,
+        8,
+        12
+      ]
+    },
+    {
+      "input": 149,
+      "matrix_rows": [
+        140,
+        240,
+        129,
+        17,
+        10,
+        2,
+        2,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        32,
+        21
+      ]
+    },
+    {
+      "input": 150,
+      "matrix_rows": [
+        140,
+        240,
+        33,
+        1,
+        194,
+        6,
+        18,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        30,
+        22
+      ]
+    },
+    {
+      "input": 151,
+      "matrix_rows": [
+        140,
+        240,
+        161,
+        17,
+        202,
+        6,
+        18,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        31,
+        32,
+        23
+      ]
+    },
+    {
+      "input": 152,
+      "matrix_rows": [
+        28,
+        208,
+        1,
+        1,
+        3,
+        64,
+        34,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        8,
+        16,
+        32,
+        12
+      ]
+    },
+    {
+      "input": 153,
+      "matrix_rows": [
+        28,
+        208,
+        129,
+        17,
+        11,
+        64,
+        34,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        14,
+        32,
+        25
+      ]
+    },
+    {
+      "input": 154,
+      "matrix_rows": [
+        28,
+        208,
+        33,
+        1,
+        195,
+        68,
+        50,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        22,
+        26
+      ]
+    },
+    {
+      "input": 155,
+      "matrix_rows": [
+        28,
+        208,
+        161,
+        17,
+        203,
+        68,
+        50,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        53,
+        27
+      ]
+    },
+    {
+      "input": 156,
+      "matrix_rows": [
+        156,
+        240,
+        1,
+        1,
+        3,
+        66,
+        34,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        8,
+        16,
+        32,
+        8
+      ]
+    },
+    {
+      "input": 157,
+      "matrix_rows": [
+        156,
+        240,
+        129,
+        17,
+        11,
+        66,
+        34,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        46,
+        29
+      ]
+    },
+    {
+      "input": 158,
+      "matrix_rows": [
+        156,
+        240,
+        33,
+        1,
+        195,
+        70,
+        50,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        26,
+        30
+      ]
+    },
+    {
+      "input": 159,
+      "matrix_rows": [
+        156,
+        240,
+        161,
+        17,
+        203,
+        70,
+        50,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        25,
+        32,
+        31
+      ]
+    },
+    {
+      "input": 160,
+      "matrix_rows": [
+        4,
+        20,
+        3,
+        64,
+        2,
+        0,
+        8,
+        0
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        0,
+        32,
+        0
+      ]
+    },
+    {
+      "input": 161,
+      "matrix_rows": [
+        4,
+        20,
+        131,
+        80,
+        10,
+        0,
+        8,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        0,
+        32,
+        1
+      ]
+    },
+    {
+      "input": 162,
+      "matrix_rows": [
+        4,
+        20,
+        35,
+        64,
+        194,
+        4,
+        24,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        1,
+        32,
+        3
+      ]
+    },
+    {
+      "input": 163,
+      "matrix_rows": [
+        4,
+        20,
+        163,
+        80,
+        202,
+        4,
+        24,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        1,
+        32,
+        2
+      ]
+    },
+    {
+      "input": 164,
+      "matrix_rows": [
+        132,
+        52,
+        3,
+        64,
+        2,
+        2,
+        8,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        16,
+        32,
+        20
+      ]
+    },
+    {
+      "input": 165,
+      "matrix_rows": [
+        132,
+        52,
+        131,
+        80,
+        10,
+        2,
+        8,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        48,
+        37
+      ]
+    },
+    {
+      "input": 166,
+      "matrix_rows": [
+        132,
+        52,
+        35,
+        64,
+        194,
+        6,
+        24,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        25,
+        32,
+        31
+      ]
+    },
+    {
+      "input": 167,
+      "matrix_rows": [
+        132,
+        52,
+        163,
+        80,
+        202,
+        6,
+        24,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        57,
+        39
+      ]
+    },
+    {
+      "input": 168,
+      "matrix_rows": [
+        20,
+        20,
+        3,
+        64,
+        3,
+        64,
+        40,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        2,
+        4,
+        8,
+        0
+      ]
+    },
+    {
+      "input": 169,
+      "matrix_rows": [
+        20,
+        20,
+        131,
+        80,
+        11,
+        64,
+        40,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        21
+      ]
+    },
+    {
+      "input": 170,
+      "matrix_rows": [
+        20,
+        20,
+        35,
+        64,
+        195,
+        68,
+        56,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        21
+      ]
+    },
+    {
+      "input": 171,
+      "matrix_rows": [
+        20,
+        20,
+        163,
+        80,
+        203,
+        68,
+        56,
+        20
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        5,
+        14,
+        1
+      ]
+    },
+    {
+      "input": 172,
+      "matrix_rows": [
+        148,
+        52,
+        3,
+        64,
+        3,
+        66,
+        40,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        4,
+        16,
+        32,
+        28
+      ]
+    },
+    {
+      "input": 173,
+      "matrix_rows": [
+        148,
+        52,
+        131,
+        80,
+        11,
+        66,
+        40,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        23,
+        45
+      ]
+    },
+    {
+      "input": 174,
+      "matrix_rows": [
+        148,
+        52,
+        35,
+        64,
+        195,
+        70,
+        56,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        16,
+        32,
+        30
+      ]
+    },
+    {
+      "input": 175,
+      "matrix_rows": [
+        148,
+        52,
+        163,
+        80,
+        203,
+        70,
+        56,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        28,
+        47
+      ]
+    },
+    {
+      "input": 176,
+      "matrix_rows": [
+        12,
+        212,
+        3,
+        65,
+        2,
+        0,
+        10,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        0,
+        32,
+        16
+      ]
+    },
+    {
+      "input": 177,
+      "matrix_rows": [
+        12,
+        212,
+        131,
+        81,
+        10,
+        0,
+        10,
+        6
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        0,
+        15,
+        14
+      ]
+    },
+    {
+      "input": 178,
+      "matrix_rows": [
+        12,
+        212,
+        35,
+        65,
+        194,
+        4,
+        26,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        19,
+        50
+      ]
+    },
+    {
+      "input": 179,
+      "matrix_rows": [
+        12,
+        212,
+        163,
+        81,
+        202,
+        4,
+        26,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        50,
+        51
+      ]
+    },
+    {
+      "input": 180,
+      "matrix_rows": [
+        140,
+        244,
+        3,
+        65,
+        2,
+        2,
+        10,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        16,
+        32,
+        4
+      ]
+    },
+    {
+      "input": 181,
+      "matrix_rows": [
+        140,
+        244,
+        131,
+        81,
+        10,
+        2,
+        10,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        16,
+        53
+      ]
+    },
+    {
+      "input": 182,
+      "matrix_rows": [
+        140,
+        244,
+        35,
+        65,
+        194,
+        6,
+        26,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        15,
+        54
+      ]
+    },
+    {
+      "input": 183,
+      "matrix_rows": [
+        140,
+        244,
+        163,
+        81,
+        202,
+        6,
+        26,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        14,
+        32,
+        25
+      ]
+    },
+    {
+      "input": 184,
+      "matrix_rows": [
+        28,
+        212,
+        3,
+        65,
+        3,
+        64,
+        42,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        4,
+        16,
+        32,
+        28
+      ]
+    },
+    {
+      "input": 185,
+      "matrix_rows": [
+        28,
+        212,
+        131,
+        81,
+        11,
+        64,
+        42,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        23,
+        32,
+        14
+      ]
+    },
+    {
+      "input": 186,
+      "matrix_rows": [
+        28,
+        212,
+        35,
+        65,
+        195,
+        68,
+        58,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        45,
+        58
+      ]
+    },
+    {
+      "input": 187,
+      "matrix_rows": [
+        28,
+        212,
+        163,
+        81,
+        203,
+        68,
+        58,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        15,
+        59
+      ]
+    },
+    {
+      "input": 188,
+      "matrix_rows": [
+        156,
+        244,
+        3,
+        65,
+        3,
+        66,
+        42,
+        3
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        4,
+        12,
+        15,
+        4
+      ]
+    },
+    {
+      "input": 189,
+      "matrix_rows": [
+        156,
+        244,
+        131,
+        81,
+        11,
+        66,
+        42,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        35,
+        61
+      ]
+    },
+    {
+      "input": 190,
+      "matrix_rows": [
+        156,
+        244,
+        35,
+        65,
+        195,
+        70,
+        58,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        53,
+        62
+      ]
+    },
+    {
+      "input": 191,
+      "matrix_rows": [
+        156,
+        244,
+        163,
+        81,
+        203,
+        70,
+        58,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        7,
+        16,
+        32,
+        24
+      ]
+    },
+    {
+      "input": 192,
+      "matrix_rows": [
+        4,
+        0,
+        1,
+        32,
+        0,
+        8,
+        0,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        4,
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "input": 193,
+      "matrix_rows": [
+        4,
+        0,
+        129,
+        48,
+        8,
+        8,
+        0,
+        4
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        4,
+        8,
+        8,
+        0,
+        1
+      ]
+    },
+    {
+      "input": 194,
+      "matrix_rows": [
+        4,
+        0,
+        33,
+        32,
+        192,
+        12,
+        16,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        4,
+        8,
+        16,
+        32,
+        32
+      ]
+    },
+    {
+      "input": 195,
+      "matrix_rows": [
+        4,
+        0,
+        161,
+        48,
+        200,
+        12,
+        16,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        4,
+        8,
+        16,
+        32,
+        33
+      ]
+    },
+    {
+      "input": 196,
+      "matrix_rows": [
+        132,
+        32,
+        1,
+        32,
+        0,
+        10,
+        0,
+        1
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        0,
+        8,
+        0,
+        4
+      ]
+    },
+    {
+      "input": 197,
+      "matrix_rows": [
+        132,
+        32,
+        129,
+        48,
+        8,
+        10,
+        0,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        0,
+        5
+      ]
+    },
+    {
+      "input": 198,
+      "matrix_rows": [
+        132,
+        32,
+        33,
+        32,
+        192,
+        14,
+        16,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        8,
+        16,
+        32,
+        38
+      ]
+    },
+    {
+      "input": 199,
+      "matrix_rows": [
+        132,
+        32,
+        161,
+        48,
+        200,
+        14,
+        16,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        10,
+        13
+      ]
+    },
+    {
+      "input": 200,
+      "matrix_rows": [
+        20,
+        0,
+        1,
+        32,
+        1,
+        72,
+        32,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        4,
+        2,
+        8,
+        4,
+        0
+      ]
+    },
+    {
+      "input": 201,
+      "matrix_rows": [
+        20,
+        0,
+        129,
+        48,
+        9,
+        72,
+        32,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        4,
+        8,
+        16,
+        32,
+        37
+      ]
+    },
+    {
+      "input": 202,
+      "matrix_rows": [
+        20,
+        0,
+        33,
+        32,
+        193,
+        76,
+        48,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        4,
+        8,
+        16,
+        32,
+        36
+      ]
+    },
+    {
+      "input": 203,
+      "matrix_rows": [
+        20,
+        0,
+        161,
+        48,
+        201,
+        76,
+        48,
+        20
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        0,
+        2,
+        4,
+        8,
+        15,
+        4,
+        1
+      ]
+    },
+    {
+      "input": 204,
+      "matrix_rows": [
+        148,
+        32,
+        1,
+        32,
+        1,
+        74,
+        32,
+        1
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        4,
+        8,
+        2,
+        4
+      ]
+    },
+    {
+      "input": 205,
+      "matrix_rows": [
+        148,
+        32,
+        129,
+        48,
+        9,
+        74,
+        32,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        2,
+        15
+      ]
+    },
+    {
+      "input": 206,
+      "matrix_rows": [
+        148,
+        32,
+        33,
+        32,
+        193,
+        78,
+        48,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        2,
+        8,
+        16,
+        32,
+        36
+      ]
+    },
+    {
+      "input": 207,
+      "matrix_rows": [
+        148,
+        32,
+        161,
+        48,
+        201,
+        78,
+        48,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        8,
+        7
+      ]
+    },
+    {
+      "input": 208,
+      "matrix_rows": [
+        12,
+        192,
+        1,
+        33,
+        0,
+        8,
+        2,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        0,
+        16,
+        32,
+        32
+      ]
+    },
+    {
+      "input": 209,
+      "matrix_rows": [
+        12,
+        192,
+        129,
+        49,
+        8,
+        8,
+        2,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        16,
+        32,
+        49
+      ]
+    },
+    {
+      "input": 210,
+      "matrix_rows": [
+        12,
+        192,
+        33,
+        33,
+        192,
+        12,
+        18,
+        18
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        2,
+        1,
+        8,
+        8
+      ]
+    },
+    {
+      "input": 211,
+      "matrix_rows": [
+        12,
+        192,
+        161,
+        49,
+        200,
+        12,
+        18,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        1,
+        32,
+        51
+      ]
+    },
+    {
+      "input": 212,
+      "matrix_rows": [
+        140,
+        224,
+        1,
+        33,
+        0,
+        10,
+        2,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        0,
+        16,
+        32,
+        36
+      ]
+    },
+    {
+      "input": 213,
+      "matrix_rows": [
+        140,
+        224,
+        129,
+        49,
+        8,
+        10,
+        2,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        48,
+        37
+      ]
+    },
+    {
+      "input": 214,
+      "matrix_rows": [
+        140,
+        224,
+        33,
+        33,
+        192,
+        14,
+        18,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        8,
+        16,
+        32,
+        46
+      ]
+    },
+    {
+      "input": 215,
+      "matrix_rows": [
+        140,
+        224,
+        161,
+        49,
+        200,
+        14,
+        18,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        45,
+        58
+      ]
+    },
+    {
+      "input": 216,
+      "matrix_rows": [
+        28,
+        192,
+        1,
+        33,
+        1,
+        72,
+        34,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        4,
+        16,
+        32,
+        44
+      ]
+    },
+    {
+      "input": 217,
+      "matrix_rows": [
+        28,
+        192,
+        129,
+        49,
+        9,
+        72,
+        34,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        22,
+        32,
+        57
+      ]
+    },
+    {
+      "input": 218,
+      "matrix_rows": [
+        28,
+        192,
+        33,
+        33,
+        193,
+        76,
+        50,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        8,
+        16,
+        32,
+        46
+      ]
+    },
+    {
+      "input": 219,
+      "matrix_rows": [
+        28,
+        192,
+        161,
+        49,
+        201,
+        76,
+        50,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        15,
+        32,
+        59
+      ]
+    },
+    {
+      "input": 220,
+      "matrix_rows": [
+        156,
+        224,
+        1,
+        33,
+        1,
+        74,
+        34,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        4,
+        16,
+        32,
+        40
+      ]
+    },
+    {
+      "input": 221,
+      "matrix_rows": [
+        156,
+        224,
+        129,
+        49,
+        9,
+        74,
+        34,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        54,
+        43
+      ]
+    },
+    {
+      "input": 222,
+      "matrix_rows": [
+        156,
+        224,
+        33,
+        33,
+        193,
+        78,
+        50,
+        19
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        4,
+        6,
+        8,
+        11,
+        15
+      ]
+    },
+    {
+      "input": 223,
+      "matrix_rows": [
+        156,
+        224,
+        161,
+        49,
+        201,
+        78,
+        50,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        35,
+        60
+      ]
+    },
+    {
+      "input": 224,
+      "matrix_rows": [
+        4,
+        4,
+        3,
+        96,
+        0,
+        8,
+        8,
+        0
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        0,
+        8,
+        8,
+        0
+      ]
+    },
+    {
+      "input": 225,
+      "matrix_rows": [
+        4,
+        4,
+        131,
+        112,
+        8,
+        8,
+        8,
+        4
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        8,
+        8,
+        1
+      ]
+    },
+    {
+      "input": 226,
+      "matrix_rows": [
+        4,
+        4,
+        35,
+        96,
+        192,
+        12,
+        24,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        49
+      ]
+    },
+    {
+      "input": 227,
+      "matrix_rows": [
+        4,
+        4,
+        163,
+        112,
+        200,
+        12,
+        24,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        48
+      ]
+    },
+    {
+      "input": 228,
+      "matrix_rows": [
+        132,
+        36,
+        3,
+        96,
+        0,
+        10,
+        8,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        0,
+        16,
+        32,
+        52
+      ]
+    },
+    {
+      "input": 229,
+      "matrix_rows": [
+        132,
+        36,
+        131,
+        112,
+        8,
+        10,
+        8,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        16,
+        53
+      ]
+    },
+    {
+      "input": 230,
+      "matrix_rows": [
+        132,
+        36,
+        35,
+        96,
+        192,
+        14,
+        24,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        11,
+        16,
+        32,
+        54
+      ]
+    },
+    {
+      "input": 231,
+      "matrix_rows": [
+        132,
+        36,
+        163,
+        112,
+        200,
+        14,
+        24,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        27,
+        60
+      ]
+    },
+    {
+      "input": 232,
+      "matrix_rows": [
+        20,
+        4,
+        3,
+        96,
+        1,
+        72,
+        40,
+        0
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        40,
+        0
+      ]
+    },
+    {
+      "input": 233,
+      "matrix_rows": [
+        20,
+        4,
+        131,
+        112,
+        9,
+        72,
+        40,
+        4
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        43,
+        2
+      ]
+    },
+    {
+      "input": 234,
+      "matrix_rows": [
+        20,
+        4,
+        35,
+        96,
+        193,
+        76,
+        56,
+        16
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        41,
+        3
+      ]
+    },
+    {
+      "input": 235,
+      "matrix_rows": [
+        20,
+        4,
+        163,
+        112,
+        201,
+        76,
+        56,
+        20
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        42,
+        1
+      ]
+    },
+    {
+      "input": 236,
+      "matrix_rows": [
+        148,
+        36,
+        3,
+        96,
+        1,
+        74,
+        40,
+        1
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        60,
+        16
+      ]
+    },
+    {
+      "input": 237,
+      "matrix_rows": [
+        148,
+        36,
+        131,
+        112,
+        9,
+        74,
+        40,
+        5
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        31,
+        32,
+        50
+      ]
+    },
+    {
+      "input": 238,
+      "matrix_rows": [
+        148,
+        36,
+        35,
+        96,
+        193,
+        78,
+        56,
+        17
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        53,
+        27
+      ]
+    },
+    {
+      "input": 239,
+      "matrix_rows": [
+        148,
+        36,
+        163,
+        112,
+        201,
+        78,
+        56,
+        21
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        22,
+        32,
+        57
+      ]
+    },
+    {
+      "input": 240,
+      "matrix_rows": [
+        12,
+        196,
+        3,
+        97,
+        0,
+        8,
+        10,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        0,
+        16,
+        32,
+        48
+      ]
+    },
+    {
+      "input": 241,
+      "matrix_rows": [
+        12,
+        196,
+        131,
+        113,
+        8,
+        8,
+        10,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        16,
+        32,
+        33
+      ]
+    },
+    {
+      "input": 242,
+      "matrix_rows": [
+        12,
+        196,
+        35,
+        97,
+        192,
+        12,
+        26,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        1,
+        32,
+        51
+      ]
+    },
+    {
+      "input": 243,
+      "matrix_rows": [
+        12,
+        196,
+        163,
+        113,
+        200,
+        12,
+        26,
+        22
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        3,
+        1,
+        15,
+        14
+      ]
+    },
+    {
+      "input": 244,
+      "matrix_rows": [
+        140,
+        228,
+        3,
+        97,
+        0,
+        10,
+        10,
+        3
+      ],
+      "rank": 4,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        0,
+        15,
+        15,
+        4
+      ]
+    },
+    {
+      "input": 245,
+      "matrix_rows": [
+        140,
+        228,
+        131,
+        113,
+        8,
+        10,
+        10,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        32,
+        21
+      ]
+    },
+    {
+      "input": 246,
+      "matrix_rows": [
+        140,
+        228,
+        35,
+        97,
+        192,
+        14,
+        26,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        29,
+        32,
+        43
+      ]
+    },
+    {
+      "input": 247,
+      "matrix_rows": [
+        140,
+        228,
+        163,
+        113,
+        200,
+        14,
+        26,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        28,
+        43
+      ]
+    },
+    {
+      "input": 248,
+      "matrix_rows": [
+        28,
+        196,
+        3,
+        97,
+        1,
+        72,
+        42,
+        2
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        44,
+        20
+      ]
+    },
+    {
+      "input": 249,
+      "matrix_rows": [
+        28,
+        196,
+        131,
+        113,
+        9,
+        72,
+        42,
+        6
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        15,
+        54
+      ]
+    },
+    {
+      "input": 250,
+      "matrix_rows": [
+        28,
+        196,
+        35,
+        97,
+        193,
+        76,
+        58,
+        18
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        23,
+        45
+      ]
+    },
+    {
+      "input": 251,
+      "matrix_rows": [
+        28,
+        196,
+        163,
+        113,
+        201,
+        76,
+        58,
+        22
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        53,
+        14
+      ]
+    },
+    {
+      "input": 252,
+      "matrix_rows": [
+        156,
+        228,
+        3,
+        97,
+        1,
+        74,
+        42,
+        3
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        56,
+        4
+      ]
+    },
+    {
+      "input": 253,
+      "matrix_rows": [
+        156,
+        228,
+        131,
+        113,
+        9,
+        74,
+        42,
+        7
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        11,
+        16,
+        32,
+        54
+      ]
+    },
+    {
+      "input": 254,
+      "matrix_rows": [
+        156,
+        228,
+        35,
+        97,
+        193,
+        78,
+        58,
+        19
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        15,
+        49
+      ]
+    },
+    {
+      "input": 255,
+      "matrix_rows": [
+        156,
+        228,
+        163,
+        113,
+        201,
+        78,
+        58,
+        23
+      ],
+      "rank": 6,
+      "independent_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "determinant_one_column_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "all_row_combination_masks": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        13,
+        32,
+        50
+      ]
+    }
+  ],
+  "all49_minimum_rank_points": [
+    {
+      "input": 1,
+      "radical_basis": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "image_basis": [
+        128,
+        16,
+        8,
+        4
+      ]
+    },
+    {
+      "input": 2,
+      "radical_basis": [
+        1,
+        2,
+        8,
+        192
+      ],
+      "image_basis": [
+        32,
+        192,
+        4,
+        16
+      ]
+    },
+    {
+      "input": 3,
+      "radical_basis": [
+        1,
+        2,
+        72,
+        168
+      ],
+      "image_basis": [
+        160,
+        16,
+        200,
+        4
+      ]
+    },
+    {
+      "input": 4,
+      "radical_basis": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "image_basis": [
+        128,
+        32,
+        2,
+        1
+      ]
+    },
+    {
+      "input": 8,
+      "radical_basis": [
+        2,
+        4,
+        8,
+        128
+      ],
+      "image_basis": [
+        16,
+        1,
+        64,
+        32
+      ]
+    },
+    {
+      "input": 10,
+      "radical_basis": [
+        2,
+        8,
+        69,
+        129
+      ],
+      "image_basis": [
+        16,
+        32,
+        193,
+        68
+      ]
+    },
+    {
+      "input": 12,
+      "radical_basis": [
+        4,
+        8,
+        66,
+        144
+      ],
+      "image_basis": [
+        144,
+        32,
+        1,
+        66
+      ]
+    },
+    {
+      "input": 16,
+      "radical_basis": [
+        4,
+        16,
+        32,
+        192
+      ],
+      "image_basis": [
+        8,
+        192,
+        1,
+        2
+      ]
+    },
+    {
+      "input": 20,
+      "radical_basis": [
+        4,
+        16,
+        96,
+        168
+      ],
+      "image_basis": [
+        136,
+        224,
+        1,
+        2
+      ]
+    },
+    {
+      "input": 32,
+      "radical_basis": [
+        1,
+        16,
+        32,
+        128
+      ],
+      "image_basis": [
+        4,
+        2,
+        64,
+        8
+      ]
+    },
+    {
+      "input": 33,
+      "radical_basis": [
+        1,
+        32,
+        80,
+        130
+      ],
+      "image_basis": [
+        4,
+        130,
+        80,
+        8
+      ]
+    },
+    {
+      "input": 48,
+      "radical_basis": [
+        16,
+        32,
+        69,
+        132
+      ],
+      "image_basis": [
+        8,
+        196,
+        2,
+        65
+      ]
+    },
+    {
+      "input": 63,
+      "radical_basis": [
+        25,
+        38,
+        69,
+        142
+      ],
+      "image_basis": [
+        152,
+        228,
+        162,
+        81
+      ]
+    },
+    {
+      "input": 64,
+      "radical_basis": [
+        1,
+        4,
+        64,
+        128
+      ],
+      "image_basis": [
+        16,
+        32,
+        2,
+        8
+      ]
+    },
+    {
+      "input": 66,
+      "radical_basis": [
+        1,
+        12,
+        66,
+        130
+      ],
+      "image_basis": [
+        16,
+        32,
+        194,
+        12
+      ]
+    },
+    {
+      "input": 69,
+      "radical_basis": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "image_basis": [
+        128,
+        48,
+        10,
+        5
+      ]
+    },
+    {
+      "input": 72,
+      "radical_basis": [
+        3,
+        4,
+        72,
+        128
+      ],
+      "image_basis": [
+        16,
+        32,
+        3,
+        72
+      ]
+    },
+    {
+      "input": 74,
+      "radical_basis": [
+        3,
+        12,
+        69,
+        129
+      ],
+      "image_basis": [
+        16,
+        32,
+        195,
+        76
+      ]
+    },
+    {
+      "input": 79,
+      "radical_basis": [
+        7,
+        10,
+        66,
+        177
+      ],
+      "image_basis": [
+        144,
+        48,
+        203,
+        78
+      ]
+    },
+    {
+      "input": 80,
+      "radical_basis": [
+        4,
+        33,
+        80,
+        144
+      ],
+      "image_basis": [
+        8,
+        208,
+        33,
+        2
+      ]
+    },
+    {
+      "input": 92,
+      "radical_basis": [
+        4,
+        59,
+        88,
+        144
+      ],
+      "image_basis": [
+        152,
+        240,
+        33,
+        3
+      ]
+    },
+    {
+      "input": 96,
+      "radical_basis": [
+        1,
+        20,
+        96,
+        128
+      ],
+      "image_basis": [
+        20,
+        2,
+        96,
+        8
+      ]
+    },
+    {
+      "input": 99,
+      "radical_basis": [
+        1,
+        62,
+        92,
+        130
+      ],
+      "image_basis": [
+        20,
+        162,
+        112,
+        202
+      ]
+    },
+    {
+      "input": 112,
+      "radical_basis": [
+        20,
+        33,
+        69,
+        132
+      ],
+      "image_basis": [
+        8,
+        212,
+        2,
+        97
+      ]
+    },
+    {
+      "input": 117,
+      "radical_basis": [
+        21,
+        37,
+        69,
+        142
+      ],
+      "image_basis": [
+        136,
+        244,
+        130,
+        113
+      ]
+    },
+    {
+      "input": 128,
+      "radical_basis": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "image_basis": [
+        4,
+        16,
+        1,
+        2
+      ]
+    },
+    {
+      "input": 129,
+      "radical_basis": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "image_basis": [
+        4,
+        16,
+        129,
+        10
+      ]
+    },
+    {
+      "input": 130,
+      "radical_basis": [
+        8,
+        33,
+        66,
+        130
+      ],
+      "image_basis": [
+        4,
+        16,
+        33,
+        194
+      ]
+    },
+    {
+      "input": 131,
+      "radical_basis": [
+        10,
+        33,
+        66,
+        131
+      ],
+      "image_basis": [
+        4,
+        16,
+        161,
+        202
+      ]
+    },
+    {
+      "input": 132,
+      "radical_basis": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "image_basis": [
+        132,
+        48,
+        1,
+        2
+      ]
+    },
+    {
+      "input": 142,
+      "radical_basis": [
+        8,
+        55,
+        66,
+        134
+      ],
+      "image_basis": [
+        148,
+        48,
+        33,
+        195
+      ]
+    },
+    {
+      "input": 144,
+      "radical_basis": [
+        12,
+        32,
+        80,
+        144
+      ],
+      "image_basis": [
+        12,
+        208,
+        1,
+        2
+      ]
+    },
+    {
+      "input": 148,
+      "radical_basis": [
+        12,
+        48,
+        80,
+        148
+      ],
+      "image_basis": [
+        140,
+        240,
+        1,
+        2
+      ]
+    },
+    {
+      "input": 168,
+      "radical_basis": [
+        3,
+        20,
+        40,
+        128
+      ],
+      "image_basis": [
+        20,
+        3,
+        64,
+        40
+      ]
+    },
+    {
+      "input": 171,
+      "radical_basis": [
+        3,
+        41,
+        92,
+        129
+      ],
+      "image_basis": [
+        20,
+        163,
+        80,
+        203
+      ]
+    },
+    {
+      "input": 177,
+      "radical_basis": [
+        31,
+        32,
+        79,
+        142
+      ],
+      "image_basis": [
+        12,
+        212,
+        131,
+        81
+      ]
+    },
+    {
+      "input": 188,
+      "radical_basis": [
+        20,
+        44,
+        79,
+        132
+      ],
+      "image_basis": [
+        156,
+        244,
+        3,
+        65
+      ]
+    },
+    {
+      "input": 192,
+      "radical_basis": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "image_basis": [
+        4,
+        1,
+        32,
+        8
+      ]
+    },
+    {
+      "input": 193,
+      "radical_basis": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "image_basis": [
+        4,
+        129,
+        48,
+        8
+      ]
+    },
+    {
+      "input": 196,
+      "radical_basis": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "image_basis": [
+        132,
+        32,
+        1,
+        10
+      ]
+    },
+    {
+      "input": 200,
+      "radical_basis": [
+        2,
+        20,
+        72,
+        128
+      ],
+      "image_basis": [
+        20,
+        1,
+        32,
+        72
+      ]
+    },
+    {
+      "input": 203,
+      "radical_basis": [
+        2,
+        61,
+        72,
+        129
+      ],
+      "image_basis": [
+        20,
+        161,
+        48,
+        201
+      ]
+    },
+    {
+      "input": 204,
+      "radical_basis": [
+        10,
+        20,
+        66,
+        132
+      ],
+      "image_basis": [
+        148,
+        32,
+        1,
+        74
+      ]
+    },
+    {
+      "input": 210,
+      "radical_basis": [
+        12,
+        18,
+        33,
+        192
+      ],
+      "image_basis": [
+        12,
+        192,
+        33,
+        18
+      ]
+    },
+    {
+      "input": 222,
+      "radical_basis": [
+        12,
+        22,
+        99,
+        167
+      ],
+      "image_basis": [
+        156,
+        224,
+        33,
+        78
+      ]
+    },
+    {
+      "input": 224,
+      "radical_basis": [
+        3,
+        16,
+        96,
+        128
+      ],
+      "image_basis": [
+        4,
+        3,
+        96,
+        8
+      ]
+    },
+    {
+      "input": 225,
+      "radical_basis": [
+        3,
+        48,
+        80,
+        129
+      ],
+      "image_basis": [
+        4,
+        131,
+        112,
+        8
+      ]
+    },
+    {
+      "input": 243,
+      "radical_basis": [
+        19,
+        33,
+        79,
+        142
+      ],
+      "image_basis": [
+        12,
+        196,
+        163,
+        113
+      ]
+    },
+    {
+      "input": 244,
+      "radical_basis": [
+        16,
+        47,
+        79,
+        132
+      ],
+      "image_basis": [
+        140,
+        228,
+        3,
+        97
+      ]
+    }
+  ],
+  "minimum_nonzero_contraction_rank": 4,
+  "generic_field_hypothesis_is_explicit": true,
+  "actual_extension_field_classification_claim": false,
+  "solver_calls": 0,
+  "global_rank_claim": null
+}

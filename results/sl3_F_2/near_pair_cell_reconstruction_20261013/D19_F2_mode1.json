@@ -1,0 +1,234 @@
+{
+  "A": [
+    12,
+    35,
+    33,
+    53,
+    52,
+    63,
+    60,
+    129,
+    128,
+    133,
+    140,
+    164,
+    172,
+    199,
+    207,
+    231,
+    237,
+    255,
+    253
+  ],
+  "label": "D19_F2_mode1",
+  "source": "data/D19_F2.json",
+  "source_sha256": "9341aeae7d6b3d84d57bec194f2c70d053c7b39224b699c21d8e147d58291fc6",
+  "started_utc": "2026-10-13T20:27:56.861066+00:00",
+  "no_solver_used": true,
+  "cdcl_variables": 0,
+  "cdcl_clauses": 0,
+  "proof_trace_stored": false,
+  "global_rank_bound_claim": null,
+  "tight_directions": [
+    30,
+    45,
+    65,
+    66,
+    82,
+    110,
+    114,
+    125
+  ],
+  "near_directions": [
+    24,
+    36,
+    38,
+    53,
+    58,
+    84,
+    101,
+    103,
+    148,
+    151,
+    169,
+    197,
+    212,
+    214,
+    219,
+    249
+  ],
+  "local_pair_counts": [
+    7,
+    2,
+    2,
+    2,
+    6,
+    5,
+    5,
+    2,
+    526,
+    2,
+    614,
+    53,
+    2,
+    18,
+    14,
+    6,
+    2,
+    6,
+    2
+  ],
+  "local_affine_dimensions": [
+    5,
+    1,
+    1,
+    1,
+    4,
+    3,
+    3,
+    1,
+    19,
+    1,
+    30,
+    11,
+    1,
+    8,
+    6,
+    4,
+    1,
+    4,
+    1
+  ],
+  "local_zero_allowed": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "affine_cells": 105,
+  "affine_system_rank": 99,
+  "free_affine_cells": 6,
+  "affine_origin_hex": "bbf48fce9d37abb310f420cec4e40010bff44c0f5abf8480fefe0f0f03020fcbbf108fce0303801035f48ecf9e352b0b00e41c30f8d8101014f418f4f8681010",
+  "status": "COMPLETE_NEAR_PAIR_CELL_ENUMERATION",
+  "parameter_assignments_examined": 64,
+  "rank_one_solutions": 2,
+  "distinct_unordered_trace_terms": 2,
+  "minimum_nonzero_terms_found": 19,
+  "example": {
+    "term_count": 19,
+    "trace_terms": [
+      [
+        12,
+        3,
+        15
+      ],
+      [
+        35,
+        44,
+        32
+      ],
+      [
+        33,
+        46,
+        34
+      ],
+      [
+        53,
+        58,
+        54
+      ],
+      [
+        52,
+        59,
+        55
+      ],
+      [
+        63,
+        48,
+        60
+      ],
+      [
+        60,
+        51,
+        63
+      ],
+      [
+        129,
+        142,
+        130
+      ],
+      [
+        128,
+        143,
+        131
+      ],
+      [
+        133,
+        138,
+        134
+      ],
+      [
+        140,
+        131,
+        143
+      ],
+      [
+        164,
+        171,
+        167
+      ],
+      [
+        172,
+        163,
+        175
+      ],
+      [
+        199,
+        200,
+        196
+      ],
+      [
+        207,
+        192,
+        204
+      ],
+      [
+        231,
+        232,
+        228
+      ],
+      [
+        237,
+        226,
+        238
+      ],
+      [
+        255,
+        240,
+        252
+      ],
+      [
+        253,
+        242,
+        254
+      ]
+    ]
+  },
+  "upper18_witness": null,
+  "stopped_utc": "2026-10-13T20:27:56.948867+00:00"
+}

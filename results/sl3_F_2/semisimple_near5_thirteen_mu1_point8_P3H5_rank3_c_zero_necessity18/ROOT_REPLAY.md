@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The complete written necessity argument, primary checker, separate independent checker and independent semantic review were read and reviewed. Fresh primary and independent replays pass. All frozen mathematical data, sources and receipt bytes are preserved. This is an analytic and finite-certificate result; actual full Lean composition and production admission remain pending. The global certified ordinary tensor-rank interval remains **18–19**.
+
+Reviewed original shared-d alternation proves c(t)=0 for every rank-four common first point in precise P3/H5 point8 active(1,2) full-H-rank3 form, with all original lifts retained. Direct physical graph complements and actual positive tensor coefficients exclude all 3024 all-center c(t)=1 contexts, including SEM and FLAG, without an offset or A(t)=5 premise.
+
+The replay began at 2026-10-16T06:41:31.245453+00:00 and finished at 2026-10-16T06:41:35.575303+00:00, taking 4.329861 seconds. No solver was called; variable and clause counts do not apply. This result was not added to either production search and does not determine global rank or rank over the algebraic closure.
+
+See the [complete proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_c_zero_necessity18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_c_zero_necessity18/INDEPENDENT_REVIEW.md), [primary checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_c_zero_necessity18/verify.py), [independent checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_c_zero_necessity18/independent_audit.py), and [root machine receipt](parent_audit.json). The [replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py) authenticates all subject pins and compares the frozen receipts apart from timing.

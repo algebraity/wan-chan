@@ -1,0 +1,17 @@
+# Positive actual FLAG-four calibration plan before code
+
+This plan makes no finite-pass claim. Source follows the full proof and both mathematical reviews. No exploratory output or earlier negative implementation is imported as a premise.
+
+1. Rebuild the literal eight-basis sl3 matrices, all512 trace coefficients, Gram nondegeneracy and all actual point ranks. Enumerate all127 original E2/S6 domains at canonical x and recover precisely the six noncommuting SEM/FLAG J2 planes. Check the actual Q2 intersections, nonzero n and N_s/T quotient dimensions used to exclude g=two. Enumerate all original I/G point words with FLAG activity four and retain exactly g=three after that full-output argument.
+
+2. At each actual FLAG f reconstruct full U_f, R_f, a physical third complement to x, actual cross first rows and its three-dimensional first kernel. Bind the literal five-parameter FLAG display, complete rank-one fiber and all32 scalar matrices. Actual x-fixing conjugations plus full transpose may bind the six canonical charts only after full simultaneous input/inverse/original-covector and512 tensor-coefficient checks. No arbitrary GL4 tensor symmetry is claimed.
+
+3. Reconstruct all20160 ordered physical N_x bases, all31 original outside circuit templates and their full shared common-C affine freedom. Check every624960 full outside B frame symbolically with arbitrary odd common C, and all3968 canonical explicit full lifts. This calibrates zero/unit/repeated relaxed controls without claiming they satisfy the original nonzero-factor premise. The essential tight readout uses P_i=one and B_i=n instead of the Pi-zero FLAG/regular argument.
+
+4. For each of six FLAG targets retain all168 ordered original G third bases of U_f and all8 full C_Ii in N_f with x value one. The resulting1344 tight full third quadruples per context determine the four SAME full original B columns from literal M_f. Check all coefficients, full rank-four bases, C_G(x)=zero and B_Ii=n. All five old I placements and all31 old P words remain in the complete joins, with unit-P/full-B-zero controls distinguished. No independent arbitrary choice of B_G and C_G is made.
+
+5. Authenticate completed pure FLAG child source, data, proof, all mathematical/source documents, primary, complete ordinary, separate and restored root receipts. Its three custom immutable_local_dependencies must be explicitly authenticated since generic walkers may ignore that key. Do not execute a constituent negative verifier. No actual FLAG no-five/live-fourteen or other analytic negative input is needed by this explicit FLAG-four leaf.
+
+6. Verify all28 actual source normalizations, all12 x-fixing conjugation/transpose maps and all168 ordered physical noncommuting source/FLAG pairs. Preserve full actual input maps, inverse maps and original covectors; directly match full U, R, first kernel and coefficient interfaces. Check all six original family permutations as actual tensor identities. The whole H relation map retains arbitrary third-complement c_h, zero/repeated b or c restrictions and every invisible full lift.
+
+7. Obtain full stable-source/math review and a complete nonwriting preflight before freeze. Primary must reconstruct, JSON-roundtrip and compare the whole payload. Ordinary must preserve historical primary and every frozen byte. A separate arithmetic/basis reconstruction and final restored parent replay precede any accepted physical leaf or broad composition. No intrinsic, whole-J2/H10, global, actual-Lean, admission or extension-field conclusion is implied.

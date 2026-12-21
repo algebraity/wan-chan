@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "scope": "Independent conditional theorem review and finite geometry/control check; Lean pending",
+  "source_hashes": {
+    "proofs/sl3_F_2/minimal_restriction_live18/README.md": "3513ba1bdf81f23b6d3e498c928ffcf3945c9a87436d4f3e492fb84d444777f9",
+    "proofs/sl3_F_2/minimal_restriction_live18/data.json": "315481e6899b5d0ab53a3072b85a0912cca7c93f6bce9de71faf524d802b2f6d",
+    "proofs/sl3_F_2/pencil_capacity18/data.json": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788",
+    "proofs/sl3_F_2/orbit14_two_tight_rank_obstruction/independent_audit.py": "a1df0fdee7e34a1eb6b1284a24abceb825f2e95c3700e76fec3149d176083509"
+  },
+  "directions_checked": 255,
+  "direction_types": {
+    "flag": 21,
+    "other_rank_six": 182,
+    "plane65": 24,
+    "semisimple_rank_four": 28
+  },
+  "tight_triggers_by_type": {
+    "flag": 9,
+    "other_rank_six": 164,
+    "semisimple_rank_four": 6
+  },
+  "tight_triggers_total": 179,
+  "actual19_controls": [
+    {
+      "path": "data/D19_F2.json",
+      "sha256": "9341aeae7d6b3d84d57bec194f2c70d053c7b39224b699c21d8e147d58291fc6",
+      "actual512cells_passed": true,
+      "tight_triggers": 26
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "sha256": "e07003a2eeb7f1f441a073b0f20166c328aecf0fdfa4d7549235672d9f39a620",
+      "actual512cells_passed": true,
+      "tight_triggers": 30
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "sha256": "ee0b99718e0cc6497370a40213093f758219cba1afbe7468a5faa015bb6e632d",
+      "actual512cells_passed": true,
+      "tight_triggers": 34
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "sha256": "0297d01f353bef8313e5602dc9b0dee5165f719d9c9323be06214241440b95fa",
+      "actual512cells_passed": true,
+      "tight_triggers": 34
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "sha256": "baad804b8bd28d4d8747f6db6f9e9e602d711e852e7b208bb45c5c05585e6208",
+      "actual512cells_passed": true,
+      "tight_triggers": 34
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "sha256": "d1070b28cd28b9781cf0f572975cb997632366299399aedf4b80233d82157094",
+      "actual512cells_passed": true,
+      "tight_triggers": 21
+    }
+  ],
+  "longer_control_observations": {
+    "(7, True)": 12,
+    "(6, True)": 41
+  },
+  "no_global_rank_claim": true
+}

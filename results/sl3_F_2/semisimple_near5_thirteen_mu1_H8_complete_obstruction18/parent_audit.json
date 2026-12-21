@@ -1,0 +1,58 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T17:10:05.587487+00:00",
+  "stopped_utc": "2026-10-16T17:12:04.933049+00:00",
+  "elapsed_s": 119.34556456492282,
+  "frozen_pins": {
+    "verify.py": "3c93688a276ec6e0f2eaee6bd2f2c46c49050dbad4d2fbda45260f06c47b4f04",
+    "README.md": "414fd2e2aa2bff96b8a087622db404a9e289e7e14abb0273b7d21d0780a4e95c",
+    "data.json": "c19aa33232c55c7f3ee9a4cafd85c080de034f6d2d272009d1f96f5a50ebb38c",
+    "verification.json": "0ef33f9e5d9825453bdbf4254af8606b14145bcf06bf4fa7b601c50bc89b170b",
+    "independent_audit.py": "e8361b1819c39e8eeccf1258789edda7445f6d70f279e6b37121ee2eff3bf8de",
+    "independent_audit.json": "15b6d79c19defd85cf12b8954011684f89ee13a1aebf4529c270fa0f02db6c36",
+    "INDEPENDENT_REVIEW.md": "80f290ebc72ae14d8135f4a15296914c7de885a883739858840ca9d75bd6e8e4",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_WHOLE_H8_SAME_ORIGINAL_FACTOR_COMPOSITION_PASS",
+      "elapsed_s": 49.81669564102776,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "24e2e5c8abea8ff12eca5879451a3ff5fb0d61b41ee0954706249ba99662faa1"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "INDEPENDENT_COMPLETE_PRECISE_WHOLE_H8_SAME_ORIGINAL_COMPOSITION_PASS",
+      "elapsed_s": 69.40113571402617,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "5ccd42fd38f9cf5cde23389b3b9867f87eaf85f1b11f668130840afdd28f33dc"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Complete precise ordinary binary near-five mu1 H8 original-factor composition, yielding H>=9/G<=4 and fixed-other C(x)>=10 from nonzero P. No selected-own or both-opposite/MAX10/general/global assertion.",
+  "finite_census": {
+    "original_rank_pairs": 40,
+    "actual_AH_S5_domains": 2667,
+    "literal_AH_leaf_coefficients": 170688,
+    "separate_full_CG_kernel_R3_domains": 2667,
+    "literal_middle_capacity_coefficients": 256032,
+    "positive_middle_three_minors": 2667,
+    "late_full_CG_controls": 64812,
+    "original_P_H8_G5_role_maps": 39897,
+    "frontier_controls": 70
+  },
+  "review_contribution_disclosure": "Agent2 authored primary/master proof. Root reviewed the complete mathematical and source interfaces and authored the prior H8 leaf. Agent4 separately implemented composition, actual geometry and original-slot joins, with related constituent contributions disclosed. Actual Lean and admission remain pending.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "complete_scoped_H8_excluded": true,
+  "whole_H8_excluded": true,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

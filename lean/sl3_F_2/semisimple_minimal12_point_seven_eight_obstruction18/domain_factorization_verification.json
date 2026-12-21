@@ -1,0 +1,47 @@
+{
+  "status": "GENERIC_FULL_COORDINATE_ZERO_EVALUATION_DOMAIN_FACTORIZATION_LEAN_PASS",
+  "started_utc": "2026-10-16T17:12:59.734813+00:00",
+  "stopped_utc": "2026-10-16T17:13:01.954266+00:00",
+  "elapsed_seconds": 2.2194598810747266,
+  "fresh_sources_compiled": 1,
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/FullDomainFactorization.lean": "5350aa67f2dd0ae0692c48ccb825224afb79ebbb99fc8d341d79cc1d8830a833"
+  },
+  "reproducer_source_hashes": {
+    "code/sl3_F_2/verify_sem12_full_domain_factorization_lean.py": "0356e20bdd61d16b58e436de3c67dab80e5ea67f1c3c43296dfd21269dd21b16",
+    "code/sl3_F_2/verify_cartan_graph_lean.py": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c"
+  },
+  "compiler_and_mathlib_manifest_hashes": {
+    "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "/tmp/sl3rank-mathlib-4.34.1/lake-manifest.json": "8f67b2cf24143ac091cdb425e886c2164b2fc2d6fbccd6db9454b697f9541a67"
+  },
+  "rebuilt_objects_and_logs": {
+    "lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/FullDomainFactorization.lean": {
+      "olean_path": ".work/agent3/sem12_full_domain_factorization_fresh/lib/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/FullDomainFactorization.olean",
+      "olean_sha256": "6c06ba06d6d52ead66b67f2a333e51627ffbcdf616ba685546c141e157d790f7",
+      "log_path": ".work/agent3/sem12_full_domain_factorization_fresh/FullDomainFactorization.log",
+      "log_sha256": "6b4880aea5825e9cc028e6b41c466045cee758eb4f8a7f2643e871cd3947713b"
+    }
+  },
+  "exact_public_axiom_gates": {
+    "Sl3Rank.Sem12FullDomainFactorization.expansion_of_zero_evaluations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sl3Rank.Sem12FullDomainFactorization.mem_column_span_of_zero_evaluations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "new_native_premises": 0,
+  "arbitrary_field": true,
+  "full_original_vector_retained": true,
+  "literal_actual_domain_factorization_calibration_pending": true,
+  "whole_point7_8_proved": false,
+  "production_changed": false,
+  "solver_calls": 0,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": false
+}

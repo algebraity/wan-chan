@@ -1,0 +1,11 @@
+# Verified narrow Upper8 guard admitted to both live searches
+
+The [fresh root model and full-byte review](ROOT_REPLAY.md), [separate source and model review](../../../proofs/sl3_F_2/sem12_upper8_live12_fresh_capacity18/INDEPENDENT_MODEL_LEAN_REVIEW.md), and [admission-code review](../../../proofs/sl3_F_2/sem12_upper8_live12_fresh_capacity18/INDEPENDENT_ADMISSION_CODE_REVIEW.md) passed before production admission. The full original-factor semantic scope is recorded in [MODEL_LEAN_SEMANTICS.md](MODEL_LEAN_SEMANTICS.md).
+
+The [admission receipt](admission.json) records the single atomic append at2026-10-16T16:01:15.898793Z after228.431551 seconds of readiness and reauthentication. The84 guards add46,926 variables and112,188 clauses. The whole epoch21 formula has1,282,879 variables and3,513,931 clauses, with exact DIMACS SHA256 `a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03`. The packet exists only in a sealed anonymous RAM descriptor; no clause or proof history was written to disk.
+
+The separate [operational confirmation](admission_confirmation.json) checks the exact accepted event in each search, directly hashes each authenticated full RAM formula, verifies the checker reader fetched the complete formula, observes resumed epoch21 solver statistics, and confirms all six original controller/solver/checker PID and start-time identities. Both seeds21 and22 remain running. The new sealed packet holder and all older holders remain retained; no process was restarted or release marker touched. Proof descriptors were inspected only through metadata; no proof bytes were opened or read.
+
+The earlier admission receipt retains its historical pending-confirmation field; the later confirmation closes that operational gate without rewriting history. An earlier holder attempt correctly rejected an edited review document before any holder or manifest change; the exact reviewed bytes were restored and later link updates preserved separately. No mathematical source or accepted proof receipt was changed to bypass the check.
+
+This is admission of the narrow same-mode live-twelve/own-upper-eight theorem, not completion of SEM12 or a tensor-rank lower-nineteen proof. Neither search has supplied a decomposition or a complete refutation. The ordinary global rank interval remains18–19.

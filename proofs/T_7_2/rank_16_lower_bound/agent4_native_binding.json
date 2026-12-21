@@ -1,0 +1,78 @@
+{
+  "status": "INDEPENDENT_T7_LOWER_SIXTEEN_MATHEMATICAL_AND_NATIVE_CERTIFICATE_REVIEW_PASSED",
+  "field": 2,
+  "tensor_dimensions": [
+    7,
+    7,
+    7
+  ],
+  "proposed_ordinary_support_lower_bound": 16,
+  "analytic_universal_support_argument_has_no_identified_gap": true,
+  "independent_native_checks": {
+    "status": "INDEPENDENT_ACTUAL_T7_SUPPORT_CERTIFICATE_CHECKS_PASSED",
+    "nodes": 200,
+    "actual_invertible_isotopies": 441,
+    "child_kernel_transports": 2941,
+    "methods": {
+      "point_average": 20,
+      "hyperplane_average": 167,
+      "square_zero_pencil": 10,
+      "injectivity": 3
+    },
+    "dimensions": {
+      "2": 30,
+      "3": 66,
+      "4": 66,
+      "5": 30,
+      "6": 7,
+      "7": 1
+    },
+    "both_matrix_inverse_orders_scalar_entries": 129654,
+    "actual_isotopy_tensor_scalar_entries": 151263,
+    "actual_leaf_contraction_rank_checks": 100,
+    "square_zero_reduced_slice_scalar_entries": 1083,
+    "pencil_interface_active_pair_cases": 40,
+    "complete_actual_covector_support_transport_cases": 376448,
+    "complete_coordinate_hyperplane_double_count_cases": 3096,
+    "root_child_bound_distribution": {
+      "13": 1,
+      "14": 6,
+      "15": 120
+    },
+    "root_weighted_sum": 1897,
+    "universal_mathematical_induction_separately_required": true,
+    "closed_lean_rank_endpoint_checked_by_this_program": false,
+    "ordinary_rank_lower_bound_or_search_restriction_claimed": false,
+    "artifact_sha256": {
+      "certificate.json": "33399dadc722527f849035a63260bec8576414089e7127905fdf3813a582a19c",
+      "proof.md": "f1486e14e421e09890075eea4e275e93311607c946ccd7e3da3ffc0e127ae90a",
+      "certificate_semantics.md": "88a12aece4abb93ef483bebb5bdb2e9916f6261647d034f90224a14ae627d2fb",
+      "verify_independent.py": "65bcc0250ea1e5231fcef43c04476c4bf142494c7580fa5a48a423ee605aa497"
+    }
+  },
+  "independent_input_factors_arbitrary_outputs_zero_and_repeated_terms_permitted": true,
+  "every_node_must_be_universal_over_all_exact_ordinary_formulas": true,
+  "point_average_square_zero_average_and_injectivity_rules_semantically_reviewed": true,
+  "generic_pencil_interface_I_I_plus_N_matched_by_plane_basis_a_a_plus_b": true,
+  "ordinary_isotopies_use_actual_unwrapped_truncated_coefficients": true,
+  "strict_earlier_child_dependencies_and_full_required_kernel_labels_checked": true,
+  "source_generator_or_original_verifier_imported_by_independent_check": false,
+  "outside_rank_bound_or_orbit_census_used": false,
+  "closed_lean_universal_rank_endpoint_authenticated": false,
+  "private_generated_lean_exports_or_pending_modules_certified": false,
+  "rank_result_or_search_restriction_claimed": false,
+  "scope": "Independent analytic and actual finite-certificate review only. A completed accepted universal Lean induction and genuine ordinary quotient endpoint require their separate binding.",
+  "artifact_sha256": {
+    "proofs/T_7_2/rank_16_lower_bound/certificate.json": "33399dadc722527f849035a63260bec8576414089e7127905fdf3813a582a19c",
+    "proofs/T_7_2/rank_16_lower_bound/proof.md": "f1486e14e421e09890075eea4e275e93311607c946ccd7e3da3ffc0e127ae90a",
+    "proofs/T_7_2/rank_16_lower_bound/certificate_semantics.md": "88a12aece4abb93ef483bebb5bdb2e9916f6261647d034f90224a14ae627d2fb",
+    "proofs/T_7_2/rank_16_lower_bound/verify_independent.py": "65bcc0250ea1e5231fcef43c04476c4bf142494c7580fa5a48a423ee605aa497",
+    "proofs/T_7_2/rank_16_lower_bound/verify.py": "4230c0c886b470040c343ea6e8cb9ec98189d6e1581201c94ccd9879fbe0f203",
+    "proofs/T_7_2/rank_16_lower_bound/native_verification.json": "00910815a6a03d4e6d397b508cf823ab6542c45232070312b3530278964c946d",
+    "proofs/T_7_2/rank_16_lower_bound/agent4_native_review.md": "03c18e279d39f86ed6d358b44c3fe46f9e39dedf0ff89739fb79ab4628124283",
+    "lean/T_6_2/square_zero_pencil_bound/Pencil.lean": "bec1a68dc5dab137c13920bed1f4feef8f4047e322dfe9356df90974d9019c0e",
+    "lean/T_7_2/contraction_support/Contraction.lean": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+    "proofs/T_7_2/contraction_support/proof.md": "a6911408c2b86682a34105a57467f738686529874402ae19b7020e7c16a2adae",
+    "proofs/T_7_2/encoding_semantics/agent4_baseline_binding.json": "7a8e8968c0af1551e5883f30bac574143e39ca2bb14c3c2db757241451780a44"
+  }
+}

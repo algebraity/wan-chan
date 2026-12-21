@@ -1,0 +1,45 @@
+{
+  "rank": 18,
+  "start_var": 231829,
+  "variables": 378013,
+  "status": "PREPARED_NOT_ADMITTED",
+  "counts": {
+    "pencil_prefix": 539946,
+    "rank6_cluster_clauses": 1128,
+    "rank4_clauses": 147,
+    "mixed_clauses": 588,
+    "plane_live_gates_and_counters": 8352,
+    "plane_live_new_variables": 4176,
+    "total_new_variables": 146184,
+    "total_new_clauses": 550257,
+    "rank4_clause_type": "binary threshold5 pairs",
+    "plane_clause_type": "positive threshold13 live and threshold8 point units",
+    "plane_live_unit_clauses": 24,
+    "plane_point_unit_clauses": 72
+  },
+  "source_sha256": {
+    "code/sl3_F_2/shared_capacity18_floor13.py": "a70282ac1ecbe71f7c9424bb9ac57fd0329e82cdf46af149b61dcfbb8cea0f78",
+    "code/sl3_F_2/shared_capacity18_stronger.py": "6b58306cd4469ad571e95d483d4dbebf1505734b6c5c76f5c7ba276f0c21bf41",
+    "code/sl3_F_2/shared_capacity18.py": "bb65c02b12865d9b3ade8e4f26088c288d1070d7d2747b4afae815541734fbd8",
+    "code/sl3_F_2/pencil_capacity18.py": "8ea7fcc381b47eb76d9c3c4349ec14828fd611b722d6f31707849d1a46896806",
+    "proofs/sl3_F_2/pencil_capacity18/data.json": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788",
+    "proofs/sl3_F_2/centralizer_tight_clusters18/clusters.json": "9743321e4e7f42f3a2f8863328b5a4a4f9639bf365105c0ccde0e10c6c0c954d",
+    "proofs/sl3_F_2/cross_mode_rank4_18/directions.json": "0dfb9b3a2f38f6c068f5e1dc45cbb5d34456d2933720e394a4cd60a5d9c36b8c",
+    "proofs/sl3_F_2/mixed_centralizer_tight18/data.json": "a9505142f5548ae58e9cd7dd448f9c29c554a120294e4f5a417d7744a1ba750d",
+    "proofs/sl3_F_2/plane65_capacity13_18/data.json": "5ca210b5ef7faf38ad4e4ea8c5382ac687fa756ca0e5c4219fae14523a8642a5",
+    "proofs/sl3_F_2/plane65_capacity13_18/README.md": "0dc58533c1641ab04a5b69cfa8e92614eebc9dd647d71b56906c720f307af71e"
+  },
+  "packet_sha256": "22b59aafd41f51ea9d9325f5c8717e821aa728554723681ec9b2d428803280e7",
+  "D19_control": {
+    "status": "SAT_CNF_VERIFIED",
+    "started_utc": "2026-10-13T21:11:14.222798+00:00",
+    "stopped_utc": "2026-10-13T21:11:15.417550+00:00",
+    "elapsed_s": 1.162,
+    "variables": 156639,
+    "clauses": 574560,
+    "cnf_sha256": "fac7a26ece28dd56fc16457a48215da71e4aa9b8968d476732c9fe588189b07d",
+    "interpretation": "Known19 coordinates check emission; new theorem is for at most18",
+    "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+    "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b"
+  }
+}

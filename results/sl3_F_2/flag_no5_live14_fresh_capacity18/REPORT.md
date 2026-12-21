@@ -1,0 +1,11 @@
+# Raw-only FLAG no-five/live-fourteen bridge: primary verification
+
+The exact model theorem and complete Lean/Python formula comparison passed from 2026-10-16T05:13:49.441830+00:00 to 2026-10-16T05:15:32.366805+00:00 (102.924984 seconds). Four new modules were freshly compiled in an isolated library. The unconditional wrapper used exactly the inherited 127 qualified axioms, with no new native premise.
+
+All new point and live circuits read only the raw original 432 factor bits and fresh suffix variables. The suffix adds 35,919 variables and 84,708 clauses; the full formula has 1,179,031 variables and 3,271,075 clauses. Its exact Lean/Python DIMACS digest is `7e16afb06561e57ea5ff1e2cab4c08dbd94f961148a02af610605f21d33d871c`. The original eighteen-packet prefix remains unchanged. The suffix is compatible with the existing persistent solver's raw-and-fresh allocation rule, so root may append it without replacing learned state after the remaining review gates.
+
+Independent Python emitter review passes, including independently derived addresses for all 63 point/live counters, all 9,954 local counter truth cases, 84 targeted boundary controls, 19 intended extensions and the separate genuine D19 calibration. D19 uses a separate nineteen-slot allocation, rechecks every actual tensor coefficient, and records two false no-five guards without applying an eighteen-term theorem to it.
+
+[The primary receipt](primary_verification.json) records 9810 transitive source pins, 8 input pins, original RAM object hashes, exact allocation and complete formula digest. [The proof](../../../proofs/sl3_F_2/flag_no5_live14_fresh_capacity18/README.md) and [Lean semantics](../../../lean/sl3_F_2/flag_no5_live14_fresh_capacity18/README.md) retain all original factors, zeros, repetitions and full lifts. The exact reproducer is [verify_flag_no5_live14_fresh_capacity18_lean_ram.py](../../../code/sl3_F_2/verify_flag_no5_live14_fresh_capacity18_lean_ram.py).
+
+Every new CNF byte existed only in a new owned tmpfs directory removed after comparison. No existing RAM proof holder, admitted source, production manifest or solver state changed. Root byte replay, fresh actual case1 and5 replays and complete no-five composition using their rebuilt libraries remain separate gates. The global ordinary tensor-rank interval remains18–19.

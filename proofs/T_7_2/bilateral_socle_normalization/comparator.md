@@ -1,0 +1,11 @@
+# Exact six-bit residual comparator
+
+Residual first masks have their seventh bit zero, so their unsigned order is exactly the order of the six low bits. For two such words x,y, define d_i=x_i XOR y_i for i=5,...,1. Define p3=(NOT d5) AND (NOT d4), p2=p3 AND (NOT d3), p1=p2 AND (NOT d2), and p0=p1 AND (NOT d1). Every d and p is fully fixed by one exact gate.
+
+The six conditional clauses are (NOT x5 OR y5), (d5 OR NOT x4 OR y4), and (NOT p_j OR NOT x_j OR y_j) for j=3,2,1,0. For each bit j the corresponding condition is true precisely when all higher bits agree. If x=y, all six clauses hold. If x differs from y, let j be the greatest differing bit. Higher bits agree, so the clause at j requires x_j=0,y_j=1; lower clauses have false equality-prefix antecedents. Thus the clauses hold exactly when x≤y in unsigned order. Conversely that inequality permits the canonical d/p values, and those values satisfy every gate and conditional clause. The nine auxiliary bits are unique.
+
+There are five four-clause XOR gates, four three-clause AND gates and six conditional clauses: 38 clauses. The actual chronological auxiliary order is d5,d4,p3,d3,p2,d2,p1,d1,p0. This is a Boolean comparison result on Fin64; it assumes no multiplication tensor. Applied to the jointly sorted residual triples, it gives fourteen independent comparator extensions for the fifteen residual positions. Both fixed socle positions remain excluded, and neither second input factors nor outputs are sorted independently.
+
+## Fixed bits and residual nonzero clauses
+
+A seven-bit word is uniquely determined by its seven bit values. Thus fixing the bits at positions zero and one to the six prescribed masks is exactly the six mask equalities in the normalized shape. For a residual input word, the negative unit at bit six asserts that its value is below64. The positive disjunction of its six low bits asserts that its value is nonzero. Together these conditions are exactly the interval1,...,63. There are42 fixed-prefix units,30 residual top-zero units and30 six-literal nonzero clauses, with no condition that any residual output is nonzero. The fourteen comparators add532 clauses and126 auxiliaries, for634 clauses total. The unchanged seventeen-term baseline is rebuilt on the same final primary assignment.

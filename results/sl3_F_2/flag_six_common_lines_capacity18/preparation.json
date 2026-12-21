@@ -1,0 +1,72 @@
+{
+  "rank": 18,
+  "start_var": 1051528,
+  "variables": 1085998,
+  "counts": {
+    "flag_inputs": 21,
+    "selected_mode_triggers": 63,
+    "free_line_bits": 504,
+    "free_marker_bits": 2268,
+    "preliminary_circuit_clauses": 56106,
+    "circuit_clauses": 77148,
+    "guard_clauses": 27531,
+    "new_variables": 34470,
+    "appended_clauses": 104679,
+    "line_nonzero_guards": 126,
+    "guarded_projection_clauses": 27216,
+    "support_at_least_two_guards": 126,
+    "even_intersection_guards": 63
+  },
+  "status": "PREPARED_NOT_ADMITTED",
+  "actual_Lean_bridge_pending": true,
+  "source_sha256": {
+    "code/sl3_F_2/flag_six_common_lines_capacity18.py": "0eb0800a723adb581bd2d5de234ee551ab02fb66a86de143ba1e6ba0ebc53c7d",
+    "code/sl3_F_2/pencil_capacity18.py": "8ea7fcc381b47eb76d9c3c4349ec14828fd611b722d6f31707849d1a46896806",
+    "code/sat/check_centralizer.py": "c87be223795d3141136a27b055bd24dc63af1922ea2851770a4c92d86124c49d",
+    "proofs/sl3_F_2/flag_slack_lines18/data.json": "7a84c28af4a3175eedd43e7726a033eb34b8b25355233931f0f612aebb9a6a29"
+  },
+  "packet_sha256": "89193e090ee613b226e1b964a942b436016c27128d7a1c2c9ecd0e03e59b59a4",
+  "synthetic_controls": [
+    {
+      "point1_weights": [
+        6,
+        6,
+        6
+      ],
+      "variables": 34902,
+      "clauses": 104679,
+      "status": "SYNTHETIC_INTENDED_EXTENSION_ALL_CLAUSES_PASS",
+      "selected_weight_six_events": 3,
+      "all_raw_and_auxiliary_variables_assigned": true,
+      "actual_bracket_witness_claim": false
+    },
+    {
+      "point1_weights": [
+        6,
+        7,
+        8
+      ],
+      "variables": 34902,
+      "clauses": 104679,
+      "status": "SYNTHETIC_INTENDED_EXTENSION_ALL_CLAUSES_PASS",
+      "selected_weight_six_events": 1,
+      "all_raw_and_auxiliary_variables_assigned": true,
+      "actual_bracket_witness_claim": false
+    },
+    {
+      "point1_weights": [
+        5,
+        7,
+        8
+      ],
+      "variables": 34902,
+      "clauses": 104679,
+      "status": "SYNTHETIC_INTENDED_EXTENSION_ALL_CLAUSES_PASS",
+      "selected_weight_six_events": 0,
+      "all_raw_and_auxiliary_variables_assigned": true,
+      "actual_bracket_witness_claim": false
+    }
+  ],
+  "production_admitted": false,
+  "global_rank_claim": null
+}

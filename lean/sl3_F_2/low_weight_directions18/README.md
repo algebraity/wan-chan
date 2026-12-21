@@ -1,0 +1,7 @@
+# Generic short-direction and moment refinements
+
+`Main.lean` proves four, twelve and sixteen nonzero input directions of weight at most six for an eighteen-column binary family of minimum weight four, five and six, respectively. All columns are assumed nonzero; distinctness is not assumed. In the minimum-six case, a weight-six input exists. `Certificates.lean` converts the matching rational polynomial bounds into exact integer Farkas certificates and checks them in the Lean kernel. The semantic proof uses the existing full-domain MacWilliams identities, zero first moment and nonnegative higher moments.
+
+`Refinements.lean` proves at least36 short directions for an even minimum-six family, and at least27 for a minimum-six family containing one repeated pair. For the even case, every odd histogram bin vanishes. For a repeated pair, its two-slot subset is a zero-sum pair, so the exact second MacWilliams moment is at least256. `RefinementCertificates.lean` checks the two small integer systems; their semantic premises are fully composed.
+
+Every theorem depends only on the three standard axioms; there are no new native premises or `sorry`. The recorded source hashes are in `verification.json`. The actual lower18/nonzero-factor bridge and the triangle-free upper24 counting theorem are separate remaining composition steps. This directory does not claim a new production cut or change to the18–19 interval.

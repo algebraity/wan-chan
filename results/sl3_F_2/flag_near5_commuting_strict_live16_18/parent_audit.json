@@ -1,0 +1,76 @@
+{
+  "status": "ACTUAL_FLAG_CONTINUATION_FRESH_SOURCE_EXACT4_PARENT_PASS",
+  "started_utc": "2026-10-15T14:14:29.071700+00:00",
+  "stopped_utc": "2026-10-15T14:14:48.535679+00:00",
+  "elapsed_s": 19.463978567160666,
+  "fresh_source_replay": {
+    "status": "FRESH_SOURCE_ACTUAL_FLAG_STRICT_AND_LIVE16_REPLAY_PASS",
+    "started_utc": "2026-10-15T14:14:29.071700+00:00",
+    "stopped_utc": "2026-10-15T14:14:48.535679+00:00",
+    "elapsed_seconds": 19.463978567160666,
+    "new_sources_compiled": 6,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 7,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "records": [
+      {
+        "source": "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Scalar.lean",
+        "elapsed_seconds": 2.937748420983553,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Code.lean",
+        "elapsed_seconds": 3.0373282281216234,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Strict.lean",
+        "elapsed_seconds": 2.8736914838664234,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Paired.lean",
+        "elapsed_seconds": 2.9722079320345074,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Transport.lean",
+        "elapsed_seconds": 2.67461273400113,
+        "returncode": 0
+      },
+      {
+        "source": "lean/sl3_F_2/flag_near5_commuting_strict_live16_18/Main.lean",
+        "elapsed_seconds": 2.480281877797097,
+        "returncode": 0
+      },
+      {
+        "source": ".work/root_flag_strict_live16_replay/PublicAlias.lean",
+        "elapsed_seconds": 2.4875463189091533,
+        "returncode": 0
+      }
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "formal_verification_sha256": "ef31379d91df4590278deac2ef372e9f169215b77aee3d51793e7783ce6fb502",
+  "reproducer": "code/sl3_F_2/verify_flag_strict_live16_lean.py",
+  "reproducer_sha256": "e3012e39a2ff9b6152ed0d9a84e000875c1ba4ce78d2727f4aecd3673487b2bd",
+  "reproduction_command": "taskset -c 12 python3 -B code/sl3_F_2/verify_flag_strict_live16_lean.py --output .work/root_flag_strict_live16_replay",
+  "explicit_actual_public_alias_sha256": "61b01ef8442572fe81e1c3bd60be82d37b7ee2d265f4aca1eec95ea11aef4ba3",
+  "public_alias_log_sha256": "78cf1df28e0ca7c989452a95c68fe325b0b93b60c7dd87c2c5e17e975bf7054f",
+  "new_native_premises": 0,
+  "zero_and_repeated_original_factors_allowed": true,
+  "formal_final_noFLAG5_still_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

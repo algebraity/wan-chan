@@ -1,0 +1,80 @@
+{
+  "status": "ZERO_MU_H10_FULL_DOMAINS_AND_FLAG_KERNEL_PRIMARY_PEER_ROOT_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T17:37:11.857977+00:00",
+  "stopped_utc": "2026-10-15T17:37:27.613753+00:00",
+  "elapsed_s": 15.755780280102044,
+  "full_arguments_read_and_reviewed": true,
+  "pins": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_domains18/data.json": "774bcabf338b5f0e2815a028d963307139c7942bd79ab24ca5c7918f67a37d57",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_domains18/verify.py": "813e2b25194f07511ec2d6addb67029a4d807b60401c78414a70af1cfdd986a7",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_FLAG_kernel18/data.json": "c6ea7b475c2b4f200446d1c47ae79cbd9666c755544c6e80b95bc96f39ab0d89",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_FLAG_kernel18/verify.py": "4cdd61956b05414d488401336a18716a7ab3b031997f2a23a2b243383406b3ac",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_domains18/analytic_independent_audit.py": "4df0083788a54ff6ada07cbdd03977504e2737a2d9491b275ebefd0fc9e2c7e4"
+  },
+  "runs": [
+    {
+      "script": "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_domains18/verify.py",
+      "result": {
+        "status": "SEM13_ZERO_MU_H10_FULL31_DOMAINS_AND_FIXED_FIVE_SUPPORT_COVER_PASS",
+        "data_sha256": "774bcabf338b5f0e2815a028d963307139c7942bd79ab24ca5c7918f67a37d57",
+        "source_sha256": "813e2b25194f07511ec2d6addb67029a4d807b60401c78414a70af1cfdd986a7",
+        "actual_SEM_inputs": 28,
+        "active_kernel_planes": 196,
+        "full_domain_cases": 6076,
+        "rejected": 2212,
+        "retained_open": 3864,
+        "whole_zero_mu_h10_excluded": false,
+        "solver_calls": 0,
+        "formal_pending": true,
+        "seconds": 6.128860635915771
+      }
+    },
+    {
+      "script": "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_FLAG_kernel18/verify.py",
+      "result": {
+        "status": "SEM13_ZERO_MU_H10_FLAG_KERNEL_OUTSIDE_LINE_BIT1_PASS",
+        "data_sha256": "c6ea7b475c2b4f200446d1c47ae79cbd9666c755544c6e80b95bc96f39ab0d89",
+        "source_sha256": "4cdd61956b05414d488401336a18716a7ab3b031997f2a23a2b243383406b3ac",
+        "actual_FLAG_kernel_planes": 84,
+        "generic_outside_kernel_maps_including_units": 31,
+        "kernel_marker_truthcases": 992,
+        "forced_outside_common_c_at_FLAG": 1,
+        "whole_h10_excluded": false,
+        "solver_calls": 0,
+        "formal_pending": true,
+        "seconds": 0.39928689994849265
+      }
+    },
+    {
+      "script": "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_point10_domains18/analytic_independent_audit.py",
+      "result": {
+        "status": "INDEPENDENT_H10_FULL31_DOMAINS_AND_FLAG_KERNEL_REFINEMENT_PASS",
+        "data_sha256": "774bcabf338b5f0e2815a028d963307139c7942bd79ab24ca5c7918f67a37d57",
+        "primary_source_sha256": "813e2b25194f07511ec2d6addb67029a4d807b60401c78414a70af1cfdd986a7",
+        "FLAG_data_sha256": "c6ea7b475c2b4f200446d1c47ae79cbd9666c755544c6e80b95bc96f39ab0d89",
+        "FLAG_primary_source_sha256": "4cdd61956b05414d488401336a18716a7ab3b031997f2a23a2b243383406b3ac",
+        "audit_source_sha256": "4df0083788a54ff6ada07cbdd03977504e2737a2d9491b275ebefd0fc9e2c7e4",
+        "full_domain_cases": 6076,
+        "restricted_matrices_and_positive_minors": 18228,
+        "rejected_domains": 2212,
+        "retained_open_domains": 3864,
+        "literal_FLAG_kernel_pairs": 84,
+        "full_kernel_marker_cases": 992,
+        "full_rank2_CG_spans_retained_by_extension_cover": true,
+        "primary_receipts_unchanged": true,
+        "seconds": 8.988004188984632
+      }
+    }
+  ],
+  "frozen_receipts_preserved": true,
+  "full_domains": 6076,
+  "rejected_domains": 2212,
+  "retained_open_domains": 3864,
+  "FLAG_kernel_bit_one": true,
+  "whole_h10_branch_excluded": false,
+  "solver_calls": 0,
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "ac6ce2fecad884c3ce358931b6557f47953c1f643cea5f71d4a8ce7d1b74cf0b"
+}

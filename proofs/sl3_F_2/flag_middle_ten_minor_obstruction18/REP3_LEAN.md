@@ -1,0 +1,5 @@
+The complete actual rep3 case is kernel compiled at `lean/sl3_F_2/flag_middle_ten_minor_obstruction18/Main.lean`. The public theorem takes only `CompletionAt3` and derives actual full-domain membership, one ordinary-factor source coefficient vector, all196 original equations, and the zero ordinary minors used by all33 necessary original-variable consequences. Their final equation is0=1.
+
+The matching Lean `REP3.md` explains the exact semantic bridge, the492 selected minors, explicit F2 normalization, and the absence of an RREF completeness or surjectivity premise. The frozen `rep3_verification.json` and isolated38-source/254-pin/36-export reproducer `code/sl3_F_2/verify_flag_rep3_actual_lean.py` expose exactly the standard three axioms and no native extension. The primary compile receipt explicitly distinguishes its repository-cache build from a fresh independent isolated replay.
+
+Rep27 and the seven other still-open representative cases are not closed by this theorem. Full no-FLAG-five, production, and the ordinary tensor-rank interval remain unchanged.

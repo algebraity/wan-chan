@@ -1,0 +1,61 @@
+{
+  "status": "REP14_ALL64_COEFFICIENT_PRODUCT_LEAVES_LEAN_VERIFIED",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_exclusion18/AffineRecovery.lean": "11aa8e02439c6e0b455614a737c33b5da7e5cd8e60e61972105f9e66b16621a1",
+    "lean/sl3_F_2/flag_near5_exclusion18/AffineTerms.lean": "d5e2d98e1f91ddae09ee66d0383b76a3b2ec52ffd784dc868116b0e04fbbb43f",
+    "lean/sl3_F_2/flag_near5_exclusion18/BooleanPolynomials.lean": "e57888bcc5c98fc8c9f78de4c596a43f7f2eb31aded5aeb353d0248df7ec0d8a",
+    "lean/sl3_F_2/flag_near5_exclusion18/CertificateRounds.lean": "a9e61d80c68ce3f77d2cea444c55d2beef60db3616146b45e63e9f6341daac5b",
+    "lean/sl3_F_2/flag_near5_exclusion18/CoefficientLeaf.lean": "92cc5a1197bae1762ccbfc0c9f7fb29f3a39e513530b2efeecd606084be3ba51",
+    "lean/sl3_F_2/flag_near5_exclusion18/MatrixMinors.lean": "07e8473890935fe4889aef5a60dcc503329666b18c932c66005635515e9f8601",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/Leaf14_0_0.lean": "22501e1327bcf8c1fb152dc36a754df4e24207828d3b5d2c0ae7411d5f5ea6df",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ProductCheck00.lean": "1882e986302bb3e13810a03d6bb5e9c4cd2edec032aa2436d3b34d55154325a3",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ProductCheck01.lean": "a76c52c30cb390f063a1a9d61eb0200803de4fb1bda28f913afc98a3a3557c0e",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ProductCheck02.lean": "24c66861311011297087fd68aa54243a948ee05a30044ca410f5d2d269cde0a5",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ProductCheck03.lean": "599b4a95249f7f5cd933f6bd6e3aba226ebf4baeb1b38f18689a24d881c5d78d",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ProductCheck04.lean": "1b3f813b1bafd1f6d3b669946c919d1623c237581fb0e716bb3f7c22fab00287",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ProductCheck05.lean": "f8751943ce747e7f97893c1955cf228cb07b6ab7141e619728d14026ab7206e2",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ProductCheck06.lean": "713016b7ffd228ab16f1fffc514be1e0b4ba3a3b87759805db5cc8763f64f8e7",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ProductCheck07.lean": "14a53bd30092cd958533a1c717d181bd7fada1fe0c9c0ce434067c171529a677",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/ProductData.lean": "7763b9defe4f0ae6056573b6ac2b819b2c610c93f809ede2dcedf74280e1c1c0",
+    "lean/sl3_F_2/flag_middle_ten_static_ram_replacements18/Products.lean": "be9e59c90a5265e0135601731c187a6d248e3e64d9702747905f4f0e849972b6"
+  },
+  "qualified_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_native_premises": 0,
+  "theorem": "Sl3Rank.BinaryMinor.Rep14Products.all_coefficient_leaves_impossible",
+  "scope": "All64 frozen representative14 product leaves: their original196 binary coefficient equations contradict a necessary ordinary rank-one slot minor. Each actual source solution supplies its own free coordinates. Actual full-decomposition-to-domain/coefficient instantiation,192 separate linear separators,complete line/case cover and global noFLAG5 composition remain pending.",
+  "source_data_sha256": "668ef6a86dcc755cf425c54b6b0fc5e6fe2b37335ed2a4316ea952b4ec08ace9",
+  "mapping_sha256": "1e74a9385082f9ca21b0224d9c221d480ab91b0c91fea0ecd94acaf41e13b982",
+  "generator": "code/sl3_F_2/generate_flag_rep14_product_leaves.py",
+  "generator_sha256": "710eae15dfce703eed830ee9330625ac96c54f564359f2ad0780e15a32e74cce",
+  "reproducer": "code/sl3_F_2/verify_flag_rep14_product_leaves_lean.py",
+  "fresh_compile_receipt": ".work/agent3/rep14_product_fresh_source_replay/replay.json",
+  "production_changed": false,
+  "full_actual_rep14_exclusion_complete": false,
+  "full_actual_no_FLAG_five_complete": false,
+  "global_tensor_rank_claim": null,
+  "verified_utc": "2026-10-15T15:13:15.587208+00:00",
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_ALL64_REP14_COEFFICIENT_PRODUCT_LEAVES_REPLAY_PASS",
+    "started_utc": "2026-10-15T15:11:30.761403+00:00",
+    "stopped_utc": "2026-10-15T15:13:15.587208+00:00",
+    "elapsed_seconds": 104.82581320102327,
+    "sources_compiled": 17,
+    "source_hashes_checked": 17,
+    "regenerated_export_files": 11,
+    "qualified_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "new_native_premises": 0,
+    "actual_domain_coefficient_instantiation_pending": true,
+    "complete_no_FLAG_five_pending": true,
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "2d077706c1ed80b7a46b53cc4e7c6f13e49c2a521a207563dd32d4147e2ee8ba"
+}

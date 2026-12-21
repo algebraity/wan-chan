@@ -1,0 +1,55 @@
+{
+  "status": "RETROSPECTIVE_OUTER_TOOL_INVOCATION_RECORD_NOT_A_PRELAUNCH_SCRIPT",
+  "recorded_utc": "2026-10-16T17:37:43.715053+00:00",
+  "unified_exec_session": 16043,
+  "working_directory": "/hdd/math/sl3_tensor_rank",
+  "exact_exec_command_argv": [
+    "flock",
+    ".work/agent3/sem12_twelve_gib_stage_serial.lock",
+    "python",
+    "-B",
+    "code/sl3_F_2/verify_sem12_one_actual_family_remaining_lean.py",
+    "--two-sha",
+    "b911e39fdea83cc966173e7463faecd2f1203db6e643a1e2dfe44c66cfdc2daa",
+    "--augmented-sha",
+    "a207d05089c606d434842395863ff0da727480063597a386f0ad9e596d55e167",
+    "--output",
+    ".work/agent3/sem12_one_family_remaining_unchanged_retry12gb",
+    "--result",
+    "lean/sl3_F_2/semisimple_minimal12_point6_actual_family_key_adapters18/one_remaining_verification.json",
+    "--cpu",
+    "48",
+    "--memory-mb",
+    "12000"
+  ],
+  "record_origin": "The preserved conversation tool invocation and later read-only process observations; this JSON was written after the successful run.",
+  "verifier_source_acquires_12gb_reservation_lock": false,
+  "outer_flock_invocation_acquires_12gb_reservation_lock": true,
+  "process_observations_recorded_in_tool_output": [
+    {
+      "pid": 559542,
+      "start_ticks": 196376279,
+      "role": "flock parent",
+      "observed_state": "S",
+      "observed_wchan": "do_wait"
+    },
+    {
+      "pid": 559544,
+      "start_ticks": 196376282,
+      "role": "verifier child",
+      "observed_state": "R"
+    }
+  ],
+  "separate_frozen_while_running_snapshot": {
+    "path": "results/sl3_F_2/semisimple_minimal12_exclusion18/METADATA_PARTIAL_FORMAL_SNAPSHOT_20261016_173123.json",
+    "sha256": "fb378e0ed9228e90ba84278edf4890ad8be97d97ed268f6e19db26fdc6ec76d1",
+    "sampled_utc": "2026-10-16T17:31:23.186475+00:00",
+    "captured_v2_service_status": "WAITING_FOR_SHARED_12GB_STAGE_RESERVATION",
+    "snapshot_does_not_identify_historical_lock_owner": true
+  },
+  "no_prelaunch_shell_script_retained": true,
+  "no_past_proc_locks_owner_snapshot_retained": true,
+  "no_independent_observed_numeric_MemAvailable_launch_value": true,
+  "accepted_primary_receipt_sha256": "d87c482754716f49c48c4ce95775d55fc9ff7e16e56b5bf1c290b915bd23b2e1",
+  "accepted_primary_and_existing_provenance_bytes_unchanged": true
+}

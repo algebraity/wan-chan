@@ -1,0 +1,5 @@
+A nonzero symmetric three-by-three form annihilates every opposite quotient-factor pair in balanced SEM13. All63 forms are retained as physical orientations; the regular rank-one form is excluded. The conditional FLAG rank-one refinement retains the mixed outside bits and inside counts seven/six. This is a necessary cover, not a full balanced obstruction.
+
+Root read the full necessity proof and freshly replayed the primary and independent checks from 2026-10-15T16:53:30.440556+00:00 to 2026-10-15T16:53:35.103959+00:00, in 4.663407 seconds. Frozen receipt bytes were preserved. No solver was used; CDCL variable and clause counts do not apply. Lean composition and any production admission remain pending. The global certified rank interval remains18–19.
+
+See the [written proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_balanced_quadratic_cover18/README.md), [independent review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_balanced_quadratic_cover18/ANALYTIC_INDEPENDENT_REVIEW.md), and [parent audit](parent_audit.json).

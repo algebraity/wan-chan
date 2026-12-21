@@ -1,0 +1,16 @@
+{
+  "status": "PASSED_NATIVE_ACTUAL_FIELD_WITNESS_CHECKS",
+  "command": [
+    "python3",
+    "proofs/T_7_2/contraction_support/verify.py"
+  ],
+  "exitcode": 0,
+  "certificate_sha256": "cc9fb7dd2b66ae5c0760747c6d888ffb03cdca506f427778bc90d55b5c9dccf1",
+  "verifier_sha256": "49b3f365017e4fb04581705cce1c13ecfba4ffc75c2a6526345ceab44d8c57dc",
+  "counts": {
+    "input_masks": 127,
+    "output_masks": 127,
+    "inverse_entries": 19444
+  },
+  "scope": "Actual saved field identities only. Kernel support, quotient normalization and exact Boolean extension require their separate formal verification."
+}

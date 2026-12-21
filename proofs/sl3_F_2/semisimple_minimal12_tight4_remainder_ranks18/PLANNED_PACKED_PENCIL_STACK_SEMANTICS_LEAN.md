@@ -1,0 +1,7 @@
+# Planned exact packed-stack semantics
+
+Prospective source scope before its new module. Define the field pencil by reading the sixteen row-major bits of each of the three packed residual matrix codes. For an arbitrary natural code, prove that the encoded axis0 twelve-row matrix is the vertical stack after the explicit `Fin 3 × Fin 4 ≃ Fin 12` row reindexing. Prove the encoded axis1 matrix is the transpose of the horizontal stack with the same reindexing. The four-bit row mask uses `Nat.testBit_mod_two_pow` and `Nat.testBit_shiftRight`; transposed rows use the existing proved `Bits.testBit_packBits`.
+
+Use `Matrix.rank_submatrix` for the exact row equivalence and `Matrix.rank_transpose` for the second axis. This identifies both encoded field ranks literally with the correct generic original-pencil stack ranks. The existing checked-control field-rank lemma can then convert a supplied control and two stack upper bounds into the same literal39-list and exact3/3 conclusion. No complete finite coverage or physical target/frame calibration is assumed proved by this source preparation.
+
+The proof must retain all three matrix slices and their exact row ordering. It introduces no rank3 intrinsic premise, fullrank6 hypothesis, original-slot deletion, native assumption, whole tight4/SEM12/global or extension-field claim. Preparing it changes no active compiler, frozen source or production state.

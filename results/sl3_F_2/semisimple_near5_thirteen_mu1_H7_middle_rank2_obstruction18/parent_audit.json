@@ -1,0 +1,61 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T16:19:39.786197+00:00",
+  "stopped_utc": "2026-10-16T16:21:48.359482+00:00",
+  "elapsed_s": 128.57329560397193,
+  "frozen_pins": {
+    "verify.py": "ff62dd3093335cc2ca076dafa032ff1d6d798c4f3ad6d768b6a67f31ffafdf51",
+    "data.json": "6cf02edbf3bbabaacb8901f1598d5be64d2997b9b5750b4cea5dec5b581558ce",
+    "README.md": "db1edec6e6db8928d9fa28116cd14d2ec2960ea129ba510b96577451a0135efc",
+    "verification.json": "0e21af25cacd00d03e4f2523e992ddcc137b52ac21146aa7a060470d847d8f84",
+    "independent_audit.py": "d20edaee96e7e7bc957a1000b58d9c92ae90700e4a02ef1196251ba5cfba715d",
+    "independent_audit.json": "5c9464f43ec79ee219fb2c619134a9fddd8603e9197da40bf5fa4846fe791855",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_REVIEW.md": "7eb5eba6cb10fa6682d9b58c6f4c33f54d7c456d19c8e664af706334c0dbf44c",
+    "PRELIMINARY_MATHEMATICAL_REVIEW.md": "9b659e808dd747620c1e9292515538933bcc6a00c1838f281554b6b196e7f46d",
+    "ORDINARY_REPLAY.md": "9aac230ce45e335bd6dfc2633da113e3688e12c032bff1efb959c08067dcf54d"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_H7_MIDDLE_RANK2_ORIGINAL_FACTOR_OBSTRUCTION_PASS",
+      "elapsed_s": 57.79929001699202,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "14eae1ddd1d7b163548e2395e61ac3c5c254d69a346b774ec764253901532555"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "SEPARATE_COMPLETE_PRECISE_MU1_H7_MIDDLE_RANK2_ORIGINAL_FACTOR_REVIEW_PASS",
+      "elapsed_s": 70.6563887691591,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "fbf5f3f47923a3a08bba22b75bbd41900b6ab2fd096920f8a71256e23fead3a7"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Precise original binary mu1 H7/G6 with selected middle rank two excluded for every P and full first ranks four/five. Cartan rank2 action and exact C/B/A near-five support map force same-original full B relation and supported A kernel. H7 fullAH4/BHW3 remains separate.",
+  "finite_census": {
+    "physical_planes": 35,
+    "Cartans": 3,
+    "E_words": 4096,
+    "compatible_E_words": 90,
+    "scalar_controls": 1920,
+    "near5_role_maps": 546,
+    "kernel_codes": 2667,
+    "K_supported_witnesses": 13671,
+    "support_maps": 53196,
+    "support_role_joins": 1117116,
+    "centers": 28
+  },
+  "review_contribution_disclosure": "Agent2 authored the complete pure original-factor proof and clean primary after root exploratory Cartan discussion. Root read the full unchanged proof, all primary source, MAX9 exact scope and complete separate report/audit and previously fully read helpers. Agent4 independently rebuilt actual matrix, plane, swapped-basis E-word, kernel-code and original support interfaces; earlier same-H contributions and ancestor authorship are disclosed. No 27-pattern/full-N experimental negative is used.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

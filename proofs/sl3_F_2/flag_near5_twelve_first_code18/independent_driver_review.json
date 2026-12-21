@@ -1,0 +1,44 @@
+{
+  "status": "CORRECTED_DRIVER_INDEPENDENT_READONLY_PASS",
+  "reviewed_utc": "2026-10-14T21:55:57.256667+00:00",
+  "canonical_driver_sha256": "814c28d5aa7d751388862b1aab57b0cf13194661939b2448397a57f9bb007484",
+  "active_v1_driver_sha256": "b23e52ce630d9656d46ba17d0bb1defdcae9485ff61929ee769d03fe5d8811d0",
+  "capture_sha256": "2f59623f01976fc6cbae8e42494a298029b9dc58863f130f54e5def94a16eda5",
+  "strict_checker_source_sha256": "5d329027ee08e8827698f3495d7f6787e4034bd46bd05f128604482d5f99137b",
+  "proof_registration_precedes_hash_and_CNF_write": true,
+  "CNF_registration_precedes_write": true,
+  "strict_failures_retained_until_release": true,
+  "default_proof_cap_bytes": 536870912,
+  "SAT_checks_actual196": true,
+  "active_v1_earlier_exception_registration_gap": true,
+  "checked_v1_completed_negatives": [
+    {
+      "case_index": 0,
+      "status": "UNSAT_STATIC_STRICT_VERIFIED_PENDING_LEAN_AND_COVER",
+      "proof_path": "/proc/1575389/fd/5",
+      "cnf_path": "/proc/1575389/fd/3",
+      "proof_bytes": 254009984,
+      "cnf_sha256": "2973d087bc692339067e8b30187e8ac67e15e631fb231f37ab2e10fef4a34774"
+    },
+    {
+      "case_index": 6,
+      "status": "UNSAT_STATIC_STRICT_VERIFIED_PENDING_LEAN_AND_COVER",
+      "proof_path": "/proc/1575389/fd/14",
+      "cnf_path": "/proc/1575389/fd/9",
+      "proof_bytes": 60898358,
+      "cnf_sha256": "f2a58f1a0c9805779021e3e9fdfbc932441a3e08f59463247a6b7ec0a06fd573"
+    },
+    {
+      "case_index": 7,
+      "status": "UNSAT_STATIC_STRICT_VERIFIED_PENDING_LEAN_AND_COVER",
+      "proof_path": "/proc/1575389/fd/10",
+      "cnf_path": "/proc/1575389/fd/4",
+      "proof_bytes": 62212316,
+      "cnf_sha256": "61f2fb3dbc97515db84f32d6f52040886073242a625e1ac6f9f0d3780fa59be2"
+    }
+  ],
+  "v1_checked_negatives_no_exception_observed": true,
+  "solver_calls_by_reviewer": 0,
+  "Lean_pending": true,
+  "mathematical_negative_admitted": false
+}

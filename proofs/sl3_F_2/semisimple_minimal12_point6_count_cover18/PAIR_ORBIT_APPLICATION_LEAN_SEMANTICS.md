@@ -1,0 +1,11 @@
+# Generic actual application of a checked pair cover
+
+`PairOrbitApplication.lean` applies literal pair-transport data to actual original decompositions. Its finite premises remain explicit until the independent40 chunks and final composition supply them.
+
+For one raw case, the checked premise says that the selected actual stabilizer belongs to the representative's marked profile stabilizers and that its computed pair target belongs to the representative predicate. The proved finite permutation theorem supplies an exact ordered-profile-restoring selected permutation. The generic full-factor stabilizer theorem extends that permutation to the whole original index set, fixes original outside slots and transports all three full factor families together. An optional outer-family swap gives exactly the computed final pair. Actual tau evaluation, the complete original selected factors, outside middle annihilation, nonzero factors and all256 original coefficient equations remain retained.
+
+The generic all28 physical SEM completion theorem takes a universal checked finite-cover premise. It first uses the completed physical frame/profile40/raw29,160 normal form, then applies the actual transport. The complete output version invokes the proved same-label uniqueness theorem, retaining both exact original remainder five-spans, both whole-original off-R annihilation statements and both positive active witnesses for the exact resulting representative indices. It has no separate support, positivity or label-choice premise.
+
+The isolated one-source gate passes22.130403 seconds (2026-10-16 11:35:16–11:35:39 UTC), with three exact public gates: the one-case transport application is STD3; both actual conditional all28 completion applications have exactly76 inherited axioms. No new native premise is introduced. Every prior source/input/object/log pin is authenticated and no completed old source is rebuilt. Production is unchanged.
+
+The universal finite cover premise is explicit here. Only the final theorem that supplies all40 chunk proofs can make the representative cover unconditional. Representative obstructions, whole SEM12 exclusion and global/extension-field rank results remain separate.

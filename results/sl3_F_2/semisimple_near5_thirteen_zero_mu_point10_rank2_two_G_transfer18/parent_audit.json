@@ -1,0 +1,59 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T20:27:37.219836+00:00",
+  "stopped_utc": "2026-10-15T20:27:38.658390+00:00",
+  "elapsed_s": 1.438572,
+  "mathematical_scope_reviewed": "Zero-mu h10 fullCG rank2/twoE-activeG same-term precise mu1transfer: c0bothorientationsnegative/c1kernelPexact, actual168Cartan geometry andall70markersinclunits; no global/h10negative.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "78f02f8e02755afda1706ea291812b13de0b81833cd7ad83bce6bd5d6aaa34cf",
+    "verify.py": "c5bc28d130ce1cae97101fad839d7a430a1e6f40254bd968c2973a175c950665",
+    "independent_audit.py": "bb3491d72505250566fa5729e7cf02a8080aab768f8c598c1ffc8b555ebdcd74"
+  },
+  "primary": {
+    "status": "ZERO_MU_H10_RANK2_OUTPUT_TWO_ACTIVE_G_TRANSFER_PASS_LEAN_PENDING",
+    "data_sha256": "78f02f8e02755afda1706ea291812b13de0b81833cd7ad83bce6bd5d6aaa34cf",
+    "verifier_sha256": "c5bc28d130ce1cae97101fad839d7a430a1e6f40254bd968c2973a175c950665",
+    "ordered_actual_pairs": 168,
+    "kernel_marker_cases": 70,
+    "c_zero_subcase_excluded": true,
+    "c_one_subcase_transfers_to_mu1": true,
+    "whole_h10_excluded": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "elapsed_s": 0.3654294868465513
+  },
+  "independent": {
+    "status": "INDEPENDENT_H10_RANK2_TWO_ACTIVE_G_TRANSFER_PASS",
+    "data_sha256": "78f02f8e02755afda1706ea291812b13de0b81833cd7ad83bce6bd5d6aaa34cf",
+    "primary_source_sha256": "c5bc28d130ce1cae97101fad839d7a430a1e6f40254bd968c2973a175c950665",
+    "independent_source_sha256": "bb3491d72505250566fa5729e7cf02a8080aab768f8c598c1ffc8b555ebdcd74",
+    "actual_helper_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "fresh_ordered_actual_Cartan_pairs": 168,
+    "full_annihilator_memberships": 23520,
+    "complete_G_activity_cases": 4,
+    "nonzero_kernel_markers_including_units": 70,
+    "c0_both_near_orientations_excluded_reviewed": true,
+    "c1_full_outside_rank4_kernel_is_precisely_P_reviewed": true,
+    "third_G_sixth_zero_distinct_from_new_outside5": true,
+    "all_original_factor_lifts_retained": true,
+    "rank3_and_all3_active_rank2_branches_open": true,
+    "not_whole_h10_exclusion": true,
+    "no_subject_or_predecessor_verifier_import": true,
+    "primary_artifacts_and_receipt_unchanged": true,
+    "formal_pending": true,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 0.9660166851244867
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

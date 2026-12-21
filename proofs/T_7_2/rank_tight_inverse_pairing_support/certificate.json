@@ -1,0 +1,325 @@
+{
+  "schema": "actual_rank_tight_inverse_pairing_support_v1",
+  "field": "F2",
+  "tensor_dimensions": [
+    6,
+    6,
+    7
+  ],
+  "query_order": [
+    32,
+    34,
+    40,
+    42
+  ],
+  "source_minors": {
+    "path": "proofs/T_7_2/normalized_residual_support/certificate.json",
+    "sha256": "010942b19bcca92155696f50019203fa159c598d0d65846355b85e1c985888c8"
+  },
+  "source_named_lemma": {
+    "path": "proofs/T_7_2/odd_output_rank_10/proof.md",
+    "sha256": "1eaa1c14915285de6b53dd1c12200c01977c4202211e29ccc2a217cd5055a5a8"
+  },
+  "records": [
+    {
+      "query": 32,
+      "a": 0,
+      "b": 0,
+      "actual_matrix_rows": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "inverse_rows": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "product_coefficient_indices": [
+        5
+      ],
+      "retained_rank_minor": {
+        "mask": 32,
+        "bound": 6,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          32,
+          16,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      "output_parity_coordinates": [
+        5
+      ]
+    },
+    {
+      "query": 34,
+      "a": 0,
+      "b": 1,
+      "actual_matrix_rows": [
+        34,
+        17,
+        8,
+        4,
+        2,
+        1
+      ],
+      "inverse_rows": [
+        32,
+        16,
+        8,
+        4,
+        34,
+        17
+      ],
+      "product_coefficient_indices": [
+        5,
+        9
+      ],
+      "retained_rank_minor": {
+        "mask": 34,
+        "bound": 6,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          32,
+          16,
+          8,
+          4,
+          34,
+          17
+        ]
+      },
+      "output_parity_coordinates": [
+        1,
+        5
+      ]
+    },
+    {
+      "query": 40,
+      "a": 1,
+      "b": 0,
+      "actual_matrix_rows": [
+        40,
+        20,
+        10,
+        5,
+        2,
+        1
+      ],
+      "inverse_rows": [
+        32,
+        16,
+        40,
+        20,
+        42,
+        21
+      ],
+      "product_coefficient_indices": [
+        5,
+        7,
+        9
+      ],
+      "retained_rank_minor": {
+        "mask": 40,
+        "bound": 6,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          32,
+          16,
+          40,
+          20,
+          42,
+          21
+        ]
+      },
+      "output_parity_coordinates": [
+        3,
+        5
+      ]
+    },
+    {
+      "query": 42,
+      "a": 1,
+      "b": 1,
+      "actual_matrix_rows": [
+        42,
+        21,
+        10,
+        5,
+        2,
+        1
+      ],
+      "inverse_rows": [
+        32,
+        16,
+        40,
+        20,
+        10,
+        5
+      ],
+      "product_coefficient_indices": [
+        5,
+        7
+      ],
+      "retained_rank_minor": {
+        "mask": 42,
+        "bound": 6,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          32,
+          16,
+          40,
+          20,
+          10,
+          5
+        ]
+      },
+      "output_parity_coordinates": [
+        1,
+        3,
+        5
+      ]
+    }
+  ],
+  "features": [
+    {
+      "degree": 5,
+      "pair_coordinates": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "degree": 7,
+      "pair_coordinates": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "degree": 9,
+      "pair_coordinates": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ]
+      ]
+    }
+  ],
+  "product_feature_scope": "Full product of six-coordinate INPUT COVECTOR coefficient words before truncation; p7 and p9 are pair features, not retained T7 outputs.",
+  "same_assignment_scope": "Existing actual pair-product gates may be reused; no numerical variable IDs are specified.",
+  "support_conclusions": {
+    "unconditional": 6,
+    "some_q_active_zero_inverse_pairing": 7
+  },
+  "finite_scope": "Four actual inverse matrices and every 64-by-64 input-word pair. The universal arbitrary-length rank-tight argument is in proof.md."
+}

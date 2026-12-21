@@ -1,0 +1,9007 @@
+{
+  "scope": "Necessary first-factor profiles for ordinary ten-term central SEM E3 restrictions; common-H beta0 G10 support corollary.",
+  "source_sha256": "939797e45e96fd6c56f23082b9bb7a12f6ffadb85ba0db614e1e93e74beb9ccd",
+  "immutable_dependencies": {
+    "proofs/sl3_F_2/sem12_three_FLAG4_obstruction18/independent_audit.py": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "proofs/sl3_F_2/semisimple_central_hyperplane_exact10_F2/data.json": "a921c4ad9243cc4a7b6c8d4102795b589ab4d6e3e6b0dd677a2fe8985ce5e314",
+    "proofs/sl3_F_2/semisimple_central_hyperplane_exact10_F2/verify.py": "bd950e5ecd945f9eeafb9d12e98e02b66fa09b9e0d78a913e2ff254ea933f984",
+    "proofs/sl3_F_2/semisimple_central_hyperplane_lower10_F2/data.json": "fc724659c96ad65feff45c65567da2a751647f733ac9f966afc3deda6047ee47",
+    "proofs/sl3_F_2/semisimple_central_hyperplane_lower10_F2/verify.py": "c4de390d969db55ee95023a43e1aeff514bf935d5a74b90fdd6fee9de413651d",
+    "proofs/sl3_F_2/pencil_capacity18/data.json": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788",
+    "code/search/packets/pencil_ranks.json": "9afa46a0c01de0c5d85ca2617b6fad7686df44e087582d801a2eee4b6c271ccf",
+    "code/search/packets/pencil_weights17.py": "4ff7d867b9b7fa77001190c661e1c2fa97eef1e24dab138880de44a0a94ae49b",
+    "code/sat/check_centralizer.py": "c87be223795d3141136a27b055bd24dc63af1922ea2851770a4c92d86124c49d",
+    "code/search/symmetry.py": "ff90385129fe7706c01765b17af16e015830541fff072c75449f54e7d09c018b",
+    "code/verification/sl3.py": "4eb1af0f8a26daec4d2cd15d607b8a6d2180212371b5d54fd3521b46baf515c7",
+    "lean/Sl3RankComp/AutData.lean": "4b8a2c97494f91455313debb257f5f5662151b253600900acc33c10b0ce97279",
+    "lean/Sl3RankComp/PencilData.lean": "8f0baa4806129f4bb05af49f8371a80b61e5eee9b94a7c45e96b6b2db2579b8f"
+  },
+  "canonical_profile_classes3": [
+    {
+      "E_basis": [
+        4,
+        64,
+        128
+      ],
+      "center_coordinate": 2,
+      "point_rank_floors": [
+        4,
+        4,
+        6,
+        4,
+        4,
+        4,
+        4
+      ],
+      "pencil_rank_floors_by_normal": [
+        6,
+        8,
+        8,
+        8,
+        6,
+        8,
+        8
+      ],
+      "all_necessary_ten_term_first_profiles": [
+        {
+          "first_counts_q1_to7": [
+            0,
+            0,
+            0,
+            2,
+            4,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            10,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            1,
+            0,
+            2,
+            3,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            9,
+            4,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            1,
+            0,
+            2,
+            4,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            9,
+            4,
+            7,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            1,
+            1,
+            1,
+            3,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            8,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            1,
+            1,
+            2,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            8,
+            5,
+            7,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            1,
+            1,
+            2,
+            4,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            8,
+            4,
+            8,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            8,
+            4,
+            6,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            0,
+            2,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            8,
+            4,
+            7,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            0,
+            2,
+            4,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            4,
+            8,
+            8,
+            4,
+            8,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            7,
+            6,
+            7,
+            4,
+            6,
+            5
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            7,
+            4,
+            7,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            7,
+            5,
+            7,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            1,
+            2,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            7,
+            4,
+            8,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            1,
+            2,
+            3,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            7,
+            5,
+            8,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            1,
+            2,
+            4,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            7,
+            4,
+            9,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            8,
+            6,
+            6,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 8
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            7,
+            6,
+            6,
+            5,
+            7,
+            4
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            6,
+            4,
+            8,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            6,
+            6,
+            8,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            2,
+            2,
+            3,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            6,
+            5,
+            9,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            2,
+            2,
+            4,
+            0,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            6,
+            4,
+            10,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            0,
+            0,
+            1,
+            4,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            9,
+            4,
+            5,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            0,
+            0,
+            2,
+            3,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            9,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            0,
+            1,
+            1,
+            3,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            8,
+            5,
+            5,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            0,
+            1,
+            1,
+            4,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            8,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            0,
+            1,
+            2,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            8,
+            6,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            8,
+            4,
+            5,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            0,
+            1,
+            4,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            8,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            8,
+            5,
+            5,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            0,
+            2,
+            3,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            8,
+            4,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            0,
+            2,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            8,
+            5,
+            6,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            1,
+            0,
+            3,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            6,
+            7,
+            7,
+            4,
+            5,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            7,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            7,
+            4,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            7,
+            5,
+            6,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            7,
+            4,
+            7,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            7,
+            6,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            7,
+            5,
+            7,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            1,
+            2,
+            3,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            7,
+            6,
+            7,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            7,
+            6,
+            6,
+            5,
+            5,
+            4
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            2,
+            0,
+            3,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            6,
+            6,
+            6,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            6,
+            5,
+            7,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            2,
+            1,
+            4,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            6,
+            4,
+            8,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            6,
+            7,
+            7,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            6,
+            6,
+            8,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            7,
+            4,
+            5,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            0,
+            1,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            8,
+            7,
+            4,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            0,
+            1,
+            4,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            9,
+            7,
+            4,
+            7,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            0,
+            2,
+            1,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            7,
+            5,
+            5,
+            7
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            0,
+            2,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            7,
+            4,
+            6,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            0,
+            2,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            7,
+            5,
+            6,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            7,
+            4,
+            7,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            0,
+            2,
+            3,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            4,
+            8,
+            7,
+            5,
+            7,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            0,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            7,
+            7,
+            6,
+            4,
+            5,
+            5
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            0,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            8,
+            6,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            7,
+            6,
+            6,
+            5,
+            5,
+            6
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            6,
+            4,
+            6,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            6,
+            5,
+            6,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            6,
+            4,
+            7,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            1,
+            3,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            8,
+            6,
+            5,
+            7,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            1,
+            4,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            6,
+            4,
+            8,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            6,
+            5,
+            7,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            6,
+            6,
+            7,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            6,
+            4,
+            8,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            2,
+            3,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            6,
+            5,
+            8,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            0,
+            1,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            8,
+            6,
+            5,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 8
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            0,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            7,
+            6,
+            5,
+            4,
+            6,
+            5
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            0,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            7,
+            7,
+            5,
+            5,
+            6,
+            4
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            0,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            6,
+            7,
+            5,
+            4,
+            7,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            7,
+            6,
+            5,
+            6,
+            6,
+            5
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            5,
+            5,
+            7,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            5,
+            6,
+            7,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            5,
+            4,
+            8,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            1,
+            3,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            5,
+            5,
+            8,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            1,
+            4,
+            0,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            5,
+            4,
+            9,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            2,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            5,
+            7,
+            7,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            5,
+            6,
+            8,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            2,
+            3,
+            0,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            5,
+            5,
+            9,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            0,
+            0,
+            4,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            8,
+            4,
+            4,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            8,
+            5,
+            4,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            8,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            1,
+            0,
+            3,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            5,
+            7,
+            7,
+            5,
+            4,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            1,
+            0,
+            4,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            7,
+            7,
+            4,
+            5,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            7,
+            6,
+            4,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            1,
+            1,
+            3,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            7,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            7,
+            6,
+            5,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            7,
+            7,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            4,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            2,
+            0,
+            3,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            5,
+            6,
+            6,
+            5,
+            5,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            2,
+            0,
+            4,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            10,
+            4,
+            6,
+            6,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            6,
+            7,
+            5,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            6,
+            6,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            6,
+            8,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            0,
+            0,
+            3,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            8,
+            7,
+            4,
+            4,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            0,
+            0,
+            4,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            9,
+            7,
+            4,
+            5,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            7,
+            5,
+            4,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            0,
+            1,
+            3,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            7,
+            4,
+            5,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            0,
+            1,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            7,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            0,
+            2,
+            1,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            7,
+            6,
+            4,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            0,
+            2,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            7,
+            5,
+            5,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            0,
+            2,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            7,
+            6,
+            5,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            0,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            6,
+            7,
+            6,
+            5,
+            4,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            0,
+            3,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            5,
+            7,
+            6,
+            4,
+            5,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            0,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            8,
+            6,
+            5,
+            5,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            0,
+            4,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            6,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            6,
+            5,
+            5,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            6,
+            6,
+            5,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            1,
+            3,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            6,
+            4,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            6,
+            5,
+            6,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            1,
+            3,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            6,
+            6,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            6,
+            7,
+            5,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            6,
+            7,
+            6,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            0,
+            1,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            7,
+            6,
+            5,
+            6,
+            4,
+            5
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            0,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            6,
+            6,
+            5,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            0,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            6,
+            7,
+            5,
+            6,
+            5,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            0,
+            3,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            5,
+            6,
+            5,
+            4,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            0,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            5,
+            7,
+            5,
+            5,
+            6,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            0,
+            4,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            7,
+            5,
+            4,
+            7,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            5,
+            7,
+            5,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            5,
+            6,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            5,
+            7,
+            6,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            5,
+            5,
+            7,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            1,
+            3,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            5,
+            6,
+            7,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            5,
+            8,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            5,
+            7,
+            7,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            0,
+            2,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            8,
+            6,
+            4,
+            4,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            9,
+            6,
+            4,
+            5,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            0,
+            4,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            10,
+            6,
+            4,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            1,
+            1,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            6,
+            5,
+            4,
+            7
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            6,
+            4,
+            5,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            8,
+            6,
+            5,
+            5,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            1,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            6,
+            4,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            1,
+            3,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            9,
+            6,
+            5,
+            6,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            2,
+            0,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            6,
+            6,
+            4,
+            8
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            2,
+            1,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            6,
+            5,
+            5,
+            8
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            2,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            6,
+            6,
+            5,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            6,
+            4,
+            6,
+            8
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            6,
+            5,
+            6,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            4,
+            8,
+            6,
+            6,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            0,
+            1,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            7,
+            7,
+            5,
+            5,
+            4,
+            6
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            0,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            6,
+            7,
+            5,
+            4,
+            5,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            8,
+            5,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            0,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            8,
+            5,
+            4,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            0,
+            3,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            9,
+            5,
+            5,
+            6,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            0,
+            4,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            9,
+            5,
+            4,
+            7,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            1,
+            0,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            7,
+            6,
+            5,
+            6,
+            4,
+            7
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            5,
+            5,
+            5,
+            7
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            5,
+            6,
+            5,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            1,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            5,
+            4,
+            6,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            5,
+            5,
+            6,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            1,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            8,
+            5,
+            6,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            5,
+            4,
+            7,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            1,
+            3,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            5,
+            5,
+            7,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            2,
+            0,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            5,
+            7,
+            5,
+            7
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            5,
+            6,
+            6,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            5,
+            7,
+            6,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            5,
+            5,
+            7,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            5,
+            6,
+            7,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            0,
+            2,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            8,
+            6,
+            4,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 8
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            1,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            7,
+            6,
+            4,
+            5,
+            5,
+            6
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            7,
+            7,
+            4,
+            6,
+            5,
+            5
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            6,
+            6,
+            4,
+            4,
+            6,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            6,
+            7,
+            4,
+            5,
+            6,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            8,
+            4,
+            6,
+            6,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            3,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            5,
+            7,
+            4,
+            4,
+            7,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            3,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            8,
+            4,
+            5,
+            7,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            4,
+            0,
+            0
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            4,
+            4,
+            8,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            7,
+            6,
+            4,
+            7,
+            5,
+            6
+          ],
+          "center_weight": 7
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            4,
+            6,
+            6,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            4,
+            7,
+            6,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            4,
+            5,
+            7,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            4,
+            6,
+            7,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            1,
+            3,
+            0,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            4,
+            5,
+            8,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            4,
+            8,
+            6,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            4,
+            7,
+            7,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            4,
+            6,
+            8,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            1,
+            0,
+            3,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            7,
+            6,
+            5,
+            4,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            1,
+            0,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            6,
+            6,
+            4,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            6,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            6,
+            7,
+            4,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            6,
+            8,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            0,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            0,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            5,
+            7,
+            5,
+            7,
+            4,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            0,
+            3,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            10,
+            4,
+            6,
+            5,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            0,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            7,
+            5,
+            6,
+            5,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            5,
+            8,
+            4,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            5,
+            7,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            1,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            5,
+            8,
+            5,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            2,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            5,
+            9,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            0,
+            0,
+            3,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            6,
+            4,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            9,
+            6,
+            5,
+            4,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            6,
+            5,
+            4,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            6,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            0,
+            2,
+            1,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            6,
+            6,
+            4,
+            8
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            0,
+            2,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            6,
+            7,
+            4,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            0,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            5,
+            7,
+            5,
+            5,
+            4,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            8,
+            5,
+            6,
+            4,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            7,
+            5,
+            4,
+            5,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            0,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            5,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            0,
+            3,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            9,
+            5,
+            6,
+            5,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            5,
+            6,
+            4,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            5,
+            7,
+            4,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            1,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            5,
+            5,
+            5,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            5,
+            6,
+            5,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            1,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            5,
+            7,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            2,
+            0,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            5,
+            8,
+            4,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            5,
+            7,
+            5,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            5,
+            8,
+            5,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            0,
+            1,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            6,
+            6,
+            4,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            0,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            6,
+            7,
+            4,
+            7,
+            4,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            0,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            5,
+            6,
+            4,
+            5,
+            5,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            5,
+            7,
+            4,
+            6,
+            5,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            0,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            8,
+            4,
+            7,
+            5,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            0,
+            3,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            7,
+            4,
+            5,
+            6,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            0,
+            3,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            4,
+            6,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            4,
+            8,
+            4,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            4,
+            7,
+            5,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            4,
+            8,
+            5,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            4,
+            6,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            4,
+            7,
+            6,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            2,
+            0,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            4,
+            9,
+            5,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            1,
+            2,
+            2,
+            1,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            4,
+            8,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            0,
+            2,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            8,
+            5,
+            4,
+            4,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            9,
+            5,
+            5,
+            4,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            0,
+            3,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            9,
+            5,
+            4,
+            5,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            0,
+            3,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            10,
+            5,
+            5,
+            5,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            1,
+            1,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            5,
+            5,
+            4,
+            8
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            1,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            8,
+            5,
+            6,
+            4,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            1,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            5,
+            4,
+            5,
+            8
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            1,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            5,
+            5,
+            5,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            9,
+            5,
+            6,
+            5,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            2,
+            0,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            5,
+            6,
+            4,
+            9
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            2,
+            0,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            5,
+            7,
+            4,
+            8
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            5,
+            5,
+            5,
+            9
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            2,
+            1,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            5,
+            6,
+            5,
+            8
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            4,
+            8,
+            5,
+            7,
+            5,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            0,
+            1,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            6,
+            7,
+            4,
+            5,
+            4,
+            7
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            8,
+            4,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            5,
+            7,
+            4,
+            4,
+            5,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            0,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            8,
+            4,
+            5,
+            5,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            0,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            9,
+            4,
+            6,
+            5,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            0,
+            3,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            4,
+            4,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            0,
+            3,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            9,
+            4,
+            5,
+            6,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            1,
+            0,
+            1,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            6,
+            4,
+            6,
+            4,
+            8
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            1,
+            0,
+            2,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            4,
+            7,
+            4,
+            7
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            5,
+            6,
+            4,
+            5,
+            5,
+            8
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            4,
+            6,
+            5,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            8,
+            4,
+            7,
+            5,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            1,
+            2,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            4,
+            5,
+            6,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            4,
+            6,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            2,
+            0,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            4,
+            7,
+            5,
+            8
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            2,
+            0,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            4,
+            8,
+            5,
+            7
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            2,
+            1,
+            0,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            4,
+            6,
+            6,
+            8
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            2,
+            1,
+            2,
+            1,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            4,
+            7,
+            6,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            10,
+            4,
+            6,
+            4,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            0,
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            7,
+            4,
+            7,
+            4,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            0,
+            2,
+            0,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            4,
+            8,
+            4,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            4,
+            8,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            0,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            4,
+            9,
+            4,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            4,
+            10,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            1,
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            7,
+            4,
+            5,
+            4,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            1,
+            1,
+            0,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            4,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            1,
+            1,
+            0,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            9,
+            4,
+            7,
+            4,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            6,
+            4,
+            6,
+            4,
+            8
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            4,
+            7,
+            4,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            4,
+            8,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            1,
+            1,
+            2,
+            0,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            4,
+            8,
+            4,
+            8
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            1,
+            1,
+            2,
+            0,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            4,
+            9,
+            4,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            2,
+            0,
+            0,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            8,
+            4,
+            4,
+            4,
+            8
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            2,
+            0,
+            0,
+            2,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            9,
+            4,
+            5,
+            4,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            2,
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            10,
+            4,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            2,
+            0,
+            1,
+            1,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            7,
+            4,
+            7,
+            4,
+            5,
+            4,
+            9
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            2,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            8,
+            4,
+            6,
+            4,
+            8
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            9,
+            4,
+            7,
+            4,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            2,
+            0,
+            2,
+            0,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            4,
+            6,
+            4,
+            10
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            2,
+            0,
+            2,
+            0,
+            1,
+            1
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            4,
+            7,
+            4,
+            9
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            4,
+            8,
+            4,
+            8,
+            4,
+            8
+          ],
+          "center_weight": 4
+        }
+      ],
+      "center_weight_census": [
+        {
+          "weight": 4,
+          "profiles": 131
+        },
+        {
+          "weight": 5,
+          "profiles": 86
+        },
+        {
+          "weight": 6,
+          "profiles": 47
+        },
+        {
+          "weight": 7,
+          "profiles": 14
+        },
+        {
+          "weight": 8,
+          "profiles": 3
+        }
+      ],
+      "center_weight_upper": 8,
+      "profile_count": 281
+    },
+    {
+      "E_basis": [
+        5,
+        64,
+        128
+      ],
+      "center_coordinate": 2,
+      "point_rank_floors": [
+        6,
+        4,
+        4,
+        4,
+        6,
+        4,
+        6
+      ],
+      "pencil_rank_floors_by_normal": [
+        6,
+        10,
+        8,
+        8,
+        8,
+        10,
+        8
+      ],
+      "all_necessary_ten_term_first_profiles": [
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            2,
+            2,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            4,
+            6,
+            6,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            3,
+            0,
+            2,
+            2,
+            1,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            4,
+            5,
+            7,
+            5,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            10,
+            4,
+            6,
+            4,
+            6,
+            4,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            0,
+            2,
+            1,
+            1,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            9,
+            4,
+            5,
+            4,
+            7,
+            4,
+            7
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            4,
+            0,
+            2,
+            2,
+            0,
+            0,
+            2
+          ],
+          "all7_point_weights": [
+            8,
+            4,
+            4,
+            4,
+            8,
+            4,
+            8
+          ],
+          "center_weight": 4
+        }
+      ],
+      "center_weight_census": [
+        {
+          "weight": 4,
+          "profiles": 6
+        }
+      ],
+      "center_weight_upper": 4,
+      "profile_count": 6
+    },
+    {
+      "E_basis": [
+        1,
+        4,
+        64
+      ],
+      "center_coordinate": 4,
+      "point_rank_floors": [
+        4,
+        4,
+        6,
+        4,
+        6,
+        6,
+        4
+      ],
+      "pencil_rank_floors_by_normal": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        10
+      ],
+      "all_necessary_ten_term_first_profiles": [
+        {
+          "first_counts_q1_to7": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            6,
+            6,
+            8,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            6,
+            7,
+            7,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            6,
+            6,
+            7,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            5,
+            6,
+            7,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            2,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            5,
+            7,
+            7,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            5,
+            6,
+            8,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            6,
+            8,
+            6,
+            4
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            6,
+            7,
+            6,
+            5
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            5,
+            7,
+            6,
+            4
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            5,
+            8,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            5,
+            7,
+            7,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            4,
+            8,
+            6,
+            6,
+            6,
+            6
+          ],
+          "center_weight": 6
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            1,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            8,
+            5,
+            6,
+            6,
+            5
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            5,
+            7,
+            5,
+            7,
+            6,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            4,
+            7,
+            5,
+            6,
+            7,
+            6
+          ],
+          "center_weight": 5
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            6,
+            8,
+            4,
+            6,
+            6,
+            4
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            6,
+            7,
+            4,
+            7,
+            6,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            5,
+            7,
+            4,
+            6,
+            7,
+            5
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            0
+          ],
+          "all7_point_weights": [
+            4,
+            6,
+            6,
+            4,
+            8,
+            6,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0
+          ],
+          "all7_point_weights": [
+            5,
+            5,
+            6,
+            4,
+            7,
+            7,
+            6
+          ],
+          "center_weight": 4
+        },
+        {
+          "first_counts_q1_to7": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            0
+          ],
+          "all7_point_weights": [
+            6,
+            4,
+            6,
+            4,
+            6,
+            8,
+            6
+          ],
+          "center_weight": 4
+        }
+      ],
+      "center_weight_census": [
+        {
+          "weight": 4,
+          "profiles": 6
+        },
+        {
+          "weight": 5,
+          "profiles": 9
+        },
+        {
+          "weight": 6,
+          "profiles": 6
+        }
+      ],
+      "center_weight_upper": 6,
+      "profile_count": 21
+    }
+  ],
+  "actual196_center_weight_bounds": [
+    {
+      "SEM_input": 128,
+      "central_E_basis": [
+        8,
+        128,
+        64
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 130,
+      "central_E_basis": [
+        8,
+        130,
+        66
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 129,
+      "central_E_basis": [
+        10,
+        129,
+        64
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 131,
+      "central_E_basis": [
+        10,
+        131,
+        66
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 192,
+      "central_E_basis": [
+        2,
+        192,
+        64
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 193,
+      "central_E_basis": [
+        2,
+        193,
+        64
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 200,
+      "central_E_basis": [
+        2,
+        200,
+        72
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 203,
+      "central_E_basis": [
+        2,
+        203,
+        72
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 196,
+      "central_E_basis": [
+        10,
+        196,
+        64
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 204,
+      "central_E_basis": [
+        10,
+        204,
+        66
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 132,
+      "central_E_basis": [
+        8,
+        132,
+        64
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 142,
+      "central_E_basis": [
+        8,
+        142,
+        66
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 128,
+      "central_E_basis": [
+        32,
+        128,
+        192
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 129,
+      "central_E_basis": [
+        32,
+        129,
+        193
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 130,
+      "central_E_basis": [
+        33,
+        130,
+        192
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 131,
+      "central_E_basis": [
+        33,
+        131,
+        193
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 128,
+      "central_E_basis": [
+        168,
+        128,
+        200
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 131,
+      "central_E_basis": [
+        168,
+        131,
+        203
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 130,
+      "central_E_basis": [
+        171,
+        130,
+        200
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 129,
+      "central_E_basis": [
+        171,
+        129,
+        203
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 192,
+      "central_E_basis": [
+        16,
+        192,
+        128
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 192,
+      "central_E_basis": [
+        210,
+        192,
+        130
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 193,
+      "central_E_basis": [
+        48,
+        193,
+        129
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 193,
+      "central_E_basis": [
+        243,
+        193,
+        131
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 196,
+      "central_E_basis": [
+        16,
+        196,
+        132
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 204,
+      "central_E_basis": [
+        210,
+        204,
+        142
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 132,
+      "central_E_basis": [
+        48,
+        132,
+        196
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 142,
+      "central_E_basis": [
+        243,
+        142,
+        204
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 200,
+      "central_E_basis": [
+        20,
+        200,
+        128
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 200,
+      "central_E_basis": [
+        222,
+        200,
+        130
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 203,
+      "central_E_basis": [
+        188,
+        203,
+        131
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 203,
+      "central_E_basis": [
+        117,
+        203,
+        129
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 204,
+      "central_E_basis": [
+        20,
+        204,
+        132
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 196,
+      "central_E_basis": [
+        222,
+        196,
+        142
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 132,
+      "central_E_basis": [
+        188,
+        132,
+        204
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 142,
+      "central_E_basis": [
+        117,
+        142,
+        196
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 64,
+      "central_E_basis": [
+        1,
+        64,
+        192
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 66,
+      "central_E_basis": [
+        1,
+        66,
+        192
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 64,
+      "central_E_basis": [
+        4,
+        64,
+        128
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 64,
+      "central_E_basis": [
+        69,
+        64,
+        129
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 66,
+      "central_E_basis": [
+        12,
+        66,
+        130
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 66,
+      "central_E_basis": [
+        79,
+        66,
+        131
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 72,
+      "central_E_basis": [
+        3,
+        72,
+        200
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 74,
+      "central_E_basis": [
+        3,
+        74,
+        200
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 72,
+      "central_E_basis": [
+        4,
+        72,
+        128
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 72,
+      "central_E_basis": [
+        79,
+        72,
+        131
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 74,
+      "central_E_basis": [
+        12,
+        74,
+        130
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 74,
+      "central_E_basis": [
+        69,
+        74,
+        129
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 96,
+      "central_E_basis": [
+        1,
+        96,
+        224
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 99,
+      "central_E_basis": [
+        1,
+        99,
+        224
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 80,
+      "central_E_basis": [
+        4,
+        80,
+        144
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 112,
+      "central_E_basis": [
+        69,
+        112,
+        177
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 144,
+      "central_E_basis": [
+        12,
+        144,
+        80
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 177,
+      "central_E_basis": [
+        79,
+        177,
+        112
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 224,
+      "central_E_basis": [
+        3,
+        224,
+        96
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 225,
+      "central_E_basis": [
+        3,
+        225,
+        96
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 92,
+      "central_E_basis": [
+        4,
+        92,
+        144
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 244,
+      "central_E_basis": [
+        79,
+        244,
+        112
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 148,
+      "central_E_basis": [
+        12,
+        148,
+        80
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 63,
+      "central_E_basis": [
+        69,
+        63,
+        177
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 80,
+      "central_E_basis": [
+        33,
+        80,
+        192
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 112,
+      "central_E_basis": [
+        33,
+        112,
+        193
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 144,
+      "central_E_basis": [
+        32,
+        144,
+        192
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 177,
+      "central_E_basis": [
+        32,
+        177,
+        193
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 96,
+      "central_E_basis": [
+        20,
+        96,
+        128
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 96,
+      "central_E_basis": [
+        117,
+        96,
+        129
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 99,
+      "central_E_basis": [
+        188,
+        99,
+        131
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 99,
+      "central_E_basis": [
+        222,
+        99,
+        130
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 112,
+      "central_E_basis": [
+        20,
+        112,
+        132
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 80,
+      "central_E_basis": [
+        117,
+        80,
+        196
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 144,
+      "central_E_basis": [
+        188,
+        144,
+        204
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 177,
+      "central_E_basis": [
+        222,
+        177,
+        142
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 224,
+      "central_E_basis": [
+        16,
+        224,
+        128
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 224,
+      "central_E_basis": [
+        243,
+        224,
+        131
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 225,
+      "central_E_basis": [
+        48,
+        225,
+        129
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 225,
+      "central_E_basis": [
+        210,
+        225,
+        130
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 244,
+      "central_E_basis": [
+        16,
+        244,
+        132
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 92,
+      "central_E_basis": [
+        243,
+        92,
+        204
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 148,
+      "central_E_basis": [
+        48,
+        148,
+        196
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 63,
+      "central_E_basis": [
+        210,
+        63,
+        142
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 92,
+      "central_E_basis": [
+        171,
+        92,
+        200
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 244,
+      "central_E_basis": [
+        171,
+        244,
+        203
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 148,
+      "central_E_basis": [
+        168,
+        148,
+        200
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 63,
+      "central_E_basis": [
+        168,
+        63,
+        203
+      ],
+      "canonical_profile_class": 0,
+      "center_coordinate": 2,
+      "center_weight_upper": 8,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 128,
+      "central_E_basis": [
+        40,
+        128,
+        64
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 130,
+      "central_E_basis": [
+        41,
+        130,
+        66
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 129,
+      "central_E_basis": [
+        42,
+        129,
+        64
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 131,
+      "central_E_basis": [
+        43,
+        131,
+        66
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 128,
+      "central_E_basis": [
+        160,
+        128,
+        72
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 130,
+      "central_E_basis": [
+        163,
+        130,
+        74
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 131,
+      "central_E_basis": [
+        162,
+        131,
+        72
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 129,
+      "central_E_basis": [
+        161,
+        129,
+        74
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 192,
+      "central_E_basis": [
+        18,
+        192,
+        64
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 192,
+      "central_E_basis": [
+        208,
+        192,
+        66
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 193,
+      "central_E_basis": [
+        50,
+        193,
+        64
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 193,
+      "central_E_basis": [
+        241,
+        193,
+        66
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 200,
+      "central_E_basis": [
+        22,
+        200,
+        72
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 200,
+      "central_E_basis": [
+        220,
+        200,
+        74
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 203,
+      "central_E_basis": [
+        190,
+        203,
+        72
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 203,
+      "central_E_basis": [
+        119,
+        203,
+        74
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 196,
+      "central_E_basis": [
+        26,
+        196,
+        64
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 204,
+      "central_E_basis": [
+        216,
+        204,
+        66
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 132,
+      "central_E_basis": [
+        56,
+        132,
+        64
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 142,
+      "central_E_basis": [
+        251,
+        142,
+        66
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 204,
+      "central_E_basis": [
+        30,
+        204,
+        72
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 196,
+      "central_E_basis": [
+        212,
+        196,
+        74
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 132,
+      "central_E_basis": [
+        180,
+        132,
+        72
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 142,
+      "central_E_basis": [
+        125,
+        142,
+        74
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 128,
+      "central_E_basis": [
+        136,
+        128,
+        224
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 129,
+      "central_E_basis": [
+        139,
+        129,
+        225
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 131,
+      "central_E_basis": [
+        137,
+        131,
+        224
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 130,
+      "central_E_basis": [
+        138,
+        130,
+        225
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 192,
+      "central_E_basis": [
+        194,
+        192,
+        144
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 193,
+      "central_E_basis": [
+        195,
+        193,
+        177
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 196,
+      "central_E_basis": [
+        206,
+        196,
+        148
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 204,
+      "central_E_basis": [
+        198,
+        204,
+        92
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 132,
+      "central_E_basis": [
+        140,
+        132,
+        244
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 142,
+      "central_E_basis": [
+        134,
+        142,
+        63
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 200,
+      "central_E_basis": [
+        202,
+        200,
+        148
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 203,
+      "central_E_basis": [
+        201,
+        203,
+        63
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 64,
+      "central_E_basis": [
+        5,
+        64,
+        192
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 64,
+      "central_E_basis": [
+        68,
+        64,
+        193
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 66,
+      "central_E_basis": [
+        13,
+        66,
+        192
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 66,
+      "central_E_basis": [
+        78,
+        66,
+        193
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 64,
+      "central_E_basis": [
+        65,
+        64,
+        132
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 66,
+      "central_E_basis": [
+        67,
+        66,
+        142
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 72,
+      "central_E_basis": [
+        7,
+        72,
+        200
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 72,
+      "central_E_basis": [
+        76,
+        72,
+        203
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 74,
+      "central_E_basis": [
+        15,
+        74,
+        200
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 74,
+      "central_E_basis": [
+        70,
+        74,
+        203
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 72,
+      "central_E_basis": [
+        75,
+        72,
+        132
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 74,
+      "central_E_basis": [
+        73,
+        74,
+        142
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 96,
+      "central_E_basis": [
+        21,
+        96,
+        224
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 96,
+      "central_E_basis": [
+        116,
+        96,
+        225
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 99,
+      "central_E_basis": [
+        189,
+        99,
+        224
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 99,
+      "central_E_basis": [
+        223,
+        99,
+        225
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 80,
+      "central_E_basis": [
+        37,
+        80,
+        144
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 112,
+      "central_E_basis": [
+        100,
+        112,
+        177
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 144,
+      "central_E_basis": [
+        44,
+        144,
+        80
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 177,
+      "central_E_basis": [
+        111,
+        177,
+        112
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 80,
+      "central_E_basis": [
+        113,
+        80,
+        148
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 112,
+      "central_E_basis": [
+        81,
+        112,
+        244
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 144,
+      "central_E_basis": [
+        176,
+        144,
+        92
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 177,
+      "central_E_basis": [
+        145,
+        177,
+        63
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 224,
+      "central_E_basis": [
+        19,
+        224,
+        96
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 224,
+      "central_E_basis": [
+        240,
+        224,
+        99
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 225,
+      "central_E_basis": [
+        51,
+        225,
+        96
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 225,
+      "central_E_basis": [
+        209,
+        225,
+        99
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 92,
+      "central_E_basis": [
+        247,
+        92,
+        144
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 244,
+      "central_E_basis": [
+        95,
+        244,
+        112
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 148,
+      "central_E_basis": [
+        60,
+        148,
+        80
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 63,
+      "central_E_basis": [
+        151,
+        63,
+        177
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 92,
+      "central_E_basis": [
+        175,
+        92,
+        148
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 244,
+      "central_E_basis": [
+        228,
+        244,
+        63
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 148,
+      "central_E_basis": [
+        164,
+        148,
+        92
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 63,
+      "central_E_basis": [
+        237,
+        63,
+        244
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 112,
+      "central_E_basis": [
+        53,
+        112,
+        224
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 80,
+      "central_E_basis": [
+        84,
+        80,
+        225
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 144,
+      "central_E_basis": [
+        156,
+        144,
+        224
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 177,
+      "central_E_basis": [
+        254,
+        177,
+        225
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 96,
+      "central_E_basis": [
+        97,
+        96,
+        148
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 99,
+      "central_E_basis": [
+        98,
+        99,
+        63
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 224,
+      "central_E_basis": [
+        227,
+        224,
+        144
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 225,
+      "central_E_basis": [
+        226,
+        225,
+        177
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 244,
+      "central_E_basis": [
+        187,
+        244,
+        148
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 92,
+      "central_E_basis": [
+        88,
+        92,
+        63
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 148,
+      "central_E_basis": [
+        152,
+        148,
+        244
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 63,
+      "central_E_basis": [
+        122,
+        63,
+        92
+      ],
+      "canonical_profile_class": 1,
+      "center_coordinate": 2,
+      "center_weight_upper": 4,
+      "local_length_at_center_weight5_at_least": 11
+    },
+    {
+      "SEM_input": 128,
+      "central_E_basis": [
+        32,
+        8,
+        128
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 130,
+      "central_E_basis": [
+        33,
+        8,
+        130
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 129,
+      "central_E_basis": [
+        32,
+        10,
+        129
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 131,
+      "central_E_basis": [
+        33,
+        10,
+        131
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 192,
+      "central_E_basis": [
+        16,
+        2,
+        192
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 193,
+      "central_E_basis": [
+        48,
+        2,
+        193
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 200,
+      "central_E_basis": [
+        20,
+        2,
+        200
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 203,
+      "central_E_basis": [
+        188,
+        2,
+        203
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 196,
+      "central_E_basis": [
+        16,
+        10,
+        196
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 204,
+      "central_E_basis": [
+        210,
+        10,
+        204
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 132,
+      "central_E_basis": [
+        48,
+        8,
+        132
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 142,
+      "central_E_basis": [
+        243,
+        8,
+        142
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 64,
+      "central_E_basis": [
+        4,
+        1,
+        64
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 66,
+      "central_E_basis": [
+        12,
+        1,
+        66
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 72,
+      "central_E_basis": [
+        4,
+        3,
+        72
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 74,
+      "central_E_basis": [
+        12,
+        3,
+        74
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 96,
+      "central_E_basis": [
+        20,
+        1,
+        96
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 99,
+      "central_E_basis": [
+        188,
+        1,
+        99
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 80,
+      "central_E_basis": [
+        33,
+        4,
+        80
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 112,
+      "central_E_basis": [
+        33,
+        69,
+        112
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 144,
+      "central_E_basis": [
+        32,
+        12,
+        144
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 177,
+      "central_E_basis": [
+        32,
+        79,
+        177
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 224,
+      "central_E_basis": [
+        16,
+        3,
+        224
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 225,
+      "central_E_basis": [
+        48,
+        3,
+        225
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 92,
+      "central_E_basis": [
+        243,
+        4,
+        92
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 244,
+      "central_E_basis": [
+        16,
+        79,
+        244
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 148,
+      "central_E_basis": [
+        48,
+        12,
+        148
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    },
+    {
+      "SEM_input": 63,
+      "central_E_basis": [
+        210,
+        69,
+        63
+      ],
+      "canonical_profile_class": 2,
+      "center_coordinate": 4,
+      "center_weight_upper": 6,
+      "local_length_at_center_weight5_at_least": 10
+    }
+  ],
+  "center_upper_census": [
+    {
+      "upper": 4,
+      "spaces": 84
+    },
+    {
+      "upper": 6,
+      "spaces": 28
+    },
+    {
+      "upper": 8,
+      "spaces": 84
+    }
+  ],
+  "all_three_selected_modes": true,
+  "all_full_opposite_factors_zero_products_and_repeats_covered": true,
+  "profile_constraints_are_necessary_not_sufficient": true,
+  "center_conditioned_local_lower11_spaces": 84,
+  "common_H_beta_zero_I5_H3_G10_selected_point_upper_by_class": [
+    8,
+    4,
+    6
+  ],
+  "common_H_beta_zero_center_count_equals_full_selected_point": true,
+  "solver_calls": 0,
+  "formal_pending": true,
+  "global_rank_claim": null,
+  "global_certified_interval": [
+    18,
+    19
+  ],
+  "extension_field_claim": false
+}

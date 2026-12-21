@@ -1,0 +1,118 @@
+{
+  "observed_utc": "2026-10-16T22:37:03.480048+00:00",
+  "rsync_processes": [
+    {
+      "pid": 1354911,
+      "parent": 1354909,
+      "start_ticks": 198148545,
+      "state": "D",
+      "argv": [
+        "rsync",
+        "-a",
+        "--no-owner",
+        "--no-group",
+        "--no-devices",
+        "--no-specials",
+        "--sparse",
+        "--exclude=/.git/",
+        "--stats",
+        "/hdd/math/sl3_tensor_rank/",
+        "/hdd/math/wan-chan-ranks/.work/sl3_F_2/standalone_archive_20261016/"
+      ]
+    },
+    {
+      "pid": 1354912,
+      "parent": 1354911,
+      "start_ticks": 198148546,
+      "state": "S",
+      "argv": [
+        "rsync",
+        "-a",
+        "--no-owner",
+        "--no-group",
+        "--no-devices",
+        "--no-specials",
+        "--sparse",
+        "--exclude=/.git/",
+        "--stats",
+        "/hdd/math/sl3_tensor_rank/",
+        "/hdd/math/wan-chan-ranks/.work/sl3_F_2/standalone_archive_20261016/"
+      ]
+    },
+    {
+      "pid": 1354913,
+      "parent": 1354912,
+      "start_ticks": 198148548,
+      "state": "S",
+      "argv": [
+        "rsync",
+        "-a",
+        "--no-owner",
+        "--no-group",
+        "--no-devices",
+        "--no-specials",
+        "--sparse",
+        "--exclude=/.git/",
+        "--stats",
+        "/hdd/math/sl3_tensor_rank/",
+        "/hdd/math/wan-chan-ranks/.work/sl3_F_2/standalone_archive_20261016/"
+      ]
+    },
+    {
+      "pid": 1382009,
+      "parent": 1373044,
+      "start_ticks": 198220678,
+      "state": "D",
+      "argv": [
+        "rsync",
+        "-a",
+        "--no-owner",
+        "--no-group",
+        "--no-devices",
+        "--no-specials",
+        "--sparse",
+        "--stats",
+        "/hdd/math/sl3_tensor_rank/results/sl3_F_2/",
+        "/hdd/math/wan-chan-ranks/results/sl3_F_2/"
+      ]
+    },
+    {
+      "pid": 1382016,
+      "parent": 1382009,
+      "start_ticks": 198220679,
+      "state": "S",
+      "argv": [
+        "rsync",
+        "-a",
+        "--no-owner",
+        "--no-group",
+        "--no-devices",
+        "--no-specials",
+        "--sparse",
+        "--stats",
+        "/hdd/math/sl3_tensor_rank/results/sl3_F_2/",
+        "/hdd/math/wan-chan-ranks/results/sl3_F_2/"
+      ]
+    },
+    {
+      "pid": 1382018,
+      "parent": 1382016,
+      "start_ticks": 198220682,
+      "state": "S",
+      "argv": [
+        "rsync",
+        "-a",
+        "--no-owner",
+        "--no-group",
+        "--no-devices",
+        "--no-specials",
+        "--sparse",
+        "--stats",
+        "/hdd/math/sl3_tensor_rank/results/sl3_F_2/",
+        "/hdd/math/wan-chan-ranks/results/sl3_F_2/"
+      ]
+    }
+  ],
+  "metadata_only": true,
+  "protected_RAM_stream_body_bytes_read": 0
+}

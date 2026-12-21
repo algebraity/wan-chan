@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create deterministic Lean source archives and restore their original paths."""
+"""Create deterministic archives of verification inputs and restore their original paths."""
 
 import argparse
 import hashlib
@@ -14,7 +14,7 @@ import tempfile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKS = ROOT / "lean" / "packs"
+TREES = ("lean", "proofs", "results")
 
 
 def algebra_name(name):
@@ -23,24 +23,30 @@ def algebra_name(name):
     return name
 
 
-def member_path(algebra, name):
+def member_path(tree, algebra, name):
     path = PurePosixPath(name)
-    if (path.parts[:2] != ("lean", algebra) or len(path.parts) < 3
+    if (path.parts[:2] != (tree, algebra) or len(path.parts) < 3
             or ".." in path.parts or path.as_posix() != name):
-        raise ValueError(f"invalid path in {algebra} source pack: {name}")
+        raise ValueError(f"invalid path in {tree}/{algebra} pack: {name}")
     return path
 
 
-def file_sha256(path):
+def stream_sha256(source, destination=None):
     checksum = hashlib.sha256()
-    with path.open("rb") as source:
-        for block in iter(lambda: source.read(1 << 20), b""):
-            checksum.update(block)
+    for block in iter(lambda: source.read(1 << 20), b""):
+        checksum.update(block)
+        if destination is not None:
+            destination.write(block)
     return checksum.hexdigest()
 
 
-def create_pack(algebra, paths, output):
-    paths = sorted({member_path(algebra, name) for name in paths})
+def file_sha256(path):
+    with path.open("rb") as source:
+        return stream_sha256(source)
+
+
+def create_pack(tree, algebra, paths, output):
+    paths = sorted({member_path(tree, algebra, name) for name in paths})
     if not paths:
         raise ValueError("cannot create an empty source pack")
     output.mkdir(parents=True, exist_ok=True)
@@ -80,26 +86,29 @@ def create_pack(algebra, paths, output):
     print(f"Packed {algebra}: {len(hashes)} files, {archive.stat().st_size} bytes")
 
 
-def publish_file(destination, path, data):
+def publish_file(destination, path, source, checksum):
     target = destination / path
     if target.resolve() != target:
         raise ValueError(f"refusing to restore through a symlink: {target}")
     if target.exists():
-        if target.read_bytes() != data:
+        if stream_sha256(source) != checksum:
+            raise ValueError(f"file checksum differs: {path}")
+        if file_sha256(target) != checksum:
             raise ValueError(f"existing file differs from the restore input: {target}")
         return
     target.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=target.parent) as pending:
-        pending.write(data)
+        if stream_sha256(source, pending) != checksum:
+            raise ValueError(f"file checksum differs: {path}")
         pending.flush()
         try:
             os.link(pending.name, target)
         except FileExistsError:
-            if target.read_bytes() != data:
+            if file_sha256(target) != checksum:
                 raise ValueError(f"existing file differs from the restore input: {target}")
 
 
-def restore_pack(algebra, destination, pack_dir, include_loose):
+def restore_pack(tree, algebra, destination, pack_dir, include_loose):
     destination = destination.resolve()
     archive = pack_dir / f"{algebra}.tar.zst"
     manifest = pack_dir / f"{algebra}.json.zst"
@@ -115,26 +124,25 @@ def restore_pack(algebra, destination, pack_dir, include_loose):
         with decompressor.stdout as stream:
             with tarfile.open(fileobj=stream, mode="r|") as tar:
                 for member in tar:
-                    path = member_path(algebra, member.name)
+                    path = member_path(tree, algebra, member.name)
                     if not member.isfile() or member.name not in pending:
                         raise ValueError(f"unexpected archive entry: {member.name}")
                     with tar.extractfile(member) as source:
-                        data = source.read()
-                    if hashlib.sha256(data).hexdigest() != hashes[member.name]:
-                        raise ValueError(f"file checksum differs: {member.name}")
-                    publish_file(destination, path, data)
+                        publish_file(destination, path, source, hashes[member.name])
                     pending.remove(member.name)
             while stream.read(1 << 20):
                 pass
         if decompressor.wait() != 0 or pending:
             raise ValueError(f"incomplete source pack: {archive}")
     if include_loose and destination != ROOT:
-        for source in (ROOT / "lean" / algebra).rglob("*"):
+        for source in (ROOT / tree / algebra).rglob("*"):
             if source.is_file() and not source.is_symlink():
                 path = source.relative_to(ROOT)
                 if path.as_posix() not in hashes:
-                    publish_file(destination, path, source.read_bytes())
-    print(f"Restored and checked {len(hashes)} {algebra} files in {destination}")
+                    checksum = file_sha256(source)
+                    with source.open("rb") as stream:
+                        publish_file(destination, path, stream, checksum)
+    print(f"Restored and checked {len(hashes)} {tree}/{algebra} files in {destination}")
 
 
 def main():
@@ -144,19 +152,22 @@ def main():
     create.add_argument("algebra", type=algebra_name)
     create.add_argument("--files-from", type=Path, required=True)
     create.add_argument("--output", type=Path, required=True)
+    create.add_argument("--tree", choices=TREES, default="lean")
     restore = commands.add_parser("restore", help="verify and restore source packs")
     restore.add_argument("algebras", metavar="algebra", type=algebra_name, nargs="+")
     restore.add_argument("--into", type=Path, required=True, help="destination repository root")
     restore.add_argument("--include-loose", action="store_true",
                          help="also copy unpacked files for each selected algebra")
-    restore.add_argument("--pack-dir", type=Path, default=PACKS, help="source pack directory")
+    restore.add_argument("--pack-dir", type=Path, help="source pack directory")
+    restore.add_argument("--tree", choices=TREES, default="lean")
     args = parser.parse_args()
     try:
         if args.command == "create":
-            create_pack(args.algebra, args.files_from.read_text().splitlines(), args.output)
+            create_pack(args.tree, args.algebra, args.files_from.read_text().splitlines(), args.output)
         else:
             for algebra in args.algebras:
-                restore_pack(algebra, args.into, args.pack_dir, args.include_loose)
+                pack_dir = args.pack_dir or ROOT / args.tree / "packs"
+                restore_pack(args.tree, algebra, args.into, pack_dir, args.include_loose)
     except (OSError, ValueError, subprocess.CalledProcessError, tarfile.TarError) as error:
         parser.exit(1, f"{error}\n")
 

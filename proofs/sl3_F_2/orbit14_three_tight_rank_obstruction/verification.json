@@ -1,0 +1,60 @@
+{
+  "status": "ALL_FOUR_THREE_TIGHT_MATRIX_OBSTRUCTIONS_VERIFIED",
+  "cases": [
+    {
+      "case_index": 0,
+      "central_and_endpoint_inputs": [
+        30,
+        5,
+        227
+      ],
+      "central_pairs_passing": 16,
+      "endpoint_tests": 768,
+      "first_endpoint_pass": 0,
+      "both_endpoints_pass": 0
+    },
+    {
+      "case_index": 1,
+      "central_and_endpoint_inputs": [
+        248,
+        5,
+        227
+      ],
+      "central_pairs_passing": 16,
+      "endpoint_tests": 768,
+      "first_endpoint_pass": 0,
+      "both_endpoints_pass": 0
+    },
+    {
+      "case_index": 2,
+      "central_and_endpoint_inputs": [
+        5,
+        30,
+        248
+      ],
+      "central_pairs_passing": 16,
+      "endpoint_tests": 768,
+      "first_endpoint_pass": 0,
+      "both_endpoints_pass": 0
+    },
+    {
+      "case_index": 3,
+      "central_and_endpoint_inputs": [
+        227,
+        30,
+        248
+      ],
+      "central_pairs_passing": 16,
+      "endpoint_tests": 768,
+      "first_endpoint_pass": 0,
+      "both_endpoints_pass": 0
+    }
+  ],
+  "central_pair_tests": 4096,
+  "endpoint_tests": 3072,
+  "elapsed_seconds": 0.08145940187387168,
+  "data_sha256": "3df8033809692b0a02abded5abb4271a85c2bb95c81a9395333640abb117e436",
+  "verifier_sha256": "0128c836d1de38b9831d5739355aa7b9f6bedeacf9ffce1fa88286849c9a75b9",
+  "formal_coverage_pending": true,
+  "new_global_rank_bound": false
+}

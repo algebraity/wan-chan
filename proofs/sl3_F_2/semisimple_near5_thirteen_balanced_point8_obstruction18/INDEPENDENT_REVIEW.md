@@ -1,0 +1,11 @@
+# Independent balanced SEM13 weight-eight image obstruction review
+
+Agent4 independently read the full factor/kernel proof and checked every literal physical image witness. **PASS** under the stated balanced SEM13 support at an actual SEM input, with ordinary length at most18. No minimality of the thirteen-term restriction, no-FLAG-five, global minimum-six, global tensor lower18, new SEM12 point-six result or outside classification is used.
+
+The earlier distinct-point theorem constructs y_A,y_C using the **full** outside kernels and active opposite spaces; it retains all original lifts. Its distinctness proof uses older FLAG R9, SEM12 point-four and balanced lower-eight results and contains no dependence on this image argument. At A=y_A only five R terms survive, so the same full selected B_R column space contains Ann(W_yA). At C=y_C it contains Ann(W_yC). The two points need not commute, and all five B_R factors remain arbitrary full covectors.
+
+The independent packed3×3 audit rebuilds all28 SEM radicals and all9 eligible rank-four points per radical. It checks the exact SET of36 unordered pairs each, the literal row-index origin of every six-vector witness, and all63 nonzero XORs of each witness. All1,008 pairs have six independent actual image covectors:63,504 literal positive independence checks. The radical-intersection census is420 dimension-one and588 dimension-two intersections, independently reconstructed. Thus their image sum cannot fit in a five-column space.
+
+Complementary distinct points, correctly retained by the earlier necessary cover, are excluded here by the common-output dimension argument. No discarded rank-ten-pencil guess is used. The genuine SEM12 and FLAG13 restricted witnesses remain unchanged. This excludes balanced selected weight eight; no other selected weight or unbalanced SEM13 defect is excluded by this package.
+
+Primary source/data pins `55200246...` / `ea58313d...` are unchanged. Owned shared independent audit source: `90beeba65e8195dd048944061c4a87ceaa5eb3f67e8de6824c7c87e31474ed5e`. It also audits the separate balanced upper-ten package and writes only the two owned independent receipts. Local independent replay took0.463s. Ordinary primary JSON round-trip equality was checked without changing the primary receipt. Lean composition remains pending; certified ordinary rank remains18–19.

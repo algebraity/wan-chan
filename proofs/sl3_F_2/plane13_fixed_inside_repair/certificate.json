@@ -1,0 +1,850 @@
+{
+  "source_relaxation_sha256": "e9e923bc927c9b6ed92dbd6926acb22b327849f6045ebde818e14ccc6060b58f",
+  "pencil_source_sha256": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788",
+  "floor13_source_sha256": "5ca210b5ef7faf38ad4e4ea8c5382ac687fa756ca0e5c4219fae14523a8642a5",
+  "records": [
+    {
+      "counts": [
+        3,
+        5,
+        5
+      ],
+      "mode": 1,
+      "inside": [
+        228,
+        156,
+        242,
+        16,
+        44,
+        130,
+        190,
+        147,
+        36,
+        32,
+        164,
+        71,
+        231
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "2": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "2": "4/5",
+        "3": "4/5"
+      },
+      "constraints": [
+        {
+          "type": "point",
+          "vectors": [
+            166
+          ],
+          "class": 27,
+          "bound": 8,
+          "deficit": 4,
+          "multiplier": "1/5"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            76,
+            171,
+            231
+          ],
+          "orbit": 3,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/5"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            65,
+            171,
+            234
+          ],
+          "orbit": 8,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/5"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            13,
+            231,
+            234
+          ],
+          "orbit": 36,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/5"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            13,
+            65,
+            76
+          ],
+          "orbit": 52,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/5"
+        }
+      ],
+      "positive_contradiction_margin": "4/5",
+      "seconds": 0.462996244430542,
+      "exact_rational_checked": true,
+      "all_allowed_points_checked": 128,
+      "premises": "pendingT8/plane13 plus actualpoint/pencil floors"
+    },
+    {
+      "counts": [
+        3,
+        5,
+        5
+      ],
+      "mode": 2,
+      "inside": [
+        242,
+        17,
+        216,
+        44,
+        16,
+        208,
+        112,
+        156,
+        181,
+        246,
+        238,
+        219,
+        195
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "1": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "1": "1",
+        "3": "1"
+      },
+      "constraints": [
+        {
+          "type": "plane",
+          "vectors": [
+            36,
+            192,
+            228
+          ],
+          "bound": 10,
+          "deficit": 6,
+          "multiplier": "1",
+          "orbit": 40
+        }
+      ],
+      "positive_contradiction_margin": "1"
+    },
+    {
+      "counts": [
+        4,
+        4,
+        5
+      ],
+      "mode": 1,
+      "inside": [
+        228,
+        156,
+        242,
+        138,
+        16,
+        44,
+        190,
+        147,
+        36,
+        128,
+        32,
+        71,
+        231
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "2": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "2": "2/3",
+        "3": "2/3"
+      },
+      "constraints": [
+        {
+          "type": "point",
+          "vectors": [
+            201
+          ],
+          "class": 5,
+          "bound": 6,
+          "deficit": 3,
+          "multiplier": "1/3"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            1,
+            46,
+            47
+          ],
+          "orbit": 4,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/3"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            47,
+            200,
+            231
+          ],
+          "orbit": 35,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/3"
+        }
+      ],
+      "positive_contradiction_margin": "1",
+      "seconds": 0.4001631736755371,
+      "exact_rational_checked": true,
+      "all_allowed_points_checked": 128,
+      "premises": "pendingT8/plane13 plus actualpoint/pencil floors"
+    },
+    {
+      "counts": [
+        4,
+        4,
+        5
+      ],
+      "mode": 2,
+      "inside": [
+        226,
+        1,
+        200,
+        16,
+        252,
+        192,
+        160,
+        156,
+        91,
+        152,
+        128,
+        173,
+        181
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "2": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "2": "1",
+        "3": "1"
+      },
+      "constraints": [
+        {
+          "type": "plane",
+          "vectors": [
+            2,
+            36,
+            38
+          ],
+          "bound": 10,
+          "deficit": 6,
+          "multiplier": "1",
+          "orbit": 7
+        }
+      ],
+      "positive_contradiction_margin": "1"
+    },
+    {
+      "counts": [
+        4,
+        5,
+        4
+      ],
+      "mode": 1,
+      "inside": [
+        228,
+        156,
+        242,
+        138,
+        174,
+        128,
+        18,
+        173,
+        63,
+        16,
+        148,
+        52,
+        243
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "2": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "2": "10/13",
+        "3": "9/13"
+      },
+      "constraints": [
+        {
+          "type": "point",
+          "vectors": [
+            46
+          ],
+          "class": 27,
+          "bound": 8,
+          "deficit": 5,
+          "multiplier": "4/13"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            1,
+            84,
+            85
+          ],
+          "orbit": 3,
+          "bound": 10,
+          "deficit": 4,
+          "multiplier": "2/13"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            47,
+            200,
+            231
+          ],
+          "orbit": 35,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "2/13"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            52,
+            200,
+            252
+          ],
+          "orbit": 35,
+          "bound": 10,
+          "deficit": 4,
+          "multiplier": "1/13"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            78,
+            134,
+            200
+          ],
+          "orbit": 45,
+          "bound": 10,
+          "deficit": 4,
+          "multiplier": "1/13"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            122,
+            178,
+            200
+          ],
+          "orbit": 46,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "2/13"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            97,
+            169,
+            200
+          ],
+          "orbit": 50,
+          "bound": 10,
+          "deficit": 4,
+          "multiplier": "1/13"
+        }
+      ],
+      "positive_contradiction_margin": "14/13",
+      "seconds": 0.40438222885131836,
+      "exact_rational_checked": true,
+      "all_allowed_points_checked": 128,
+      "premises": "pendingT8/plane13 plus actualpoint/pencil floors"
+    },
+    {
+      "counts": [
+        4,
+        5,
+        4
+      ],
+      "mode": 2,
+      "inside": [
+        226,
+        1,
+        200,
+        16,
+        252,
+        64,
+        220,
+        128,
+        28,
+        91,
+        53,
+        118,
+        24
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "2": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "2": "3/4",
+        "3": "3/4"
+      },
+      "constraints": [
+        {
+          "type": "plane",
+          "vectors": [
+            36,
+            156,
+            184
+          ],
+          "orbit": 17,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/4"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            36,
+            94,
+            122
+          ],
+          "orbit": 29,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/4"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            122,
+            184,
+            194
+          ],
+          "orbit": 32,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/4"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            94,
+            156,
+            194
+          ],
+          "orbit": 37,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/4"
+        }
+      ],
+      "positive_contradiction_margin": "5/4",
+      "seconds": 0.38323354721069336,
+      "exact_rational_checked": true,
+      "all_allowed_points_checked": 128,
+      "premises": "pendingT8/plane13 plus actualpoint/pencil floors"
+    },
+    {
+      "counts": [
+        5,
+        3,
+        5
+      ],
+      "mode": 1,
+      "inside": [
+        16,
+        244,
+        140,
+        226,
+        6,
+        60,
+        174,
+        131,
+        36,
+        32,
+        164,
+        71,
+        231
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "2": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "2": "1",
+        "3": "1"
+      },
+      "constraints": [
+        {
+          "type": "plane",
+          "vectors": [
+            39,
+            89,
+            126
+          ],
+          "bound": 13,
+          "deficit": 6,
+          "multiplier": "1",
+          "orbit": 65
+        }
+      ],
+      "positive_contradiction_margin": "1"
+    },
+    {
+      "counts": [
+        5,
+        3,
+        5
+      ],
+      "mode": 2,
+      "inside": [
+        243,
+        58,
+        17,
+        16,
+        200,
+        192,
+        160,
+        156,
+        181,
+        246,
+        238,
+        219,
+        195
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "1": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "1": "1",
+        "3": "1"
+      },
+      "constraints": [
+        {
+          "type": "plane",
+          "vectors": [
+            89,
+            166,
+            255
+          ],
+          "bound": 11,
+          "deficit": 6,
+          "multiplier": "1",
+          "orbit": 21
+        }
+      ],
+      "positive_contradiction_margin": "1"
+    },
+    {
+      "counts": [
+        5,
+        4,
+        4
+      ],
+      "mode": 1,
+      "inside": [
+        228,
+        128,
+        248,
+        150,
+        238,
+        60,
+        174,
+        17,
+        131,
+        16,
+        148,
+        52,
+        243
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "2": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "2": "1",
+        "3": "1"
+      },
+      "constraints": [
+        {
+          "type": "plane",
+          "vectors": [
+            29,
+            46,
+            51
+          ],
+          "bound": 11,
+          "deficit": 6,
+          "multiplier": "1",
+          "orbit": 57
+        }
+      ],
+      "positive_contradiction_margin": "1"
+    },
+    {
+      "counts": [
+        5,
+        4,
+        4
+      ],
+      "mode": 2,
+      "inside": [
+        59,
+        88,
+        128,
+        73,
+        145,
+        208,
+        176,
+        16,
+        140,
+        91,
+        53,
+        118,
+        24
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "2": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "2": "3/4",
+        "3": "3/4"
+      },
+      "constraints": [
+        {
+          "type": "plane",
+          "vectors": [
+            7,
+            155,
+            156
+          ],
+          "orbit": 25,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/4"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            7,
+            122,
+            125
+          ],
+          "orbit": 42,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/4"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            125,
+            156,
+            225
+          ],
+          "orbit": 48,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/4"
+        },
+        {
+          "type": "plane",
+          "vectors": [
+            122,
+            155,
+            225
+          ],
+          "orbit": 50,
+          "bound": 10,
+          "deficit": 5,
+          "multiplier": "1/4"
+        }
+      ],
+      "positive_contradiction_margin": "5/4",
+      "seconds": 0.409698486328125,
+      "exact_rational_checked": true,
+      "all_allowed_points_checked": 128,
+      "premises": "pendingT8/plane13 plus actualpoint/pencil floors"
+    },
+    {
+      "counts": [
+        5,
+        5,
+        3
+      ],
+      "mode": 1,
+      "inside": [
+        16,
+        244,
+        140,
+        226,
+        6,
+        174,
+        18,
+        46,
+        173,
+        63,
+        132,
+        36,
+        227
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "2": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "2": "1",
+        "3": "1"
+      },
+      "constraints": [
+        {
+          "type": "plane",
+          "vectors": [
+            104,
+            134,
+            238
+          ],
+          "bound": 10,
+          "deficit": 6,
+          "multiplier": "1",
+          "orbit": 23
+        }
+      ],
+      "positive_contradiction_margin": "1"
+    },
+    {
+      "counts": [
+        5,
+        5,
+        3
+      ],
+      "mode": 2,
+      "inside": [
+        243,
+        58,
+        17,
+        16,
+        200,
+        28,
+        124,
+        224,
+        32,
+        188,
+        53,
+        118,
+        24
+      ],
+      "basis_R": [
+        27,
+        230
+      ],
+      "quotas": {
+        "1": 1,
+        "3": 4
+      },
+      "color_multipliers": {
+        "1": "1/2",
+        "3": "1/2"
+      },
+      "constraints": [
+        {
+          "type": "point",
+          "vectors": [
+            194
+          ],
+          "class": 5,
+          "bound": 6,
+          "deficit": 2,
+          "multiplier": "1/2"
+        },
+        {
+          "type": "point",
+          "vectors": [
+            217
+          ],
+          "class": 27,
+          "bound": 8,
+          "deficit": 4,
+          "multiplier": "1/2"
+        }
+      ],
+      "positive_contradiction_margin": "1/2",
+      "seconds": 0.4285857677459717,
+      "exact_rational_checked": true,
+      "all_allowed_points_checked": 128,
+      "premises": "pendingT8/plane13 plus actualpoint/pencil floors"
+    }
+  ],
+  "global_lower19_claimed": false
+}

@@ -1,0 +1,77 @@
+{
+  "status": "BOTH_ORIGINAL_LIVE_SEARCHES_ACCEPTED_VERIFIED_EPOCH19_WITHOUT_RESTART_PASS",
+  "observed_utc": "2026-10-16T06:42:44.163446+00:00",
+  "admission_sha256": "e7cd906eaa6ef1d7a553d8918ce2a005e5e024ee70fd18cd8aee351503d95a4a",
+  "admission_record_preserved": true,
+  "capture_file": "results/sl3_F_2/campaign_20261016/capture_observation_0643_epoch19.json",
+  "capture_sha256": "969f6aae9a9531a759264deca42d6350dcded4880eb73f1d9fa0935225da72da",
+  "manifest_sha256": "e4e8976e1b49e1084ed79199a4373f6aa9a331d55fc18f996d7dd517c7454f1f",
+  "actual_fresh_composition_sha256": "6b52baef891227b75fed625acf431daee0755c6595215ea7312bcd302b159452",
+  "fresh_objects_reauthenticated_at_admission": 7234,
+  "holder_identity_seals_and_packet_hash_reauthenticated": true,
+  "searches": [
+    {
+      "seed": 17,
+      "accepted_utc": "2026-10-16T06:30:38.421783+00:00",
+      "original_processes": {
+        "controller_pid": {
+          "pid": 2473334,
+          "state": "S",
+          "start_ticks": 191814547
+        },
+        "solver_pid": {
+          "pid": 2473431,
+          "state": "R",
+          "start_ticks": 191814806
+        },
+        "checker_pid": {
+          "pid": 2473430,
+          "state": "S",
+          "start_ticks": 191814806
+        }
+      },
+      "full_cnf_sha256": "7e16afb06561e57ea5ff1e2cab4c08dbd94f961148a02af610605f21d33d871c",
+      "epoch": 19,
+      "variables": 1179031,
+      "clauses": 3271075,
+      "latest_statistics": "stats 19 9144754 79119207 1022001",
+      "compressed_bytes_at_capture": 2184046485,
+      "checker_reader_fetched_complete_body": true,
+      "terminal_result": null
+    },
+    {
+      "seed": 18,
+      "accepted_utc": "2026-10-16T06:30:36.992158+00:00",
+      "original_processes": {
+        "controller_pid": {
+          "pid": 2474452,
+          "state": "S",
+          "start_ticks": 191817110
+        },
+        "solver_pid": {
+          "pid": 2474610,
+          "state": "R",
+          "start_ticks": 191817324
+        },
+        "checker_pid": {
+          "pid": 2474609,
+          "state": "S",
+          "start_ticks": 191817324
+        }
+      },
+      "full_cnf_sha256": "7e16afb06561e57ea5ff1e2cab4c08dbd94f961148a02af610605f21d33d871c",
+      "epoch": 19,
+      "variables": 1179031,
+      "clauses": 3271075,
+      "latest_statistics": "stats 19 10841894 17848872 758791",
+      "compressed_bytes_at_capture": 4632456636,
+      "checker_reader_fetched_complete_body": true,
+      "terminal_result": null
+    }
+  ],
+  "production_changed": true,
+  "proof_storage": "anonymous RAM only",
+  "completed_unsat_certificate": false,
+  "positive_tensor_witness": false,
+  "global_rank_claim": null
+}

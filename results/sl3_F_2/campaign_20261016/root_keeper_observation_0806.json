@@ -1,0 +1,79 @@
+{
+  "status": "ROOT_KEEPER_PINS_LIVE_INODES_AND_READ_ONLY_DESCRIPTORS_PASS",
+  "observed_utc": "2026-10-16T08:04:12.260365+00:00",
+  "peer_receipt_sha256": "83d6cdb8420e2476650007122774f950be3bde29fcd7938904ef30f9210de04d",
+  "immutable_pins_checked": 7,
+  "keeper_process": {
+    "pid": 3058159,
+    "start_ticks": 192950819
+  },
+  "searches": [
+    {
+      "seed": 17,
+      "status": "RUNNING",
+      "epoch": 20,
+      "files": {
+        "compressed_proof": {
+          "inode": 733828,
+          "bytes": 3855269460,
+          "read_only": true,
+          "position": 0
+        },
+        "authenticated_axioms": {
+          "inode": 733829,
+          "bytes": 75343287,
+          "read_only": true,
+          "position": 0
+        },
+        "solver_log": {
+          "inode": 733830,
+          "bytes": 55862,
+          "read_only": true,
+          "position": 0
+        },
+        "checker_log": {
+          "inode": 733831,
+          "bytes": 0,
+          "read_only": true,
+          "position": 0
+        }
+      }
+    },
+    {
+      "seed": 18,
+      "status": "RUNNING",
+      "epoch": 20,
+      "files": {
+        "compressed_proof": {
+          "inode": 61158,
+          "bytes": 8647036632,
+          "read_only": true,
+          "position": 0
+        },
+        "authenticated_axioms": {
+          "inode": 61159,
+          "bytes": 75343287,
+          "read_only": true,
+          "position": 0
+        },
+        "solver_log": {
+          "inode": 61160,
+          "bytes": 54656,
+          "read_only": true,
+          "position": 0
+        },
+        "checker_log": {
+          "inode": 61161,
+          "bytes": 0,
+          "read_only": true,
+          "position": 0
+        }
+      }
+    }
+  ],
+  "root_read_complete_independent_audit_source_and_review": true,
+  "duplicate_formula_body_hashing_performed": false,
+  "terminal_proof_validation_performed": false,
+  "release_markers_touched": false,
+  "global_rank_claim": null
+}

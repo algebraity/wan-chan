@@ -1,0 +1,3 @@
+Generic actual pair-cover application passes Lean22.130403s/one fresh source/three exact gates (STD3 one-case,76 inherited axioms for both actual conditional all28 cover versions),new native0. Receipt `lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/pair_orbit_application_verification.json`, SHA256 `904272e2c6091cb9138cb74e4334640f87b38d94ac03ba458b79f81a6193c525`.
+
+[Full original-factor semantics and explicit finite premise](../../../proofs/sl3_F_2/semisimple_minimal12_point6_count_cover18/PAIR_ORBIT_APPLICATION_LEAN_SEMANTICS.md). Final40-chunk composition and representative contradictions remain separate.

@@ -1,0 +1,37 @@
+{
+  "status": "SAT_LOCAL_W256_ONLY_NO_FULL_TENSOR_CLAIM",
+  "started_utc": "2026-10-15T15:52:18.057913+00:00",
+  "holder_pid": 400866,
+  "parameters": {
+    "rep": 0,
+    "source_A_line": 1,
+    "y_A": 4,
+    "source_C_line": 2,
+    "y_C": 1
+  },
+  "actual_W_equations": 256,
+  "full_tensor_equations_asserted": false,
+  "source_encoder_sha256": "c19d92e231389e45dc1c5ac28c5fa533f9293f1d992757ed653f7a501725e20e",
+  "root_review_pins": {
+    "query.py": "c19d92e231389e45dc1c5ac28c5fa533f9293f1d992757ed653f7a501725e20e",
+    "input.json": "b750cf2c422a5d535dbbed30f12d6768516b6cdcdd8c30257128bd10abd45d44",
+    "verify.py": "34f53e6ef8eea26acfa3f2f6ece897a3dd406cea7da9c52583cff529afbc468c",
+    "instance_manifest.json": "ad60c548771ff957e08412c269a511eaed8479b98c9e6e84cb1c290bf2923148",
+    "independent_audit.py": "a963a131c95c09d793b73f142ff333399bc14f4942ed5e6e7c846d87748a4f6f"
+  },
+  "probe_sha256": "695da73c2ac61eced1e6f0a996214d0a8c246a2e7e63161a7d4dc8142e3385c5",
+  "global_rank_claim": null,
+  "variables": 5893,
+  "clauses": 19751,
+  "cnf_sha256": "1cba7e182e829de0aa2262cee98f08aaee118e92629aa9414d7f8dcadbf7d87a",
+  "proof_storage": "anonymous RAM pipe and transient memfd; no disk proof file",
+  "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+  "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "solver_pid": 400872,
+  "checker_pid": 400871,
+  "stopped_utc": "2026-10-15T15:52:18.168064+00:00",
+  "elapsed_s": 0.11,
+  "solver_exit": 10,
+  "checker_exit": 1,
+  "checker_output": "c parsed a formula with 5893 variables and 19751 clauses\nc WARNING: Verification incomplete. Last line checked = 22084\nc NOT VERIFIED\nc allocated 1024 133318 58930\nc Added clauses = 22084.  Deleted clauses = 5665.  Max live clauses = 20973\nc verification time = 0.06 secs\n"
+}

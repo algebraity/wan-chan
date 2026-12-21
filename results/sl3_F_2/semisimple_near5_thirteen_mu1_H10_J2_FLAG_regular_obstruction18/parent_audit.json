@@ -1,0 +1,86 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T18:56:09.104335+00:00",
+  "stopped_utc": "2026-10-16T18:56:17.622507+00:00",
+  "elapsed_s": 8.518177982186899,
+  "frozen_pins": {
+    "README.md": "5eb98cf3a15c434907ee2a1ba3393262497a3c92cc13b637a0b324c0a815f89b",
+    "verify.py": "1674bf1ebcc1dab5e62de125c75873e6f7e3c5dbcd5d5b7bf52594db9ac7bd11",
+    "data.json": "0858b8937b091ac81af24df038160c72af7b52fdcb5873dd7c46f27ee82f1b73",
+    "verification.json": "26a872cbaf78177baf03a81229aca5ec6584a41043e0daca9034f098aff3147b",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "6c693387044aa092116dbcdc6843f5e148eb947c63029dd83b29e8b22a31a0d6",
+    "PRE_FREEZE_SOURCE_REVIEW.json": "5bc1f397db294131b778bc37886d50cc7b16e7dc5cfd3a7af23f2a118ac88298",
+    "independent_audit.py": "ac94263c9c4b8a267cc603ccdb4e734cf5bad06764ae44e9186e3ae94b432946",
+    "independent_geometry.py": "58cfba30786bf17e566070c538d5c0657db0d8ae420c60ae760f153feb8bf205",
+    "independent_provenance.py": "c91f4654fbc6b00e2fe3a669be4c6fe2608b50a6ab068dfa36acb14c8f851d5e",
+    "independent_frames.py": "64e8f217b6579cea695b5315d5545f59b8c5b861bb36f37486024b8afdf7d364",
+    "independent_verification.json": "c69b069ee95d7a8ba822e2de0d4982c848e48131c8fa49d573d58d7978f305fa",
+    "INDEPENDENT_REVIEW.md": "d24c304fdb8bb1be0e460d441c77c6d4348de1acbbfdfc239fe0bd9db862c487"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "COMPLETE_ORIGINAL_FRAME_FLAG_REGULAR_J2_POSITIVE_CALIBRATION_PASS",
+      "elapsed_s": 2.227530088974163,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "7fd95658dcecf9159c93ab8c9fddfeec149dba6990b03dd62be05beb49444d3e"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "INDEPENDENT_COMPLETE_FLAG_REGULAR_J2_ACTUAL_ISOTROPY_AND_ALL_ORIGINAL_FRAMES_PASS",
+      "elapsed_s": 6.280229984084144,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "5eb51d7b3612b76897721621ff1a03f2577e0696b8bb1794ae91b96b16271261"
+    }
+  ],
+  "root_replay_helper_sha256": "1018987d331d4a8b575fde3f189130cbe93e4c3943102e3bd8179d0e89440afe",
+  "peer_receipt_filename": "independent_verification.json",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Exact binary original mu1 I5/H10/G3 with H first factors killing E, where non-source y is commutingFLAG and zregular. Three canonical J2 planes/84 physicalpairs excluded by tight original Iy1+G3 and old essential BI_i full inverse pairing1 versus actual isotropicK pairing0. Does not require AH6 or BH_W4; remainingJ2/wholeH10/global separate.",
+  "finite_census": {
+    "actual_S6_planes": 127,
+    "canonical_targets": 3,
+    "physical_pairs": 84,
+    "circuit_words": 31,
+    "full_outside_C_lift_families": 3968,
+    "distinguished_zero_coordinates": 75,
+    "tight_slot_circuit_joins": 155,
+    "direct_K_inverse_form_pairings": 1344,
+    "all_physical_ordered_Nx_bases": 20160,
+    "all_original_rank4_BI_frames": 624960,
+    "all_original_essential_dual_readouts": 1512000,
+    "extra_full_inverse_transport_pairings": 7168,
+    "actual_tensor_transport_coefficients": 14336,
+    "full_original_covector_pairings": 57344,
+    "analytic_dependency_JSON_vertices": 43,
+    "analytic_dependency_edges": 95,
+    "analytic_dependency_pins": 92
+  },
+  "scope_flags": {
+    "complete_precise_H10_J2_FLAG_regular_excluded": true,
+    "remaining_J2_excluded": false,
+    "whole_H10_excluded": false,
+    "whole_mu1_excluded": false,
+    "new_actual_Lean_theorem": false,
+    "cached_actual_FLAG_no5_consumed": true,
+    "fresh9372_source_formal_closure_replay_claim": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "complete_precise_H10_J2_FLAG_regular_excluded": true,
+  "remaining_J2_excluded": false,
+  "whole_H10_excluded": false,
+  "whole_mu1_excluded": false,
+  "new_actual_Lean_theorem": false,
+  "cached_actual_FLAG_no5_consumed": true,
+  "fresh9372_source_formal_closure_replay_claim": false
+}

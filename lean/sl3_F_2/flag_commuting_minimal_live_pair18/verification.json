@@ -1,0 +1,53 @@
+{
+  "status": "ACTUAL_COMMUTING_FLAG_MINIMAL_RADICAL_PAIR_OBSTRUCTION_LEAN_VERIFIED",
+  "verified_utc": "2026-10-15T14:03:53.035916+00:00",
+  "scope": "Actual ordinary F2 decomposition r<=18, any two specified distinct physical FLAGs x,y with y in W_x: no same family is thirteen-live on both radicals. Positive >=14 OR >=14 guard exposed for second mode; all mode permutations follow by tensor symmetry. All zero/repeated factors and full lifts allowed.",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_commuting_minimal_live_pair18/Main.lean": "4720d432bd40588813cc2e43d79576bce902ffce2c6d3de9971c8f9bf56bb3c3",
+    "lean/sl3_F_2/flag_commuting_minimal_live_pair18/Support.lean": "aff4937ff1b2cce2128baac134629491352ef3acc9abc150b8b28a44a288cb67"
+  },
+  "compile_sources": [
+    "Main",
+    "Support"
+  ],
+  "qualified_actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "new_native_premises": 0,
+  "theorems": [
+    "Sl3Rank.Sl3.FlagMinimalPair.two_trigger_supports_disjoint",
+    "Sl3Rank.Sl3.FlagMinimalPair.two_minima_impossible",
+    "Sl3Rank.Sl3.FlagMinimalPair.second_pair_live_fourteen"
+  ],
+  "semantic_method": "Actual common five-frame gives uniform cross evaluation. Common value one forces equal supports, annihilating the nonzero sum direction; zero gives disjoint five-supports. Both minimal middle families vanish at x on the two disjoint blocks, so middle weight<=8, contrary to actual lower10. No radical-intersection dimension or finite pair catalogue is assumed.",
+  "reproducer": "code/sl3_F_2/verify_flag_minimal_pair_lean.py",
+  "fresh_compile_receipt": ".work/agent3/flag_minimal_pair_fresh_source_replay/replay.json",
+  "production_admitted": false,
+  "global_tensor_rank_claim": null,
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_ACTUAL_COMMUTING_MINIMAL_PAIR_REPLAY_PASS",
+    "started_utc": "2026-10-15T14:03:54.981537+00:00",
+    "stopped_utc": "2026-10-15T14:04:03.251505+00:00",
+    "elapsed_seconds": 8.269982908153906,
+    "new_sources_compiled": 2,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 2,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "49f780a7eadf8e1b2e2248572a85ca1658db07e0b22d8b16b29675f420569631"
+}

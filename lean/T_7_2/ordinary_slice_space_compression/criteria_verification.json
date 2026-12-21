@@ -1,0 +1,118 @@
+{
+  "status": "CHECKED",
+  "started_utc": "2026-10-13T03:48:11.015878+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "targets": [
+    "T_7_2/ordinary_slice_space_compression/Criteria.lean"
+  ],
+  "checks": [
+    {
+      "source": "lean/T_7_2/ordinary_slice_space_compression/Criteria.lean",
+      "source_sha256": "8a1de706371849b66cd356bf89b8fbed63e38d342f7d1a9916d72cef54a0bab1",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/compression_9/olean/T_7_2/ordinary_slice_space_compression/Criteria.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_slice_space_compression/Criteria.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-13T03:48:11.099367+00:00",
+      "checked_utc": "2026-10-13T03:48:13.459137+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "ab91699940324382647c2dec9a4077433556942bb9c2ad0123606f3ace71d9ee",
+      "stdout": "/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_slice_space_compression/Criteria.lean:10:0: warning: automatically included section variable(s) unused in theorem `TanukiT72.OrdinarySliceSpaceCompression.bound_mono`:\n  [Fintype A]\n  [Fintype B]\n  [Fintype C]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype A] [Fintype B] [Fintype C] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'TanukiT72.OrdinarySliceSpaceCompression.ordinary_dimension_iff' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiT72.OrdinarySliceSpaceCompression.formula_near_dimension' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'TanukiT72.OrdinarySliceSpaceCompression.ordinary_dimension_add_one_iff' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent3/T_7_2/compression_9/olean/_verification_inputs/T_7_2/ordinary_slice_space_compression/Criteria.json",
+      "inputs_before_compilation_sha256": "84a998feea196dc952f2f726246069cc28c042c7327340e37d410e8496b212af",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/compression_9/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        },
+        "T_7_2.ordinary_slice_space_compression.Core": {
+          "source": "lean/T_7_2/ordinary_slice_space_compression/Core.lean",
+          "source_sha256": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/compression_9/olean/T_7_2/ordinary_slice_space_compression/Core.olean",
+          "object_sha256": "913d2f7cde563825030b7fab510891ba3c588fc168cac9dafbed90c230f2f388"
+        },
+        "T_7_2.residual_constant_slice_extraction.Extraction": {
+          "source": "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean",
+          "source_sha256": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/compression_9/olean/T_7_2/residual_constant_slice_extraction/Extraction.olean",
+          "object_sha256": "a4c976eb75ff8cbb59027c4fedf90bd0384e4396505be14edb9c70e273f8b499"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+      "olean_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/compression_9/olean/T_7_2/encoding_semantics/Quotient.olean",
+      "audit": "lean/T_7_2/contraction_support/manifest_fresh_verification.json",
+      "audit_sha256": "7b85b3c68286e525dd0c2b6abcc2ab9124853570b387778046ca075cfee9817a",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    },
+    {
+      "source": "lean/T_7_2/residual_constant_slice_extraction/Extraction.lean",
+      "source_sha256": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+      "olean_sha256": "a4c976eb75ff8cbb59027c4fedf90bd0384e4396505be14edb9c70e273f8b499",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/compression_9/olean/T_7_2/residual_constant_slice_extraction/Extraction.olean",
+      "audit": "lean/T_7_2/residual_constant_slice_extraction/extraction_verification.json",
+      "audit_sha256": "5dc5b368c678bd1c4116c7666ff1a0fcec613cad628cec9e96d95cc1312c31ad",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    },
+    {
+      "source": "lean/T_7_2/ordinary_slice_space_compression/Core.lean",
+      "source_sha256": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+      "olean_sha256": "913d2f7cde563825030b7fab510891ba3c588fc168cac9dafbed90c230f2f388",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/compression_9/olean/T_7_2/ordinary_slice_space_compression/Core.olean",
+      "audit": "lean/T_7_2/ordinary_slice_space_compression/core_verification.json",
+      "audit_sha256": "4ea479d0e6cdcfdd57af8f77e26f3b160937bb3eef441f1f603000036bc20cc2",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    }
+  ],
+  "project_import_graph": {
+    "T_7_2/encoding_semantics/Quotient.lean": [],
+    "T_7_2/residual_constant_slice_extraction/Extraction.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/ordinary_slice_space_compression/Core.lean": [
+      "T_7_2/residual_constant_slice_extraction/Extraction.lean"
+    ],
+    "T_7_2/ordinary_slice_space_compression/Criteria.lean": [
+      "T_7_2/ordinary_slice_space_compression/Core.lean"
+    ]
+  },
+  "all_project_sources_pinned_before_commands": {
+    "T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "T_7_2/residual_constant_slice_extraction/Extraction.lean": "2784a2857281ecd721b3e840193424229bb2f24bb3511618848999971f3e6f55",
+    "T_7_2/ordinary_slice_space_compression/Core.lean": "3bc59cbbc551c454d2b4eb9ab33ee8989c5b42614cdcf74fa178b43be110805b",
+    "T_7_2/ordinary_slice_space_compression/Criteria.lean": "8a1de706371849b66cd356bf89b8fbed63e38d342f7d1a9916d72cef54a0bab1"
+  },
+  "scope": "Complete actual project import closure, source pins made before commands, fresh kernel checks or exact accepted source/object reuse, actual imported objects fixed before and rehashed after every new command. Numeric literal emission and solver conclusions remain separate.",
+  "stopped_utc": "2026-10-13T03:48:13.463471+00:00",
+  "project_source_count": 4,
+  "fresh_kernel_checks": 1,
+  "authenticated_reuse_count": 3,
+  "all_project_sources_and_objects_unchanged_at_completion": true
+}

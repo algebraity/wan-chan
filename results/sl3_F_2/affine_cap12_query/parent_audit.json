@@ -1,0 +1,39 @@
+{
+  "status": "PARENT_AFFINE_CAP12_SCOPE_AND_EXPLICIT_NATIVE_EXTENSION_VERIFIED",
+  "started_utc": "2026-10-14T18:15:24.703660+00:00",
+  "stopped_utc": "2026-10-14T18:15:26.678919+00:00",
+  "elapsed_s": 1.975,
+  "formal_verification_sha256": "9e86ca56fd9ae209d633cea694651ff2f4f5c66832bf318cca2921da8cd72a8d",
+  "parent_source_sha256": "e30a50ae10a8f0aa5862089350f833b16c7000a228ba731545ed3a2389c6af30",
+  "auditor_sha256": "9aee76176995eeeceb793536635dc0e727d4accedb28f3945e96611cb60c34de",
+  "source_hashes": {
+    "lean/sl3_F_2/affine_cap12_query/Cap.lean": "5122a0b23dc325c15bf8f1539de96b61a77d2418ff904160c8af5aef86900d28",
+    "lean/sl3_F_2/affine_cap12_query/Data.lean": "0c848cd7f9173b33b7fe961e15d1df6b5db2c9e9cbf506c23cf8c50206b8fb2b",
+    "lean/sl3_F_2/affine_cap12_query/Model.lean": "f3dddc9bb698993397928fcdae20164d55196dc1593469b934b12e21ae25be2f",
+    "lean/sl3_F_2/affine_cap12_query/Points.lean": "339dbe2a5074ac0a72abbe11d242e41417baab86012aac5d91708c450fb16f55"
+  },
+  "native_source_sha256": "f2c950b967ba86aa6d309a8ba5fb88ffc9bb0d0e4cf189f3afb1d3ee64f7520f",
+  "native_artifact_sha256": "8d3d440c5b81e3b453715dd1a97a7d1ac46f2ffc5add834e771127a3b055427f",
+  "certificate": {
+    "proof_path": "/proc/879240/fd/4",
+    "proof_bytes": 7418021,
+    "proof_sha256": "c8f13738fafa9f9cd3bb1498934d644e4f7614e1ab13bc015345c74632c62c3c",
+    "cnf_sha256": "bfaf3630e8c165b98d7564f711f8da695e88c693bb84b21a0e56428d850f82eb"
+  },
+  "lean_exit_code": 0,
+  "lean_output": "Sl3Rank.RamAffineCap12.affine_cap (S : Finset (Fin 5 \u2192 Sl3Rank.F2)) (hzero : 0 \u2209 S) (hcount : 12 \u2264 S.card)\n  (hfree : Sl3Rank.Sat.AffineCap12.SumFree S) : \u2203 a, a \u2260 0 \u2227 \u2200 x \u2208 S, a \u2b1d\u1d65 x = 1\n'Sl3Rank.RamAffineCap12.affine_cap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1]\n",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1",
+    "propext"
+  ],
+  "new_native_premises": 1,
+  "production_baseline124_unchanged": true,
+  "scope": "FiniteF2^5 affine-cap leaf only; full tensor classification composition pending",
+  "global_rank_claim": null,
+  "certified_rank_interval": [
+    18,
+    19
+  ]
+}

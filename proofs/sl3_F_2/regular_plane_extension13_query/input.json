@@ -1,0 +1,10140 @@
+{
+  "scope": "Conditional necessary query coverage; no UNSAT or new bound",
+  "encoder_path": ".work/analytic/regular_plane_extension13_query.py",
+  "encoder_sha256": "55ca10e3b195e0735e07784ef83b4cf1cfd5f1bf4e3207742de40f5596b50d9e",
+  "intended_canonical_encoder_path": "code/sl3_F_2/regular_plane_extension13_query.py",
+  "dependencies_sha256": {
+    "code/sl3_F_2/plane65_colored_live13_query.py": "bb7f310ebd5068ecd35569b97722f3ced00acf6277d7fbf5065c3964b3bd2417",
+    "code/sat/check_centralizer.py": "c87be223795d3141136a27b055bd24dc63af1922ea2851770a4c92d86124c49d",
+    "code/verification/sl3.py": "4eb1af0f8a26daec4d2cd15d607b8a6d2180212371b5d54fd3521b46baf515c7",
+    "code/search/symmetry.py": "ff90385129fe7706c01765b17af16e015830541fff072c75449f54e7d09c018b",
+    "data/D19_F2.json": "9341aeae7d6b3d84d57bec194f2c70d053c7b39224b699c21d8e147d58291fc6",
+    "lean/Sl3RankComp/AutData.lean": "4b8a2c97494f91455313debb257f5f5662151b253600900acc33c10b0ce97279",
+    "proofs/sl3_F_2/plane65_capacity13_18/data.json": "5ca210b5ef7faf38ad4e4ea8c5382ac687fa756ca0e5c4219fae14523a8642a5",
+    "proofs/sl3_F_2/regular_two_slack18/data.json": "886557510babcf2fc38561a43bfa1f8b56c32de0487102739152fc056af5cb51"
+  },
+  "canonical_plane": [
+    27,
+    230,
+    253
+  ],
+  "stabilizer_aut_indices": [
+    0,
+    10,
+    22,
+    29,
+    34,
+    45,
+    53,
+    57,
+    64,
+    70,
+    86,
+    92,
+    103,
+    104,
+    117,
+    126,
+    128,
+    139,
+    149,
+    154,
+    163,
+    169,
+    180,
+    187,
+    193,
+    205,
+    213,
+    223,
+    226,
+    232,
+    241,
+    253,
+    264,
+    271,
+    275,
+    277,
+    299,
+    302,
+    306,
+    308,
+    322,
+    328
+  ],
+  "extension_orbit_sizes": [
+    21,
+    14,
+    21,
+    7
+  ],
+  "representative_extra_vectors": [
+    1,
+    5,
+    6,
+    38
+  ],
+  "automorphism_order": "Sl3Rank.PC.autImgs; exact code/search/symmetry.py order",
+  "automorphism_witness_direction": "representative extension -> listed extension; pullback along this map moves an actual decomposition into the representative case",
+  "extension_table": [
+    {
+      "extension": [
+        1,
+        26,
+        27,
+        230,
+        231,
+        252,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 0,
+      "inverse_aut_index": 0,
+      "images": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "representative_v_image": 1,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        2,
+        25,
+        27,
+        228,
+        230,
+        253,
+        255
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 22,
+      "inverse_aut_index": 34,
+      "images": [
+        2,
+        3,
+        188,
+        168,
+        79,
+        10,
+        203,
+        131
+      ],
+      "representative_v_image": 2,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        3,
+        24,
+        27,
+        229,
+        230,
+        253,
+        254
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 34,
+      "inverse_aut_index": 22,
+      "images": [
+        3,
+        1,
+        210,
+        33,
+        222,
+        171,
+        225,
+        130
+      ],
+      "representative_v_image": 3,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        4,
+        27,
+        31,
+        226,
+        230,
+        249,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 53,
+      "inverse_aut_index": 232,
+      "images": [
+        4,
+        12,
+        117,
+        222,
+        48,
+        16,
+        80,
+        196
+      ],
+      "representative_v_image": 4,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        5,
+        27,
+        30,
+        227,
+        230,
+        248,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 0,
+      "inverse_aut_index": 0,
+      "images": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "representative_v_image": 5,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        6,
+        27,
+        29,
+        224,
+        230,
+        251,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 0,
+      "inverse_aut_index": 0,
+      "images": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "representative_v_image": 6,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        7,
+        27,
+        28,
+        225,
+        230,
+        250,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 149,
+      "inverse_aut_index": 169,
+      "images": [
+        32,
+        16,
+        12,
+        4,
+        210,
+        33,
+        144,
+        80
+      ],
+      "representative_v_image": 28,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        8,
+        19,
+        27,
+        230,
+        238,
+        245,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 64,
+      "inverse_aut_index": 64,
+      "images": [
+        8,
+        2,
+        32,
+        1,
+        16,
+        4,
+        128,
+        64
+      ],
+      "representative_v_image": 8,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        9,
+        18,
+        27,
+        230,
+        239,
+        244,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 193,
+      "inverse_aut_index": 103,
+      "images": [
+        69,
+        10,
+        3,
+        2,
+        171,
+        117,
+        74,
+        203
+      ],
+      "representative_v_image": 9,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        10,
+        17,
+        27,
+        230,
+        236,
+        247,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 86,
+      "inverse_aut_index": 241,
+      "images": [
+        10,
+        8,
+        210,
+        12,
+        243,
+        79,
+        204,
+        66
+      ],
+      "representative_v_image": 10,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        11,
+        16,
+        27,
+        230,
+        237,
+        246,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 117,
+      "inverse_aut_index": 328,
+      "images": [
+        16,
+        20,
+        79,
+        188,
+        69,
+        48,
+        244,
+        132
+      ],
+      "representative_v_image": 16,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        12,
+        23,
+        27,
+        230,
+        234,
+        241,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 103,
+      "inverse_aut_index": 193,
+      "images": [
+        12,
+        8,
+        79,
+        10,
+        243,
+        210,
+        66,
+        204
+      ],
+      "representative_v_image": 12,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        13,
+        22,
+        27,
+        230,
+        235,
+        240,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 104,
+      "inverse_aut_index": 57,
+      "images": [
+        12,
+        210,
+        1,
+        33,
+        2,
+        8,
+        66,
+        130
+      ],
+      "representative_v_image": 13,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        14,
+        21,
+        27,
+        230,
+        232,
+        243,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 322,
+      "inverse_aut_index": 92,
+      "images": [
+        243,
+        33,
+        16,
+        32,
+        20,
+        188,
+        224,
+        144
+      ],
+      "representative_v_image": 243,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        15,
+        20,
+        27,
+        230,
+        233,
+        242,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 128,
+      "inverse_aut_index": 128,
+      "images": [
+        20,
+        4,
+        2,
+        8,
+        3,
+        168,
+        200,
+        128
+      ],
+      "representative_v_image": 20,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        32,
+        59,
+        198,
+        221,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 149,
+      "inverse_aut_index": 169,
+      "images": [
+        32,
+        16,
+        12,
+        4,
+        210,
+        33,
+        144,
+        80
+      ],
+      "representative_v_image": 32,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        33,
+        58,
+        199,
+        220,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 163,
+      "inverse_aut_index": 29,
+      "images": [
+        33,
+        1,
+        171,
+        3,
+        222,
+        210,
+        130,
+        225
+      ],
+      "representative_v_image": 33,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        34,
+        57,
+        196,
+        223,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 64,
+      "inverse_aut_index": 64,
+      "images": [
+        8,
+        2,
+        32,
+        1,
+        16,
+        4,
+        128,
+        64
+      ],
+      "representative_v_image": 34,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        35,
+        56,
+        197,
+        222,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 306,
+      "inverse_aut_index": 277,
+      "images": [
+        222,
+        12,
+        16,
+        4,
+        48,
+        117,
+        196,
+        80
+      ],
+      "representative_v_image": 222,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        36,
+        63,
+        194,
+        217,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 226,
+      "inverse_aut_index": 205,
+      "images": [
+        117,
+        48,
+        20,
+        16,
+        168,
+        171,
+        96,
+        244
+      ],
+      "representative_v_image": 36,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        37,
+        62,
+        195,
+        216,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 57,
+      "inverse_aut_index": 104,
+      "images": [
+        4,
+        16,
+        33,
+        32,
+        210,
+        12,
+        80,
+        144
+      ],
+      "representative_v_image": 37,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        38,
+        61,
+        192,
+        219,
+        230,
+        253
+      ],
+      "representative_index": 3,
+      "representative_v": 38,
+      "aut_index": 0,
+      "inverse_aut_index": 0,
+      "images": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "representative_v_image": 38,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        39,
+        60,
+        193,
+        218,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 86,
+      "inverse_aut_index": 241,
+      "images": [
+        10,
+        8,
+        210,
+        12,
+        243,
+        79,
+        204,
+        66
+      ],
+      "representative_v_image": 218,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        40,
+        51,
+        206,
+        213,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 45,
+      "inverse_aut_index": 154,
+      "images": [
+        3,
+        171,
+        48,
+        117,
+        32,
+        1,
+        225,
+        96
+      ],
+      "representative_v_image": 51,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        41,
+        50,
+        207,
+        212,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 169,
+      "inverse_aut_index": 149,
+      "images": [
+        33,
+        210,
+        8,
+        12,
+        2,
+        1,
+        130,
+        66
+      ],
+      "representative_v_image": 41,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        42,
+        49,
+        204,
+        215,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 57,
+      "inverse_aut_index": 104,
+      "images": [
+        4,
+        16,
+        33,
+        32,
+        210,
+        12,
+        80,
+        144
+      ],
+      "representative_v_image": 49,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        43,
+        48,
+        205,
+        214,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 180,
+      "inverse_aut_index": 70,
+      "images": [
+        48,
+        32,
+        2,
+        1,
+        10,
+        69,
+        193,
+        64
+      ],
+      "representative_v_image": 48,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        44,
+        55,
+        202,
+        209,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 34,
+      "inverse_aut_index": 22,
+      "images": [
+        3,
+        1,
+        210,
+        33,
+        222,
+        171,
+        225,
+        130
+      ],
+      "representative_v_image": 209,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        45,
+        54,
+        203,
+        208,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 223,
+      "inverse_aut_index": 223,
+      "images": [
+        79,
+        243,
+        222,
+        210,
+        117,
+        69,
+        177,
+        63
+      ],
+      "representative_v_image": 45,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        46,
+        53,
+        200,
+        211,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 34,
+      "inverse_aut_index": 22,
+      "images": [
+        3,
+        1,
+        210,
+        33,
+        222,
+        171,
+        225,
+        130
+      ],
+      "representative_v_image": 211,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        47,
+        52,
+        201,
+        210,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 299,
+      "inverse_aut_index": 299,
+      "images": [
+        210,
+        222,
+        168,
+        171,
+        188,
+        243,
+        63,
+        92
+      ],
+      "representative_v_image": 210,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        64,
+        91,
+        166,
+        189,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 92,
+      "inverse_aut_index": 322,
+      "images": [
+        10,
+        79,
+        20,
+        188,
+        4,
+        8,
+        204,
+        132
+      ],
+      "representative_v_image": 91,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        65,
+        90,
+        167,
+        188,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 275,
+      "inverse_aut_index": 308,
+      "images": [
+        188,
+        20,
+        48,
+        16,
+        69,
+        79,
+        132,
+        244
+      ],
+      "representative_v_image": 188,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        66,
+        89,
+        164,
+        191,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 22,
+      "inverse_aut_index": 34,
+      "images": [
+        2,
+        3,
+        188,
+        168,
+        79,
+        10,
+        203,
+        131
+      ],
+      "representative_v_image": 191,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        67,
+        88,
+        165,
+        190,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 22,
+      "inverse_aut_index": 34,
+      "images": [
+        2,
+        3,
+        188,
+        168,
+        79,
+        10,
+        203,
+        131
+      ],
+      "representative_v_image": 190,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        68,
+        95,
+        162,
+        185,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 10,
+      "inverse_aut_index": 10,
+      "images": [
+        1,
+        32,
+        69,
+        48,
+        10,
+        2,
+        64,
+        193
+      ],
+      "representative_v_image": 68,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        69,
+        94,
+        163,
+        184,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 193,
+      "inverse_aut_index": 103,
+      "images": [
+        69,
+        10,
+        3,
+        2,
+        171,
+        117,
+        74,
+        203
+      ],
+      "representative_v_image": 69,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        70,
+        93,
+        160,
+        187,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 70,
+      "inverse_aut_index": 180,
+      "images": [
+        8,
+        4,
+        168,
+        20,
+        3,
+        2,
+        128,
+        200
+      ],
+      "representative_v_image": 160,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        71,
+        92,
+        161,
+        186,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 103,
+      "inverse_aut_index": 193,
+      "images": [
+        12,
+        8,
+        79,
+        10,
+        243,
+        210,
+        66,
+        204
+      ],
+      "representative_v_image": 71,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        72,
+        83,
+        174,
+        181,
+        230,
+        253
+      ],
+      "representative_index": 3,
+      "representative_v": 38,
+      "aut_index": 22,
+      "inverse_aut_index": 34,
+      "images": [
+        2,
+        3,
+        188,
+        168,
+        79,
+        10,
+        203,
+        131
+      ],
+      "representative_v_image": 181,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        73,
+        82,
+        175,
+        180,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 205,
+      "inverse_aut_index": 226,
+      "images": [
+        69,
+        117,
+        12,
+        222,
+        8,
+        10,
+        74,
+        196
+      ],
+      "representative_v_image": 73,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        74,
+        81,
+        172,
+        183,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 70,
+      "inverse_aut_index": 180,
+      "images": [
+        8,
+        4,
+        168,
+        20,
+        3,
+        2,
+        128,
+        200
+      ],
+      "representative_v_image": 172,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        75,
+        80,
+        173,
+        182,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 187,
+      "inverse_aut_index": 187,
+      "images": [
+        48,
+        69,
+        243,
+        79,
+        33,
+        32,
+        193,
+        177
+      ],
+      "representative_v_image": 182,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        76,
+        87,
+        170,
+        177,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 163,
+      "inverse_aut_index": 29,
+      "images": [
+        33,
+        1,
+        171,
+        3,
+        222,
+        210,
+        130,
+        225
+      ],
+      "representative_v_image": 170,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        77,
+        86,
+        171,
+        176,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 264,
+      "inverse_aut_index": 264,
+      "images": [
+        171,
+        168,
+        4,
+        20,
+        12,
+        222,
+        92,
+        200
+      ],
+      "representative_v_image": 171,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        78,
+        85,
+        168,
+        179,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 241,
+      "inverse_aut_index": 86,
+      "images": [
+        168,
+        3,
+        10,
+        2,
+        79,
+        188,
+        131,
+        203
+      ],
+      "representative_v_image": 168,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        79,
+        84,
+        169,
+        178,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 213,
+      "inverse_aut_index": 139,
+      "images": [
+        79,
+        69,
+        32,
+        48,
+        33,
+        243,
+        177,
+        193
+      ],
+      "representative_v_image": 79,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        96,
+        123,
+        134,
+        157,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 154,
+      "inverse_aut_index": 45,
+      "images": [
+        32,
+        33,
+        188,
+        243,
+        20,
+        16,
+        144,
+        224
+      ],
+      "representative_v_image": 157,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        97,
+        122,
+        135,
+        156,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 154,
+      "inverse_aut_index": 45,
+      "images": [
+        32,
+        33,
+        188,
+        243,
+        20,
+        16,
+        144,
+        224
+      ],
+      "representative_v_image": 156,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        98,
+        121,
+        132,
+        159,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 53,
+      "inverse_aut_index": 232,
+      "images": [
+        4,
+        12,
+        117,
+        222,
+        48,
+        16,
+        80,
+        196
+      ],
+      "representative_v_image": 121,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        99,
+        120,
+        133,
+        158,
+        230,
+        253
+      ],
+      "representative_index": 3,
+      "representative_v": 38,
+      "aut_index": 34,
+      "inverse_aut_index": 22,
+      "images": [
+        3,
+        1,
+        210,
+        33,
+        222,
+        171,
+        225,
+        130
+      ],
+      "representative_v_image": 120,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        100,
+        127,
+        130,
+        153,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 29,
+      "inverse_aut_index": 163,
+      "images": [
+        2,
+        10,
+        117,
+        69,
+        171,
+        3,
+        203,
+        74
+      ],
+      "representative_v_image": 127,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        101,
+        126,
+        131,
+        152,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 10,
+      "inverse_aut_index": 10,
+      "images": [
+        1,
+        32,
+        69,
+        48,
+        10,
+        2,
+        64,
+        193
+      ],
+      "representative_v_image": 101,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        102,
+        125,
+        128,
+        155,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 45,
+      "inverse_aut_index": 154,
+      "images": [
+        3,
+        171,
+        48,
+        117,
+        32,
+        1,
+        225,
+        96
+      ],
+      "representative_v_image": 155,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        103,
+        124,
+        129,
+        154,
+        230,
+        253
+      ],
+      "representative_index": 3,
+      "representative_v": 38,
+      "aut_index": 10,
+      "inverse_aut_index": 10,
+      "images": [
+        1,
+        32,
+        69,
+        48,
+        10,
+        2,
+        64,
+        193
+      ],
+      "representative_v_image": 103,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        104,
+        115,
+        142,
+        149,
+        230,
+        253
+      ],
+      "representative_index": 3,
+      "representative_v": 38,
+      "aut_index": 86,
+      "inverse_aut_index": 241,
+      "images": [
+        10,
+        8,
+        210,
+        12,
+        243,
+        79,
+        204,
+        66
+      ],
+      "representative_v_image": 149,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        105,
+        114,
+        143,
+        148,
+        230,
+        253
+      ],
+      "representative_index": 3,
+      "representative_v": 38,
+      "aut_index": 53,
+      "inverse_aut_index": 232,
+      "images": [
+        4,
+        12,
+        117,
+        222,
+        48,
+        16,
+        80,
+        196
+      ],
+      "representative_v_image": 105,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        106,
+        113,
+        140,
+        151,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 53,
+      "inverse_aut_index": 232,
+      "images": [
+        4,
+        12,
+        117,
+        222,
+        48,
+        16,
+        80,
+        196
+      ],
+      "representative_v_image": 113,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        107,
+        112,
+        141,
+        150,
+        230,
+        253
+      ],
+      "representative_index": 3,
+      "representative_v": 38,
+      "aut_index": 117,
+      "inverse_aut_index": 328,
+      "images": [
+        16,
+        20,
+        79,
+        188,
+        69,
+        48,
+        244,
+        132
+      ],
+      "representative_v_image": 107,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        108,
+        119,
+        138,
+        145,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 29,
+      "inverse_aut_index": 163,
+      "images": [
+        2,
+        10,
+        117,
+        69,
+        171,
+        3,
+        203,
+        74
+      ],
+      "representative_v_image": 119,
+      "R_color_permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "extension": [
+        27,
+        109,
+        118,
+        139,
+        144,
+        230,
+        253
+      ],
+      "representative_index": 2,
+      "representative_v": 6,
+      "aut_index": 139,
+      "inverse_aut_index": 213,
+      "images": [
+        20,
+        168,
+        222,
+        171,
+        12,
+        4,
+        200,
+        92
+      ],
+      "representative_v_image": 118,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "extension": [
+        27,
+        110,
+        117,
+        136,
+        147,
+        230,
+        253
+      ],
+      "representative_index": 0,
+      "representative_v": 1,
+      "aut_index": 226,
+      "inverse_aut_index": 205,
+      "images": [
+        117,
+        48,
+        20,
+        16,
+        168,
+        171,
+        96,
+        244
+      ],
+      "representative_v_image": 117,
+      "R_color_permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "extension": [
+        27,
+        111,
+        116,
+        137,
+        146,
+        230,
+        253
+      ],
+      "representative_index": 1,
+      "representative_v": 5,
+      "aut_index": 213,
+      "inverse_aut_index": 139,
+      "images": [
+        79,
+        69,
+        32,
+        48,
+        33,
+        243,
+        177,
+        193
+      ],
+      "representative_v_image": 111,
+      "R_color_permutation": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "plane_transports": [
+    {
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "aut_index": 0,
+      "inverse_aut_index": 0,
+      "images": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "plane": [
+        29,
+        102,
+        123
+      ],
+      "aut_index": 7,
+      "inverse_aut_index": 6,
+      "images": [
+        1,
+        3,
+        222,
+        171,
+        210,
+        33,
+        99,
+        130
+      ]
+    },
+    {
+      "plane": [
+        39,
+        89,
+        126
+      ],
+      "aut_index": 6,
+      "inverse_aut_index": 7,
+      "images": [
+        1,
+        3,
+        188,
+        168,
+        243,
+        33,
+        99,
+        131
+      ]
+    },
+    {
+      "plane": [
+        46,
+        153,
+        183
+      ],
+      "aut_index": 5,
+      "inverse_aut_index": 5,
+      "images": [
+        1,
+        3,
+        117,
+        171,
+        48,
+        32,
+        96,
+        129
+      ]
+    },
+    {
+      "plane": [
+        54,
+        217,
+        239
+      ],
+      "aut_index": 1,
+      "inverse_aut_index": 1,
+      "images": [
+        1,
+        2,
+        12,
+        8,
+        210,
+        33,
+        66,
+        130
+      ]
+    },
+    {
+      "plane": [
+        57,
+        159,
+        166
+      ],
+      "aut_index": 2,
+      "inverse_aut_index": 2,
+      "images": [
+        1,
+        2,
+        69,
+        10,
+        48,
+        32,
+        64,
+        129
+      ]
+    },
+    {
+      "plane": [
+        87,
+        173,
+        250
+      ],
+      "aut_index": 3,
+      "inverse_aut_index": 3,
+      "images": [
+        1,
+        2,
+        79,
+        10,
+        243,
+        33,
+        66,
+        131
+      ]
+    },
+    {
+      "plane": [
+        109,
+        186,
+        215
+      ],
+      "aut_index": 4,
+      "inverse_aut_index": 4,
+      "images": [
+        1,
+        3,
+        20,
+        168,
+        16,
+        32,
+        96,
+        128
+      ]
+    }
+  ],
+  "profile_cases": [
+    [
+      3,
+      5,
+      5
+    ],
+    [
+      4,
+      4,
+      5
+    ],
+    [
+      4,
+      5,
+      4
+    ],
+    [
+      5,
+      3,
+      5
+    ],
+    [
+      5,
+      4,
+      4
+    ],
+    [
+      5,
+      5,
+      3
+    ]
+  ],
+  "cases": [
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        3,
+        5,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7757,
+      "clauses": 22880,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 0,
+      "extension_vector": 1,
+      "first_extension_ids": [
+        5313,
+        5314,
+        5315,
+        5316,
+        5317,
+        5318,
+        5319,
+        5320,
+        5321,
+        5322,
+        5323,
+        5324,
+        5325
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "57d25fad0956b012e4e4d4b161d99634222c705e3cb3300c0def425e2566afec",
+      "case_index": 0,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        4,
+        4,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7783,
+      "clauses": 23020,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 0,
+      "extension_vector": 1,
+      "first_extension_ids": [
+        5339,
+        5340,
+        5341,
+        5342,
+        5343,
+        5344,
+        5345,
+        5346,
+        5347,
+        5348,
+        5349,
+        5350,
+        5351
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "912011a1a01b48d487a48ee34703af5d9e9ad4e054d799eb07087fc5481f505d",
+      "case_index": 1,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        4,
+        5,
+        4
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7719,
+      "clauses": 22764,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 0,
+      "extension_vector": 1,
+      "first_extension_ids": [
+        5275,
+        5276,
+        5277,
+        5278,
+        5279,
+        5280,
+        5281,
+        5282,
+        5283,
+        5284,
+        5285,
+        5286,
+        5287
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "9ebe3cdd224a4ba3a4444f4c1de301d5fbc6dc871cda6e148d74e7a4f3353dd8",
+      "case_index": 2,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        3,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7757,
+      "clauses": 22880,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 0,
+      "extension_vector": 1,
+      "first_extension_ids": [
+        5313,
+        5314,
+        5315,
+        5316,
+        5317,
+        5318,
+        5319,
+        5320,
+        5321,
+        5322,
+        5323,
+        5324,
+        5325
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "355458d431a93f557b85746502ba5446a5f54eac3fdae48017fdbc1d3e37947a",
+      "case_index": 3,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        4,
+        4
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7719,
+      "clauses": 22764,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 0,
+      "extension_vector": 1,
+      "first_extension_ids": [
+        5275,
+        5276,
+        5277,
+        5278,
+        5279,
+        5280,
+        5281,
+        5282,
+        5283,
+        5284,
+        5285,
+        5286,
+        5287
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "02adfe3df43e3edad3c7843a17b4117ae2a644247f37fde08e24e665cdfab6fa",
+      "case_index": 4,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        5,
+        3
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7629,
+      "clauses": 22368,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 0,
+      "extension_vector": 1,
+      "first_extension_ids": [
+        5185,
+        5186,
+        5187,
+        5188,
+        5189,
+        5190,
+        5191,
+        5192,
+        5193,
+        5194,
+        5195,
+        5196,
+        5197
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "534bcaa2df489e12414cec5d07e7768ddad516695d921819d8f8ad703326390e",
+      "case_index": 5,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        3,
+        5,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7757,
+      "clauses": 22880,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 1,
+      "extension_vector": 5,
+      "first_extension_ids": [
+        5313,
+        5314,
+        5315,
+        5316,
+        5317,
+        5318,
+        5319,
+        5320,
+        5321,
+        5322,
+        5323,
+        5324,
+        5325
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "00a4dca3a6f673646f0aa542c0ddfcb845b3fc5e091ce5c15cc0cf87dbbc1eaf",
+      "case_index": 6,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        4,
+        4,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7783,
+      "clauses": 23020,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 1,
+      "extension_vector": 5,
+      "first_extension_ids": [
+        5339,
+        5340,
+        5341,
+        5342,
+        5343,
+        5344,
+        5345,
+        5346,
+        5347,
+        5348,
+        5349,
+        5350,
+        5351
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "a69c43d46d5f605aed9ec167ccac8c852e8687b69d45e91494577a04649c05ea",
+      "case_index": 7,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        4,
+        5,
+        4
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7719,
+      "clauses": 22764,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 1,
+      "extension_vector": 5,
+      "first_extension_ids": [
+        5275,
+        5276,
+        5277,
+        5278,
+        5279,
+        5280,
+        5281,
+        5282,
+        5283,
+        5284,
+        5285,
+        5286,
+        5287
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "836c4d9ecccd55880f2ca01aa0b611bb1e3edb271ad55468539fe23bc1e32a8f",
+      "case_index": 8,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        3,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7757,
+      "clauses": 22880,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 1,
+      "extension_vector": 5,
+      "first_extension_ids": [
+        5313,
+        5314,
+        5315,
+        5316,
+        5317,
+        5318,
+        5319,
+        5320,
+        5321,
+        5322,
+        5323,
+        5324,
+        5325
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "3a87a4308e0263636be52f6b677b292b621c483ce6e45b43adfdebdfc274dd90",
+      "case_index": 9,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        4,
+        4
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7719,
+      "clauses": 22764,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 1,
+      "extension_vector": 5,
+      "first_extension_ids": [
+        5275,
+        5276,
+        5277,
+        5278,
+        5279,
+        5280,
+        5281,
+        5282,
+        5283,
+        5284,
+        5285,
+        5286,
+        5287
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "941a9bbae0b45211b4deba914cb2e0f95679ea210010a973cc42beaed8c69c66",
+      "case_index": 10,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        5,
+        3
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7629,
+      "clauses": 22368,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 1,
+      "extension_vector": 5,
+      "first_extension_ids": [
+        5185,
+        5186,
+        5187,
+        5188,
+        5189,
+        5190,
+        5191,
+        5192,
+        5193,
+        5194,
+        5195,
+        5196,
+        5197
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "d48c5e326f35d510916b8326bdc27bdc6aaf118fff17e1c76f84e071a6374e18",
+      "case_index": 11,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        3,
+        5,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7757,
+      "clauses": 22880,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 2,
+      "extension_vector": 6,
+      "first_extension_ids": [
+        5313,
+        5314,
+        5315,
+        5316,
+        5317,
+        5318,
+        5319,
+        5320,
+        5321,
+        5322,
+        5323,
+        5324,
+        5325
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "1dc2719d9d8e7c9f1bb229c39226d867746a1a8aa183285eafa1149875b0be75",
+      "case_index": 12,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        4,
+        4,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7783,
+      "clauses": 23020,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 2,
+      "extension_vector": 6,
+      "first_extension_ids": [
+        5339,
+        5340,
+        5341,
+        5342,
+        5343,
+        5344,
+        5345,
+        5346,
+        5347,
+        5348,
+        5349,
+        5350,
+        5351
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "55fce4c627ce359bae1367e11497f46e093c12be1d7b4311461b4776a12a7b40",
+      "case_index": 13,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        4,
+        5,
+        4
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7719,
+      "clauses": 22764,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 2,
+      "extension_vector": 6,
+      "first_extension_ids": [
+        5275,
+        5276,
+        5277,
+        5278,
+        5279,
+        5280,
+        5281,
+        5282,
+        5283,
+        5284,
+        5285,
+        5286,
+        5287
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "9e4e8b8d9d866923d11ed9bd9ad52d3e89c20804eb1fa76b5f2801b0e97fce62",
+      "case_index": 14,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        3,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7757,
+      "clauses": 22880,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 2,
+      "extension_vector": 6,
+      "first_extension_ids": [
+        5313,
+        5314,
+        5315,
+        5316,
+        5317,
+        5318,
+        5319,
+        5320,
+        5321,
+        5322,
+        5323,
+        5324,
+        5325
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "851378a7213544c30edb790703c1827ebf28cabdec1d76b6009cd1866e07444a",
+      "case_index": 15,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        4,
+        4
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7719,
+      "clauses": 22764,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 2,
+      "extension_vector": 6,
+      "first_extension_ids": [
+        5275,
+        5276,
+        5277,
+        5278,
+        5279,
+        5280,
+        5281,
+        5282,
+        5283,
+        5284,
+        5285,
+        5286,
+        5287
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "61f09e131bad150f92da94cf1d7a6e551e04dbcb2512197bb2922b20014eb2ae",
+      "case_index": 16,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        5,
+        3
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7629,
+      "clauses": 22368,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 2,
+      "extension_vector": 6,
+      "first_extension_ids": [
+        5185,
+        5186,
+        5187,
+        5188,
+        5189,
+        5190,
+        5191,
+        5192,
+        5193,
+        5194,
+        5195,
+        5196,
+        5197
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "5f1da58983490922c43c24a26cdb982842ebcaccb0cee48c42f302959166ba68",
+      "case_index": 17,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        3,
+        5,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7757,
+      "clauses": 22880,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 3,
+      "extension_vector": 38,
+      "first_extension_ids": [
+        5313,
+        5314,
+        5315,
+        5316,
+        5317,
+        5318,
+        5319,
+        5320,
+        5321,
+        5322,
+        5323,
+        5324,
+        5325
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "788b76f7514bb9cea5767033ba4892f88820857eb62fb628d6d3ca504612e556",
+      "case_index": 18,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        4,
+        4,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7783,
+      "clauses": 23020,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 3,
+      "extension_vector": 38,
+      "first_extension_ids": [
+        5339,
+        5340,
+        5341,
+        5342,
+        5343,
+        5344,
+        5345,
+        5346,
+        5347,
+        5348,
+        5349,
+        5350,
+        5351
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "bf52b55862456798316637f2fc8fac64620ac11757a964e93262e79da5021f65",
+      "case_index": 19,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        4,
+        5,
+        4
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7719,
+      "clauses": 22764,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 3,
+      "extension_vector": 38,
+      "first_extension_ids": [
+        5275,
+        5276,
+        5277,
+        5278,
+        5279,
+        5280,
+        5281,
+        5282,
+        5283,
+        5284,
+        5285,
+        5286,
+        5287
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "fe28a100d15ba284bcbc670671f79a11485c5e0095596931305bb96c4049853f",
+      "case_index": 20,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        3,
+        5
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7757,
+      "clauses": 22880,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 3,
+      "extension_vector": 38,
+      "first_extension_ids": [
+        5313,
+        5314,
+        5315,
+        5316,
+        5317,
+        5318,
+        5319,
+        5320,
+        5321,
+        5322,
+        5323,
+        5324,
+        5325
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "6d15dc6ad251da611f3992711fc5573498bbd14a16451fcbf5fc4d025dc067a4",
+      "case_index": 21,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        4,
+        4
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7719,
+      "clauses": 22764,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 3,
+      "extension_vector": 38,
+      "first_extension_ids": [
+        5275,
+        5276,
+        5277,
+        5278,
+        5279,
+        5280,
+        5281,
+        5282,
+        5283,
+        5284,
+        5285,
+        5286,
+        5287
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 18,
+      "cnf_sha256": "99552cadacbe5cec26dfba9cbd4628cb5fafb1e0a32bc985b45748d1e08fe31a",
+      "case_index": 22,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+      "plane_index": 0,
+      "plane": [
+        27,
+        230,
+        253
+      ],
+      "physical_basis": [
+        27,
+        230,
+        1,
+        2,
+        4,
+        8,
+        32,
+        64
+      ],
+      "counts": [
+        5,
+        5,
+        3
+      ],
+      "length": 18,
+      "normalized": false,
+      "raw_factor_variables": 288,
+      "restricted_tensor_equations": 192,
+      "variables": 7629,
+      "clauses": 22368,
+      "formal_coverage_status": "PENDING",
+      "extension_index": 3,
+      "extension_vector": 38,
+      "first_extension_ids": [
+        5185,
+        5186,
+        5187,
+        5188,
+        5189,
+        5190,
+        5191,
+        5192,
+        5193,
+        5194,
+        5195,
+        5196,
+        5197
+      ],
+      "total_raw_factor_bits": 301,
+      "first_orientation_choice_variables": 12,
+      "cnf_sha256": "968757971f203b6677df25b978a757894582190c012170e7a9b187df79efe457",
+      "case_index": 23,
+      "adapted_targets": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      ]
+    }
+  ],
+  "actual19_positive_control": {
+    "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+    "plane_index": 0,
+    "plane": [
+      27,
+      230,
+      253
+    ],
+    "physical_basis": [
+      27,
+      230,
+      1,
+      2,
+      4,
+      8,
+      32,
+      64
+    ],
+    "counts": [
+      4,
+      5,
+      5
+    ],
+    "length": 19,
+    "normalized": false,
+    "raw_factor_variables": 304,
+    "restricted_tensor_equations": 192,
+    "variables": 8319,
+    "clauses": 24860,
+    "formal_coverage_status": "PENDING",
+    "extension_index": 0,
+    "extension_vector": 3,
+    "first_extension_ids": [
+      5682,
+      5683,
+      5684,
+      5685,
+      5686,
+      5687,
+      5688,
+      5689,
+      5690,
+      5691,
+      5692,
+      5693,
+      5694,
+      5695
+    ],
+    "total_raw_factor_bits": 318,
+    "first_orientation_choice_variables": 12,
+    "cnf_sha256": "a48c4b2882a318045e1504bb44925e7f838a0a8ec41628e2468228fd90613097",
+    "raw_bit_assignments": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 1,
+      "6": 1,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 1,
+      "18": 1,
+      "19": 0,
+      "20": 0,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 0,
+      "25": 0,
+      "26": 1,
+      "27": 1,
+      "28": 1,
+      "29": 0,
+      "30": 0,
+      "31": 1,
+      "32": 0,
+      "33": 1,
+      "34": 1,
+      "35": 1,
+      "36": 0,
+      "37": 0,
+      "38": 0,
+      "39": 0,
+      "40": 0,
+      "41": 0,
+      "42": 1,
+      "43": 0,
+      "44": 1,
+      "45": 1,
+      "46": 1,
+      "47": 0,
+      "48": 0,
+      "49": 1,
+      "50": 1,
+      "51": 1,
+      "52": 0,
+      "53": 0,
+      "54": 0,
+      "55": 1,
+      "56": 0,
+      "57": 0,
+      "58": 1,
+      "59": 0,
+      "60": 1,
+      "61": 1,
+      "62": 1,
+      "63": 1,
+      "64": 0,
+      "65": 0,
+      "66": 0,
+      "67": 0,
+      "68": 0,
+      "69": 1,
+      "70": 1,
+      "71": 1,
+      "72": 0,
+      "73": 1,
+      "74": 0,
+      "75": 1,
+      "76": 1,
+      "77": 0,
+      "78": 0,
+      "79": 1,
+      "80": 0,
+      "81": 0,
+      "82": 0,
+      "83": 1,
+      "84": 0,
+      "85": 1,
+      "86": 0,
+      "87": 1,
+      "88": 0,
+      "89": 1,
+      "90": 0,
+      "91": 0,
+      "92": 1,
+      "93": 0,
+      "94": 1,
+      "95": 1,
+      "96": 0,
+      "97": 0,
+      "98": 0,
+      "99": 1,
+      "100": 0,
+      "101": 1,
+      "102": 1,
+      "103": 1,
+      "104": 1,
+      "105": 1,
+      "106": 0,
+      "107": 0,
+      "108": 1,
+      "109": 0,
+      "110": 0,
+      "111": 1,
+      "112": 1,
+      "113": 0,
+      "114": 0,
+      "115": 1,
+      "116": 1,
+      "117": 0,
+      "118": 0,
+      "119": 1,
+      "120": 0,
+      "121": 1,
+      "122": 0,
+      "123": 0,
+      "124": 0,
+      "125": 1,
+      "126": 1,
+      "127": 1,
+      "128": 0,
+      "129": 0,
+      "130": 0,
+      "131": 1,
+      "132": 1,
+      "133": 1,
+      "134": 0,
+      "135": 0,
+      "136": 1,
+      "137": 1,
+      "138": 0,
+      "139": 0,
+      "140": 0,
+      "141": 0,
+      "142": 1,
+      "143": 0,
+      "144": 1,
+      "145": 1,
+      "146": 0,
+      "147": 0,
+      "148": 0,
+      "149": 1,
+      "150": 0,
+      "151": 1,
+      "152": 0,
+      "153": 0,
+      "154": 0,
+      "155": 1,
+      "156": 1,
+      "157": 0,
+      "158": 1,
+      "159": 1,
+      "160": 0,
+      "161": 1,
+      "162": 0,
+      "163": 0,
+      "164": 0,
+      "165": 1,
+      "166": 1,
+      "167": 0,
+      "168": 0,
+      "169": 0,
+      "170": 0,
+      "171": 1,
+      "172": 1,
+      "173": 0,
+      "174": 0,
+      "175": 0,
+      "176": 0,
+      "177": 1,
+      "178": 0,
+      "179": 1,
+      "180": 0,
+      "181": 1,
+      "182": 0,
+      "183": 0,
+      "184": 0,
+      "185": 0,
+      "186": 0,
+      "187": 0,
+      "188": 1,
+      "189": 0,
+      "190": 1,
+      "191": 0,
+      "192": 0,
+      "193": 1,
+      "194": 0,
+      "195": 1,
+      "196": 0,
+      "197": 1,
+      "198": 1,
+      "199": 1,
+      "200": 1,
+      "201": 0,
+      "202": 0,
+      "203": 0,
+      "204": 1,
+      "205": 0,
+      "206": 0,
+      "207": 1,
+      "208": 1,
+      "209": 1,
+      "210": 0,
+      "211": 1,
+      "212": 1,
+      "213": 1,
+      "214": 1,
+      "215": 0,
+      "216": 1,
+      "217": 0,
+      "218": 0,
+      "219": 0,
+      "220": 0,
+      "221": 0,
+      "222": 0,
+      "223": 0,
+      "224": 1,
+      "225": 0,
+      "226": 1,
+      "227": 0,
+      "228": 0,
+      "229": 0,
+      "230": 0,
+      "231": 0,
+      "232": 0,
+      "233": 1,
+      "234": 1,
+      "235": 1,
+      "236": 1,
+      "237": 1,
+      "238": 1,
+      "239": 0,
+      "240": 0,
+      "241": 0,
+      "242": 1,
+      "243": 0,
+      "244": 0,
+      "245": 1,
+      "246": 0,
+      "247": 1,
+      "248": 0,
+      "249": 1,
+      "250": 1,
+      "251": 1,
+      "252": 1,
+      "253": 0,
+      "254": 1,
+      "255": 1,
+      "256": 0,
+      "257": 0,
+      "258": 1,
+      "259": 1,
+      "260": 1,
+      "261": 1,
+      "262": 0,
+      "263": 1,
+      "264": 1,
+      "265": 1,
+      "266": 1,
+      "267": 0,
+      "268": 0,
+      "269": 0,
+      "270": 1,
+      "271": 1,
+      "272": 1,
+      "273": 0,
+      "274": 1,
+      "275": 1,
+      "276": 1,
+      "277": 1,
+      "278": 1,
+      "279": 1,
+      "280": 0,
+      "281": 1,
+      "282": 1,
+      "283": 0,
+      "284": 0,
+      "285": 0,
+      "286": 0,
+      "287": 1,
+      "288": 0,
+      "289": 0,
+      "290": 1,
+      "291": 1,
+      "292": 1,
+      "293": 1,
+      "294": 1,
+      "295": 1,
+      "296": 1,
+      "297": 1,
+      "298": 1,
+      "299": 0,
+      "300": 0,
+      "301": 0,
+      "302": 0,
+      "303": 1,
+      "304": 1,
+      "5682": 0,
+      "5683": 0,
+      "5684": 1,
+      "5685": 1,
+      "5686": 0,
+      "5687": 1,
+      "5688": 1,
+      "5689": 0,
+      "5690": 0,
+      "5691": 0,
+      "5692": 0,
+      "5693": 1,
+      "5694": 1,
+      "5695": 0
+    },
+    "adapted_terms": [
+      [
+        51,
+        14
+      ],
+      [
+        115,
+        78
+      ],
+      [
+        7,
+        58
+      ],
+      [
+        71,
+        122
+      ],
+      [
+        112,
+        77
+      ],
+      [
+        84,
+        105
+      ],
+      [
+        244,
+        201
+      ],
+      [
+        76,
+        113
+      ],
+      [
+        156,
+        161
+      ],
+      [
+        81,
+        108
+      ],
+      [
+        49,
+        12
+      ],
+      [
+        21,
+        40
+      ],
+      [
+        245,
+        200
+      ],
+      [
+        189,
+        128
+      ],
+      [
+        2,
+        63
+      ],
+      [
+        82,
+        111
+      ],
+      [
+        222,
+        227
+      ],
+      [
+        126,
+        67
+      ],
+      [
+        254,
+        195
+      ]
+    ],
+    "first_extension_bits": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "adapted_targets": [
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "verified_actual_coefficients": 192,
+    "solver_status": "NOT_RUN_ANALYTIC_DIRECT_CONTROL"
+  },
+  "formal_coverage_status": "PENDING",
+  "dimacs_digest_format": "ASCII p cnf nvars nclauses newline; each signed-integer clause followed by space 0 newline"
+}

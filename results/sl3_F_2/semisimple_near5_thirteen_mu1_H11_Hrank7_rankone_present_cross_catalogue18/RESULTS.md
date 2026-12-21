@@ -1,0 +1,13 @@
+# Original H11/AH7 rank-one-present catalogue and J7 obstruction
+
+Completed mathematical/source, first nonwriting, recorded primary, unchanged ordinary, genuinely separate finite and final restored-root gates at the precise scope below. The final root receipt is [parent_audit.json](parent_audit.json), SHA256 `f2456cbd5cac1df7de6c413fd42815f3044a724a993481b65b5d53ca38143438`.
+
+The final replay started 2026-10-16T22:21:41.533972+00:00 and stopped 2026-10-16T22:26:17.889502+00:00, taking 276.355529692 seconds. Both complete implementations reproduced their full historical semantic receipts except timing. All31 frozen local files and both exact historical primary/independent receipts were restored and authenticated; the original primary was restored before the peer authenticated it. The external unchanged-replay receipt remained byte-identical.
+
+Scope: Precise ordinary binary original mu-one I5/H11/G2 form with full H first rank seven and restricted H middle rank four, for a containing full-CG plane Q whose actual cross is rank-one-present. The J7 branch is excluded; J6 is a positive minimal nine-support/36-surjection catalogue only. Original lower-image lifts/reciprocal completion, whole H11/H12/H13, universal padding incidence, actual Lean, production and global/extension-field rank remain separate.
+
+The complete data contains119371 physical minimal multisets and264800 induced operators. All12302 original J7 first-factor models are rejected:9424 by actual radical witnesses and2878 by fresh rank-two same-original-G residuals and complete permissible direction fibers. The full pointwise-zero operator kernels, including seven twelve-dimensional cases, are retained. At J6 the accepted output is POSITIVE ONLY: nine minimal ten-column supports and36 surjective operators. Original eleven-slot extension and reciprocal completion are separate unfinished work.
+
+The [full proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H11_Hrank7_rankone_present_cross_catalogue18/README.md), [full independent report](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H11_Hrank7_rankone_present_cross_catalogue18/INDEPENDENT_REVIEW.md), source reviews, exact data and immutable inputs remain unchanged. This result has not begun actual Lean formalization and has not been admitted as a production CDCL cut. Whole H11, H12/H13 and global/extension-field rank remain unresolved. The certified binary ordinary interval is18–19.
+
+The user requested wind-down before further research. The positive J6 prerequisite is now available for future resumption, but no lower-j6 clean source, new membership search, new Lean formalization or production run was started from it.

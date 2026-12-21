@@ -1,0 +1,91 @@
+{
+  "status": "ACTUAL_ORDINARY_STRICT_RADICAL_LIVE_AND_FLAG_GUARDS_LEAN_VERIFIED",
+  "verified_utc": "2026-10-14T14:20:54.632410+00:00",
+  "generic_theorems": [
+    "Sl3Rank.strict_tight_live",
+    "Sl3Rank.active_weight_strict_live"
+  ],
+  "actual_theorems": [
+    "Sl3Rank.Sl3.flag_tight_live_fourteen",
+    "Sl3Rank.Sl3.flag_weight_ge_six_live_fourteen",
+    "Sl3Rank.Sl3.flag_tight_four_slot_live"
+  ],
+  "scope": "Generic F2 symmetric tensor; ordinary decompositions; zero/repeats allowed; actual flag tight4 r<=19; weight>=6 r<=18; tight4 termwise at18; all21 exact canonical radical bases",
+  "no_new_native_premises": true,
+  "axioms_by_theorem": {
+    "Sl3Rank.strict_tight_live": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sl3Rank.active_weight_strict_live": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sl3Rank.Sl3.flag_tight_live_fourteen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+    ],
+    "Sl3Rank.Sl3.rank4_tight_live_thirteen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sat.verify_E12._native.native_decide.ax_1_1",
+      "Sl3Rank.Sat.verify_H1._native.native_decide.ax_1_1"
+    ],
+    "Sl3Rank.Sl3.flag_weight_ge_six_live_fourteen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+    ],
+    "Sl3Rank.Sl3.flag_weight_seven_live_fourteen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+    ],
+    "Sl3Rank.Sl3.flag_tight_four_slot_live": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+    ],
+    "Sl3Rank.Sl3.MinimalLive.FlagRec.facts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sl3Rank.Sl3.MinimalLive.flagRecords_ready": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Sl3Rank.Sl3.MinimalLive.FlagRec.high_guard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+    ],
+    "Sl3Rank.Sl3.MinimalLive.FlagRec.tight_slot_guard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+    ]
+  },
+  "lean_output": "'Sl3Rank.strict_tight_live' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n'Sl3Rank.active_weight_strict_live' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n'Sl3Rank.Sl3.flag_tight_live_fourteen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.rank4_tight_live_thirteen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sat.verify_E12._native.native_decide.ax_1_1,\n Sl3Rank.Sat.verify_H1._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.flag_weight_ge_six_live_fourteen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.flag_weight_seven_live_fourteen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.flag_tight_four_slot_live' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n\n'Sl3Rank.Sl3.MinimalLive.FlagRec.facts' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n'Sl3Rank.Sl3.MinimalLive.flagRecords_ready' depends on axioms: [propext, Quot.sound]\n\n'Sl3Rank.Sl3.MinimalLive.FlagRec.high_guard' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.MinimalLive.FlagRec.tight_slot_guard' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n",
+  "source_sha256": {
+    "lean/sl3_F_2/minimal_restriction_live18/Active.lean": "219fe549193037bbbfc897b38b8cb3d6a47cbb114d7ea4786f68cd0943fe420b",
+    "lean/sl3_F_2/minimal_restriction_live18/Basis.lean": "3d3b19fbc17cf75a9bd2c1608d8376aae9a91c269724539c674a80cd99f90877",
+    "lean/sl3_F_2/minimal_restriction_live18/Geometry.lean": "4d7cfd256064aa22eee20c8030357cc32a8d87340afcc36639421363ccc26600",
+    "lean/sl3_F_2/minimal_restriction_live18/Main.lean": "71f71a8b1c3a8cf4fa6c6af4e7b0ae03dd10cbf92352fb5f8277c13723d7db88",
+    "lean/sl3_F_2/minimal_restriction_live18/RankOne.lean": "af480a5353aeab1e3d25cf478d450b9a561f6c55aa1c1927352d1d950363881e",
+    "lean/sl3_F_2/minimal_restriction_live18/Records.lean": "e34a002ace5a02ccbb451554ba4ff3a281b9e7b3b1d8975aac1f635d151035cb",
+    "lean/sl3_F_2/minimal_restriction_live18/Rows.lean": "0b06b6b4c393e64f13783d3562ea7c2aa15f518f8c3c9ad04b6260b9f177fde9",
+    "lean/sl3_F_2/minimal_restriction_live18/Strict.lean": "f85a8636e946b376b8a2c59df4156cbd74b75d717fc8f59ec241413ccb147d96"
+  },
+  "packet_admission_status": "PENDING_EXACT_FRESH_MODEL_AND_PARENT_AUDIT"
+}

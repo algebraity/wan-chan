@@ -1,0 +1,13 @@
+# Common outside-C cancellation in all seven canonical P5/H4 planes
+
+The primary, ordinary, separate mathematical/finite and fresh root gates all pass. Root read the complete [mathematical specification](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P5H4_D2_common_C_obstruction18/README.md), primary implementation and helpers, [independent review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P5H4_D2_common_C_obstruction18/INDEPENDENT_REVIEW.md), and every independent source/helper. Exact source/data pins and the full semantic comparisons are in the [root receipt](parent_audit.json).
+
+Assume I5/H4/G-at-most-nine, original B_I annihilating W, common original C_I restriction c on W with c(x)=1, and original A_H contained in one of seven D2 planes. The unconditional actual restriction lower bound nine forces exactly nine independent provided G pairs and places every full original C_G in Q=Ann(x,u). The nonzero actual third input q=u+c(u)x kills every original I and G term. Only H remains, with first image of dimension at most two, whereas its actual contraction has an explicitly verified invertible four-minor.
+
+The separate reconstruction changes actual implementation and physical bases, verifies all seven full Q annihilators and all fourteen four-minors, and checks all56 possible common odd radical restrictions. Only the unconditional actual dimension-six/seven/eight containing-space cover is inherited from the earlier packet; its conditional P5/H3 full-lift exclusion is not used. No original G point-zero premise, H middle relation, H circuit or new point-weight bound is required.
+
+Primary verification took8.693485 seconds, ordinary replay8.658710 seconds and the independent gate10.212488 seconds. The final root replay reran both implementations in18.974609 seconds, compared every semantic receipt field and restored every historical nondata JSON receipt byte-for-byte. The reproducer is [verify_sem_finite_parent_budget.py](../../../code/sl3_F_2/verify_sem_finite_parent_budget.py). Zero solver calls were used.
+
+The conclusion concerns these seven canonical H first planes only. Other P5/H4 spans and the complete higher-other-point branch require separate original-frame and support composition. Actual Lean composition and production admission are pending. The certified global ordinary rank interval remains18–19. No global rank-nineteen theorem, algebraic-closure bound or WAN-CHAN transfer is claimed.
+
+The final replay ran from2026-10-16T13:17:19.012963+00:00 to2026-10-16T13:17:37.987564+00:00. CDCL variable/clause counts are not applicable to this solver-free finite verification.

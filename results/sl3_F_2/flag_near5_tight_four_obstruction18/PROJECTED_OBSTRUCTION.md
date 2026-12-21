@@ -1,0 +1,9 @@
+# Complete projected nine-term contradiction in Lean
+
+The [frozen theorem](../../../lean/sl3_F_2/flag_near5_tight_four_obstruction18/Finite/Leaves/Main.lean) excludes arbitrary nine triples over F2 under explicit hypotheses: all three alternating pair-space containments, first/third product span dimension six, nonzero and distinct first/third products, zero triple tensor, and both paired physical point floors. The physical floors remain assumptions. This is not yet the final actual FLAG decomposition contradiction.
+
+The complete selection theorem covers 6,202 lists with one permutation of all three factor families. For 6,146 lists, certified point failures cover all eight common outside covectors. For the remaining fifty-six lists, the interpreter covers all 512 joint kernel-coordinate choices, including rank-deficient middle families. Every check uses Lean kernel reduction with no native premise.
+
+The [formal verification](../../../lean/sl3_F_2/flag_near5_tight_four_obstruction18/Finite/Leaves/verification.json) freezes 678 sources. All 572 chunks, twenty-six assembly wrappers and forty-four earlier groups passed. The [fresh root instantiation](projected_obstruction_parent_audit.json) checked every source hash and passed from 2026-10-14T23:19:35.219659+00:00 to 2026-10-14T23:19:37.509158+00:00 (2.289103 seconds). Its exact qualified axioms are `propext`, `Classical.choice`, and `Quot.sound`. Reproduce with the [parent auditor](../../../code/sl3_F_2/verify_flag_four_projected_parent.py).
+
+The [actual pair-space bridge](ACTUAL_BRIDGE.md) and [complete selection cover](SELECTION_COVER.md) have separate root audits. Actual paired-floor binding and transport to every FLAG input remain pending. No production packet or global rank endpoint is admitted by this milestone. See the [complete analytic no-five composition](../flag_near5_exclusion18/REPORT.md) for the broader reviewed branch argument. The certified rank interval remains **18–19**.

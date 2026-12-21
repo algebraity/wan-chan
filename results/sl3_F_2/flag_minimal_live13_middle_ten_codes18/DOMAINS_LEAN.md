@@ -1,0 +1,5 @@
+The actual FLAG completion now supplies the tight and near opposite domains and both independent common-line witnesses in the same selected whole-term coordinates as the ten-representative cover. All seven full opposite coordinates, projected zero columns and both support floors are retained. The common lines range over the complete seven masks; this is derived from an active occurrence and full Ann(FLAG) factors.
+
+Fresh root replay passed the two domain sources and 57 source pins in 7.447609 seconds, from 16:21:36.415472 to 16:21:43.863065 UTC on 2026-10-15. The separate seven-line replay also passed, with exact existing four actual axioms and standard three generic axioms. No native premise was added.
+
+Finite branch bases, capacity tables and coefficient-certificate composition remain pending. The global certified rank remains 18–19. See [domain semantics](../../../lean/sl3_F_2/flag_minimal_live13_middle_ten_codes18/DOMAIN_BRIDGE.md), [seven-line semantics](../../../lean/sl3_F_2/flag_minimal_live13_middle_ten_codes18/SEVEN_LINES.md), [domain parent audit](domain_bridge_parent_audit.json), and [seven-line parent audit](seven_line_parent_audit.json).

@@ -1,0 +1,77 @@
+{
+  "rank": 18,
+  "start_var": 1033420,
+  "variables": 1051528,
+  "status": "PREPARED_NOT_ADMITTED",
+  "counts": {
+    "circuit_clauses": 38160,
+    "positive_upper10_guards": 63,
+    "new_variables": 18108,
+    "appended_clauses": 38223,
+    "flag_inputs": 21,
+    "maximum_remaining_weight": 10
+  },
+  "source_sha256": {
+    "code/sl3_F_2/flag_near5_upper10_capacity18.py": "04f9778110caf615dadafa4c58e242fbcbac14470ca8355c0a2956e5342e80b2",
+    "code/sl3_F_2/pencil_capacity18.py": "8ea7fcc381b47eb76d9c3c4349ec14828fd611b722d6f31707849d1a46896806",
+    "code/sl3_F_2/flag_near5_live_profile18.py": "089ec330a9640ad5db0d3febbb33ee76fa1ab3ead8bb4f4ffb0ed7554ac9ddf9",
+    "proofs/sl3_F_2/flag_minimal_live13_middle_ten18/data.json": "ef958372f5c7c78f8abb2e3ee78687cf3d4da003c669570087acd60b621a21c9"
+  },
+  "packet_sha256": "38283a8a1b503dc4b582e8cd33109d6c2520e38e073c3173fc86a1495b26cc89",
+  "circuit_controls": [
+    {
+      "point1_weights": [
+        10,
+        5,
+        5
+      ],
+      "checked_FLAG_inputs": 21,
+      "verification": {
+        "started_utc": "2026-10-14T22:09:48.856983+00:00",
+        "variables": 18540,
+        "clauses": 38655,
+        "cnf_sha256": "f9733a88e295c65fa1e4c8ea7f69067b2504f95320a6c5b1150fc112ccd6edee",
+        "seed": 0,
+        "proof_storage": "anonymous RAM pipe; no proof file",
+        "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+        "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+        "solver_pid": 1631184,
+        "checker_pid": 1631183,
+        "stopped_utc": "2026-10-14T22:09:48.967198+00:00",
+        "elapsed_s": 0.102,
+        "solver_exit": 10,
+        "checker_exit": 1,
+        "checker_output": "c parsed a formula with 18540 variables and 38655 clauses\nc WARNING: Verification incomplete. Last line checked = 46780\nc NOT VERIFIED\nc allocated 1024 260920 185400\nc Added clauses = 46780.  Deleted clauses = 0.  Max live clauses = 46780\nc verification time = 0.06 secs\n",
+        "status": "SAT_CNF_VERIFIED"
+      },
+      "actual_bracket_witness_claim": false
+    },
+    {
+      "point1_weights": [
+        6,
+        7,
+        8
+      ],
+      "checked_FLAG_inputs": 21,
+      "verification": {
+        "started_utc": "2026-10-14T22:09:49.065765+00:00",
+        "variables": 18540,
+        "clauses": 38655,
+        "cnf_sha256": "897d74c1828427d5319fabd28bea0476ba95004e08ef7721c3ae36f87414d4b7",
+        "seed": 0,
+        "proof_storage": "anonymous RAM pipe; no proof file",
+        "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+        "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+        "solver_pid": 1631186,
+        "checker_pid": 1631185,
+        "stopped_utc": "2026-10-14T22:09:49.174968+00:00",
+        "elapsed_s": 0.102,
+        "solver_exit": 10,
+        "checker_exit": 1,
+        "checker_output": "c parsed a formula with 18540 variables and 38655 clauses\nc WARNING: Verification incomplete. Last line checked = 46660\nc NOT VERIFIED\nc allocated 1024 260920 185400\nc Added clauses = 46660.  Deleted clauses = 0.  Max live clauses = 46660\nc verification time = 0.06 secs\n",
+        "status": "SAT_CNF_VERIFIED"
+      },
+      "actual_bracket_witness_claim": false
+    }
+  ]
+}

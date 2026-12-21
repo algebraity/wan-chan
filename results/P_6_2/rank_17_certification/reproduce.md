@@ -2,11 +2,13 @@
 
 Run commands from the repository root. Generated objects, logs and new audit files belong in a new directory under ignored `.work`.
 
-In a scratch checkout, restore the generated certificate sources first.
-[Source pack instructions](../../../lean/README.md).
+In a scratch checkout, restore the generated Lean sources, proof data
+and audit records first. [Verification pack guide](../../../lean/README.md).
 
 ```sh
-python3 lean/source_packs.py restore P_6_2 --into .
+for tree in lean proofs results; do
+  python3 lean/source_packs.py restore P_6_2 --tree "$tree" --into .
+done
 ```
 
 ## Fresh public Lean verification

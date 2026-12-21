@@ -1,0 +1,597 @@
+{
+  "description": "Lean-friendly finite support schemas for floor12 and floor13; finite identities only, no admitted tensor premise",
+  "indexing": "nonzero F2^2 covector/point is two-bit integer1,2,3; value parity(a&x)",
+  "live11_profiles": [
+    [
+      6,
+      7,
+      9
+    ],
+    [
+      6,
+      8,
+      8
+    ],
+    [
+      6,
+      9,
+      7
+    ],
+    [
+      7,
+      6,
+      9
+    ],
+    [
+      7,
+      7,
+      8
+    ],
+    [
+      7,
+      8,
+      7
+    ],
+    [
+      7,
+      9,
+      6
+    ],
+    [
+      8,
+      6,
+      8
+    ],
+    [
+      8,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      6
+    ],
+    [
+      9,
+      6,
+      7
+    ],
+    [
+      9,
+      7,
+      6
+    ]
+  ],
+  "live11_no6_profiles": [
+    [
+      7,
+      7,
+      8
+    ],
+    [
+      7,
+      8,
+      7
+    ],
+    [
+      8,
+      7,
+      7
+    ]
+  ],
+  "kernel_table": [
+    {
+      "covector": 1,
+      "values": [
+        1,
+        0,
+        1
+      ],
+      "kernel_point": 2
+    },
+    {
+      "covector": 2,
+      "values": [
+        0,
+        1,
+        1
+      ],
+      "kernel_point": 1
+    },
+    {
+      "covector": 3,
+      "values": [
+        1,
+        1,
+        0
+      ],
+      "kernel_point": 3
+    }
+  ],
+  "shared_support_table": [
+    {
+      "a": 1,
+      "b": 1,
+      "shared_point": 1
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "shared_point": 3
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "shared_point": 1
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "shared_point": 3
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "shared_point": 2
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "shared_point": 2
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "shared_point": 1
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "shared_point": 2
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "shared_point": 1
+    }
+  ],
+  "nonnull_pair_determinant_table": [
+    {
+      "a": 1,
+      "b": 1,
+      "determinant": 0,
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "determinant": 1,
+      "equal": false
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "determinant": 1,
+      "equal": false
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "determinant": 1,
+      "equal": false
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "determinant": 0,
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "determinant": 1,
+      "equal": false
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "determinant": 1,
+      "equal": false
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "determinant": 1,
+      "equal": false
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "determinant": 0,
+      "equal": true
+    }
+  ],
+  "two_mode_near_choice_pair_coverage": [
+    {
+      "first_mode": 0,
+      "second_mode": 1,
+      "first_choices": [
+        1,
+        2
+      ],
+      "second_choices": [
+        0,
+        2
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 0,
+      "second_mode": 1,
+      "first_choices": [
+        1,
+        2
+      ],
+      "second_choices": [
+        2,
+        0
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 0,
+      "second_mode": 1,
+      "first_choices": [
+        2,
+        1
+      ],
+      "second_choices": [
+        0,
+        2
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 0,
+      "second_mode": 1,
+      "first_choices": [
+        2,
+        1
+      ],
+      "second_choices": [
+        2,
+        0
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 0,
+      "second_mode": 2,
+      "first_choices": [
+        1,
+        2
+      ],
+      "second_choices": [
+        0,
+        1
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 0,
+      "second_mode": 2,
+      "first_choices": [
+        1,
+        2
+      ],
+      "second_choices": [
+        1,
+        0
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 0,
+      "second_mode": 2,
+      "first_choices": [
+        2,
+        1
+      ],
+      "second_choices": [
+        0,
+        1
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 0,
+      "second_mode": 2,
+      "first_choices": [
+        2,
+        1
+      ],
+      "second_choices": [
+        1,
+        0
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 1,
+      "second_mode": 2,
+      "first_choices": [
+        0,
+        2
+      ],
+      "second_choices": [
+        0,
+        1
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 1,
+      "second_mode": 2,
+      "first_choices": [
+        0,
+        2
+      ],
+      "second_choices": [
+        1,
+        0
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 1,
+      "second_mode": 2,
+      "first_choices": [
+        2,
+        0
+      ],
+      "second_choices": [
+        0,
+        1
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "first_mode": 1,
+      "second_mode": 2,
+      "first_choices": [
+        2,
+        0
+      ],
+      "second_choices": [
+        1,
+        0
+      ],
+      "all_forced_disjoint_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "five_equal_nonzero_outer_tables": [
+    {
+      "a": 1,
+      "b": 1,
+      "outer_product_bits": 1,
+      "five_equal_outer_sum_bits": 1
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "outer_product_bits": 2,
+      "five_equal_outer_sum_bits": 2
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "outer_product_bits": 3,
+      "five_equal_outer_sum_bits": 3
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "outer_product_bits": 4,
+      "five_equal_outer_sum_bits": 4
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "outer_product_bits": 8,
+      "five_equal_outer_sum_bits": 8
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "outer_product_bits": 12,
+      "five_equal_outer_sum_bits": 12
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "outer_product_bits": 5,
+      "five_equal_outer_sum_bits": 5
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "outer_product_bits": 10,
+      "five_equal_outer_sum_bits": 10
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "outer_product_bits": 15,
+      "five_equal_outer_sum_bits": 15
+    }
+  ],
+  "rank_choices_m5_bound3": [
+    [
+      1,
+      1
+    ]
+  ],
+  "rank_choices_m8_bound6": [
+    [
+      1,
+      1
+    ]
+  ]
+}

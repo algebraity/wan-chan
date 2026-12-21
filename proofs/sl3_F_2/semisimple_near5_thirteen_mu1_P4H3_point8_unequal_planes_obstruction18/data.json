@@ -1,0 +1,6758 @@
+{
+  "scope": "Precise P4/H3 own8 unequal active planes impossible. Complete profile, actual symmetry, full-affine slot-matrix and minor cover; equal planes separate.",
+  "source_sha256": "2527c196257305e4337b655c58fa392c056b0a28f3304052634cce09c12c096a",
+  "certificates_sha256": "62410375745bce2b36d1a2b6a9799fe63ac01200700bf3ed968fd0066f07ea2a",
+  "immutable_dependencies": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P4H3_full_form18/data.json": "1506f85aff41277a0317f28d625e7bb1264fd1f0252f25f39c5b5e61180f93fa",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point7_P4H3_full_form18/verify.py": "2119af083b9344b5be5c9e9b08fdddc1b3ca37f16ddff52b2df248b04d4cadc5",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point8_exact_middle_domain18/data.json": "f0e33c69b13c50f694b6a49861f3358b8cb5e37d93b7b64046677ced8094ce98",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point8_exact_middle_domain18/verify.py": "27fde25147efd6afa00ef8c485defa599fbbebdf3ad8fe6ae1b10db1172828df",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point8_no_regular_pair_kernel18/data.json": "8ea7c508936cc74d9171d83df8378f3c9277009a4e5fa8de9a1f451f0bb82128",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_point8_no_regular_pair_kernel18/verify.py": "fe783dcf28a29a979030e2a8507f95cc0e2b58224b67a802ca99fcf85dc83522",
+    "proofs/sl3_F_2/semisimple_central_hyperplane_ten_center_profiles_F2/data.json": "c8327a1d3eca795f095fe97cc9e83d648c2bbe82dca0d8593ce19ee40a3dd026",
+    "proofs/sl3_F_2/semisimple_central_hyperplane_ten_center_profiles_F2/verify.py": "939797e45e96fd6c56f23082b9bb7a12f6ffadb85ba0db614e1e93e74beb9ccd",
+    "proofs/sl3_F_2/semisimple_central_hyperplane_exact10_F2/data.json": "a921c4ad9243cc4a7b6c8d4102795b589ab4d6e3e6b0dd677a2fe8985ce5e314",
+    "proofs/sl3_F_2/semisimple_central_hyperplane_exact10_F2/input.json": "b5a7774a4d2c5d3a50ab739d11548f520df2a5ef1f8e60d25a66f51059c5d9cf",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_high_profile_obstruction18/independent_audit.py": "ec94d8c3cb9b88e08b7884952afc59f4225be60d2d211a61a8f6d91d41dfac47"
+  },
+  "geometry": {
+    "all3_complete_own8_low_center_profiles": [
+      {
+        "profile_index": 15,
+        "first_counts_q1_to7": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          2,
+          2
+        ],
+        "all7_point_weights": [
+          6,
+          8,
+          6,
+          6,
+          4,
+          6,
+          4
+        ],
+        "center_weight": 8,
+        "two_R_restrictions_on_E": [
+          5,
+          5
+        ],
+        "R_restrictions_distinct": false
+      },
+      {
+        "profile_index": 67,
+        "first_counts_q1_to7": [
+          1,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2
+        ],
+        "all7_point_weights": [
+          6,
+          8,
+          6,
+          5,
+          5,
+          5,
+          5
+        ],
+        "center_weight": 8,
+        "two_R_restrictions_on_E": [
+          1,
+          5
+        ],
+        "R_restrictions_distinct": true
+      },
+      {
+        "profile_index": 162,
+        "first_counts_q1_to7": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        "all7_point_weights": [
+          6,
+          8,
+          6,
+          4,
+          6,
+          4,
+          6
+        ],
+        "center_weight": 8,
+        "two_R_restrictions_on_E": [
+          1,
+          1
+        ],
+        "R_restrictions_distinct": false
+      }
+    ],
+    "only_unequal_plane_profile_index": 67,
+    "canonical_E_basis": [
+      4,
+      64,
+      128
+    ],
+    "canonical_W_basis": [
+      1,
+      4,
+      64,
+      128
+    ],
+    "canonical_quotient_input_basis": [
+      1,
+      4,
+      128
+    ],
+    "canonical_beta_D": 1,
+    "ordered_G_first_restrictions_on_E": [
+      2,
+      2,
+      3,
+      3,
+      6,
+      6,
+      7,
+      7,
+      1,
+      5
+    ],
+    "whole_term_sort_to_K8_then_R_types1_and5": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      0,
+      5
+    ],
+    "all49_quotient_block_ranks": [
+      {
+        "first_plane": [
+          1,
+          2,
+          3
+        ],
+        "third_plane": [
+          1,
+          2,
+          3
+        ],
+        "middle_flattening_rank_mod_block": 2
+      },
+      {
+        "first_plane": [
+          1,
+          2,
+          3
+        ],
+        "third_plane": [
+          1,
+          4,
+          5
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          2,
+          3
+        ],
+        "third_plane": [
+          1,
+          6,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          2,
+          3
+        ],
+        "third_plane": [
+          2,
+          4,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          2,
+          3
+        ],
+        "third_plane": [
+          2,
+          5,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          2,
+          3
+        ],
+        "third_plane": [
+          3,
+          4,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          2,
+          3
+        ],
+        "third_plane": [
+          3,
+          5,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          4,
+          5
+        ],
+        "third_plane": [
+          1,
+          2,
+          3
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          4,
+          5
+        ],
+        "third_plane": [
+          1,
+          4,
+          5
+        ],
+        "middle_flattening_rank_mod_block": 2
+      },
+      {
+        "first_plane": [
+          1,
+          4,
+          5
+        ],
+        "third_plane": [
+          1,
+          6,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          4,
+          5
+        ],
+        "third_plane": [
+          2,
+          4,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          4,
+          5
+        ],
+        "third_plane": [
+          2,
+          5,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          4,
+          5
+        ],
+        "third_plane": [
+          3,
+          4,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          4,
+          5
+        ],
+        "third_plane": [
+          3,
+          5,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          6,
+          7
+        ],
+        "third_plane": [
+          1,
+          2,
+          3
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          6,
+          7
+        ],
+        "third_plane": [
+          1,
+          4,
+          5
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          6,
+          7
+        ],
+        "third_plane": [
+          1,
+          6,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 2
+      },
+      {
+        "first_plane": [
+          1,
+          6,
+          7
+        ],
+        "third_plane": [
+          2,
+          4,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          6,
+          7
+        ],
+        "third_plane": [
+          2,
+          5,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          6,
+          7
+        ],
+        "third_plane": [
+          3,
+          4,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          1,
+          6,
+          7
+        ],
+        "third_plane": [
+          3,
+          5,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          4,
+          6
+        ],
+        "third_plane": [
+          1,
+          2,
+          3
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          4,
+          6
+        ],
+        "third_plane": [
+          1,
+          4,
+          5
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          4,
+          6
+        ],
+        "third_plane": [
+          1,
+          6,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          4,
+          6
+        ],
+        "third_plane": [
+          2,
+          4,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 2
+      },
+      {
+        "first_plane": [
+          2,
+          4,
+          6
+        ],
+        "third_plane": [
+          2,
+          5,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          4,
+          6
+        ],
+        "third_plane": [
+          3,
+          4,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          4,
+          6
+        ],
+        "third_plane": [
+          3,
+          5,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          5,
+          7
+        ],
+        "third_plane": [
+          1,
+          2,
+          3
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          5,
+          7
+        ],
+        "third_plane": [
+          1,
+          4,
+          5
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          5,
+          7
+        ],
+        "third_plane": [
+          1,
+          6,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          5,
+          7
+        ],
+        "third_plane": [
+          2,
+          4,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          5,
+          7
+        ],
+        "third_plane": [
+          2,
+          5,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 2
+      },
+      {
+        "first_plane": [
+          2,
+          5,
+          7
+        ],
+        "third_plane": [
+          3,
+          4,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          2,
+          5,
+          7
+        ],
+        "third_plane": [
+          3,
+          5,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          4,
+          7
+        ],
+        "third_plane": [
+          1,
+          2,
+          3
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          4,
+          7
+        ],
+        "third_plane": [
+          1,
+          4,
+          5
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          4,
+          7
+        ],
+        "third_plane": [
+          1,
+          6,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          4,
+          7
+        ],
+        "third_plane": [
+          2,
+          4,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          4,
+          7
+        ],
+        "third_plane": [
+          2,
+          5,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          4,
+          7
+        ],
+        "third_plane": [
+          3,
+          4,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 2
+      },
+      {
+        "first_plane": [
+          3,
+          4,
+          7
+        ],
+        "third_plane": [
+          3,
+          5,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          5,
+          6
+        ],
+        "third_plane": [
+          1,
+          2,
+          3
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          5,
+          6
+        ],
+        "third_plane": [
+          1,
+          4,
+          5
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          5,
+          6
+        ],
+        "third_plane": [
+          1,
+          6,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          5,
+          6
+        ],
+        "third_plane": [
+          2,
+          4,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          5,
+          6
+        ],
+        "third_plane": [
+          2,
+          5,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          5,
+          6
+        ],
+        "third_plane": [
+          3,
+          4,
+          7
+        ],
+        "middle_flattening_rank_mod_block": 3
+      },
+      {
+        "first_plane": [
+          3,
+          5,
+          6
+        ],
+        "third_plane": [
+          3,
+          5,
+          6
+        ],
+        "middle_flattening_rank_mod_block": 2
+      }
+    ],
+    "forbidden_RR_active_plane": [
+      3,
+      5,
+      6
+    ],
+    "forbidden_selected_tight_REG_active_plane": [
+      1,
+      4,
+      5
+    ],
+    "all5_retained_active_planes": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        3,
+        4,
+        7
+      ]
+    ],
+    "all7_actual_selected_point_records": [
+      {
+        "local_input": 1,
+        "physical_input": 4,
+        "selected_weight": 6,
+        "actual_rank": 4
+      },
+      {
+        "local_input": 2,
+        "physical_input": 64,
+        "selected_weight": 8,
+        "actual_rank": 4
+      },
+      {
+        "local_input": 3,
+        "physical_input": 68,
+        "selected_weight": 6,
+        "actual_rank": 6
+      },
+      {
+        "local_input": 4,
+        "physical_input": 128,
+        "selected_weight": 5,
+        "actual_rank": 4
+      },
+      {
+        "local_input": 5,
+        "physical_input": 132,
+        "selected_weight": 5,
+        "actual_rank": 4
+      },
+      {
+        "local_input": 6,
+        "physical_input": 192,
+        "selected_weight": 5,
+        "actual_rank": 4
+      },
+      {
+        "local_input": 7,
+        "physical_input": 196,
+        "selected_weight": 5,
+        "actual_rank": 4
+      }
+    ],
+    "actual_G_opposite_flattening_rank": 7,
+    "all84_low_central_actual_transports": [
+      {
+        "SEM_input": 128,
+        "central_E_basis": [
+          8,
+          128,
+          64
+        ],
+        "actual_map_index": 0,
+        "forward_images8": [
+          32,
+          16,
+          8,
+          4,
+          2,
+          1,
+          128,
+          64
+        ],
+        "inverse_images8": [
+          32,
+          16,
+          8,
+          4,
+          2,
+          1,
+          128,
+          64
+        ],
+        "W_basis": [
+          32,
+          8,
+          128,
+          64
+        ],
+        "full_beta_D": 32,
+        "selected_tight_REG_input": 136,
+        "all4_selected_near_SEM_inputs": [
+          64,
+          72,
+          192,
+          200
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            32,
+            8,
+            40
+          ],
+          [
+            32,
+            72,
+            104
+          ],
+          [
+            8,
+            64,
+            72
+          ],
+          [
+            8,
+            96,
+            104
+          ],
+          [
+            40,
+            64,
+            104
+          ]
+        ]
+      },
+      {
+        "SEM_input": 130,
+        "central_E_basis": [
+          8,
+          130,
+          66
+        ],
+        "actual_map_index": 1,
+        "forward_images8": [
+          33,
+          210,
+          8,
+          12,
+          2,
+          1,
+          130,
+          66
+        ],
+        "inverse_images8": [
+          32,
+          16,
+          12,
+          4,
+          210,
+          33,
+          144,
+          80
+        ],
+        "W_basis": [
+          33,
+          8,
+          130,
+          66
+        ],
+        "full_beta_D": 32,
+        "selected_tight_REG_input": 138,
+        "all4_selected_near_SEM_inputs": [
+          66,
+          74,
+          192,
+          200
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            32,
+            12,
+            44
+          ],
+          [
+            32,
+            92,
+            124
+          ],
+          [
+            12,
+            80,
+            92
+          ],
+          [
+            12,
+            112,
+            124
+          ],
+          [
+            44,
+            80,
+            124
+          ]
+        ]
+      },
+      {
+        "SEM_input": 129,
+        "central_E_basis": [
+          10,
+          129,
+          64
+        ],
+        "actual_map_index": 2,
+        "forward_images8": [
+          32,
+          48,
+          10,
+          69,
+          2,
+          1,
+          129,
+          64
+        ],
+        "inverse_images8": [
+          32,
+          16,
+          168,
+          20,
+          3,
+          1,
+          128,
+          96
+        ],
+        "W_basis": [
+          32,
+          10,
+          129,
+          64
+        ],
+        "full_beta_D": 48,
+        "selected_tight_REG_input": 139,
+        "all4_selected_near_SEM_inputs": [
+          64,
+          74,
+          193,
+          203
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            48,
+            8,
+            56
+          ],
+          [
+            48,
+            76,
+            124
+          ],
+          [
+            8,
+            68,
+            76
+          ],
+          [
+            8,
+            116,
+            124
+          ],
+          [
+            56,
+            68,
+            124
+          ]
+        ]
+      },
+      {
+        "SEM_input": 131,
+        "central_E_basis": [
+          10,
+          131,
+          66
+        ],
+        "actual_map_index": 3,
+        "forward_images8": [
+          33,
+          243,
+          10,
+          79,
+          2,
+          1,
+          131,
+          66
+        ],
+        "inverse_images8": [
+          32,
+          16,
+          188,
+          20,
+          243,
+          33,
+          144,
+          112
+        ],
+        "W_basis": [
+          33,
+          10,
+          131,
+          66
+        ],
+        "full_beta_D": 48,
+        "selected_tight_REG_input": 137,
+        "all4_selected_near_SEM_inputs": [
+          66,
+          72,
+          193,
+          203
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            48,
+            12,
+            60
+          ],
+          [
+            48,
+            88,
+            104
+          ],
+          [
+            12,
+            84,
+            88
+          ],
+          [
+            12,
+            100,
+            104
+          ],
+          [
+            60,
+            84,
+            104
+          ]
+        ]
+      },
+      {
+        "SEM_input": 192,
+        "central_E_basis": [
+          2,
+          192,
+          64
+        ],
+        "actual_map_index": 8,
+        "forward_images8": [
+          16,
+          32,
+          2,
+          1,
+          8,
+          4,
+          192,
+          64
+        ],
+        "inverse_images8": [
+          8,
+          4,
+          32,
+          16,
+          1,
+          2,
+          128,
+          192
+        ],
+        "W_basis": [
+          16,
+          2,
+          192,
+          64
+        ],
+        "full_beta_D": 16,
+        "selected_tight_REG_input": 194,
+        "all4_selected_near_SEM_inputs": [
+          64,
+          66,
+          128,
+          130
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            16,
+            2,
+            18
+          ],
+          [
+            16,
+            194,
+            210
+          ],
+          [
+            2,
+            192,
+            194
+          ],
+          [
+            2,
+            208,
+            210
+          ],
+          [
+            18,
+            192,
+            210
+          ]
+        ]
+      },
+      {
+        "SEM_input": 193,
+        "central_E_basis": [
+          2,
+          193,
+          64
+        ],
+        "actual_map_index": 10,
+        "forward_images8": [
+          48,
+          32,
+          2,
+          1,
+          10,
+          69,
+          193,
+          64
+        ],
+        "inverse_images8": [
+          8,
+          4,
+          168,
+          20,
+          3,
+          2,
+          128,
+          200
+        ],
+        "W_basis": [
+          48,
+          2,
+          193,
+          64
+        ],
+        "full_beta_D": 16,
+        "selected_tight_REG_input": 195,
+        "all4_selected_near_SEM_inputs": [
+          64,
+          66,
+          129,
+          131
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            16,
+            10,
+            26
+          ],
+          [
+            16,
+            206,
+            222
+          ],
+          [
+            10,
+            196,
+            206
+          ],
+          [
+            10,
+            212,
+            222
+          ],
+          [
+            26,
+            196,
+            222
+          ]
+        ]
+      },
+      {
+        "SEM_input": 200,
+        "central_E_basis": [
+          2,
+          200,
+          72
+        ],
+        "actual_map_index": 12,
+        "forward_images8": [
+          20,
+          168,
+          2,
+          3,
+          8,
+          4,
+          200,
+          72
+        ],
+        "inverse_images8": [
+          12,
+          4,
+          32,
+          16,
+          33,
+          210,
+          144,
+          192
+        ],
+        "W_basis": [
+          20,
+          2,
+          200,
+          72
+        ],
+        "full_beta_D": 16,
+        "selected_tight_REG_input": 202,
+        "all4_selected_near_SEM_inputs": [
+          72,
+          74,
+          128,
+          130
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            16,
+            3,
+            19
+          ],
+          [
+            16,
+            227,
+            243
+          ],
+          [
+            3,
+            224,
+            227
+          ],
+          [
+            3,
+            240,
+            243
+          ],
+          [
+            19,
+            224,
+            243
+          ]
+        ]
+      },
+      {
+        "SEM_input": 203,
+        "central_E_basis": [
+          2,
+          203,
+          72
+        ],
+        "actual_map_index": 14,
+        "forward_images8": [
+          188,
+          168,
+          2,
+          3,
+          10,
+          79,
+          203,
+          72
+        ],
+        "inverse_images8": [
+          12,
+          4,
+          168,
+          20,
+          171,
+          222,
+          148,
+          200
+        ],
+        "W_basis": [
+          188,
+          2,
+          203,
+          72
+        ],
+        "full_beta_D": 16,
+        "selected_tight_REG_input": 201,
+        "all4_selected_near_SEM_inputs": [
+          72,
+          74,
+          131,
+          129
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            16,
+            107,
+            123
+          ],
+          [
+            16,
+            159,
+            143
+          ],
+          [
+            107,
+            244,
+            159
+          ],
+          [
+            107,
+            228,
+            143
+          ],
+          [
+            123,
+            244,
+            143
+          ]
+        ]
+      },
+      {
+        "SEM_input": 196,
+        "central_E_basis": [
+          10,
+          196,
+          64
+        ],
+        "actual_map_index": 16,
+        "forward_images8": [
+          16,
+          48,
+          10,
+          69,
+          8,
+          4,
+          196,
+          64
+        ],
+        "inverse_images8": [
+          168,
+          20,
+          32,
+          16,
+          1,
+          3,
+          128,
+          224
+        ],
+        "W_basis": [
+          16,
+          10,
+          196,
+          64
+        ],
+        "full_beta_D": 48,
+        "selected_tight_REG_input": 206,
+        "all4_selected_near_SEM_inputs": [
+          64,
+          74,
+          132,
+          142
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            48,
+            2,
+            50
+          ],
+          [
+            48,
+            195,
+            243
+          ],
+          [
+            2,
+            193,
+            195
+          ],
+          [
+            2,
+            241,
+            243
+          ],
+          [
+            50,
+            193,
+            243
+          ]
+        ]
+      },
+      {
+        "SEM_input": 204,
+        "central_E_basis": [
+          10,
+          204,
+          66
+        ],
+        "actual_map_index": 17,
+        "forward_images8": [
+          210,
+          243,
+          10,
+          79,
+          8,
+          12,
+          204,
+          66
+        ],
+        "inverse_images8": [
+          168,
+          20,
+          48,
+          16,
+          117,
+          171,
+          148,
+          244
+        ],
+        "W_basis": [
+          210,
+          10,
+          204,
+          66
+        ],
+        "full_beta_D": 48,
+        "selected_tight_REG_input": 198,
+        "all4_selected_near_SEM_inputs": [
+          66,
+          72,
+          142,
+          132
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            48,
+            210,
+            226
+          ],
+          [
+            48,
+            51,
+            3
+          ],
+          [
+            210,
+            225,
+            51
+          ],
+          [
+            210,
+            209,
+            3
+          ],
+          [
+            226,
+            225,
+            3
+          ]
+        ]
+      },
+      {
+        "SEM_input": 132,
+        "central_E_basis": [
+          8,
+          132,
+          64
+        ],
+        "actual_map_index": 18,
+        "forward_images8": [
+          48,
+          16,
+          8,
+          4,
+          10,
+          69,
+          132,
+          64
+        ],
+        "inverse_images8": [
+          168,
+          20,
+          8,
+          4,
+          2,
+          3,
+          128,
+          72
+        ],
+        "W_basis": [
+          48,
+          8,
+          132,
+          64
+        ],
+        "full_beta_D": 32,
+        "selected_tight_REG_input": 140,
+        "all4_selected_near_SEM_inputs": [
+          64,
+          72,
+          196,
+          204
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            32,
+            10,
+            42
+          ],
+          [
+            32,
+            75,
+            107
+          ],
+          [
+            10,
+            65,
+            75
+          ],
+          [
+            10,
+            97,
+            107
+          ],
+          [
+            42,
+            65,
+            107
+          ]
+        ]
+      },
+      {
+        "SEM_input": 142,
+        "central_E_basis": [
+          8,
+          142,
+          66
+        ],
+        "actual_map_index": 19,
+        "forward_images8": [
+          243,
+          210,
+          8,
+          12,
+          10,
+          79,
+          142,
+          66
+        ],
+        "inverse_images8": [
+          168,
+          20,
+          12,
+          4,
+          222,
+          171,
+          148,
+          92
+        ],
+        "W_basis": [
+          243,
+          8,
+          142,
+          66
+        ],
+        "full_beta_D": 32,
+        "selected_tight_REG_input": 134,
+        "all4_selected_near_SEM_inputs": [
+          66,
+          74,
+          204,
+          196
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            32,
+            222,
+            254
+          ],
+          [
+            32,
+            175,
+            143
+          ],
+          [
+            222,
+            113,
+            175
+          ],
+          [
+            222,
+            81,
+            143
+          ],
+          [
+            254,
+            113,
+            143
+          ]
+        ]
+      },
+      {
+        "SEM_input": 128,
+        "central_E_basis": [
+          32,
+          128,
+          192
+        ],
+        "actual_map_index": 24,
+        "forward_images8": [
+          8,
+          4,
+          32,
+          16,
+          1,
+          2,
+          128,
+          192
+        ],
+        "inverse_images8": [
+          16,
+          32,
+          2,
+          1,
+          8,
+          4,
+          192,
+          64
+        ],
+        "W_basis": [
+          8,
+          32,
+          128,
+          192
+        ],
+        "full_beta_D": 8,
+        "selected_tight_REG_input": 160,
+        "all4_selected_near_SEM_inputs": [
+          192,
+          224,
+          64,
+          96
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            8,
+            32,
+            40
+          ],
+          [
+            8,
+            96,
+            104
+          ],
+          [
+            32,
+            64,
+            96
+          ],
+          [
+            32,
+            72,
+            104
+          ],
+          [
+            40,
+            64,
+            104
+          ]
+        ]
+      },
+      {
+        "SEM_input": 129,
+        "central_E_basis": [
+          32,
+          129,
+          193
+        ],
+        "actual_map_index": 25,
+        "forward_images8": [
+          10,
+          69,
+          32,
+          48,
+          1,
+          2,
+          129,
+          193
+        ],
+        "inverse_images8": [
+          16,
+          32,
+          210,
+          33,
+          12,
+          4,
+          192,
+          80
+        ],
+        "W_basis": [
+          10,
+          32,
+          129,
+          193
+        ],
+        "full_beta_D": 8,
+        "selected_tight_REG_input": 161,
+        "all4_selected_near_SEM_inputs": [
+          193,
+          225,
+          64,
+          96
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            8,
+            48,
+            56
+          ],
+          [
+            8,
+            116,
+            124
+          ],
+          [
+            48,
+            68,
+            116
+          ],
+          [
+            48,
+            76,
+            124
+          ],
+          [
+            56,
+            68,
+            124
+          ]
+        ]
+      },
+      {
+        "SEM_input": 130,
+        "central_E_basis": [
+          33,
+          130,
+          192
+        ],
+        "actual_map_index": 26,
+        "forward_images8": [
+          8,
+          12,
+          33,
+          210,
+          1,
+          2,
+          130,
+          192
+        ],
+        "inverse_images8": [
+          16,
+          32,
+          3,
+          1,
+          168,
+          20,
+          224,
+          96
+        ],
+        "W_basis": [
+          8,
+          33,
+          130,
+          192
+        ],
+        "full_beta_D": 12,
+        "selected_tight_REG_input": 163,
+        "all4_selected_near_SEM_inputs": [
+          192,
+          225,
+          66,
+          99
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            12,
+            32,
+            44
+          ],
+          [
+            12,
+            112,
+            124
+          ],
+          [
+            32,
+            80,
+            112
+          ],
+          [
+            32,
+            92,
+            124
+          ],
+          [
+            44,
+            80,
+            124
+          ]
+        ]
+      },
+      {
+        "SEM_input": 131,
+        "central_E_basis": [
+          33,
+          131,
+          193
+        ],
+        "actual_map_index": 27,
+        "forward_images8": [
+          10,
+          79,
+          33,
+          243,
+          1,
+          2,
+          131,
+          193
+        ],
+        "inverse_images8": [
+          16,
+          32,
+          243,
+          33,
+          188,
+          20,
+          224,
+          112
+        ],
+        "W_basis": [
+          10,
+          33,
+          131,
+          193
+        ],
+        "full_beta_D": 12,
+        "selected_tight_REG_input": 162,
+        "all4_selected_near_SEM_inputs": [
+          193,
+          224,
+          66,
+          99
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            12,
+            48,
+            60
+          ],
+          [
+            12,
+            100,
+            104
+          ],
+          [
+            48,
+            84,
+            100
+          ],
+          [
+            48,
+            88,
+            104
+          ],
+          [
+            60,
+            84,
+            104
+          ]
+        ]
+      },
+      {
+        "SEM_input": 128,
+        "central_E_basis": [
+          168,
+          128,
+          200
+        ],
+        "actual_map_index": 28,
+        "forward_images8": [
+          8,
+          4,
+          168,
+          20,
+          3,
+          2,
+          128,
+          200
+        ],
+        "inverse_images8": [
+          48,
+          32,
+          2,
+          1,
+          10,
+          69,
+          193,
+          64
+        ],
+        "W_basis": [
+          8,
+          168,
+          128,
+          200
+        ],
+        "full_beta_D": 104,
+        "selected_tight_REG_input": 40,
+        "all4_selected_near_SEM_inputs": [
+          200,
+          96,
+          72,
+          224
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            104,
+            32,
+            72
+          ],
+          [
+            104,
+            96,
+            8
+          ],
+          [
+            32,
+            64,
+            96
+          ],
+          [
+            32,
+            40,
+            8
+          ],
+          [
+            72,
+            64,
+            8
+          ]
+        ]
+      },
+      {
+        "SEM_input": 131,
+        "central_E_basis": [
+          168,
+          131,
+          203
+        ],
+        "actual_map_index": 29,
+        "forward_images8": [
+          10,
+          79,
+          168,
+          188,
+          3,
+          2,
+          131,
+          203
+        ],
+        "inverse_images8": [
+          48,
+          32,
+          210,
+          33,
+          222,
+          117,
+          225,
+          80
+        ],
+        "W_basis": [
+          10,
+          168,
+          131,
+          203
+        ],
+        "full_beta_D": 104,
+        "selected_tight_REG_input": 43,
+        "all4_selected_near_SEM_inputs": [
+          203,
+          99,
+          72,
+          224
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            104,
+            48,
+            88
+          ],
+          [
+            104,
+            100,
+            12
+          ],
+          [
+            48,
+            84,
+            100
+          ],
+          [
+            48,
+            60,
+            12
+          ],
+          [
+            88,
+            84,
+            12
+          ]
+        ]
+      },
+      {
+        "SEM_input": 130,
+        "central_E_basis": [
+          171,
+          130,
+          200
+        ],
+        "actual_map_index": 30,
+        "forward_images8": [
+          8,
+          12,
+          171,
+          222,
+          3,
+          2,
+          130,
+          200
+        ],
+        "inverse_images8": [
+          48,
+          32,
+          3,
+          1,
+          171,
+          117,
+          225,
+          96
+        ],
+        "W_basis": [
+          8,
+          171,
+          130,
+          200
+        ],
+        "full_beta_D": 124,
+        "selected_tight_REG_input": 41,
+        "all4_selected_near_SEM_inputs": [
+          200,
+          99,
+          74,
+          225
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            124,
+            32,
+            92
+          ],
+          [
+            124,
+            112,
+            12
+          ],
+          [
+            32,
+            80,
+            112
+          ],
+          [
+            32,
+            44,
+            12
+          ],
+          [
+            92,
+            80,
+            12
+          ]
+        ]
+      },
+      {
+        "SEM_input": 129,
+        "central_E_basis": [
+          171,
+          129,
+          203
+        ],
+        "actual_map_index": 31,
+        "forward_images8": [
+          10,
+          69,
+          171,
+          117,
+          3,
+          2,
+          129,
+          203
+        ],
+        "inverse_images8": [
+          48,
+          32,
+          243,
+          33,
+          79,
+          69,
+          193,
+          112
+        ],
+        "W_basis": [
+          10,
+          171,
+          129,
+          203
+        ],
+        "full_beta_D": 124,
+        "selected_tight_REG_input": 42,
+        "all4_selected_near_SEM_inputs": [
+          203,
+          96,
+          74,
+          225
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            124,
+            48,
+            76
+          ],
+          [
+            124,
+            116,
+            8
+          ],
+          [
+            48,
+            68,
+            116
+          ],
+          [
+            48,
+            56,
+            8
+          ],
+          [
+            76,
+            68,
+            8
+          ]
+        ]
+      },
+      {
+        "SEM_input": 192,
+        "central_E_basis": [
+          16,
+          192,
+          128
+        ],
+        "actual_map_index": 32,
+        "forward_images8": [
+          2,
+          1,
+          16,
+          32,
+          4,
+          8,
+          192,
+          128
+        ],
+        "inverse_images8": [
+          2,
+          1,
+          16,
+          32,
+          4,
+          8,
+          192,
+          128
+        ],
+        "W_basis": [
+          2,
+          16,
+          192,
+          128
+        ],
+        "full_beta_D": 2,
+        "selected_tight_REG_input": 208,
+        "all4_selected_near_SEM_inputs": [
+          128,
+          144,
+          64,
+          80
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            2,
+            16,
+            18
+          ],
+          [
+            2,
+            208,
+            210
+          ],
+          [
+            16,
+            192,
+            208
+          ],
+          [
+            16,
+            194,
+            210
+          ],
+          [
+            18,
+            192,
+            210
+          ]
+        ]
+      },
+      {
+        "SEM_input": 192,
+        "central_E_basis": [
+          210,
+          192,
+          130
+        ],
+        "actual_map_index": 33,
+        "forward_images8": [
+          2,
+          1,
+          210,
+          33,
+          12,
+          8,
+          192,
+          130
+        ],
+        "inverse_images8": [
+          2,
+          1,
+          48,
+          32,
+          69,
+          10,
+          193,
+          129
+        ],
+        "W_basis": [
+          2,
+          210,
+          192,
+          130
+        ],
+        "full_beta_D": 210,
+        "selected_tight_REG_input": 18,
+        "all4_selected_near_SEM_inputs": [
+          130,
+          80,
+          66,
+          144
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            210,
+            16,
+            194
+          ],
+          [
+            210,
+            208,
+            2
+          ],
+          [
+            16,
+            192,
+            208
+          ],
+          [
+            16,
+            18,
+            2
+          ],
+          [
+            194,
+            192,
+            2
+          ]
+        ]
+      },
+      {
+        "SEM_input": 193,
+        "central_E_basis": [
+          48,
+          193,
+          129
+        ],
+        "actual_map_index": 34,
+        "forward_images8": [
+          2,
+          1,
+          48,
+          32,
+          69,
+          10,
+          193,
+          129
+        ],
+        "inverse_images8": [
+          2,
+          1,
+          210,
+          33,
+          12,
+          8,
+          192,
+          130
+        ],
+        "W_basis": [
+          2,
+          48,
+          193,
+          129
+        ],
+        "full_beta_D": 10,
+        "selected_tight_REG_input": 241,
+        "all4_selected_near_SEM_inputs": [
+          129,
+          177,
+          64,
+          112
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            10,
+            16,
+            26
+          ],
+          [
+            10,
+            212,
+            222
+          ],
+          [
+            16,
+            196,
+            212
+          ],
+          [
+            16,
+            206,
+            222
+          ],
+          [
+            26,
+            196,
+            222
+          ]
+        ]
+      },
+      {
+        "SEM_input": 193,
+        "central_E_basis": [
+          243,
+          193,
+          131
+        ],
+        "actual_map_index": 35,
+        "forward_images8": [
+          2,
+          1,
+          243,
+          33,
+          79,
+          10,
+          193,
+          131
+        ],
+        "inverse_images8": [
+          2,
+          1,
+          243,
+          33,
+          79,
+          10,
+          193,
+          131
+        ],
+        "W_basis": [
+          2,
+          243,
+          193,
+          131
+        ],
+        "full_beta_D": 222,
+        "selected_tight_REG_input": 50,
+        "all4_selected_near_SEM_inputs": [
+          131,
+          112,
+          66,
+          177
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            222,
+            16,
+            206
+          ],
+          [
+            222,
+            212,
+            10
+          ],
+          [
+            16,
+            196,
+            212
+          ],
+          [
+            16,
+            26,
+            10
+          ],
+          [
+            206,
+            196,
+            10
+          ]
+        ]
+      },
+      {
+        "SEM_input": 196,
+        "central_E_basis": [
+          16,
+          196,
+          132
+        ],
+        "actual_map_index": 36,
+        "forward_images8": [
+          10,
+          69,
+          16,
+          48,
+          4,
+          8,
+          196,
+          132
+        ],
+        "inverse_images8": [
+          210,
+          33,
+          16,
+          32,
+          4,
+          12,
+          192,
+          144
+        ],
+        "W_basis": [
+          10,
+          16,
+          196,
+          132
+        ],
+        "full_beta_D": 2,
+        "selected_tight_REG_input": 212,
+        "all4_selected_near_SEM_inputs": [
+          132,
+          148,
+          64,
+          80
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            2,
+            48,
+            50
+          ],
+          [
+            2,
+            241,
+            243
+          ],
+          [
+            48,
+            193,
+            241
+          ],
+          [
+            48,
+            195,
+            243
+          ],
+          [
+            50,
+            193,
+            243
+          ]
+        ]
+      },
+      {
+        "SEM_input": 204,
+        "central_E_basis": [
+          210,
+          204,
+          142
+        ],
+        "actual_map_index": 37,
+        "forward_images8": [
+          10,
+          79,
+          210,
+          243,
+          12,
+          8,
+          204,
+          142
+        ],
+        "inverse_images8": [
+          210,
+          33,
+          48,
+          32,
+          117,
+          222,
+          225,
+          177
+        ],
+        "W_basis": [
+          10,
+          210,
+          204,
+          142
+        ],
+        "full_beta_D": 210,
+        "selected_tight_REG_input": 30,
+        "all4_selected_near_SEM_inputs": [
+          142,
+          92,
+          66,
+          144
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            210,
+            48,
+            226
+          ],
+          [
+            210,
+            209,
+            3
+          ],
+          [
+            48,
+            225,
+            209
+          ],
+          [
+            48,
+            51,
+            3
+          ],
+          [
+            226,
+            225,
+            3
+          ]
+        ]
+      },
+      {
+        "SEM_input": 132,
+        "central_E_basis": [
+          48,
+          132,
+          196
+        ],
+        "actual_map_index": 38,
+        "forward_images8": [
+          8,
+          4,
+          48,
+          16,
+          69,
+          10,
+          132,
+          196
+        ],
+        "inverse_images8": [
+          210,
+          33,
+          2,
+          1,
+          8,
+          12,
+          192,
+          66
+        ],
+        "W_basis": [
+          8,
+          48,
+          132,
+          196
+        ],
+        "full_beta_D": 10,
+        "selected_tight_REG_input": 180,
+        "all4_selected_near_SEM_inputs": [
+          196,
+          244,
+          64,
+          112
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            10,
+            32,
+            42
+          ],
+          [
+            10,
+            97,
+            107
+          ],
+          [
+            32,
+            65,
+            97
+          ],
+          [
+            32,
+            75,
+            107
+          ],
+          [
+            42,
+            65,
+            107
+          ]
+        ]
+      },
+      {
+        "SEM_input": 142,
+        "central_E_basis": [
+          243,
+          142,
+          204
+        ],
+        "actual_map_index": 39,
+        "forward_images8": [
+          8,
+          12,
+          243,
+          210,
+          79,
+          10,
+          142,
+          204
+        ],
+        "inverse_images8": [
+          210,
+          33,
+          3,
+          1,
+          171,
+          222,
+          225,
+          99
+        ],
+        "W_basis": [
+          8,
+          243,
+          142,
+          204
+        ],
+        "full_beta_D": 222,
+        "selected_tight_REG_input": 125,
+        "all4_selected_near_SEM_inputs": [
+          204,
+          63,
+          66,
+          177
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            222,
+            32,
+            254
+          ],
+          [
+            222,
+            81,
+            143
+          ],
+          [
+            32,
+            113,
+            81
+          ],
+          [
+            32,
+            175,
+            143
+          ],
+          [
+            254,
+            113,
+            143
+          ]
+        ]
+      },
+      {
+        "SEM_input": 200,
+        "central_E_basis": [
+          20,
+          200,
+          128
+        ],
+        "actual_map_index": 40,
+        "forward_images8": [
+          2,
+          3,
+          20,
+          168,
+          4,
+          8,
+          200,
+          128
+        ],
+        "inverse_images8": [
+          3,
+          1,
+          16,
+          32,
+          20,
+          168,
+          224,
+          128
+        ],
+        "W_basis": [
+          2,
+          20,
+          200,
+          128
+        ],
+        "full_beta_D": 3,
+        "selected_tight_REG_input": 220,
+        "all4_selected_near_SEM_inputs": [
+          128,
+          148,
+          72,
+          92
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            3,
+            16,
+            19
+          ],
+          [
+            3,
+            240,
+            243
+          ],
+          [
+            16,
+            224,
+            240
+          ],
+          [
+            16,
+            227,
+            243
+          ],
+          [
+            19,
+            224,
+            243
+          ]
+        ]
+      },
+      {
+        "SEM_input": 200,
+        "central_E_basis": [
+          222,
+          200,
+          130
+        ],
+        "actual_map_index": 41,
+        "forward_images8": [
+          2,
+          3,
+          222,
+          171,
+          12,
+          8,
+          200,
+          130
+        ],
+        "inverse_images8": [
+          3,
+          1,
+          48,
+          32,
+          117,
+          171,
+          225,
+          129
+        ],
+        "W_basis": [
+          2,
+          222,
+          200,
+          130
+        ],
+        "full_beta_D": 243,
+        "selected_tight_REG_input": 22,
+        "all4_selected_near_SEM_inputs": [
+          130,
+          92,
+          74,
+          148
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            243,
+            16,
+            227
+          ],
+          [
+            243,
+            240,
+            3
+          ],
+          [
+            16,
+            224,
+            240
+          ],
+          [
+            16,
+            19,
+            3
+          ],
+          [
+            227,
+            224,
+            3
+          ]
+        ]
+      },
+      {
+        "SEM_input": 203,
+        "central_E_basis": [
+          188,
+          203,
+          131
+        ],
+        "actual_map_index": 42,
+        "forward_images8": [
+          2,
+          3,
+          188,
+          168,
+          79,
+          10,
+          203,
+          131
+        ],
+        "inverse_images8": [
+          3,
+          1,
+          210,
+          33,
+          222,
+          171,
+          225,
+          130
+        ],
+        "W_basis": [
+          2,
+          188,
+          203,
+          131
+        ],
+        "full_beta_D": 107,
+        "selected_tight_REG_input": 119,
+        "all4_selected_near_SEM_inputs": [
+          131,
+          63,
+          72,
+          244
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            107,
+            16,
+            123
+          ],
+          [
+            107,
+            228,
+            143
+          ],
+          [
+            16,
+            244,
+            228
+          ],
+          [
+            16,
+            159,
+            143
+          ],
+          [
+            123,
+            244,
+            143
+          ]
+        ]
+      },
+      {
+        "SEM_input": 203,
+        "central_E_basis": [
+          117,
+          203,
+          129
+        ],
+        "actual_map_index": 43,
+        "forward_images8": [
+          2,
+          3,
+          117,
+          171,
+          69,
+          10,
+          203,
+          129
+        ],
+        "inverse_images8": [
+          3,
+          1,
+          243,
+          33,
+          188,
+          168,
+          224,
+          131
+        ],
+        "W_basis": [
+          2,
+          117,
+          203,
+          129
+        ],
+        "full_beta_D": 143,
+        "selected_tight_REG_input": 190,
+        "all4_selected_near_SEM_inputs": [
+          129,
+          244,
+          74,
+          63
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            143,
+            16,
+            159
+          ],
+          [
+            143,
+            228,
+            107
+          ],
+          [
+            16,
+            244,
+            228
+          ],
+          [
+            16,
+            123,
+            107
+          ],
+          [
+            159,
+            244,
+            107
+          ]
+        ]
+      },
+      {
+        "SEM_input": 204,
+        "central_E_basis": [
+          20,
+          204,
+          132
+        ],
+        "actual_map_index": 44,
+        "forward_images8": [
+          10,
+          79,
+          20,
+          188,
+          4,
+          8,
+          204,
+          132
+        ],
+        "inverse_images8": [
+          243,
+          33,
+          16,
+          32,
+          20,
+          188,
+          224,
+          144
+        ],
+        "W_basis": [
+          10,
+          20,
+          204,
+          132
+        ],
+        "full_beta_D": 3,
+        "selected_tight_REG_input": 216,
+        "all4_selected_near_SEM_inputs": [
+          132,
+          144,
+          72,
+          92
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            3,
+            48,
+            51
+          ],
+          [
+            3,
+            209,
+            210
+          ],
+          [
+            48,
+            225,
+            209
+          ],
+          [
+            48,
+            226,
+            210
+          ],
+          [
+            51,
+            225,
+            210
+          ]
+        ]
+      },
+      {
+        "SEM_input": 196,
+        "central_E_basis": [
+          222,
+          196,
+          142
+        ],
+        "actual_map_index": 45,
+        "forward_images8": [
+          10,
+          69,
+          222,
+          117,
+          12,
+          8,
+          196,
+          142
+        ],
+        "inverse_images8": [
+          243,
+          33,
+          48,
+          32,
+          69,
+          79,
+          193,
+          177
+        ],
+        "W_basis": [
+          10,
+          222,
+          196,
+          142
+        ],
+        "full_beta_D": 243,
+        "selected_tight_REG_input": 26,
+        "all4_selected_near_SEM_inputs": [
+          142,
+          80,
+          74,
+          148
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            243,
+            48,
+            195
+          ],
+          [
+            243,
+            241,
+            2
+          ],
+          [
+            48,
+            193,
+            241
+          ],
+          [
+            48,
+            50,
+            2
+          ],
+          [
+            195,
+            193,
+            2
+          ]
+        ]
+      },
+      {
+        "SEM_input": 132,
+        "central_E_basis": [
+          188,
+          132,
+          204
+        ],
+        "actual_map_index": 46,
+        "forward_images8": [
+          8,
+          4,
+          188,
+          20,
+          79,
+          10,
+          132,
+          204
+        ],
+        "inverse_images8": [
+          243,
+          33,
+          2,
+          1,
+          10,
+          79,
+          193,
+          66
+        ],
+        "W_basis": [
+          8,
+          188,
+          132,
+          204
+        ],
+        "full_beta_D": 107,
+        "selected_tight_REG_input": 56,
+        "all4_selected_near_SEM_inputs": [
+          204,
+          112,
+          72,
+          244
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            107,
+            32,
+            75
+          ],
+          [
+            107,
+            97,
+            10
+          ],
+          [
+            32,
+            65,
+            97
+          ],
+          [
+            32,
+            42,
+            10
+          ],
+          [
+            75,
+            65,
+            10
+          ]
+        ]
+      },
+      {
+        "SEM_input": 142,
+        "central_E_basis": [
+          117,
+          142,
+          196
+        ],
+        "actual_map_index": 47,
+        "forward_images8": [
+          8,
+          12,
+          117,
+          222,
+          69,
+          10,
+          142,
+          196
+        ],
+        "inverse_images8": [
+          243,
+          33,
+          3,
+          1,
+          168,
+          188,
+          224,
+          99
+        ],
+        "W_basis": [
+          8,
+          117,
+          142,
+          196
+        ],
+        "full_beta_D": 143,
+        "selected_tight_REG_input": 251,
+        "all4_selected_near_SEM_inputs": [
+          196,
+          177,
+          74,
+          63
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            143,
+            32,
+            175
+          ],
+          [
+            143,
+            81,
+            222
+          ],
+          [
+            32,
+            113,
+            81
+          ],
+          [
+            32,
+            254,
+            222
+          ],
+          [
+            175,
+            113,
+            222
+          ]
+        ]
+      },
+      {
+        "SEM_input": 64,
+        "central_E_basis": [
+          1,
+          64,
+          192
+        ],
+        "actual_map_index": 72,
+        "forward_images8": [
+          4,
+          8,
+          1,
+          2,
+          32,
+          16,
+          64,
+          192
+        ],
+        "inverse_images8": [
+          4,
+          8,
+          1,
+          2,
+          32,
+          16,
+          64,
+          192
+        ],
+        "W_basis": [
+          4,
+          1,
+          64,
+          192
+        ],
+        "full_beta_D": 4,
+        "selected_tight_REG_input": 65,
+        "all4_selected_near_SEM_inputs": [
+          192,
+          193,
+          128,
+          129
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            4,
+            1,
+            5
+          ],
+          [
+            4,
+            129,
+            133
+          ],
+          [
+            1,
+            128,
+            129
+          ],
+          [
+            1,
+            132,
+            133
+          ],
+          [
+            5,
+            128,
+            133
+          ]
+        ]
+      },
+      {
+        "SEM_input": 66,
+        "central_E_basis": [
+          1,
+          66,
+          192
+        ],
+        "actual_map_index": 74,
+        "forward_images8": [
+          12,
+          8,
+          1,
+          2,
+          33,
+          210,
+          66,
+          192
+        ],
+        "inverse_images8": [
+          4,
+          8,
+          3,
+          2,
+          168,
+          20,
+          72,
+          200
+        ],
+        "W_basis": [
+          12,
+          1,
+          66,
+          192
+        ],
+        "full_beta_D": 4,
+        "selected_tight_REG_input": 67,
+        "all4_selected_near_SEM_inputs": [
+          192,
+          193,
+          130,
+          131
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            4,
+            33,
+            37
+          ],
+          [
+            4,
+            177,
+            181
+          ],
+          [
+            33,
+            144,
+            177
+          ],
+          [
+            33,
+            148,
+            181
+          ],
+          [
+            37,
+            144,
+            181
+          ]
+        ]
+      },
+      {
+        "SEM_input": 64,
+        "central_E_basis": [
+          4,
+          64,
+          128
+        ],
+        "actual_map_index": 76,
+        "forward_images8": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "inverse_images8": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "W_basis": [
+          1,
+          4,
+          64,
+          128
+        ],
+        "full_beta_D": 1,
+        "selected_tight_REG_input": 68,
+        "all4_selected_near_SEM_inputs": [
+          128,
+          132,
+          192,
+          196
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            132,
+            133
+          ],
+          [
+            4,
+            128,
+            132
+          ],
+          [
+            4,
+            129,
+            133
+          ],
+          [
+            5,
+            128,
+            133
+          ]
+        ]
+      },
+      {
+        "SEM_input": 64,
+        "central_E_basis": [
+          69,
+          64,
+          129
+        ],
+        "actual_map_index": 77,
+        "forward_images8": [
+          1,
+          2,
+          69,
+          10,
+          48,
+          32,
+          64,
+          129
+        ],
+        "inverse_images8": [
+          1,
+          2,
+          69,
+          10,
+          48,
+          32,
+          64,
+          129
+        ],
+        "W_basis": [
+          1,
+          69,
+          64,
+          129
+        ],
+        "full_beta_D": 133,
+        "selected_tight_REG_input": 5,
+        "all4_selected_near_SEM_inputs": [
+          129,
+          196,
+          193,
+          132
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            133,
+            4,
+            129
+          ],
+          [
+            133,
+            132,
+            1
+          ],
+          [
+            4,
+            128,
+            132
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            129,
+            128,
+            1
+          ]
+        ]
+      },
+      {
+        "SEM_input": 66,
+        "central_E_basis": [
+          12,
+          66,
+          130
+        ],
+        "actual_map_index": 78,
+        "forward_images8": [
+          1,
+          2,
+          12,
+          8,
+          210,
+          33,
+          66,
+          130
+        ],
+        "inverse_images8": [
+          1,
+          2,
+          12,
+          8,
+          210,
+          33,
+          66,
+          130
+        ],
+        "W_basis": [
+          1,
+          12,
+          66,
+          130
+        ],
+        "full_beta_D": 33,
+        "selected_tight_REG_input": 78,
+        "all4_selected_near_SEM_inputs": [
+          130,
+          142,
+          192,
+          204
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            33,
+            4,
+            37
+          ],
+          [
+            33,
+            148,
+            181
+          ],
+          [
+            4,
+            144,
+            148
+          ],
+          [
+            4,
+            177,
+            181
+          ],
+          [
+            37,
+            144,
+            181
+          ]
+        ]
+      },
+      {
+        "SEM_input": 66,
+        "central_E_basis": [
+          79,
+          66,
+          131
+        ],
+        "actual_map_index": 79,
+        "forward_images8": [
+          1,
+          2,
+          79,
+          10,
+          243,
+          33,
+          66,
+          131
+        ],
+        "inverse_images8": [
+          1,
+          2,
+          79,
+          10,
+          243,
+          33,
+          66,
+          131
+        ],
+        "W_basis": [
+          1,
+          79,
+          66,
+          131
+        ],
+        "full_beta_D": 181,
+        "selected_tight_REG_input": 13,
+        "all4_selected_near_SEM_inputs": [
+          131,
+          204,
+          193,
+          142
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            181,
+            4,
+            177
+          ],
+          [
+            181,
+            148,
+            33
+          ],
+          [
+            4,
+            144,
+            148
+          ],
+          [
+            4,
+            37,
+            33
+          ],
+          [
+            177,
+            144,
+            33
+          ]
+        ]
+      },
+      {
+        "SEM_input": 72,
+        "central_E_basis": [
+          3,
+          72,
+          200
+        ],
+        "actual_map_index": 84,
+        "forward_images8": [
+          4,
+          8,
+          3,
+          2,
+          168,
+          20,
+          72,
+          200
+        ],
+        "inverse_images8": [
+          12,
+          8,
+          1,
+          2,
+          33,
+          210,
+          66,
+          192
+        ],
+        "W_basis": [
+          4,
+          3,
+          72,
+          200
+        ],
+        "full_beta_D": 20,
+        "selected_tight_REG_input": 75,
+        "all4_selected_near_SEM_inputs": [
+          200,
+          203,
+          128,
+          131
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            20,
+            1,
+            21
+          ],
+          [
+            20,
+            161,
+            181
+          ],
+          [
+            1,
+            160,
+            161
+          ],
+          [
+            1,
+            180,
+            181
+          ],
+          [
+            21,
+            160,
+            181
+          ]
+        ]
+      },
+      {
+        "SEM_input": 74,
+        "central_E_basis": [
+          3,
+          74,
+          200
+        ],
+        "actual_map_index": 86,
+        "forward_images8": [
+          12,
+          8,
+          3,
+          2,
+          171,
+          222,
+          74,
+          200
+        ],
+        "inverse_images8": [
+          12,
+          8,
+          3,
+          2,
+          171,
+          222,
+          74,
+          200
+        ],
+        "W_basis": [
+          12,
+          3,
+          74,
+          200
+        ],
+        "full_beta_D": 20,
+        "selected_tight_REG_input": 73,
+        "all4_selected_near_SEM_inputs": [
+          200,
+          203,
+          130,
+          129
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            20,
+            33,
+            53
+          ],
+          [
+            20,
+            145,
+            133
+          ],
+          [
+            33,
+            176,
+            145
+          ],
+          [
+            33,
+            164,
+            133
+          ],
+          [
+            53,
+            176,
+            133
+          ]
+        ]
+      },
+      {
+        "SEM_input": 72,
+        "central_E_basis": [
+          4,
+          72,
+          128
+        ],
+        "actual_map_index": 88,
+        "forward_images8": [
+          3,
+          2,
+          4,
+          8,
+          20,
+          168,
+          72,
+          128
+        ],
+        "inverse_images8": [
+          3,
+          2,
+          4,
+          8,
+          20,
+          168,
+          72,
+          128
+        ],
+        "W_basis": [
+          3,
+          4,
+          72,
+          128
+        ],
+        "full_beta_D": 1,
+        "selected_tight_REG_input": 76,
+        "all4_selected_near_SEM_inputs": [
+          128,
+          132,
+          200,
+          204
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            1,
+            20,
+            21
+          ],
+          [
+            1,
+            180,
+            181
+          ],
+          [
+            20,
+            160,
+            180
+          ],
+          [
+            20,
+            161,
+            181
+          ],
+          [
+            21,
+            160,
+            181
+          ]
+        ]
+      },
+      {
+        "SEM_input": 72,
+        "central_E_basis": [
+          79,
+          72,
+          131
+        ],
+        "actual_map_index": 89,
+        "forward_images8": [
+          3,
+          2,
+          79,
+          10,
+          188,
+          168,
+          72,
+          131
+        ],
+        "inverse_images8": [
+          3,
+          2,
+          69,
+          10,
+          117,
+          171,
+          74,
+          129
+        ],
+        "W_basis": [
+          3,
+          79,
+          72,
+          131
+        ],
+        "full_beta_D": 181,
+        "selected_tight_REG_input": 7,
+        "all4_selected_near_SEM_inputs": [
+          131,
+          204,
+          203,
+          132
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            181,
+            20,
+            161
+          ],
+          [
+            181,
+            180,
+            1
+          ],
+          [
+            20,
+            160,
+            180
+          ],
+          [
+            20,
+            21,
+            1
+          ],
+          [
+            161,
+            160,
+            1
+          ]
+        ]
+      },
+      {
+        "SEM_input": 74,
+        "central_E_basis": [
+          12,
+          74,
+          130
+        ],
+        "actual_map_index": 90,
+        "forward_images8": [
+          3,
+          2,
+          12,
+          8,
+          222,
+          171,
+          74,
+          130
+        ],
+        "inverse_images8": [
+          3,
+          2,
+          12,
+          8,
+          222,
+          171,
+          74,
+          130
+        ],
+        "W_basis": [
+          3,
+          12,
+          74,
+          130
+        ],
+        "full_beta_D": 33,
+        "selected_tight_REG_input": 70,
+        "all4_selected_near_SEM_inputs": [
+          130,
+          142,
+          200,
+          196
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            33,
+            20,
+            53
+          ],
+          [
+            33,
+            164,
+            133
+          ],
+          [
+            20,
+            176,
+            164
+          ],
+          [
+            20,
+            145,
+            133
+          ],
+          [
+            53,
+            176,
+            133
+          ]
+        ]
+      },
+      {
+        "SEM_input": 74,
+        "central_E_basis": [
+          69,
+          74,
+          129
+        ],
+        "actual_map_index": 91,
+        "forward_images8": [
+          3,
+          2,
+          69,
+          10,
+          117,
+          171,
+          74,
+          129
+        ],
+        "inverse_images8": [
+          3,
+          2,
+          79,
+          10,
+          188,
+          168,
+          72,
+          131
+        ],
+        "W_basis": [
+          3,
+          69,
+          74,
+          129
+        ],
+        "full_beta_D": 133,
+        "selected_tight_REG_input": 15,
+        "all4_selected_near_SEM_inputs": [
+          129,
+          196,
+          203,
+          142
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            133,
+            20,
+            145
+          ],
+          [
+            133,
+            164,
+            33
+          ],
+          [
+            20,
+            176,
+            164
+          ],
+          [
+            20,
+            53,
+            33
+          ],
+          [
+            145,
+            176,
+            33
+          ]
+        ]
+      },
+      {
+        "SEM_input": 96,
+        "central_E_basis": [
+          1,
+          96,
+          224
+        ],
+        "actual_map_index": 96,
+        "forward_images8": [
+          20,
+          168,
+          1,
+          3,
+          32,
+          16,
+          96,
+          224
+        ],
+        "inverse_images8": [
+          4,
+          12,
+          33,
+          210,
+          32,
+          16,
+          80,
+          192
+        ],
+        "W_basis": [
+          20,
+          1,
+          96,
+          224
+        ],
+        "full_beta_D": 4,
+        "selected_tight_REG_input": 97,
+        "all4_selected_near_SEM_inputs": [
+          224,
+          225,
+          128,
+          129
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            4,
+            3,
+            7
+          ],
+          [
+            4,
+            139,
+            143
+          ],
+          [
+            3,
+            136,
+            139
+          ],
+          [
+            3,
+            140,
+            143
+          ],
+          [
+            7,
+            136,
+            143
+          ]
+        ]
+      },
+      {
+        "SEM_input": 99,
+        "central_E_basis": [
+          1,
+          99,
+          224
+        ],
+        "actual_map_index": 98,
+        "forward_images8": [
+          188,
+          168,
+          1,
+          3,
+          33,
+          243,
+          99,
+          224
+        ],
+        "inverse_images8": [
+          4,
+          12,
+          171,
+          222,
+          168,
+          20,
+          92,
+          200
+        ],
+        "W_basis": [
+          188,
+          1,
+          99,
+          224
+        ],
+        "full_beta_D": 4,
+        "selected_tight_REG_input": 98,
+        "all4_selected_near_SEM_inputs": [
+          224,
+          225,
+          131,
+          130
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            4,
+            107,
+            111
+          ],
+          [
+            4,
+            247,
+            243
+          ],
+          [
+            107,
+            156,
+            247
+          ],
+          [
+            107,
+            152,
+            243
+          ],
+          [
+            111,
+            156,
+            243
+          ]
+        ]
+      },
+      {
+        "SEM_input": 80,
+        "central_E_basis": [
+          4,
+          80,
+          144
+        ],
+        "actual_map_index": 100,
+        "forward_images8": [
+          33,
+          210,
+          4,
+          12,
+          16,
+          32,
+          80,
+          144
+        ],
+        "inverse_images8": [
+          33,
+          210,
+          4,
+          12,
+          16,
+          32,
+          80,
+          144
+        ],
+        "W_basis": [
+          33,
+          4,
+          80,
+          144
+        ],
+        "full_beta_D": 1,
+        "selected_tight_REG_input": 84,
+        "all4_selected_near_SEM_inputs": [
+          144,
+          148,
+          192,
+          196
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            1,
+            12,
+            13
+          ],
+          [
+            1,
+            142,
+            143
+          ],
+          [
+            12,
+            130,
+            142
+          ],
+          [
+            12,
+            131,
+            143
+          ],
+          [
+            13,
+            130,
+            143
+          ]
+        ]
+      },
+      {
+        "SEM_input": 112,
+        "central_E_basis": [
+          69,
+          112,
+          177
+        ],
+        "actual_map_index": 101,
+        "forward_images8": [
+          33,
+          243,
+          69,
+          79,
+          48,
+          32,
+          112,
+          177
+        ],
+        "inverse_images8": [
+          33,
+          210,
+          117,
+          222,
+          48,
+          32,
+          80,
+          177
+        ],
+        "W_basis": [
+          33,
+          69,
+          112,
+          177
+        ],
+        "full_beta_D": 133,
+        "selected_tight_REG_input": 53,
+        "all4_selected_near_SEM_inputs": [
+          177,
+          244,
+          193,
+          132
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            133,
+            12,
+            137
+          ],
+          [
+            133,
+            134,
+            3
+          ],
+          [
+            12,
+            138,
+            134
+          ],
+          [
+            12,
+            15,
+            3
+          ],
+          [
+            137,
+            138,
+            3
+          ]
+        ]
+      },
+      {
+        "SEM_input": 144,
+        "central_E_basis": [
+          12,
+          144,
+          80
+        ],
+        "actual_map_index": 102,
+        "forward_images8": [
+          32,
+          16,
+          12,
+          4,
+          210,
+          33,
+          144,
+          80
+        ],
+        "inverse_images8": [
+          33,
+          210,
+          8,
+          12,
+          2,
+          1,
+          130,
+          66
+        ],
+        "W_basis": [
+          32,
+          12,
+          144,
+          80
+        ],
+        "full_beta_D": 33,
+        "selected_tight_REG_input": 156,
+        "all4_selected_near_SEM_inputs": [
+          80,
+          92,
+          192,
+          204
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            33,
+            8,
+            41
+          ],
+          [
+            33,
+            74,
+            107
+          ],
+          [
+            8,
+            66,
+            74
+          ],
+          [
+            8,
+            99,
+            107
+          ],
+          [
+            41,
+            66,
+            107
+          ]
+        ]
+      },
+      {
+        "SEM_input": 177,
+        "central_E_basis": [
+          79,
+          177,
+          112
+        ],
+        "actual_map_index": 103,
+        "forward_images8": [
+          32,
+          48,
+          79,
+          69,
+          243,
+          33,
+          177,
+          112
+        ],
+        "inverse_images8": [
+          33,
+          210,
+          171,
+          222,
+          3,
+          1,
+          130,
+          99
+        ],
+        "W_basis": [
+          32,
+          79,
+          177,
+          112
+        ],
+        "full_beta_D": 181,
+        "selected_tight_REG_input": 254,
+        "all4_selected_near_SEM_inputs": [
+          112,
+          63,
+          193,
+          142
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            181,
+            8,
+            189
+          ],
+          [
+            181,
+            70,
+            243
+          ],
+          [
+            8,
+            78,
+            70
+          ],
+          [
+            8,
+            251,
+            243
+          ],
+          [
+            189,
+            78,
+            243
+          ]
+        ]
+      },
+      {
+        "SEM_input": 224,
+        "central_E_basis": [
+          3,
+          224,
+          96
+        ],
+        "actual_map_index": 108,
+        "forward_images8": [
+          16,
+          32,
+          3,
+          1,
+          168,
+          20,
+          224,
+          96
+        ],
+        "inverse_images8": [
+          8,
+          12,
+          33,
+          210,
+          1,
+          2,
+          130,
+          192
+        ],
+        "W_basis": [
+          16,
+          3,
+          224,
+          96
+        ],
+        "full_beta_D": 20,
+        "selected_tight_REG_input": 227,
+        "all4_selected_near_SEM_inputs": [
+          96,
+          99,
+          128,
+          131
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            20,
+            2,
+            22
+          ],
+          [
+            20,
+            202,
+            222
+          ],
+          [
+            2,
+            200,
+            202
+          ],
+          [
+            2,
+            220,
+            222
+          ],
+          [
+            22,
+            200,
+            222
+          ]
+        ]
+      },
+      {
+        "SEM_input": 225,
+        "central_E_basis": [
+          3,
+          225,
+          96
+        ],
+        "actual_map_index": 110,
+        "forward_images8": [
+          48,
+          32,
+          3,
+          1,
+          171,
+          117,
+          225,
+          96
+        ],
+        "inverse_images8": [
+          8,
+          12,
+          171,
+          222,
+          3,
+          2,
+          130,
+          200
+        ],
+        "W_basis": [
+          48,
+          3,
+          225,
+          96
+        ],
+        "full_beta_D": 20,
+        "selected_tight_REG_input": 226,
+        "all4_selected_near_SEM_inputs": [
+          96,
+          99,
+          129,
+          130
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            20,
+            10,
+            30
+          ],
+          [
+            20,
+            198,
+            210
+          ],
+          [
+            10,
+            204,
+            198
+          ],
+          [
+            10,
+            216,
+            210
+          ],
+          [
+            30,
+            204,
+            210
+          ]
+        ]
+      },
+      {
+        "SEM_input": 92,
+        "central_E_basis": [
+          4,
+          92,
+          144
+        ],
+        "actual_map_index": 112,
+        "forward_images8": [
+          243,
+          210,
+          4,
+          12,
+          20,
+          188,
+          92,
+          144
+        ],
+        "inverse_images8": [
+          171,
+          222,
+          4,
+          12,
+          20,
+          168,
+          92,
+          148
+        ],
+        "W_basis": [
+          243,
+          4,
+          92,
+          144
+        ],
+        "full_beta_D": 1,
+        "selected_tight_REG_input": 88,
+        "all4_selected_near_SEM_inputs": [
+          144,
+          148,
+          204,
+          200
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            1,
+            222,
+            223
+          ],
+          [
+            1,
+            125,
+            124
+          ],
+          [
+            222,
+            163,
+            125
+          ],
+          [
+            222,
+            162,
+            124
+          ],
+          [
+            223,
+            163,
+            124
+          ]
+        ]
+      },
+      {
+        "SEM_input": 244,
+        "central_E_basis": [
+          79,
+          244,
+          112
+        ],
+        "actual_map_index": 113,
+        "forward_images8": [
+          16,
+          48,
+          79,
+          69,
+          188,
+          20,
+          244,
+          112
+        ],
+        "inverse_images8": [
+          171,
+          222,
+          33,
+          210,
+          1,
+          3,
+          130,
+          225
+        ],
+        "W_basis": [
+          16,
+          79,
+          244,
+          112
+        ],
+        "full_beta_D": 181,
+        "selected_tight_REG_input": 187,
+        "all4_selected_near_SEM_inputs": [
+          112,
+          63,
+          132,
+          203
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            181,
+            2,
+            183
+          ],
+          [
+            181,
+            201,
+            124
+          ],
+          [
+            2,
+            203,
+            201
+          ],
+          [
+            2,
+            126,
+            124
+          ],
+          [
+            183,
+            203,
+            124
+          ]
+        ]
+      },
+      {
+        "SEM_input": 148,
+        "central_E_basis": [
+          12,
+          148,
+          80
+        ],
+        "actual_map_index": 114,
+        "forward_images8": [
+          48,
+          16,
+          12,
+          4,
+          222,
+          117,
+          148,
+          80
+        ],
+        "inverse_images8": [
+          171,
+          222,
+          8,
+          12,
+          2,
+          3,
+          130,
+          74
+        ],
+        "W_basis": [
+          48,
+          12,
+          148,
+          80
+        ],
+        "full_beta_D": 33,
+        "selected_tight_REG_input": 152,
+        "all4_selected_near_SEM_inputs": [
+          80,
+          92,
+          196,
+          200
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            33,
+            10,
+            43
+          ],
+          [
+            33,
+            73,
+            104
+          ],
+          [
+            10,
+            67,
+            73
+          ],
+          [
+            10,
+            98,
+            104
+          ],
+          [
+            43,
+            67,
+            104
+          ]
+        ]
+      },
+      {
+        "SEM_input": 63,
+        "central_E_basis": [
+          69,
+          63,
+          177
+        ],
+        "actual_map_index": 115,
+        "forward_images8": [
+          210,
+          243,
+          69,
+          79,
+          117,
+          222,
+          63,
+          177
+        ],
+        "inverse_images8": [
+          171,
+          222,
+          243,
+          210,
+          188,
+          168,
+          92,
+          63
+        ],
+        "W_basis": [
+          210,
+          69,
+          63,
+          177
+        ],
+        "full_beta_D": 133,
+        "selected_tight_REG_input": 122,
+        "all4_selected_near_SEM_inputs": [
+          177,
+          244,
+          142,
+          203
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            133,
+            210,
+            87
+          ],
+          [
+            133,
+            237,
+            104
+          ],
+          [
+            210,
+            63,
+            237
+          ],
+          [
+            210,
+            186,
+            104
+          ],
+          [
+            87,
+            63,
+            104
+          ]
+        ]
+      },
+      {
+        "SEM_input": 80,
+        "central_E_basis": [
+          33,
+          80,
+          192
+        ],
+        "actual_map_index": 120,
+        "forward_images8": [
+          4,
+          12,
+          33,
+          210,
+          32,
+          16,
+          80,
+          192
+        ],
+        "inverse_images8": [
+          20,
+          168,
+          1,
+          3,
+          32,
+          16,
+          96,
+          224
+        ],
+        "W_basis": [
+          4,
+          33,
+          80,
+          192
+        ],
+        "full_beta_D": 12,
+        "selected_tight_REG_input": 113,
+        "all4_selected_near_SEM_inputs": [
+          192,
+          225,
+          144,
+          177
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            12,
+            1,
+            13
+          ],
+          [
+            12,
+            131,
+            143
+          ],
+          [
+            1,
+            130,
+            131
+          ],
+          [
+            1,
+            142,
+            143
+          ],
+          [
+            13,
+            130,
+            143
+          ]
+        ]
+      },
+      {
+        "SEM_input": 112,
+        "central_E_basis": [
+          33,
+          112,
+          193
+        ],
+        "actual_map_index": 121,
+        "forward_images8": [
+          69,
+          79,
+          33,
+          243,
+          32,
+          48,
+          112,
+          193
+        ],
+        "inverse_images8": [
+          20,
+          168,
+          117,
+          171,
+          48,
+          16,
+          96,
+          244
+        ],
+        "W_basis": [
+          69,
+          33,
+          112,
+          193
+        ],
+        "full_beta_D": 12,
+        "selected_tight_REG_input": 81,
+        "all4_selected_near_SEM_inputs": [
+          193,
+          224,
+          177,
+          144
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            12,
+            133,
+            137
+          ],
+          [
+            12,
+            15,
+            3
+          ],
+          [
+            133,
+            138,
+            15
+          ],
+          [
+            133,
+            134,
+            3
+          ],
+          [
+            137,
+            138,
+            3
+          ]
+        ]
+      },
+      {
+        "SEM_input": 144,
+        "central_E_basis": [
+          32,
+          144,
+          192
+        ],
+        "actual_map_index": 122,
+        "forward_images8": [
+          12,
+          4,
+          32,
+          16,
+          33,
+          210,
+          144,
+          192
+        ],
+        "inverse_images8": [
+          20,
+          168,
+          2,
+          3,
+          8,
+          4,
+          200,
+          72
+        ],
+        "W_basis": [
+          12,
+          32,
+          144,
+          192
+        ],
+        "full_beta_D": 8,
+        "selected_tight_REG_input": 176,
+        "all4_selected_near_SEM_inputs": [
+          192,
+          224,
+          80,
+          112
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            8,
+            33,
+            41
+          ],
+          [
+            8,
+            99,
+            107
+          ],
+          [
+            33,
+            66,
+            99
+          ],
+          [
+            33,
+            74,
+            107
+          ],
+          [
+            41,
+            66,
+            107
+          ]
+        ]
+      },
+      {
+        "SEM_input": 177,
+        "central_E_basis": [
+          32,
+          177,
+          193
+        ],
+        "actual_map_index": 123,
+        "forward_images8": [
+          79,
+          69,
+          32,
+          48,
+          33,
+          243,
+          177,
+          193
+        ],
+        "inverse_images8": [
+          20,
+          168,
+          222,
+          171,
+          12,
+          4,
+          200,
+          92
+        ],
+        "W_basis": [
+          79,
+          32,
+          177,
+          193
+        ],
+        "full_beta_D": 8,
+        "selected_tight_REG_input": 145,
+        "all4_selected_near_SEM_inputs": [
+          193,
+          225,
+          112,
+          80
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            8,
+            181,
+            189
+          ],
+          [
+            8,
+            251,
+            243
+          ],
+          [
+            181,
+            78,
+            251
+          ],
+          [
+            181,
+            70,
+            243
+          ],
+          [
+            189,
+            78,
+            243
+          ]
+        ]
+      },
+      {
+        "SEM_input": 96,
+        "central_E_basis": [
+          20,
+          96,
+          128
+        ],
+        "actual_map_index": 124,
+        "forward_images8": [
+          1,
+          3,
+          20,
+          168,
+          16,
+          32,
+          96,
+          128
+        ],
+        "inverse_images8": [
+          1,
+          3,
+          20,
+          168,
+          16,
+          32,
+          96,
+          128
+        ],
+        "W_basis": [
+          1,
+          20,
+          96,
+          128
+        ],
+        "full_beta_D": 3,
+        "selected_tight_REG_input": 116,
+        "all4_selected_near_SEM_inputs": [
+          128,
+          148,
+          224,
+          244
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            3,
+            4,
+            7
+          ],
+          [
+            3,
+            140,
+            143
+          ],
+          [
+            4,
+            136,
+            140
+          ],
+          [
+            4,
+            139,
+            143
+          ],
+          [
+            7,
+            136,
+            143
+          ]
+        ]
+      },
+      {
+        "SEM_input": 96,
+        "central_E_basis": [
+          117,
+          96,
+          129
+        ],
+        "actual_map_index": 125,
+        "forward_images8": [
+          1,
+          3,
+          117,
+          171,
+          48,
+          32,
+          96,
+          129
+        ],
+        "inverse_images8": [
+          1,
+          3,
+          117,
+          171,
+          48,
+          32,
+          96,
+          129
+        ],
+        "W_basis": [
+          1,
+          117,
+          96,
+          129
+        ],
+        "full_beta_D": 143,
+        "selected_tight_REG_input": 21,
+        "all4_selected_near_SEM_inputs": [
+          129,
+          244,
+          225,
+          148
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            143,
+            4,
+            139
+          ],
+          [
+            143,
+            140,
+            3
+          ],
+          [
+            4,
+            136,
+            140
+          ],
+          [
+            4,
+            7,
+            3
+          ],
+          [
+            139,
+            136,
+            3
+          ]
+        ]
+      },
+      {
+        "SEM_input": 99,
+        "central_E_basis": [
+          188,
+          99,
+          131
+        ],
+        "actual_map_index": 126,
+        "forward_images8": [
+          1,
+          3,
+          188,
+          168,
+          243,
+          33,
+          99,
+          131
+        ],
+        "inverse_images8": [
+          1,
+          3,
+          222,
+          171,
+          210,
+          33,
+          99,
+          130
+        ],
+        "W_basis": [
+          1,
+          188,
+          99,
+          131
+        ],
+        "full_beta_D": 107,
+        "selected_tight_REG_input": 223,
+        "all4_selected_near_SEM_inputs": [
+          131,
+          63,
+          224,
+          92
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            107,
+            4,
+            111
+          ],
+          [
+            107,
+            152,
+            243
+          ],
+          [
+            4,
+            156,
+            152
+          ],
+          [
+            4,
+            247,
+            243
+          ],
+          [
+            111,
+            156,
+            243
+          ]
+        ]
+      },
+      {
+        "SEM_input": 99,
+        "central_E_basis": [
+          222,
+          99,
+          130
+        ],
+        "actual_map_index": 127,
+        "forward_images8": [
+          1,
+          3,
+          222,
+          171,
+          210,
+          33,
+          99,
+          130
+        ],
+        "inverse_images8": [
+          1,
+          3,
+          188,
+          168,
+          243,
+          33,
+          99,
+          131
+        ],
+        "W_basis": [
+          1,
+          222,
+          99,
+          130
+        ],
+        "full_beta_D": 243,
+        "selected_tight_REG_input": 189,
+        "all4_selected_near_SEM_inputs": [
+          130,
+          92,
+          225,
+          63
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            243,
+            4,
+            247
+          ],
+          [
+            243,
+            152,
+            107
+          ],
+          [
+            4,
+            156,
+            152
+          ],
+          [
+            4,
+            111,
+            107
+          ],
+          [
+            247,
+            156,
+            107
+          ]
+        ]
+      },
+      {
+        "SEM_input": 112,
+        "central_E_basis": [
+          20,
+          112,
+          132
+        ],
+        "actual_map_index": 128,
+        "forward_images8": [
+          69,
+          79,
+          20,
+          188,
+          16,
+          48,
+          112,
+          132
+        ],
+        "inverse_images8": [
+          117,
+          171,
+          20,
+          168,
+          16,
+          48,
+          96,
+          148
+        ],
+        "W_basis": [
+          69,
+          20,
+          112,
+          132
+        ],
+        "full_beta_D": 3,
+        "selected_tight_REG_input": 100,
+        "all4_selected_near_SEM_inputs": [
+          132,
+          144,
+          244,
+          224
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            3,
+            133,
+            134
+          ],
+          [
+            3,
+            15,
+            12
+          ],
+          [
+            133,
+            138,
+            15
+          ],
+          [
+            133,
+            137,
+            12
+          ],
+          [
+            134,
+            138,
+            12
+          ]
+        ]
+      },
+      {
+        "SEM_input": 80,
+        "central_E_basis": [
+          117,
+          80,
+          196
+        ],
+        "actual_map_index": 129,
+        "forward_images8": [
+          4,
+          12,
+          117,
+          222,
+          48,
+          16,
+          80,
+          196
+        ],
+        "inverse_images8": [
+          117,
+          171,
+          1,
+          3,
+          32,
+          48,
+          96,
+          225
+        ],
+        "W_basis": [
+          4,
+          117,
+          80,
+          196
+        ],
+        "full_beta_D": 143,
+        "selected_tight_REG_input": 37,
+        "all4_selected_near_SEM_inputs": [
+          196,
+          177,
+          148,
+          225
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            143,
+            1,
+            142
+          ],
+          [
+            143,
+            131,
+            12
+          ],
+          [
+            1,
+            130,
+            131
+          ],
+          [
+            1,
+            13,
+            12
+          ],
+          [
+            142,
+            130,
+            12
+          ]
+        ]
+      },
+      {
+        "SEM_input": 144,
+        "central_E_basis": [
+          188,
+          144,
+          204
+        ],
+        "actual_map_index": 130,
+        "forward_images8": [
+          12,
+          4,
+          188,
+          20,
+          243,
+          210,
+          144,
+          204
+        ],
+        "inverse_images8": [
+          117,
+          171,
+          2,
+          3,
+          10,
+          69,
+          203,
+          74
+        ],
+        "W_basis": [
+          12,
+          188,
+          144,
+          204
+        ],
+        "full_beta_D": 107,
+        "selected_tight_REG_input": 44,
+        "all4_selected_near_SEM_inputs": [
+          204,
+          112,
+          92,
+          224
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            107,
+            33,
+            74
+          ],
+          [
+            107,
+            99,
+            8
+          ],
+          [
+            33,
+            66,
+            99
+          ],
+          [
+            33,
+            41,
+            8
+          ],
+          [
+            74,
+            66,
+            8
+          ]
+        ]
+      },
+      {
+        "SEM_input": 177,
+        "central_E_basis": [
+          222,
+          177,
+          142
+        ],
+        "actual_map_index": 131,
+        "forward_images8": [
+          79,
+          69,
+          222,
+          117,
+          210,
+          243,
+          177,
+          142
+        ],
+        "inverse_images8": [
+          117,
+          171,
+          188,
+          168,
+          79,
+          69,
+          203,
+          63
+        ],
+        "W_basis": [
+          79,
+          222,
+          177,
+          142
+        ],
+        "full_beta_D": 243,
+        "selected_tight_REG_input": 111,
+        "all4_selected_near_SEM_inputs": [
+          142,
+          80,
+          63,
+          225
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            243,
+            181,
+            70
+          ],
+          [
+            243,
+            251,
+            8
+          ],
+          [
+            181,
+            78,
+            251
+          ],
+          [
+            181,
+            189,
+            8
+          ],
+          [
+            70,
+            78,
+            8
+          ]
+        ]
+      },
+      {
+        "SEM_input": 224,
+        "central_E_basis": [
+          16,
+          224,
+          128
+        ],
+        "actual_map_index": 132,
+        "forward_images8": [
+          3,
+          1,
+          16,
+          32,
+          20,
+          168,
+          224,
+          128
+        ],
+        "inverse_images8": [
+          2,
+          3,
+          20,
+          168,
+          4,
+          8,
+          200,
+          128
+        ],
+        "W_basis": [
+          3,
+          16,
+          224,
+          128
+        ],
+        "full_beta_D": 2,
+        "selected_tight_REG_input": 240,
+        "all4_selected_near_SEM_inputs": [
+          128,
+          144,
+          96,
+          112
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            2,
+            20,
+            22
+          ],
+          [
+            2,
+            220,
+            222
+          ],
+          [
+            20,
+            200,
+            220
+          ],
+          [
+            20,
+            202,
+            222
+          ],
+          [
+            22,
+            200,
+            222
+          ]
+        ]
+      },
+      {
+        "SEM_input": 224,
+        "central_E_basis": [
+          243,
+          224,
+          131
+        ],
+        "actual_map_index": 133,
+        "forward_images8": [
+          3,
+          1,
+          243,
+          33,
+          188,
+          168,
+          224,
+          131
+        ],
+        "inverse_images8": [
+          2,
+          3,
+          117,
+          171,
+          69,
+          10,
+          203,
+          129
+        ],
+        "W_basis": [
+          3,
+          243,
+          224,
+          131
+        ],
+        "full_beta_D": 222,
+        "selected_tight_REG_input": 19,
+        "all4_selected_near_SEM_inputs": [
+          131,
+          112,
+          99,
+          144
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            222,
+            20,
+            202
+          ],
+          [
+            222,
+            220,
+            2
+          ],
+          [
+            20,
+            200,
+            220
+          ],
+          [
+            20,
+            22,
+            2
+          ],
+          [
+            202,
+            200,
+            2
+          ]
+        ]
+      },
+      {
+        "SEM_input": 225,
+        "central_E_basis": [
+          48,
+          225,
+          129
+        ],
+        "actual_map_index": 134,
+        "forward_images8": [
+          3,
+          1,
+          48,
+          32,
+          117,
+          171,
+          225,
+          129
+        ],
+        "inverse_images8": [
+          2,
+          3,
+          222,
+          171,
+          12,
+          8,
+          200,
+          130
+        ],
+        "W_basis": [
+          3,
+          48,
+          225,
+          129
+        ],
+        "full_beta_D": 10,
+        "selected_tight_REG_input": 209,
+        "all4_selected_near_SEM_inputs": [
+          129,
+          177,
+          96,
+          80
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            10,
+            20,
+            30
+          ],
+          [
+            10,
+            216,
+            210
+          ],
+          [
+            20,
+            204,
+            216
+          ],
+          [
+            20,
+            198,
+            210
+          ],
+          [
+            30,
+            204,
+            210
+          ]
+        ]
+      },
+      {
+        "SEM_input": 225,
+        "central_E_basis": [
+          210,
+          225,
+          130
+        ],
+        "actual_map_index": 135,
+        "forward_images8": [
+          3,
+          1,
+          210,
+          33,
+          222,
+          171,
+          225,
+          130
+        ],
+        "inverse_images8": [
+          2,
+          3,
+          188,
+          168,
+          79,
+          10,
+          203,
+          131
+        ],
+        "W_basis": [
+          3,
+          210,
+          225,
+          130
+        ],
+        "full_beta_D": 210,
+        "selected_tight_REG_input": 51,
+        "all4_selected_near_SEM_inputs": [
+          130,
+          80,
+          99,
+          177
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            210,
+            20,
+            198
+          ],
+          [
+            210,
+            216,
+            10
+          ],
+          [
+            20,
+            204,
+            216
+          ],
+          [
+            20,
+            30,
+            10
+          ],
+          [
+            198,
+            204,
+            10
+          ]
+        ]
+      },
+      {
+        "SEM_input": 244,
+        "central_E_basis": [
+          16,
+          244,
+          132
+        ],
+        "actual_map_index": 136,
+        "forward_images8": [
+          79,
+          69,
+          16,
+          48,
+          20,
+          188,
+          244,
+          132
+        ],
+        "inverse_images8": [
+          222,
+          171,
+          20,
+          168,
+          4,
+          12,
+          200,
+          148
+        ],
+        "W_basis": [
+          79,
+          16,
+          244,
+          132
+        ],
+        "full_beta_D": 2,
+        "selected_tight_REG_input": 228,
+        "all4_selected_near_SEM_inputs": [
+          132,
+          148,
+          112,
+          96
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            2,
+            181,
+            183
+          ],
+          [
+            2,
+            126,
+            124
+          ],
+          [
+            181,
+            203,
+            126
+          ],
+          [
+            181,
+            201,
+            124
+          ],
+          [
+            183,
+            203,
+            124
+          ]
+        ]
+      },
+      {
+        "SEM_input": 92,
+        "central_E_basis": [
+          243,
+          92,
+          204
+        ],
+        "actual_map_index": 137,
+        "forward_images8": [
+          4,
+          12,
+          243,
+          210,
+          188,
+          20,
+          92,
+          204
+        ],
+        "inverse_images8": [
+          222,
+          171,
+          1,
+          3,
+          33,
+          210,
+          99,
+          225
+        ],
+        "W_basis": [
+          4,
+          243,
+          92,
+          204
+        ],
+        "full_beta_D": 222,
+        "selected_tight_REG_input": 175,
+        "all4_selected_near_SEM_inputs": [
+          204,
+          63,
+          144,
+          99
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            222,
+            1,
+            223
+          ],
+          [
+            222,
+            162,
+            124
+          ],
+          [
+            1,
+            163,
+            162
+          ],
+          [
+            1,
+            125,
+            124
+          ],
+          [
+            223,
+            163,
+            124
+          ]
+        ]
+      },
+      {
+        "SEM_input": 148,
+        "central_E_basis": [
+          48,
+          148,
+          196
+        ],
+        "actual_map_index": 138,
+        "forward_images8": [
+          12,
+          4,
+          48,
+          16,
+          117,
+          222,
+          148,
+          196
+        ],
+        "inverse_images8": [
+          222,
+          171,
+          2,
+          3,
+          8,
+          12,
+          200,
+          74
+        ],
+        "W_basis": [
+          12,
+          48,
+          148,
+          196
+        ],
+        "full_beta_D": 10,
+        "selected_tight_REG_input": 164,
+        "all4_selected_near_SEM_inputs": [
+          196,
+          244,
+          80,
+          96
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            10,
+            33,
+            43
+          ],
+          [
+            10,
+            98,
+            104
+          ],
+          [
+            33,
+            67,
+            98
+          ],
+          [
+            33,
+            73,
+            104
+          ],
+          [
+            43,
+            67,
+            104
+          ]
+        ]
+      },
+      {
+        "SEM_input": 63,
+        "central_E_basis": [
+          210,
+          63,
+          142
+        ],
+        "actual_map_index": 139,
+        "forward_images8": [
+          69,
+          79,
+          210,
+          243,
+          222,
+          117,
+          63,
+          142
+        ],
+        "inverse_images8": [
+          222,
+          171,
+          188,
+          168,
+          243,
+          210,
+          99,
+          63
+        ],
+        "W_basis": [
+          69,
+          210,
+          63,
+          142
+        ],
+        "full_beta_D": 210,
+        "selected_tight_REG_input": 237,
+        "all4_selected_near_SEM_inputs": [
+          142,
+          92,
+          177,
+          99
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            210,
+            133,
+            87
+          ],
+          [
+            210,
+            186,
+            104
+          ],
+          [
+            133,
+            63,
+            186
+          ],
+          [
+            133,
+            237,
+            104
+          ],
+          [
+            87,
+            63,
+            104
+          ]
+        ]
+      },
+      {
+        "SEM_input": 92,
+        "central_E_basis": [
+          171,
+          92,
+          200
+        ],
+        "actual_map_index": 140,
+        "forward_images8": [
+          4,
+          12,
+          171,
+          222,
+          168,
+          20,
+          92,
+          200
+        ],
+        "inverse_images8": [
+          188,
+          168,
+          1,
+          3,
+          33,
+          243,
+          99,
+          224
+        ],
+        "W_basis": [
+          4,
+          171,
+          92,
+          200
+        ],
+        "full_beta_D": 124,
+        "selected_tight_REG_input": 247,
+        "all4_selected_near_SEM_inputs": [
+          200,
+          99,
+          148,
+          63
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            124,
+            1,
+            125
+          ],
+          [
+            124,
+            162,
+            222
+          ],
+          [
+            1,
+            163,
+            162
+          ],
+          [
+            1,
+            223,
+            222
+          ],
+          [
+            125,
+            163,
+            222
+          ]
+        ]
+      },
+      {
+        "SEM_input": 244,
+        "central_E_basis": [
+          171,
+          244,
+          203
+        ],
+        "actual_map_index": 141,
+        "forward_images8": [
+          79,
+          69,
+          171,
+          117,
+          168,
+          188,
+          244,
+          203
+        ],
+        "inverse_images8": [
+          188,
+          168,
+          117,
+          171,
+          69,
+          79,
+          203,
+          244
+        ],
+        "W_basis": [
+          79,
+          171,
+          244,
+          203
+        ],
+        "full_beta_D": 124,
+        "selected_tight_REG_input": 95,
+        "all4_selected_near_SEM_inputs": [
+          203,
+          96,
+          63,
+          148
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            124,
+            181,
+            201
+          ],
+          [
+            124,
+            126,
+            2
+          ],
+          [
+            181,
+            203,
+            126
+          ],
+          [
+            181,
+            183,
+            2
+          ],
+          [
+            201,
+            203,
+            2
+          ]
+        ]
+      },
+      {
+        "SEM_input": 148,
+        "central_E_basis": [
+          168,
+          148,
+          200
+        ],
+        "actual_map_index": 142,
+        "forward_images8": [
+          12,
+          4,
+          168,
+          20,
+          171,
+          222,
+          148,
+          200
+        ],
+        "inverse_images8": [
+          188,
+          168,
+          2,
+          3,
+          10,
+          79,
+          203,
+          72
+        ],
+        "W_basis": [
+          12,
+          168,
+          148,
+          200
+        ],
+        "full_beta_D": 104,
+        "selected_tight_REG_input": 60,
+        "all4_selected_near_SEM_inputs": [
+          200,
+          96,
+          92,
+          244
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            104,
+            33,
+            73
+          ],
+          [
+            104,
+            98,
+            10
+          ],
+          [
+            33,
+            67,
+            98
+          ],
+          [
+            33,
+            43,
+            10
+          ],
+          [
+            73,
+            67,
+            10
+          ]
+        ]
+      },
+      {
+        "SEM_input": 63,
+        "central_E_basis": [
+          168,
+          63,
+          203
+        ],
+        "actual_map_index": 143,
+        "forward_images8": [
+          69,
+          79,
+          168,
+          188,
+          171,
+          117,
+          63,
+          203
+        ],
+        "inverse_images8": [
+          188,
+          168,
+          222,
+          171,
+          210,
+          243,
+          99,
+          92
+        ],
+        "W_basis": [
+          69,
+          168,
+          63,
+          203
+        ],
+        "full_beta_D": 104,
+        "selected_tight_REG_input": 151,
+        "all4_selected_near_SEM_inputs": [
+          203,
+          99,
+          244,
+          92
+        ],
+        "all5_allowed_active_plane_full_D_sections": [
+          [
+            104,
+            133,
+            237
+          ],
+          [
+            104,
+            186,
+            210
+          ],
+          [
+            133,
+            63,
+            186
+          ],
+          [
+            133,
+            87,
+            210
+          ],
+          [
+            237,
+            63,
+            210
+          ]
+        ]
+      }
+    ],
+    "actual_transport_tensor_cells": 43008,
+    "all_full_factor_lifts_preserved_under_original_whole_term_order": true
+  },
+  "complete_ordered_case_count": 320,
+  "all_individual_B_K_full_lifts_remain_free": true,
+  "all_G_opposite_full_preimages_and_zero_repeated_factors_preserved": true,
+  "only_G_local_E192_target_used_in_certificates": true,
+  "no_solver_or_global_optimality_or_minimum6_premise": true,
+  "own8_complete_negative_requires_separate_equal_plane_obstruction": true,
+  "formal_pending": true,
+  "global_rank_claim": null
+}

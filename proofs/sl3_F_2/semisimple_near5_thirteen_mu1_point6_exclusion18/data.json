@@ -1,0 +1,79 @@
+{
+  "scope": "Actualordinaryr<=18 preciseSEM13 near-five mu1 nonzero-relation branch cannot have oppositepoint6; combined with priorpoint>=6 it requiresoppositepoint>=7. OtherSEM13branchesremainopen.",
+  "source_sha256": "852c73d4b7187043d1250a2640b7998f01618b158133570280ea23537776b38d",
+  "immutable_data_and_source_pins": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_defect18/data.json": "abf9bbe0ce4b2846aff391db240b4ddcaf69cf9e9c1c9bbb1d4977c605aa93ae",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_defect18/verify.py": "d50c48a02c6941442a4a221e0f0bf9dd2ae07c80d31335b7e3125e9a1707b6b0",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_nonzero_relation_refinements18/data.json": "849d51bd0d340850e8a3424f32ce26584c448018f248af87f22b5d184a8c5861",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_nonzero_relation_refinements18/verify.py": "6b63e2261aaf0c04f87b8a291a85e5f3895de40603702bc48411ccc603ea8317",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_rank3_obstruction18/data.json": "28f1c5c511172ccdd5519755a2eea345a5e6dca38fc25633ca195667c34dcddf",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_rank3_obstruction18/verify.py": "5b638cda7184825bc50f5daa43702f7f40b7fba098875105fec8de42d2e0b65c",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_rank2_beta_zero18/data.json": "9f4e0af270f9780c44975e582dc001bb5ee39cee3c614167087fba4857bcfef6",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_rank2_beta_zero18/verify.py": "480bfa087a63b46e0b7404259780e5d3383d943820fc6d00b0d6aef4cf5a998c",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_zero_ten_obstruction18/data.json": "24036a4ede571384d15d3c0ce3e6ea6f6c7b1a2075d0efcbb88a2e2fecf96d96",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_zero_ten_obstruction18/verify.py": "8643bf996e7c890da2cee555fb6b89dc2043dacc7da0f917188c9b0d5c37c2be",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_one_obstruction18/data.json": "57b7611184fdda10638d594006c8c631612e94f70eb3486bb180cb91285d09bb",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_one_obstruction18/verify.py": "4afcea01281e08e4144ae1e977b2eba61dc7c5b2683e6c802e26e2b5316441d7",
+    "proofs/sl3_F_2/semisimple_minimal12_exclusion18/data.json": "025f19b00b5b435b6971731a37b054c4b029d7df14f17a0a60a13a1c7edc9945",
+    "proofs/sl3_F_2/semisimple_minimal12_exclusion18/verify.py": "77e204306c1af908e3ca1035d2dfb9b2da06bfa71440bd8b4a2babfd967df389",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_six_beta_one_obstruction18/algebra.py": "7bf48bc56d9ae975cbe21bfb4f8ff4e89cbb9387fd1abe7ce19707c2e06439fa"
+  },
+  "all5_outside_inside_point6_support_cases": [
+    {
+      "outside_kernel_weight": 1,
+      "inside_relation_weight": 5,
+      "contradiction": "UNIT_OUTSIDE_KERNEL_GIVES_ZERO_FULL_SELECTED_FACTOR_CONTRA_ESTABLISHED_GLOBAL_LOWER18"
+    },
+    {
+      "outside_kernel_weight": 2,
+      "inside_relation_weight": 4,
+      "contradiction": "P2_H4_COMPLETE_RANK3_OBSTRUCTION"
+    },
+    {
+      "outside_kernel_weight": 3,
+      "inside_relation_weight": 3,
+      "contradiction": "P3_H3_BETA_ZERO_AND_ONE_COMPLETE_OBSTRUCTIONS"
+    },
+    {
+      "outside_kernel_weight": 4,
+      "inside_relation_weight": 2,
+      "contradiction": "NONZERO_RELATION_SUPPORT_LOWER3_FROM_FULL_ABSORPTION_AND_ANALYTIC_SEM12"
+    },
+    {
+      "outside_kernel_weight": 5,
+      "inside_relation_weight": 1,
+      "contradiction": "NONZERO_RELATION_SUPPORT_LOWER3_FROM_FULL_ABSORPTION_AND_ANALYTIC_SEM12"
+    }
+  ],
+  "all2_P3_H3_beta_cases": [
+    {
+      "outside_kernel_weight": 3,
+      "inside_relation_weight": 3,
+      "beta_at_x": 0,
+      "leaf": "beta_zero_reduction_then_local_ten_count"
+    },
+    {
+      "outside_kernel_weight": 3,
+      "inside_relation_weight": 3,
+      "beta_at_x": 1,
+      "leaf": "complete_beta_one_full_completion"
+    }
+  ],
+  "uses_established_global_lower18_only_to_exclude_unit_outside_kernel": true,
+  "uses_analytic_SEM12_closure_in_earlier_support_and_beta_zero_reductions": true,
+  "inherits_analytic_FLAG_master_through_SEM12_only": true,
+  "new_beta_one_and_final_beta_zero_ten_leaves_use_no_SEM_or_FLAG_master": true,
+  "SEM12_master_does_not_depend_on_any_SEM13_leaf": true,
+  "all_original_full_factor_lifts_and_zero_restrictions_retained": true,
+  "balanced_h_zero_oppositepoint5_not_excluded": true,
+  "arbitrary_two_point_fives_not_forced_balanced": true,
+  "mu_zero_transfers_not_generally_excluded": true,
+  "whole_SEM13_branch_excluded": false,
+  "global_minimum_six_assumed": false,
+  "solver_calls": 0,
+  "formal_pending": true,
+  "global_certified_interval": [
+    18,
+    19
+  ]
+}

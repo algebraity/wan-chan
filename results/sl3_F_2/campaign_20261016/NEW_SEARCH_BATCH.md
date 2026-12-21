@@ -1,0 +1,7 @@
+# Terminal searches and new supplementary batch
+
+The original seed17 and seed18 controllers reached their configured four-hour limits on 2026-10-16 and reported UNKNOWN_TIMEOUT. Neither supplied a verified rank-eighteen decomposition or a complete refutation. The [terminal retention audit](terminal_retained_searches_0850.json) authenticates every original compressed RAM byte and both complete formula bodies. The old keeper remains alive and required. Compressed histories are 4,927,865,511 and 10,782,259,106 bytes; no proof history was written to disk. Retention is distinct from proof validity.
+
+Fresh supplementary seeds19 and20 started at 08:51:06 and 08:51:20 UTC. Both accepted the same twenty previously admitted packets and run with 1,235,953 variables and 3,401,743 clauses. The [full formula capture](capture_observation_0853_epoch20_new_batch.json), separate immutable launch records, and [root keeper audit](root_new_keeper_0855.json) record their identities and exact formula. Each has a new four-hour budget and live RAM verification. The new read-only keeper holds their eight original evidence inodes through controller cleanup. Its source is a separately named minimal parameterization of the frozen prior keeper; the original source and keeper were unchanged. No new analytic theorem was admitted without Lean.
+
+The certified global ordinary tensor-rank interval remains18–19. No terminal certificate, global rank or algebraic-closure conclusion is claimed.

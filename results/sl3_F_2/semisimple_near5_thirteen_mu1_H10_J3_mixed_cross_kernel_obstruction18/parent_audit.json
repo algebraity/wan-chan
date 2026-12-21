@@ -1,0 +1,75 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T18:31:47.602575+00:00",
+  "stopped_utc": "2026-10-16T18:33:43.775008+00:00",
+  "elapsed_s": 116.17243729997426,
+  "frozen_pins": {
+    "README.md": "f96e58f5bfb42bc323c12131d7afd7b8d362f8e8b64e994c1ffd87b05a4fb5d7",
+    "verify.py": "c49d9eb86b7ccf871a97f9dba87966766e278d828ca25410986e16063d3f3a6b",
+    "data.json": "639b44e380ab3b3b08ed2eddbaf8833eed8a847f4a1102299a0314f2caa25317",
+    "verification.json": "edff4f42168935e5ad0dfa3ffab38d94e86ec5bda1fd5c735a2826eb2127f666",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "5d40aa09713eebe5a2bf03a84111def44bcc279ccfc225eb8a817ed0f87d496f",
+    "independent_audit.py": "8d247eccac48518229932cc3ec77ec45e7bec68f2e111c306e1f5a7e66b52729",
+    "independent_geometry.py": "58cfba30786bf17e566070c538d5c0657db0d8ae420c60ae760f153feb8bf205",
+    "independent_verification.json": "70e271d7c44d1a0721d9ca10e0c3e9fce54399fd3336e4673f5177f6c10cc014",
+    "INDEPENDENT_REVIEW.md": "9a4ecb264c379057edc65c90c565b9df209cee726f6310dd1d47011bd6b7852e"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "MIXED_J3_SAME_ORIGINAL_TEN_COLUMN_CROSS_KERNEL_ALL_POSITIVE_CERTIFICATES_PASS",
+      "elapsed_s": 60.90254713501781,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "6ff40c9e300b122e2a1953e6a3cdfc037e9d3870f08571f6e4b6003d1057349f"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "INDEPENDENT_MIXED_J3_COMPLETE_PHYSICAL_GEOMETRY_AND_ORIGINAL40_VARIABLE_CERTIFICATES_PASS",
+      "elapsed_s": 55.13695995998569,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "22bc8892c788bd76e9927021865e63ae9b0e299cd6280728bb09db8246553783"
+    }
+  ],
+  "root_replay_helper_sha256": "1018987d331d4a8b575fde3f189130cbe93e4c3943102e3bd8179d0e89440afe",
+  "peer_receipt_filename": "independent_verification.json",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Binary actual mixed-J3 local ten-column cross factorization impossible with same original AH rank6, nonzero BH_Wx rank4, ABtransposezero; precise original H10/G3 mixed-J3 application for all27 contexts, without source-weight4/5 split. Nine regular/regular J3, J2, wholeH10 and global rank remain separate.",
+  "finite_census": {
+    "canonical_S6_domains": 127,
+    "mixed_contexts": 27,
+    "actual_representatives": 4,
+    "actual_stabilizer_maps": 12,
+    "actual_source_normalizations": 28,
+    "composed_full_maps": 336,
+    "physical_mixed_pairs": 756,
+    "all_middle_multisets": 53768,
+    "positive_rank_deficient_controls": 42,
+    "complete_rank4_C_constraint_kernels": 53726,
+    "positive_row_identities": 323184,
+    "direct_original_C_column_pairings": 12927360
+  },
+  "scope_flags": {
+    "local_ten_column_cross_factorization_excluded": true,
+    "precise_H10_mixed_J3_excluded": true,
+    "regular_regular_J3_excluded": false,
+    "J2_excluded": false,
+    "whole_H10_excluded": false,
+    "whole_mu1_excluded": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "local_ten_column_cross_factorization_excluded": true,
+  "precise_H10_mixed_J3_excluded": true,
+  "regular_regular_J3_excluded": false,
+  "J2_excluded": false,
+  "whole_H10_excluded": false,
+  "whole_mu1_excluded": false
+}

@@ -1,0 +1,41 @@
+{
+  "status": "STATIC_F2_MINOR_OBSTRUCTION_PASS",
+  "scope": "Only two complete first-code representatives; no global rank bound",
+  "data_sha256": "bb023e39a2ad1757df9a36d31df5ef2d56ccd183f4a399f9dbd3e8b2ae9f3fce",
+  "verifier_sha256": "91a2945ce51d6f06e8c5b7242ca2ed83e259afef536db245f4301a6800988c36",
+  "cases": [
+    {
+      "index": 3,
+      "near": [],
+      "orientations": 1,
+      "kinds": {
+        "CAPACITY": 0,
+        "LINEAR_SEPARATOR": 0,
+        "MINOR_CONTRADICTION": 1
+      },
+      "minor_polynomials": 17199,
+      "linear_xors": 33
+    },
+    {
+      "index": 27,
+      "near": [
+        8,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "orientations": 64,
+      "kinds": {
+        "CAPACITY": 50,
+        "LINEAR_SEPARATOR": 4,
+        "MINOR_CONTRADICTION": 10
+      },
+      "minor_polynomials": 114660,
+      "linear_xors": 186
+    }
+  ],
+  "seconds": 1.2267225340474397,
+  "solver_calls": 0
+}

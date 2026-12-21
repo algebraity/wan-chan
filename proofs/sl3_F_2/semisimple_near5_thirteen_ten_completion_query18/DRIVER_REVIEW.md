@@ -1,0 +1,11 @@
+# Independent bounded-runner static review
+
+Agent4 read the complete prepared `code/sl3_F_2/hold_balanced_sem13_ten_completion_ram.py`. Its retention, controls and mathematical scope pass static review. No solver, existing process or holder was touched by this review.
+
+The runner requires the root's explicit independent-and-root encoder-review status and matches supplied frozen file hashes before loading any query. It validates all profile/frame/inside-nine case records before creating a solver. The actual source exposes the reviewed248 coefficient variables, including the shared fourteen outside parameters, and uses the query's exact DIMACS hash. The variant is carried in every case record. The pinned genuine nineteen-term gadget control runs before the batch, and is explicitly not described as a balanced eighteen-term positive control.
+
+Each worker loads a private copy of the frozen RAM-capture helper. Its write cap applies only to the anonymous proof memfd, leaving the CNF and other writes unaffected. Every returned proof descriptor is registered in the shared retained list immediately, before model handling, hash assertions, strict replay or report creation. The original-CNF memfd is also registered immediately after creation, before body construction and writing. Thus failures in these later operations retain both descriptors through the enclosing finally block. Strict failures are retained as failures, not promoted to verified negatives. The strict checker receives the exact serialized original CNF and returned proof path, with the frozen strict-checker binary hash checked in advance.
+
+SAT models are checked against every encoded clause by the capture helper and then against the query's full512 tensor decoder. Their recorded status still requires an independent physical recheck. The batch catch/finally retains all available negative descriptors after worker failure and waits for the root-owned release marker. The initial marker must not exist. This reviewer does not create that marker or authorize releasing a holder.
+
+Reports correctly describe a bounded selection rather than the51,912-case cover. All negatives remain pending Lean encoding/cover composition; no production change or global rank claim is made. Exact reviewed source/helper/checker pins and static parse results appear in `driver_independent_review.json`.

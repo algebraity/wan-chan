@@ -1,0 +1,174 @@
+{
+  "status": "CHECKED",
+  "started_utc": "2026-10-12T04:34:15.839558+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "targets": [
+    "T_7_2/bilateral_socle_normalization/Unit.lean"
+  ],
+  "checks": [
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/unit_olean/T_7_2/encoding_semantics/Quotient.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/Quotient.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:34:15.841055+00:00",
+      "checked_utc": "2026-10-12T04:34:18.958998+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "stdout": "'TanukiT72.root_power_seven' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.basis_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.quotient_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.coefficient_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.coefficient_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.genuine_quotient_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent3/T_7_2/inputs/T_7_2/encoding_semantics/Quotient.json",
+      "inputs_before_compilation_sha256": "4db28cdbf518e7a48c40210fd65ade3f61a62f1539a00c207c067dd87d71df8f",
+      "actual_imports_before_compilation": {},
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/contraction_support/Contraction.lean",
+      "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/unit_olean/T_7_2/contraction_support/Contraction.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/contraction_support/Contraction.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:34:18.968622+00:00",
+      "checked_utc": "2026-10-12T04:34:21.743464+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64",
+      "stdout": "'TanukiT72.Contraction.swap_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.output_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.output_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.contraction_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.contraction_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.mulVec_is_truncatedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Contraction.minor_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent3/T_7_2/inputs/T_7_2/contraction_support/Contraction.json",
+      "inputs_before_compilation_sha256": "7cbcc4473eda75c04af00daa88701909fba97acd050b579864be7f09de5adfcb",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/unit_olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+      "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/unit_olean/T_7_2/encoding_semantics/Masks.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/encoding_semantics/Masks.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:34:21.751199+00:00",
+      "checked_utc": "2026-10-12T04:34:37.489548+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "stdout": "'TanukiT72.Masks.masks_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Masks.mask_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Masks.chooseMask_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.Masks.chooseMask_mask' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent3/T_7_2/inputs/T_7_2/encoding_semantics/Masks.json",
+      "inputs_before_compilation_sha256": "120930012389f83cea7a8ac79b8c54a1ff6fc570148bae4f851b845eaf279770",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/unit_olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    },
+    {
+      "source": "lean/T_7_2/bilateral_socle_normalization/Unit.lean",
+      "source_sha256": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/unit_olean/T_7_2/bilateral_socle_normalization/Unit.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Unit.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T04:34:37.496210+00:00",
+      "checked_utc": "2026-10-12T04:34:55.139815+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "82b9c0637867d5fdd1309fbaa1fd1396322a48b491fe579eac90be92b251f7c9",
+      "stdout": "'TanukiT72.UnitFirstForm.inverse_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n/hdd/math/wan-chan-ranks/lean/T_7_2/bilateral_socle_normalization/Unit.lean:184:2: warning: Try `simp at he` instead of `simpa using he`\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n'TanukiT72.UnitFirstForm.masks_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.normalization_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.normalize_covector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.normalization_tensor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.transport_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.selected_product_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TanukiT72.UnitFirstForm.normalize_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent3/T_7_2/inputs/T_7_2/bilateral_socle_normalization/Unit.json",
+      "inputs_before_compilation_sha256": "8243393358bdb9c10b8f5bafe2a05681d2a9a40f7b0d153add8c1c6e5d1e8090",
+      "actual_imports_before_compilation": {
+        "T_7_2.contraction_support.Contraction": {
+          "source": "lean/T_7_2/contraction_support/Contraction.lean",
+          "source_sha256": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/unit_olean/T_7_2/contraction_support/Contraction.olean",
+          "object_sha256": "e64ce01f6c85e8241e8af3d4313e209118c705754b914c72c98158c41f60bd64"
+        },
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/unit_olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/unit_olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    }
+  ],
+  "reused_compilations": [],
+  "project_import_graph": {
+    "T_7_2/encoding_semantics/Quotient.lean": [],
+    "T_7_2/contraction_support/Contraction.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/encoding_semantics/Masks.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/bilateral_socle_normalization/Unit.lean": [
+      "T_7_2/contraction_support/Contraction.lean",
+      "T_7_2/encoding_semantics/Masks.lean"
+    ]
+  },
+  "all_project_sources_pinned_before_commands": {
+    "T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "T_7_2/contraction_support/Contraction.lean": "b026259a671e0ea93a9a8b1dc40b0f189960746d10f28a231064a59b90003c1a",
+    "T_7_2/encoding_semantics/Masks.lean": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+    "T_7_2/bilateral_socle_normalization/Unit.lean": "0f0795123264b29ca377ff40145787e2478fc2a24d202c3c053a0d882dafab06"
+  },
+  "scope": "Complete actual project import closure, source pins made before commands, fresh kernel checks or exact accepted source/object reuse, actual imported objects fixed before and rehashed after every new command. Numeric literal emission and solver conclusions remain separate.",
+  "stopped_utc": "2026-10-12T04:34:55.152710+00:00",
+  "project_source_count": 4,
+  "fresh_kernel_checks": 4,
+  "authenticated_reuse_count": 0,
+  "all_project_sources_and_objects_unchanged_at_completion": true
+}

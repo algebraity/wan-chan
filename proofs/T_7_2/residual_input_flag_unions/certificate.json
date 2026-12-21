@@ -1,0 +1,1626 @@
+{
+  "format": "T72_RESIDUAL_INPUT_FLAG_UNIONS_V1",
+  "field": 2,
+  "tensor_dimensions": [
+    6,
+    6,
+    7
+  ],
+  "actual_entry": "integer i+j=k; retain output degree six",
+  "source_certificate": {
+    "path": "proofs/T_7_2/normalized_residual_support/certificate.json",
+    "sha256": "010942b19bcca92155696f50019203fa159c598d0d65846355b85e1c985888c8"
+  },
+  "input_minor_records": [
+    {
+      "mask": 1,
+      "source_record_index": 0,
+      "minor": {
+        "mask": 1,
+        "bound": 6,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "least_index": 0
+      },
+      "matrix_rows": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        0
+      ]
+    },
+    {
+      "mask": 2,
+      "source_record_index": 1,
+      "minor": {
+        "mask": 2,
+        "bound": 6,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "least_index": 1
+      },
+      "matrix_rows": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    {
+      "mask": 3,
+      "source_record_index": 2,
+      "minor": {
+        "mask": 3,
+        "bound": 6,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          63,
+          62,
+          60,
+          56,
+          48,
+          32
+        ],
+        "least_index": 0
+      },
+      "matrix_rows": [
+        1,
+        3,
+        6,
+        12,
+        24,
+        48,
+        32
+      ]
+    },
+    {
+      "mask": 4,
+      "source_record_index": 3,
+      "minor": {
+        "mask": 4,
+        "bound": 5,
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "inverse_columns": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "least_index": 2
+      },
+      "matrix_rows": [
+        0,
+        0,
+        1,
+        2,
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "mask": 5,
+      "source_record_index": 4,
+      "minor": {
+        "mask": 5,
+        "bound": 6,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          21,
+          42,
+          20,
+          40,
+          16,
+          32
+        ],
+        "least_index": 0
+      },
+      "matrix_rows": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        40,
+        16
+      ]
+    },
+    {
+      "mask": 6,
+      "source_record_index": 5,
+      "minor": {
+        "mask": 6,
+        "bound": 6,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          63,
+          62,
+          60,
+          56,
+          48,
+          32
+        ],
+        "least_index": 1
+      },
+      "matrix_rows": [
+        0,
+        1,
+        3,
+        6,
+        12,
+        24,
+        48
+      ]
+    },
+    {
+      "mask": 7,
+      "source_record_index": 6,
+      "minor": {
+        "mask": 7,
+        "bound": 6,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inverse_columns": [
+          27,
+          54,
+          44,
+          24,
+          48,
+          32
+        ],
+        "least_index": 0
+      },
+      "matrix_rows": [
+        1,
+        3,
+        7,
+        14,
+        28,
+        56,
+        48
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "queries": [
+        1,
+        2,
+        3
+      ],
+      "lower_bounds": [
+        6,
+        6,
+        6
+      ],
+      "bound_sum": 18,
+      "multiplicity": 2,
+      "union_support_lower_bound": 9,
+      "subset_size": 7,
+      "clauses_per_family": 6435,
+      "literals_per_clause": 14
+    },
+    {
+      "bits": [
+        0,
+        1,
+        2
+      ],
+      "queries": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "lower_bounds": [
+        6,
+        6,
+        6,
+        5,
+        6,
+        6,
+        6
+      ],
+      "bound_sum": 41,
+      "multiplicity": 4,
+      "union_support_lower_bound": 11,
+      "subset_size": 5,
+      "clauses_per_family": 3003,
+      "literals_per_clause": 15
+    }
+  ],
+  "word_identities": [
+    {
+      "word": 0,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 0
+    },
+    {
+      "word": 1,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 2,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 3,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 4,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 1
+    },
+    {
+      "word": 5,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 6,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 7,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 8,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 0
+    },
+    {
+      "word": 9,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 10,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 11,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 12,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 1
+    },
+    {
+      "word": 13,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 14,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 15,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 16,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 0
+    },
+    {
+      "word": 17,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 18,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 19,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 20,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 1
+    },
+    {
+      "word": 21,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 22,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 23,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 24,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 0
+    },
+    {
+      "word": 25,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 26,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 27,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 28,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 1
+    },
+    {
+      "word": 29,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 30,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 31,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 32,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 0
+    },
+    {
+      "word": 33,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 34,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 35,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 36,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 1
+    },
+    {
+      "word": 37,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 38,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 39,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 40,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 0
+    },
+    {
+      "word": 41,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 42,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 43,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 44,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 1
+    },
+    {
+      "word": 45,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 46,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 47,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 48,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 0
+    },
+    {
+      "word": 49,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 50,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 51,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 52,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 1
+    },
+    {
+      "word": 53,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 54,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 55,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 56,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 0
+    },
+    {
+      "word": 57,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 58,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 59,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 60,
+      "two_bit_evaluations": [
+        0,
+        0,
+        0
+      ],
+      "three_bit_evaluations": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "two_bit_union": 0,
+      "three_bit_union": 1
+    },
+    {
+      "word": 61,
+      "two_bit_evaluations": [
+        1,
+        0,
+        1
+      ],
+      "three_bit_evaluations": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 62,
+      "two_bit_evaluations": [
+        0,
+        1,
+        1
+      ],
+      "three_bit_evaluations": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    },
+    {
+      "word": 63,
+      "two_bit_evaluations": [
+        1,
+        1,
+        0
+      ],
+      "three_bit_evaluations": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "two_bit_union": 1,
+      "three_bit_union": 1
+    }
+  ],
+  "clause_scope": {
+    "family_order": [
+      "u",
+      "v"
+    ],
+    "family_offsets": [
+      1,
+      120
+    ],
+    "term_stride": 7,
+    "tail_positions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "tail_count": 15,
+    "group_order": [
+      "two-bit",
+      "three-bit"
+    ],
+    "subset_order": "lexicographic increasing tail subsets",
+    "literal_order": "tail-major then bit-major",
+    "literal_sign": "positive",
+    "clauses": 18876,
+    "literals": 270270,
+    "variables_before": 12352,
+    "variables_after": 12352,
+    "new_variables": 0,
+    "new_gates": 0,
+    "new_flags": 0,
+    "emitter_path": "code/T_7_2/input_flag_unions.py",
+    "emitter_sha256": "4c27bc80546eba7e702625dfc6e0bc1a573475dcddb08791456aa3b20413be68",
+    "canonical_mathematical_packet_sha256": "936bad54d7a1a2e6c5909aafedf052a84a83e3b14c348b7334bbc3e1027a37c3"
+  }
+}

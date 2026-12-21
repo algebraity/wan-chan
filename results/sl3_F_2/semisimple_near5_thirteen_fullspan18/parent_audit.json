@@ -1,0 +1,50 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T14:19:41.154612+00:00",
+  "stopped_utc": "2026-10-15T14:19:47.663946+00:00",
+  "elapsed_s": 6.509356,
+  "mathematical_scope_reviewed": "SEM13 near-five selected full inside span8 and complete slice-union point floors; no restricted minimality or global lower18 premise; no branch exclusion.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "017503a899075737ad8e5a82e1ff51731a083cfcddc1477be0529f87990579cd",
+    "verify.py": "7e675a5d87d6a44ad810f2f9a64f9759ed29b0c5874fddee87d21bf23da95369",
+    "analytic_independent_audit.py": "51202d631c1a1e95e75b63c97d2f15ef85ef8d6c0abe42d12ef1e2b4097f301f"
+  },
+  "primary": {
+    "status": "SEM13_NEAR5_INSIDE_FULLSPAN_PASS",
+    "data_sha256": "017503a899075737ad8e5a82e1ff51731a083cfcddc1477be0529f87990579cd",
+    "verifier_sha256": "7e675a5d87d6a44ad810f2f9a64f9759ed29b0c5874fddee87d21bf23da95369",
+    "actual_contractions": 255,
+    "SEM_inputs": 28,
+    "outside_radical_intersections": 6720,
+    "inside_W_point_records": 420,
+    "subspace_calibration_pairs": 4489,
+    "selected_full_inside_rank": 8,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "SEM13_excluded": false,
+    "global_rank19_claim": false,
+    "seconds": 6.279903519200161
+  },
+  "independent": {
+    "status": "AGENT2_INDEPENDENT_SEM13_PASS",
+    "primary_data_sha256": "017503a899075737ad8e5a82e1ff51731a083cfcddc1477be0529f87990579cd",
+    "primary_source_sha256": "7e675a5d87d6a44ad810f2f9a64f9759ed29b0c5874fddee87d21bf23da95369",
+    "audit_source_sha256": "51202d631c1a1e95e75b63c97d2f15ef85ef8d6c0abe42d12ef1e2b4097f301f",
+    "actual_slices": 255,
+    "actual_SEM_radicals": 28,
+    "literal_outside_intersections": 6720,
+    "inside_points": 420,
+    "annihilator_sum_subspace_pairs": 4489,
+    "SEM13_exclusion_claimed": false,
+    "solver_calls": 0,
+    "seconds": 0.08452869998291135
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

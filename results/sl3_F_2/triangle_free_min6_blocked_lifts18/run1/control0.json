@@ -1,0 +1,96 @@
+{
+  "scope": "Normalized trianglefree min6 lift completeness only; no physicalGL8 orientation",
+  "residual_type": 0,
+  "raw_lift_ids": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  ],
+  "raw_bits": 35,
+  "sixth_lift_form_fixed_zero": true,
+  "strict_numeric_ordered_nonzero_forms": true,
+  "odd_guard": true,
+  "blocked_all168": false,
+  "listed_lifts": 168,
+  "clauses_before_blocks": 9699,
+  "variables": 1122,
+  "clauses": 9734,
+  "cnf_sha256": "52eae03ffebbfb2e90f218795c5219b15953bd3bf124eb15a3df3703b77d08de",
+  "control_index": 0,
+  "started_utc": "2026-10-14T16:42:48.327975+00:00",
+  "proof_storage": "anonymous RAM pipe and transient memfd; no disk proof file",
+  "holder_pid": 639103,
+  "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+  "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "solver_pid": 639124,
+  "checker_pid": 639123,
+  "stopped_utc": "2026-10-14T16:42:48.387398+00:00",
+  "elapsed_s": 0.059,
+  "solver_exit": 10,
+  "checker_exit": 1,
+  "checker_output": "c parsed a formula with 1122 variables and 9734 clauses\nc WARNING: Verification incomplete. Last line checked = 10865\nc NOT VERIFIED\nc allocated 1024 65704 11220\nc Added clauses = 10865.  Deleted clauses = 41.  Max live clauses = 10824\nc verification time = 0.03 secs\n",
+  "status": "SAT_NORMALIZED_LIFT_CONTROL_VERIFIED",
+  "lift": {
+    "ordered_forms": [
+      19,
+      41,
+      60,
+      79,
+      86
+    ],
+    "generator_rows": [
+      63,
+      971,
+      3289,
+      5468,
+      9614,
+      49365,
+      82246,
+      147864
+    ],
+    "A6": 19
+  },
+  "global_rank_claim": null
+}

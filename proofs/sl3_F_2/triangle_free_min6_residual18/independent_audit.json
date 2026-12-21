@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "scope": "Conditional triangle-free residual cover; complete lift enumeration is a separate packet",
+  "data_sha256": "cb15e753df29fc0eabda260820b29fee4b589b860e62063b3239694dd6569785",
+  "constant_weight_bound": 24,
+  "even_minimum6_lower": 36,
+  "graph_subsets_checked": 65536,
+  "graph_independence_number": 5,
+  "graph_independence_histogram": {
+    "0": 1,
+    "1": 16,
+    "2": 80,
+    "3": 160,
+    "4": 120,
+    "5": 16
+  },
+  "affine_missing_set_transports_checked": 1820,
+  "affine_type_counts": {
+    "0": 140,
+    "1": 1680
+  },
+  "residual_codes": [
+    {
+      "type": 0,
+      "dimension": 7,
+      "minimum": 4,
+      "full_support": true,
+      "weight_histogram": {
+        "0": 1,
+        "4": 39,
+        "6": 48,
+        "8": 39,
+        "12": 1
+      }
+    },
+    {
+      "type": 1,
+      "dimension": 7,
+      "minimum": 4,
+      "full_support": true,
+      "weight_histogram": {
+        "0": 1,
+        "4": 38,
+        "6": 52,
+        "10": 4,
+        "8": 33
+      }
+    }
+  ],
+  "actual_regular_pencils_checked": 5622,
+  "actual_regular_pencil_rank_histogram": {
+    "10": 5614,
+    "9": 8
+  },
+  "special_rank9_pencils_match_plane65": true,
+  "formalization_pending": true
+}

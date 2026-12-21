@@ -1,0 +1,98 @@
+{
+  "observed_utc": "2026-10-16T09:37:38.296024+00:00",
+  "certified_interval": [
+    18,
+    19
+  ],
+  "exact_rank_resolved": false,
+  "searches": [
+    {
+      "rank": 18,
+      "seed": 19,
+      "status": "RUNNING",
+      "started_utc": "2026-10-16T08:51:06.347325+00:00",
+      "observed_utc": "2026-10-16T09:37:32.889117+00:00",
+      "epoch": 20,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "controller_pid": 3206697,
+      "solver_pid": 3206779,
+      "checker_pid": 3206778,
+      "elapsed_s": 2786.5,
+      "new_rank_claim": null
+    },
+    {
+      "rank": 18,
+      "seed": 20,
+      "status": "RUNNING",
+      "started_utc": "2026-10-16T08:51:20.692973+00:00",
+      "observed_utc": "2026-10-16T09:37:31.370614+00:00",
+      "epoch": 20,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "controller_pid": 3207187,
+      "solver_pid": 3207278,
+      "checker_pid": 3207277,
+      "elapsed_s": 2770.6,
+      "new_rank_claim": null
+    }
+  ],
+  "new_linear_target_primary_Lean": {
+    "status": "ALL_1018_LITERAL_LINEAR_TARGET_ORIGINAL_FACTOR_EXCLUSIONS_LEAN_PASS",
+    "receipt": "lean/sl3_F_2/semisimple_minimal12_point6_linear_target_obstruction18/verification.json",
+    "receipt_sha256": "cb173ec298a988b9c177e570f10446ebaa200f9131fccb6f83011afc5154fc44",
+    "literal_case_count": 1018,
+    "ordered_case_blocks": [
+      942,
+      76
+    ],
+    "root_read_complete_proof_README": true,
+    "root_checked_receipt_hash_and_scope": true,
+    "independent_review_pending": true,
+    "root_full_formal_source_and_artifact_review_pending": true,
+    "actual_selected_profile_normalization_proved": false,
+    "actual_whole_SEM12_point6_exclusion_proved": false,
+    "production_admitted": false,
+    "global_rank_claim": null
+  },
+  "H4_primary_frozen_peer_pending": {
+    "status": "PRIMARY_FROZEN_DOMAIN_AND_COMPLETE_OBSTRUCTION_PASS_INDEPENDENT_REVIEW_AND_ROOT_REPLAY_PENDING",
+    "local_R5_two_separate_block_controls": 46410,
+    "after_paired_A_filter": 12444,
+    "BR_quotient_contexts": 1272,
+    "full_A_on_AnnS_controls": 50352,
+    "AnnQ_positive_linear_inconsistencies": 50328,
+    "remaining_controls_with_positive_support_mismatches": 24,
+    "all_stronger_exact_K_systems_inconsistent": 54216,
+    "frozen_written_proof_and_independent_coverage_review_pending": false,
+    "counted_as_completed_negative": false,
+    "production_admitted": false,
+    "global_rank_claim": null,
+    "domain_source_sha256": "54e3bb95046111abc7dbf2ed27ee98b41944bd880fc7f386e3983f18ac496ea7",
+    "domain_data_sha256": "3dee3014ca06818e9a669b4276959874fa899956644108b72b50f47d1b0b8267",
+    "obstruction_source_sha256": "5b3d7f19a0ca25f20ed830e7dd5ea6a31e105b431b78d99861b89daf5a7d3f37",
+    "obstruction_data_sha256": "c30ed41b7b67a54c017092162e74a15075de8fc3c7a1507624c0e5e621859587",
+    "root_read_full_frozen_primary_sources_modules_and_READMEs": true,
+    "independent_coverage_review_pending": true,
+    "root_fresh_replay_pending": true
+  },
+  "H3_exploratory_complete_peer_pending": {
+    "status": "EXPLORATORY_COMPLETE_NEGATIVE_CORRECTED_FROZEN_DOMAIN_IN_PREPARATION",
+    "distinct_rank3_rank4_profiles_tested": 29052,
+    "inconsistent_AnnQ_systems": 29052,
+    "rank2_geometry_strata_not_yet_covered": 0,
+    "full_branch_excluded": false,
+    "frozen_proof_pending": true,
+    "production_admitted": false,
+    "global_rank_claim": null,
+    "rank2_controls_tested": 12384,
+    "all_distinct_inconsistent_AnnQ_systems": 41436,
+    "independent_coverage_review_pending": true,
+    "counted_as_completed_negative": false,
+    "historical_domain_replay_serialization_mismatch_preserved": true
+  },
+  "production_changed": false,
+  "global_rank_claim": null
+}

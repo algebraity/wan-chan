@@ -1,0 +1,26 @@
+{
+  "started_utc": "2026-10-15T17:02:36.283078+00:00",
+  "variables": 8638,
+  "clauses": 30361,
+  "cnf_sha256": "6dc494b16db3459336425552afef0a57faba4904dccf90cfbf64060e4d971670",
+  "proof_storage": "anonymous RAM pipe and transient memfd; no disk proof file",
+  "holder_pid": 571839,
+  "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+  "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "solver_pid": 573307,
+  "checker_pid": 573306,
+  "stopped_utc": "2026-10-15T17:03:06.308734+00:00",
+  "elapsed_s": 30.026,
+  "solver_exit": -15,
+  "checker_exit": 1,
+  "checker_output": "c parsed a formula with 8638 variables and 30361 clauses\nc WARNING: Verification incomplete. Last line checked = 732014\nc NOT VERIFIED\nc allocated 1024 691659 86380\nc Added clauses = 732014.  Deleted clauses = 690808.  Max live clauses = 55299\nc verification time = 29.93 secs\n",
+  "status": "UNKNOWN_TIMEOUT",
+  "case_index": 5,
+  "parameters": {
+    "profile": 100,
+    "frame": 167,
+    "inside_nine": true
+  },
+  "global_rank_claim": null,
+  "formal_status": "PENDING_LEAN_FULL_ENCODER_AND_COMPLETE_CASE_COVER"
+}

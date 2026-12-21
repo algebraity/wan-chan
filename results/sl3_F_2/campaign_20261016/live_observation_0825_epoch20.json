@@ -1,0 +1,58 @@
+{
+  "status": "ORIGINAL_SEARCH_AND_KEEPER_PROCESSES_CONFIRMED_LIVE",
+  "observed_utc": "2026-10-16T08:24:06.848795+00:00",
+  "searches": [
+    {
+      "seed": 17,
+      "status": "RUNNING",
+      "observed_utc": "2026-10-16T08:24:02.095297+00:00",
+      "epoch": 20,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "original_processes": {
+        "controller_pid": {
+          "pid": 2473334,
+          "start_ticks": 191814547
+        },
+        "solver_pid": {
+          "pid": 2473431,
+          "start_ticks": 191814806
+        },
+        "checker_pid": {
+          "pid": 2473430,
+          "start_ticks": 191814806
+        }
+      }
+    },
+    {
+      "seed": 18,
+      "status": "RUNNING",
+      "observed_utc": "2026-10-16T08:24:01.193588+00:00",
+      "epoch": 20,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "original_processes": {
+        "controller_pid": {
+          "pid": 2474452,
+          "start_ticks": 191817110
+        },
+        "solver_pid": {
+          "pid": 2474610,
+          "start_ticks": 191817324
+        },
+        "checker_pid": {
+          "pid": 2474609,
+          "start_ticks": 191817324
+        }
+      }
+    }
+  ],
+  "keeper": {
+    "pid": 3058159,
+    "start_ticks": 192950819
+  },
+  "terminal_proof_validation_performed": false,
+  "global_rank_claim": null
+}

@@ -1,0 +1,13 @@
+# First exact seven/eight linear leaf, with scoped actual original-factor wrapper
+
+The first literal gate exports case 5, near orientation 0 from the preserved analytic seven/eight data. It retains the twelve listed profiles and both full eight-coordinate factor domains, with each domain represented by a seven-vector padded basis. The exporter independently verifies that every displayed basis spans exactly its original domain mask, regenerates all 256 source rows in the original 588 coefficient products, and checks the analytic separator after mapping its 196 physical coordinates into the full 256-coordinate tensor.
+
+The three source equations are indexed 225, 227 and 235. Their XOR has original source row zero and actual right side one. `checkedTarget_good` verifies this finite contradiction in the Lean kernel. `checkedTarget_matches_actual` separately verifies all 256 equalities with the actual canonical restriction on the physical middle basis `[1,4,64,128]`. Neither check adds a native axiom.
+
+`checkedTarget_ordinary_impossible` excludes the displayed ordinary twelve-term expression from its full factor span memberships and 256 coefficient equalities. `checkedTarget_actual_original_impossible` takes the actual original decomposition, an equivalence from the same twelve selected slots to the selected set, full outside-slot vanishing on that physical middle space, the exact original selected profile equalities, and the two displayed full-domain memberships. It derives the literal equations from `D.eval=tau`, so this actual wrapper retains the same original factors and slots.
+
+These original profile/domain/outside conditions are explicit premises. Their automatic extraction from arbitrary actual point-seven/eight data and the remaining finite cover are not proved here. This is one scoped actual leaf, not a whole seven/eight or SEM12 exclusion, nor a tensor-rank or extension-field result.
+
+The fresh isolated gate passed in 12.062323 seconds with four exact standard-axiom subset gates. Receipt `first_linear_verification.json` SHA256 `b172790e588beadc056d641c4356464664f947623926bb846695b02f432c7137`. The verifier regenerates exact source bytes, authenticates all preserved source/input/object/log inventories before and after, rejects compiler errors and `sorryAx`, and compiles only the new literal. Generic original sources and every completed leaf were reused without rebuilding. No solver or production action occurred.
+
+Source: `FirstLinear.lean` in the matching Lean directory. Exporter: `code/sl3_F_2/generate_sem12_seven_eight_first_linear_lean.py`; reproducer: `code/sl3_F_2/verify_sem12_seven_eight_first_linear_lean.py`.

@@ -1,0 +1,3 @@
+All896 literal common-point cases are excluded directly from the actual original raw-case interface. Fresh final gate24.210431s/one source/four exact gates/three STD3 and one actual5-inherited-axiom gate/new native0. The217.867303s finite catalogue is reused unchanged. Receipt `lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/common_point_actual_verification.json`, SHA256 `6e67c49ce5d0aa13f2f71569038dcf31d37b932406f1f5521453da7814fc45f3`.
+
+[Complete actual original-factor proof](../../../proofs/sl3_F_2/semisimple_minimal12_point6_count_cover18/COMMON_POINT_ACTUAL_LEAN_SEMANTICS.md). No extra rank/support/count or label-choice premise remains. Pair transport/remaining certificates/whole SEM12 remain separate; global rank18–19 and production unchanged.

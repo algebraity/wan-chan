@@ -1,0 +1,9 @@
+# Ordinary rank floor four for a two-row projection of Alt3
+
+Project one matrix factor of the three-dimensional binary alternating space to two independent rows. The resulting slice space has dimension three. For the canonical projection it is spanned by the alternating top-left two-by-two matrix and the two units in the final column. The first two-column minor of a member is the square of its alternating coefficient. Thus every rank-one member has that coefficient zero, and all rank-one members span only the two-dimensional final-column space.
+
+If at most three rank-one matrices generated a space containing the projected slice space, their span would have dimension at most three and therefore equal the slice space. Every generator would then lie in its rank-one-generated subspace of dimension at most two, a contradiction. Expanding an ordinary tensor decomposition supplies precisely those rank-one generators, so its length is at least four.
+
+The frozen [formal proof](../../../lean/sl3_F_2/alternating_three_projection_rank4_F2/README.md) handles all forty-two ordered independent binary row maps by small explicit annihilator certificates. For every map, every ordered two-bit/three-bit factor pair is checked, including zero factors. This is complete product coverage; no general matrix-space or tensor catalogue is assumed. The canonical four-term positive control proves equality four in that case. All checks use the Lean kernel and exactly the three standard axioms, with no native decision premise.
+
+This supplies the rank-four projected-space dependency for the pending FLAG nine-slot reduction. It is a binary local rank floor; no full sl3 rank-nineteen or scalar-extension bound is claimed. The [verification record](../../../lean/sl3_F_2/alternating_three_projection_rank4_F2/verification.json) freezes the sources and checks.

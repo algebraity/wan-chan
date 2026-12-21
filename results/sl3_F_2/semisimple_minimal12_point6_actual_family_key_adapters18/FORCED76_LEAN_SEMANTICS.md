@@ -1,0 +1,13 @@
+# Exact original-key adapter for the actual forced-zero family
+
+The actual76 forced-zero exclusion is now an unconditional instance of the unchanged catalogue obligation `FamilyOriginalRawObstructions 6`. It uses the same original full decomposition, twelve-slot embedding, physical profiles and full factor lifts as the completed actual family. No external key-match, support, positive-factor, nonzero-factor or canonical-layout premise is added.
+
+`Family6Types.lean` defines `actualFamily6Key m` as the key of `checkedForcedZeroCases m`. Its obstruction theorem directly calls `all76_forced_zero_actual_original_raw_impossible` for the same original `D`, original embedding `e`, and actual raw-case hypothesis. It retains the completion length bound and actual tensor equality already required by that family.
+
+The two finite blocks check the exact key-code equality against the frozen packed family6 catalogue. Block0 covers indices0–63; block1 covers64–75 and its remaining entries wrap modulo76. The generic modular block-cover theorem therefore covers every `Fin 76` index. No truncation or coverage premise is exposed. `packed_family_lookup_eq` changes the packed lookup back to the unchanged original list lookup, and the already verified generic exact-key adapter then supplies `FamilyOriginalRawObstructions 6`.
+
+The new source gate ran from 2026-10-16T14:09:36.172018+00:00 to 2026-10-16T14:10:15.604565+00:00 in 39.432584 seconds on CPU49 with a6 GB Lean cap. All four new sources passed. The finite key blocks use only standard logical axioms; both actual obstruction theorems use exactly the three standard logical axioms plus the inherited E12/H1 intrinsic certificates. There are no new native premises. Every completed ordinary certificate and actual76 collection object was authenticated and reused, with no duplicate leaf compilation.
+
+The receipt is [forced76_verification.json](../../../lean/sl3_F_2/semisimple_minimal12_point6_actual_family_key_adapters18/forced76_verification.json), SHA256 `9fc5426c3ff3a193cfca054fa29969324984838c2986ecad039c175c6e30b78d`. The reproducer is [verify_sem12_forced76_family_key_adapter_lean.py](../../../code/sl3_F_2/verify_sem12_forced76_family_key_adapter_lean.py). Sources are in the matching [Lean directory](../../../lean/sl3_F_2/semisimple_minimal12_point6_actual_family_key_adapters18).
+
+This closes only catalogue family6. Families0–3 have separately completed actual obstruction collections, whose aggregate adapters are still under bounded recovery; families4 and5 are still compiling. The full actual point6 exclusion, full SEM12 completion exclusion and global tensor rank remain separate. No production formula changed; the certified global interval remains18–19.

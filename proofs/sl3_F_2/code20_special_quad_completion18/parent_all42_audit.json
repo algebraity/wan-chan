@@ -1,0 +1,4349 @@
+{
+  "status": "ALL42_LITERAL_PHYSICAL_MATRIX_COMPLETION_CHECKS_PASS",
+  "started_utc": "2026-10-14T18:01:11.931146+00:00",
+  "stopped_utc": "2026-10-14T18:01:12.088383+00:00",
+  "seconds": 0.157259,
+  "canonical_mu_map_rank": 16,
+  "canonical_mu_all_one_for_hook": true,
+  "canonical_regular_residual_ranks": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "canonical_combined_row_dimension": 3,
+  "canonical_common_row_dimension": 0,
+  "canonical_regular_slice_rows": [
+    [
+      16,
+      0,
+      16,
+      0,
+      5,
+      0
+    ],
+    [
+      20,
+      0,
+      17,
+      0,
+      5,
+      0
+    ],
+    [
+      4,
+      0,
+      17,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      16,
+      0,
+      4,
+      0
+    ]
+  ],
+  "alternating_N_candidates": 652,
+  "physical_cases": 42,
+  "rank2_residual_completion_counts": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "physical_rowspace_patterns": {
+    "(4, 1)": 168
+  },
+  "compatible_with_canonical_invariants": 0,
+  "records": [
+    {
+      "z": 1,
+      "U_basis": [
+        1,
+        2,
+        24,
+        32,
+        64,
+        128
+      ],
+      "E": [
+        72,
+        74,
+        200,
+        203
+      ],
+      "point_slices": [
+        [
+          4,
+          4,
+          11,
+          20,
+          8,
+          0
+        ],
+        [
+          4,
+          4,
+          59,
+          20,
+          12,
+          4
+        ],
+        [
+          4,
+          0,
+          9,
+          20,
+          8,
+          0
+        ],
+        [
+          4,
+          0,
+          57,
+          20,
+          12,
+          4
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            0,
+            16,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            8,
+            20,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            16,
+            16,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            24,
+            20,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 1,
+      "U_basis": [
+        1,
+        2,
+        24,
+        32,
+        64,
+        128
+      ],
+      "E": [
+        80,
+        112,
+        144,
+        177
+      ],
+      "point_slices": [
+        [
+          4,
+          52,
+          11,
+          4,
+          2,
+          2
+        ],
+        [
+          4,
+          52,
+          27,
+          4,
+          6,
+          2
+        ],
+        [
+          4,
+          52,
+          3,
+          0,
+          2,
+          2
+        ],
+        [
+          4,
+          52,
+          19,
+          0,
+          6,
+          2
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            48,
+            0,
+            0,
+            2,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            48,
+            48,
+            0,
+            6,
+            6
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            52,
+            2,
+            0,
+            2,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            52,
+            50,
+            0,
+            6,
+            6
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 2,
+      "U_basis": [
+        1,
+        2,
+        8,
+        36,
+        64,
+        128
+      ],
+      "E": [
+        96,
+        99,
+        224,
+        225
+      ],
+      "point_slices": [
+        [
+          0,
+          8,
+          24,
+          6,
+          4,
+          0
+        ],
+        [
+          0,
+          8,
+          24,
+          38,
+          4,
+          8
+        ],
+        [
+          8,
+          8,
+          24,
+          7,
+          4,
+          0
+        ],
+        [
+          8,
+          8,
+          24,
+          39,
+          4,
+          8
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            16,
+            0,
+            4,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            16,
+            16,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            24,
+            4,
+            4,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            24,
+            20,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 2,
+      "U_basis": [
+        1,
+        2,
+        8,
+        36,
+        64,
+        128
+      ],
+      "E": [
+        132,
+        142,
+        196,
+        204
+      ],
+      "point_slices": [
+        [
+          40,
+          8,
+          0,
+          3,
+          0,
+          1
+        ],
+        [
+          40,
+          8,
+          0,
+          19,
+          8,
+          1
+        ],
+        [
+          40,
+          8,
+          8,
+          7,
+          0,
+          1
+        ],
+        [
+          40,
+          8,
+          8,
+          23,
+          8,
+          1
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            32,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            32,
+            0,
+            0,
+            32,
+            0,
+            9
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            40,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            40,
+            0,
+            0,
+            33,
+            0,
+            9
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 3,
+      "U_basis": [
+        1,
+        2,
+        28,
+        40,
+        72,
+        128
+      ],
+      "E": [
+        63,
+        92,
+        148,
+        244
+      ],
+      "point_slices": [
+        [
+          56,
+          60,
+          18,
+          3,
+          7,
+          3
+        ],
+        [
+          56,
+          60,
+          10,
+          7,
+          3,
+          3
+        ],
+        [
+          56,
+          60,
+          2,
+          3,
+          3,
+          3
+        ],
+        [
+          56,
+          60,
+          26,
+          7,
+          7,
+          3
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            56,
+            56,
+            0,
+            3,
+            3,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            56,
+            56,
+            56,
+            7,
+            7,
+            7
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            60,
+            60,
+            3,
+            3,
+            3,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            60,
+            60,
+            59,
+            7,
+            7,
+            7
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 3,
+      "U_basis": [
+        1,
+        2,
+        28,
+        40,
+        72,
+        128
+      ],
+      "E": [
+        64,
+        66,
+        192,
+        193
+      ],
+      "point_slices": [
+        [
+          0,
+          4,
+          10,
+          20,
+          8,
+          0
+        ],
+        [
+          0,
+          4,
+          50,
+          16,
+          12,
+          4
+        ],
+        [
+          4,
+          0,
+          9,
+          20,
+          8,
+          0
+        ],
+        [
+          4,
+          0,
+          49,
+          16,
+          12,
+          4
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            0,
+            16,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            8,
+            20,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            16,
+            16,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            24,
+            20,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 4,
+      "U_basis": [
+        4,
+        8,
+        16,
+        34,
+        64,
+        128
+      ],
+      "E": [
+        66,
+        74,
+        130,
+        142
+      ],
+      "point_slices": [
+        [
+          8,
+          8,
+          56,
+          7,
+          4,
+          4
+        ],
+        [
+          8,
+          8,
+          56,
+          23,
+          12,
+          4
+        ],
+        [
+          8,
+          0,
+          56,
+          5,
+          4,
+          4
+        ],
+        [
+          8,
+          0,
+          56,
+          21,
+          12,
+          4
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            48,
+            0,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            48,
+            48,
+            12,
+            12
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            56,
+            4,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            56,
+            52,
+            12,
+            12
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 4,
+      "U_basis": [
+        4,
+        8,
+        16,
+        34,
+        64,
+        128
+      ],
+      "E": [
+        96,
+        112,
+        224,
+        244
+      ],
+      "point_slices": [
+        [
+          8,
+          24,
+          8,
+          7,
+          2,
+          0
+        ],
+        [
+          8,
+          24,
+          8,
+          55,
+          10,
+          8
+        ],
+        [
+          8,
+          24,
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          8,
+          24,
+          0,
+          51,
+          10,
+          8
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            16,
+            0,
+            0,
+            2,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            16,
+            0,
+            16,
+            10,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            24,
+            0,
+            2,
+            2,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            24,
+            0,
+            18,
+            10,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 8,
+      "U_basis": [
+        2,
+        4,
+        8,
+        17,
+        64,
+        128
+      ],
+      "E": [
+        80,
+        92,
+        144,
+        148
+      ],
+      "point_slices": [
+        [
+          56,
+          0,
+          8,
+          5,
+          1,
+          1
+        ],
+        [
+          56,
+          0,
+          8,
+          37,
+          1,
+          9
+        ],
+        [
+          56,
+          8,
+          8,
+          7,
+          1,
+          1
+        ],
+        [
+          56,
+          8,
+          8,
+          39,
+          1,
+          9
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            48,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            48,
+            0,
+            0,
+            48,
+            9,
+            9
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            56,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            56,
+            0,
+            0,
+            49,
+            9,
+            9
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 8,
+      "U_basis": [
+        2,
+        4,
+        8,
+        17,
+        64,
+        128
+      ],
+      "E": [
+        129,
+        131,
+        193,
+        203
+      ],
+      "point_slices": [
+        [
+          8,
+          40,
+          8,
+          7,
+          0,
+          2
+        ],
+        [
+          8,
+          40,
+          8,
+          55,
+          8,
+          10
+        ],
+        [
+          0,
+          40,
+          8,
+          6,
+          0,
+          2
+        ],
+        [
+          0,
+          40,
+          8,
+          54,
+          8,
+          10
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            32,
+            0,
+            0,
+            0,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            32,
+            0,
+            32,
+            0,
+            10
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            40,
+            0,
+            2,
+            0,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            40,
+            0,
+            34,
+            0,
+            10
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 10,
+      "U_basis": [
+        2,
+        5,
+        8,
+        49,
+        64,
+        129
+      ],
+      "E": [
+        63,
+        112,
+        177,
+        244
+      ],
+      "point_slices": [
+        [
+          58,
+          5,
+          50,
+          33,
+          5,
+          13
+        ],
+        [
+          58,
+          5,
+          50,
+          1,
+          5,
+          5
+        ],
+        [
+          58,
+          13,
+          50,
+          3,
+          5,
+          5
+        ],
+        [
+          58,
+          13,
+          50,
+          35,
+          5,
+          13
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            50,
+            5,
+            50,
+            0,
+            5,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            50,
+            13,
+            50,
+            50,
+            13,
+            13
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            58,
+            5,
+            58,
+            5,
+            5,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            58,
+            13,
+            58,
+            55,
+            13,
+            13
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 10,
+      "U_basis": [
+        2,
+        5,
+        8,
+        49,
+        64,
+        129
+      ],
+      "E": [
+        128,
+        130,
+        192,
+        200
+      ],
+      "point_slices": [
+        [
+          8,
+          40,
+          0,
+          3,
+          0,
+          2
+        ],
+        [
+          8,
+          32,
+          0,
+          49,
+          8,
+          10
+        ],
+        [
+          0,
+          40,
+          8,
+          6,
+          0,
+          2
+        ],
+        [
+          0,
+          32,
+          8,
+          52,
+          8,
+          10
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            32,
+            0,
+            0,
+            0,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            32,
+            0,
+            32,
+            0,
+            10
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            40,
+            0,
+            2,
+            0,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            40,
+            0,
+            34,
+            0,
+            10
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 12,
+      "U_basis": [
+        4,
+        8,
+        18,
+        35,
+        66,
+        130
+      ],
+      "E": [
+        63,
+        99,
+        177,
+        225
+      ],
+      "point_slices": [
+        [
+          20,
+          28,
+          3,
+          50,
+          11,
+          8
+        ],
+        [
+          20,
+          28,
+          11,
+          6,
+          3,
+          0
+        ],
+        [
+          20,
+          28,
+          11,
+          54,
+          11,
+          8
+        ],
+        [
+          20,
+          28,
+          3,
+          2,
+          3,
+          0
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            20,
+            20,
+            3,
+            0,
+            3,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            20,
+            20,
+            11,
+            20,
+            11,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            28,
+            28,
+            3,
+            3,
+            3,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            28,
+            28,
+            11,
+            23,
+            11,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 12,
+      "U_basis": [
+        4,
+        8,
+        18,
+        35,
+        66,
+        130
+      ],
+      "E": [
+        64,
+        72,
+        128,
+        132
+      ],
+      "point_slices": [
+        [
+          0,
+          8,
+          56,
+          6,
+          4,
+          4
+        ],
+        [
+          0,
+          8,
+          48,
+          18,
+          12,
+          4
+        ],
+        [
+          8,
+          0,
+          56,
+          5,
+          4,
+          4
+        ],
+        [
+          8,
+          0,
+          48,
+          17,
+          12,
+          4
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            48,
+            0,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            48,
+            48,
+            12,
+            12
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            56,
+            4,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            0,
+            56,
+            52,
+            12,
+            12
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 16,
+      "U_basis": [
+        4,
+        9,
+        16,
+        32,
+        64,
+        128
+      ],
+      "E": [
+        72,
+        92,
+        200,
+        204
+      ],
+      "point_slices": [
+        [
+          0,
+          12,
+          2,
+          18,
+          8,
+          0
+        ],
+        [
+          0,
+          44,
+          2,
+          18,
+          8,
+          2
+        ],
+        [
+          2,
+          13,
+          2,
+          18,
+          8,
+          0
+        ],
+        [
+          2,
+          45,
+          2,
+          18,
+          8,
+          2
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            0,
+            16,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            8,
+            0,
+            18,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            16,
+            0,
+            16,
+            10,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            24,
+            0,
+            18,
+            10,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 16,
+      "U_basis": [
+        4,
+        9,
+        16,
+        32,
+        64,
+        128
+      ],
+      "E": [
+        129,
+        177,
+        193,
+        225
+      ],
+      "point_slices": [
+        [
+          34,
+          5,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          34,
+          21,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          34,
+          13,
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          34,
+          29,
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            32,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            32,
+            32,
+            0,
+            0,
+            0,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            34,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            34,
+            33,
+            0,
+            0,
+            0,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 20,
+      "U_basis": [
+        4,
+        11,
+        16,
+        35,
+        67,
+        128
+      ],
+      "E": [
+        63,
+        99,
+        131,
+        203
+      ],
+      "point_slices": [
+        [
+          50,
+          17,
+          40,
+          20,
+          11,
+          5
+        ],
+        [
+          50,
+          25,
+          40,
+          6,
+          3,
+          5
+        ],
+        [
+          50,
+          1,
+          40,
+          4,
+          1,
+          5
+        ],
+        [
+          50,
+          9,
+          40,
+          22,
+          9,
+          5
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            40,
+            0,
+            40,
+            5,
+            0,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            40,
+            40,
+            40,
+            55,
+            40,
+            31
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            50,
+            5,
+            50,
+            0,
+            5,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            50,
+            45,
+            50,
+            50,
+            45,
+            31
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 20,
+      "U_basis": [
+        4,
+        11,
+        16,
+        35,
+        67,
+        128
+      ],
+      "E": [
+        64,
+        80,
+        192,
+        196
+      ],
+      "point_slices": [
+        [
+          0,
+          12,
+          26,
+          6,
+          4,
+          0
+        ],
+        [
+          0,
+          36,
+          26,
+          52,
+          44,
+          26
+        ],
+        [
+          26,
+          9,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          26,
+          33,
+          0,
+          49,
+          41,
+          26
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            0,
+            16,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            8,
+            0,
+            2,
+            0,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            16,
+            0,
+            0,
+            2,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            24,
+            0,
+            18,
+            10,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 32,
+      "U_basis": [
+        1,
+        6,
+        16,
+        32,
+        64,
+        128
+      ],
+      "E": [
+        66,
+        99,
+        130,
+        131
+      ],
+      "point_slices": [
+        [
+          0,
+          12,
+          50,
+          2,
+          4,
+          4
+        ],
+        [
+          0,
+          44,
+          50,
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          13,
+          50,
+          2,
+          4,
+          4
+        ],
+        [
+          2,
+          45,
+          50,
+          2,
+          4,
+          6
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            48,
+            0,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            4,
+            50,
+            0,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            48,
+            48,
+            0,
+            6,
+            6
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            52,
+            50,
+            0,
+            6,
+            6
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 32,
+      "U_basis": [
+        1,
+        6,
+        16,
+        32,
+        64,
+        128
+      ],
+      "E": [
+        132,
+        148,
+        196,
+        244
+      ],
+      "point_slices": [
+        [
+          34,
+          13,
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          34,
+          61,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          34,
+          9,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          34,
+          57,
+          0,
+          2,
+          2,
+          3
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            32,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            32,
+            32,
+            0,
+            0,
+            0,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            34,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            34,
+            33,
+            0,
+            0,
+            0,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 33,
+      "U_basis": [
+        1,
+        14,
+        18,
+        32,
+        66,
+        130
+      ],
+      "E": [
+        63,
+        92,
+        142,
+        204
+      ],
+      "point_slices": [
+        [
+          38,
+          49,
+          9,
+          36,
+          2,
+          11
+        ],
+        [
+          38,
+          53,
+          11,
+          36,
+          2,
+          11
+        ],
+        [
+          38,
+          5,
+          11,
+          36,
+          0,
+          9
+        ],
+        [
+          38,
+          1,
+          9,
+          36,
+          0,
+          9
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            36,
+            0,
+            9,
+            36,
+            0,
+            9
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            36,
+            36,
+            11,
+            36,
+            0,
+            11
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            38,
+            9,
+            9,
+            38,
+            0,
+            9
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            38,
+            45,
+            11,
+            38,
+            0,
+            11
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 33,
+      "U_basis": [
+        1,
+        14,
+        18,
+        32,
+        66,
+        130
+      ],
+      "E": [
+        64,
+        96,
+        128,
+        129
+      ],
+      "point_slices": [
+        [
+          0,
+          12,
+          50,
+          2,
+          4,
+          4
+        ],
+        [
+          0,
+          40,
+          48,
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          50,
+          0,
+          4,
+          4
+        ],
+        [
+          2,
+          33,
+          48,
+          0,
+          4,
+          6
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            48,
+            0,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            4,
+            50,
+            0,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            48,
+            48,
+            0,
+            6,
+            6
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            52,
+            50,
+            0,
+            6,
+            6
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 48,
+      "U_basis": [
+        5,
+        11,
+        16,
+        32,
+        64,
+        129
+      ],
+      "E": [
+        63,
+        74,
+        142,
+        203
+      ],
+      "point_slices": [
+        [
+          12,
+          40,
+          17,
+          19,
+          12,
+          2
+        ],
+        [
+          12,
+          8,
+          17,
+          19,
+          12,
+          0
+        ],
+        [
+          14,
+          41,
+          17,
+          19,
+          12,
+          2
+        ],
+        [
+          14,
+          9,
+          17,
+          19,
+          12,
+          0
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            12,
+            0,
+            17,
+            17,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            12,
+            12,
+            19,
+            19,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            14,
+            17,
+            17,
+            17,
+            14,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            14,
+            29,
+            19,
+            19,
+            14,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 48,
+      "U_basis": [
+        5,
+        11,
+        16,
+        32,
+        64,
+        129
+      ],
+      "E": [
+        128,
+        144,
+        192,
+        224
+      ],
+      "point_slices": [
+        [
+          34,
+          5,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          32,
+          20,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          34,
+          9,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          32,
+          24,
+          0,
+          2,
+          2,
+          1
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            32,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            32,
+            32,
+            0,
+            0,
+            0,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            34,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            34,
+            33,
+            0,
+            0,
+            0,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 69,
+      "U_basis": [
+        5,
+        10,
+        18,
+        34,
+        64,
+        129
+      ],
+      "E": [
+        66,
+        72,
+        131,
+        204
+      ],
+      "point_slices": [
+        [
+          8,
+          12,
+          58,
+          7,
+          4,
+          4
+        ],
+        [
+          4,
+          12,
+          43,
+          22,
+          8,
+          4
+        ],
+        [
+          8,
+          0,
+          56,
+          5,
+          4,
+          4
+        ],
+        [
+          4,
+          0,
+          41,
+          20,
+          8,
+          4
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            4,
+            0,
+            49,
+            0,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            4,
+            0,
+            57,
+            4,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            8,
+            0,
+            0,
+            49,
+            8,
+            8
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            8,
+            0,
+            8,
+            53,
+            8,
+            8
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 69,
+      "U_basis": [
+        5,
+        10,
+        18,
+        34,
+        64,
+        129
+      ],
+      "E": [
+        80,
+        96,
+        148,
+        225
+      ],
+      "point_slices": [
+        [
+          2,
+          29,
+          58,
+          54,
+          14,
+          12
+        ],
+        [
+          14,
+          29,
+          11,
+          7,
+          2,
+          0
+        ],
+        [
+          2,
+          29,
+          50,
+          50,
+          14,
+          12
+        ],
+        [
+          14,
+          29,
+          3,
+          3,
+          2,
+          0
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            2,
+            17,
+            0,
+            0,
+            2,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            2,
+            29,
+            2,
+            2,
+            2,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            14,
+            17,
+            17,
+            17,
+            14,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            14,
+            29,
+            19,
+            19,
+            14,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 79,
+      "U_basis": [
+        7,
+        10,
+        17,
+        35,
+        66,
+        131
+      ],
+      "E": [
+        64,
+        74,
+        129,
+        196
+      ],
+      "point_slices": [
+        [
+          4,
+          12,
+          59,
+          6,
+          4,
+          4
+        ],
+        [
+          8,
+          12,
+          34,
+          19,
+          8,
+          4
+        ],
+        [
+          8,
+          0,
+          56,
+          5,
+          4,
+          4
+        ],
+        [
+          4,
+          0,
+          33,
+          16,
+          8,
+          4
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            4,
+            0,
+            49,
+            0,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            4,
+            0,
+            57,
+            4,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            8,
+            0,
+            0,
+            49,
+            8,
+            8
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            8,
+            0,
+            8,
+            53,
+            8,
+            8
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 79,
+      "U_basis": [
+        7,
+        10,
+        17,
+        35,
+        66,
+        131
+      ],
+      "E": [
+        92,
+        99,
+        144,
+        224
+      ],
+      "point_slices": [
+        [
+          26,
+          25,
+          48,
+          51,
+          15,
+          12
+        ],
+        [
+          22,
+          25,
+          9,
+          6,
+          3,
+          0
+        ],
+        [
+          26,
+          25,
+          56,
+          55,
+          15,
+          12
+        ],
+        [
+          22,
+          25,
+          1,
+          2,
+          3,
+          0
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            22,
+            21,
+            3,
+            0,
+            3,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            22,
+            25,
+            25,
+            22,
+            15,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            26,
+            21,
+            26,
+            21,
+            15,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            26,
+            25,
+            0,
+            3,
+            3,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 117,
+      "U_basis": [
+        6,
+        9,
+        19,
+        35,
+        67,
+        129
+      ],
+      "E": [
+        64,
+        112,
+        132,
+        193
+      ],
+      "point_slices": [
+        [
+          4,
+          8,
+          25,
+          6,
+          4,
+          0
+        ],
+        [
+          40,
+          36,
+          42,
+          53,
+          40,
+          31
+        ],
+        [
+          50,
+          33,
+          48,
+          48,
+          45,
+          31
+        ],
+        [
+          30,
+          13,
+          3,
+          3,
+          1,
+          0
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            12,
+            2,
+            2,
+            0,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            2,
+            17,
+            0,
+            0,
+            2,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            12,
+            0,
+            17,
+            17,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            14,
+            29,
+            19,
+            19,
+            14,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 117,
+      "U_basis": [
+        6,
+        9,
+        19,
+        35,
+        67,
+        129
+      ],
+      "E": [
+        92,
+        99,
+        130,
+        200
+      ],
+      "point_slices": [
+        [
+          60,
+          16,
+          57,
+          21,
+          15,
+          5
+        ],
+        [
+          48,
+          28,
+          42,
+          6,
+          3,
+          5
+        ],
+        [
+          50,
+          1,
+          40,
+          4,
+          1,
+          5
+        ],
+        [
+          62,
+          13,
+          59,
+          23,
+          13,
+          5
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            44,
+            26,
+            54,
+            44,
+            26
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            26,
+            41,
+            0,
+            51,
+            41,
+            26
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            44,
+            0,
+            41,
+            5,
+            0,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            54,
+            5,
+            51,
+            0,
+            5,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 168,
+      "U_basis": [
+        3,
+        5,
+        17,
+        40,
+        72,
+        128
+      ],
+      "E": [
+        74,
+        129,
+        130,
+        225
+      ],
+      "point_slices": [
+        [
+          0,
+          12,
+          50,
+          2,
+          4,
+          4
+        ],
+        [
+          6,
+          37,
+          27,
+          4,
+          4,
+          2
+        ],
+        [
+          6,
+          13,
+          51,
+          2,
+          4,
+          4
+        ],
+        [
+          0,
+          36,
+          26,
+          4,
+          4,
+          2
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            56,
+            4,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            4,
+            58,
+            4,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            56,
+            0,
+            2,
+            2,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            60,
+            2,
+            2,
+            2,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 168,
+      "U_basis": [
+        3,
+        5,
+        17,
+        40,
+        72,
+        128
+      ],
+      "E": [
+        112,
+        132,
+        144,
+        204
+      ],
+      "point_slices": [
+        [
+          46,
+          25,
+          25,
+          7,
+          6,
+          1
+        ],
+        [
+          46,
+          37,
+          35,
+          1,
+          0,
+          7
+        ],
+        [
+          46,
+          29,
+          27,
+          7,
+          6,
+          1
+        ],
+        [
+          46,
+          33,
+          33,
+          1,
+          0,
+          7
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            40,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            40,
+            40,
+            40,
+            7,
+            0,
+            7
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            46,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            46,
+            41,
+            41,
+            7,
+            0,
+            7
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 171,
+      "U_basis": [
+        3,
+        13,
+        21,
+        36,
+        68,
+        129
+      ],
+      "E": [
+        72,
+        128,
+        131,
+        224
+      ],
+      "point_slices": [
+        [
+          0,
+          12,
+          34,
+          18,
+          8,
+          4
+        ],
+        [
+          26,
+          57,
+          56,
+          39,
+          39,
+          30
+        ],
+        [
+          26,
+          21,
+          34,
+          17,
+          11,
+          4
+        ],
+        [
+          0,
+          32,
+          56,
+          36,
+          36,
+          30
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            56,
+            4,
+            4,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            4,
+            34,
+            0,
+            0,
+            4
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            56,
+            56,
+            38,
+            38,
+            30
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            0,
+            60,
+            34,
+            34,
+            34,
+            30
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 171,
+      "U_basis": [
+        3,
+        13,
+        21,
+        36,
+        68,
+        129
+      ],
+      "E": [
+        80,
+        142,
+        177,
+        196
+      ],
+      "point_slices": [
+        [
+          54,
+          45,
+          3,
+          2,
+          1,
+          3
+        ],
+        [
+          54,
+          21,
+          3,
+          32,
+          35,
+          25
+        ],
+        [
+          54,
+          41,
+          25,
+          6,
+          5,
+          3
+        ],
+        [
+          54,
+          17,
+          25,
+          36,
+          39,
+          25
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            44,
+            0,
+            25,
+            53,
+            44,
+            25
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            44,
+            44,
+            3,
+            3,
+            0,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            54,
+            25,
+            25,
+            54,
+            47,
+            25
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            54,
+            53,
+            3,
+            0,
+            3,
+            3
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 188,
+      "U_basis": [
+        7,
+        9,
+        19,
+        34,
+        65,
+        131
+      ],
+      "E": [
+        66,
+        142,
+        177,
+        193
+      ],
+      "point_slices": [
+        [
+          12,
+          8,
+          25,
+          7,
+          4,
+          0
+        ],
+        [
+          22,
+          37,
+          3,
+          48,
+          41,
+          26
+        ],
+        [
+          12,
+          32,
+          25,
+          53,
+          44,
+          26
+        ],
+        [
+          22,
+          13,
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            12,
+            0,
+            25,
+            21,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            12,
+            12,
+            3,
+            3,
+            0,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            22,
+            21,
+            3,
+            0,
+            3,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            22,
+            25,
+            25,
+            22,
+            15,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 188,
+      "U_basis": [
+        7,
+        9,
+        19,
+        34,
+        65,
+        131
+      ],
+      "E": [
+        96,
+        128,
+        148,
+        200
+      ],
+      "point_slices": [
+        [
+          40,
+          24,
+          40,
+          7,
+          2,
+          5
+        ],
+        [
+          50,
+          1,
+          40,
+          4,
+          1,
+          5
+        ],
+        [
+          40,
+          20,
+          50,
+          17,
+          14,
+          5
+        ],
+        [
+          50,
+          13,
+          50,
+          18,
+          13,
+          5
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            40,
+            0,
+            40,
+            5,
+            0,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            40,
+            40,
+            40,
+            55,
+            40,
+            31
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            50,
+            5,
+            50,
+            0,
+            5,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            50,
+            45,
+            50,
+            50,
+            45,
+            31
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 210,
+      "U_basis": [
+        5,
+        9,
+        18,
+        33,
+        66,
+        130
+      ],
+      "E": [
+        74,
+        148,
+        196,
+        200
+      ],
+      "point_slices": [
+        [
+          12,
+          12,
+          11,
+          23,
+          8,
+          0
+        ],
+        [
+          40,
+          40,
+          8,
+          23,
+          8,
+          3
+        ],
+        [
+          42,
+          41,
+          8,
+          23,
+          8,
+          3
+        ],
+        [
+          14,
+          13,
+          11,
+          23,
+          8,
+          0
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            8,
+            20,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            8,
+            8,
+            8,
+            23,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            20,
+            20,
+            11,
+            20,
+            11,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            28,
+            28,
+            11,
+            23,
+            11,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 210,
+      "U_basis": [
+        5,
+        9,
+        18,
+        33,
+        66,
+        130
+      ],
+      "E": [
+        112,
+        131,
+        193,
+        224
+      ],
+      "point_slices": [
+        [
+          54,
+          17,
+          1,
+          0,
+          3,
+          1
+        ],
+        [
+          34,
+          5,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          42,
+          13,
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          62,
+          25,
+          1,
+          3,
+          3,
+          1
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            36,
+            2,
+            0,
+            0,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            2,
+            37,
+            2,
+            0,
+            0,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            36,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            38,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 222,
+      "U_basis": [
+        7,
+        11,
+        17,
+        34,
+        65,
+        130
+      ],
+      "E": [
+        66,
+        144,
+        192,
+        204
+      ],
+      "point_slices": [
+        [
+          12,
+          12,
+          27,
+          7,
+          4,
+          0
+        ],
+        [
+          32,
+          32,
+          40,
+          52,
+          40,
+          31
+        ],
+        [
+          22,
+          9,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          58,
+          37,
+          50,
+          49,
+          45,
+          31
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            0,
+            8,
+            20,
+            8,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            8,
+            8,
+            0,
+            3,
+            0,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            20,
+            20,
+            3,
+            0,
+            3,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            28,
+            28,
+            11,
+            23,
+            11,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 222,
+      "U_basis": [
+        7,
+        11,
+        17,
+        34,
+        65,
+        130
+      ],
+      "E": [
+        96,
+        129,
+        203,
+        244
+      ],
+      "point_slices": [
+        [
+          46,
+          29,
+          43,
+          7,
+          2,
+          5
+        ],
+        [
+          50,
+          1,
+          40,
+          4,
+          1,
+          5
+        ],
+        [
+          58,
+          9,
+          32,
+          19,
+          9,
+          5
+        ],
+        [
+          38,
+          21,
+          35,
+          16,
+          10,
+          5
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            44,
+            26,
+            54,
+            44,
+            26
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            26,
+            41,
+            0,
+            51,
+            41,
+            26
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            44,
+            0,
+            41,
+            5,
+            0,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            54,
+            5,
+            51,
+            0,
+            5,
+            5
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 243,
+      "U_basis": [
+        6,
+        11,
+        19,
+        33,
+        66,
+        131
+      ],
+      "E": [
+        72,
+        132,
+        203,
+        244
+      ],
+      "point_slices": [
+        [
+          4,
+          8,
+          25,
+          22,
+          12,
+          0
+        ],
+        [
+          34,
+          45,
+          26,
+          22,
+          12,
+          3
+        ],
+        [
+          6,
+          9,
+          25,
+          22,
+          12,
+          0
+        ],
+        [
+          32,
+          44,
+          26,
+          22,
+          12,
+          3
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            12,
+            26,
+            22,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            12,
+            0,
+            25,
+            21,
+            12,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            22,
+            25,
+            25,
+            22,
+            15,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            26,
+            21,
+            26,
+            21,
+            15,
+            0
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    },
+    {
+      "z": 243,
+      "U_basis": [
+        6,
+        11,
+        19,
+        33,
+        66,
+        131
+      ],
+      "E": [
+        80,
+        130,
+        192,
+        225
+      ],
+      "point_slices": [
+        [
+          52,
+          16,
+          1,
+          0,
+          3,
+          1
+        ],
+        [
+          34,
+          5,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          46,
+          9,
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          56,
+          28,
+          2,
+          3,
+          3,
+          1
+        ]
+      ],
+      "rank2_residual_completions": [
+        {
+          "N_rows": [
+            0,
+            36,
+            2,
+            0,
+            0,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            2,
+            37,
+            2,
+            0,
+            0,
+            2
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            36,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        },
+        {
+          "N_rows": [
+            38,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "combined_row_dimension": 4,
+          "common_row_dimension": 1
+        }
+      ]
+    }
+  ],
+  "frozen_proof_data_sha256": "d24f04c05bb1c51934d31c4b5488430b429c0dc58129c11f7b7fcb8081a2e0c6",
+  "independent_verifier_sha256": "6de71069c8ad0dd8e61ef588ecab6f8c2ef1faf474f35f8eb29511f12057df68",
+  "actual_mathematical_composition_pending": true,
+  "Lean_pending": true,
+  "global_rank_claim": null
+}

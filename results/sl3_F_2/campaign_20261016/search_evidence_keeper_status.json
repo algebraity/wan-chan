@@ -1,0 +1,88 @@
+{
+  "status": "SEARCH_EVIDENCE_REFERENCES_ALIVE",
+  "observed_utc": "2026-10-16T22:47:44.174307+00:00",
+  "keeper_process": {
+    "pid": 3058159,
+    "start_ticks": 192950819
+  },
+  "searches": [
+    {
+      "seed": 17,
+      "original_processes": {
+        "controller_pid": {
+          "identity_matches": false
+        },
+        "solver_pid": {
+          "identity_matches": false
+        },
+        "checker_pid": {
+          "identity_matches": false
+        }
+      },
+      "reported_search": {
+        "status": "UNKNOWN_TIMEOUT",
+        "observed_utc": "2026-10-16T08:48:49.624763+00:00",
+        "epoch": 20,
+        "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1"
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "bytes": 4927865511,
+          "keeper_path": "/proc/3058159/fd/3"
+        },
+        "authenticated_axioms": {
+          "bytes": 75343287,
+          "keeper_path": "/proc/3058159/fd/4"
+        },
+        "solver_log": {
+          "bytes": 69187,
+          "keeper_path": "/proc/3058159/fd/5"
+        },
+        "checker_log": {
+          "bytes": 0,
+          "keeper_path": "/proc/3058159/fd/6"
+        }
+      }
+    },
+    {
+      "seed": 18,
+      "original_processes": {
+        "controller_pid": {
+          "identity_matches": false
+        },
+        "solver_pid": {
+          "identity_matches": false
+        },
+        "checker_pid": {
+          "identity_matches": false
+        }
+      },
+      "reported_search": {
+        "status": "UNKNOWN_TIMEOUT",
+        "observed_utc": "2026-10-16T08:49:18.759801+00:00",
+        "epoch": 20,
+        "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1"
+      },
+      "retained_files": {
+        "compressed_proof": {
+          "bytes": 10782259106,
+          "keeper_path": "/proc/3058159/fd/7"
+        },
+        "authenticated_axioms": {
+          "bytes": 75343287,
+          "keeper_path": "/proc/3058159/fd/8"
+        },
+        "solver_log": {
+          "bytes": 67867,
+          "keeper_path": "/proc/3058159/fd/9"
+        },
+        "checker_log": {
+          "bytes": 0,
+          "keeper_path": "/proc/3058159/fd/10"
+        }
+      }
+    }
+  ],
+  "terminal_proof_validation_performed": false,
+  "global_rank_claim": null
+}

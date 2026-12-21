@@ -1,0 +1,7 @@
+# Planned positive kernel-coordinate identity preparation
+
+Prospective input preparation before its new Python source. Independently reconstruct the4284 ordered projected lists specified by the existing seven rank-five pair-space forms. Match their exact existing canonical digest, without importing or running the old verifier and without changing any frozen input/receipt. Reconstruction is calibration to that literal list; it is not a new proof of actual projected-list completeness.
+
+For each list retain all eight original slots, including zero and repeated projected products. For each opposite pair matrix `P` of size8×9, compute its canonical three-row relation basis `R`. Its three free original slots give a literal selector matrix `S` of size8×3 with `R S=I`. Supply a matrix `Q` of size9×8 satisfying the positive complete-coordinate identity `I=P Q+S R`, and independently check `R P=0`. These exact positive identities allow the proposed generic original-kernel-coordinate theorem to recover every original four-row lift as `(Z S) R`; no fullrank6 or disjoint-span assumption is needed.
+
+Retain both opposite relation bases, selected original free slots and all three small coupled pencil matrices. No original term is deleted or independently reordered. The preparation may use only bounded in-memory finite linear algebra and writes its own new `.work` JSON. It launches no compiler/solver, writes no CNF/proof history, changes no active process, and asserts no accepted Lean cover, actual six-core, wholeSEM12/global or extension-field tensor-rank result.

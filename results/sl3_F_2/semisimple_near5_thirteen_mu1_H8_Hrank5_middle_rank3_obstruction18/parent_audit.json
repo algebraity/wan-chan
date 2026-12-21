@@ -1,0 +1,64 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T16:59:27.103325+00:00",
+  "stopped_utc": "2026-10-16T17:00:12.878889+00:00",
+  "elapsed_s": 45.77556381607428,
+  "frozen_pins": {
+    "verify.py": "9da3b0549b835d147e78c95c246470d3c70c5e85d00739bbe0d62a3066971520",
+    "README.md": "e8f01693cfbd8bbdac43d1074e3b9f5d0beea8197cb6ebc49aa3bb0efc8c4b50",
+    "data.json": "ced97fc62fd9c5d48ce32d01dbfd0bc728323c7c2746652944810b59272b7091",
+    "verification.json": "f2e5f7919dfcfcc189346ad4983306be72886b8c2b4b43b1295b5a9444225218",
+    "independent_audit.py": "1f673e04d4ad70004fa7d0d9e035514632ed45cacb102d8d74fa2590e4e1a378",
+    "independent_geometry.py": "11c0ae60edc75e3bca031f350f6056caee9f8dbe261772a79bbf6ed6bfa26209",
+    "independent_audit.json": "696d312644ff3720152b9851f5fbd1b5a38f8a14ee7e6a75a4b1023bb43ec69a",
+    "INDEPENDENT_REVIEW.md": "0609fa871ad586f4df3c8ee0bba1c93fa76b7d6705a71048e0384fd5c76cc21a",
+    "SECOND_MATHEMATICAL_REVIEW.md": "7822cc8d28178de994e9128405aa204fae1dd154d86821872f51eb54927dc267",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "8699f2f7345b6757c09c429be930e01935f3a3d44ac364eb7ca07b006b047edc"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_H8_AH5_BHW3_ALL_ORIGINAL_FACTORS_OBSTRUCTION_PASS",
+      "elapsed_s": 21.539619490969926,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "bdb97593bdced3cdeab9aea309c01f56931aa21b816c8771d0bf120c9aa70134"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "INDEPENDENT_COMPLETE_PRECISE_H8_AH5_BHW3_ALL_ORIGINAL_FACTORS_PASS",
+      "elapsed_s": 23.966658485122025,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "b87fe1bce538de561e948bbe604723bcf0708308ac61228fafa9171cbdf1813c"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Precise ordinary binary near-five mu1 H8/G5 with full original AH rank5 and BH restricted-to-W rank3, all original P/full first/middle/third lifts, projected-zero selected-live restrictions and repeated products. This leaf does not itself give wholeH8/H>=9/C>=10.",
+  "finite_census": {
+    "actual_S5_domains": 2667,
+    "literal_restriction_coefficients": 170688,
+    "original_common_kernel_controls": 956,
+    "positive_middle_four_minors": 794,
+    "universal_full_N_positive_negatives": 123,
+    "retained_original_common_kernel_controls": 39,
+    "independent_J5_frames": 5292,
+    "rank4_J4_multisets": 2232,
+    "full_shared_lambda_controls": 59520,
+    "complete_detailed_lift_controls": 64812,
+    "positive_full_N_negatives": 55080,
+    "positive_same_H_full_C_line_negatives": 9732,
+    "original_P_H8_support_maps": 39897
+  },
+  "review_contribution_disclosure": "Root authored the full proof and primary implementation. Agent2 separately reviewed the complete specification and frozen source interface before primary freeze. Agent4 used separate explicit-matrix/high-pivot/reversed-axis geometry and reverse-slot particular readouts, with prior related contributions disclosed. These reviews and final ROOT replay do not establish actual Lean or global rank.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "complete_scoped_H8_excluded": true,
+  "whole_H8_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

@@ -1,0 +1,3 @@
+The exact canonical original full-factor layout and256 coefficient bridge passes Lean verification in24.913073 seconds (2026-10-16 10:58:09–10:58:34 UTC). One new source, five exact gates, no new native premise, no solver or production change. Final domain theorem has exactly the five inherited E12/H1/STD3 axioms. Receipt: `lean/sl3_F_2/semisimple_minimal12_point6_count_cover18/layout_verification.json`, SHA256 `5c62a95569974122e48bc2ab8861423de04bc01aeb8a074bcdf91eab24bc98b2`.
+
+[Full original-factor semantic proof](../../../proofs/sl3_F_2/semisimple_minimal12_point6_count_cover18/CANONICAL_LAYOUT_LEAN_SEMANTICS.md). Pair symmetry, remaining certificate coverage and whole-case exclusion remain separate. Certified global rank remains18–19.

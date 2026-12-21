@@ -1,0 +1,7 @@
+# Compiled certificate applies to the same original factors
+
+Given a compiled ordinary certificate, exact equality of its twelve profiles and its two twelve-by-seven full basis arrays with the named line domains, the unchanged original D and twelve-slot embedding, and full-domain membership of the same original A/C columns, the theorem proves False. All256 tensor coefficients come from D.eval=tau and the original off-embedding middle factors vanishing on the same physical radical basis. Neither factor normalization nor replacement of full columns occurs. The finite matching applications for266 compatible mode pairs remain separate obligations; this generic theorem alone is not a case cover.
+
+The frozen primary receipt is [line_certificate_application_verification.json](../../../lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/line_certificate_application_verification.json), SHA256 `63735a1ace935ddc89d8f139f7bad94d7d502995d46ea34497d030c26c3757b8`. Its status is `MATCHING_COMPILED_FULL_LINE_CERTIFICATE_APPLIES_TO_SAME_ORIGINAL_FACTORS_ALL256_TENSOR_COEFFICIENTS_LEAN_PASS`, elapsed `15.834882` seconds. All public gates are checked exactly by the reproducer; new native premises:0.
+
+The accepted source/object/log inventory and prior source/input/engine pins are recorded in that receipt. Rejected development drafts and logs remain preserved and excluded. Whole point7/8, whole SEM12, the global rank18 exclusion and any extension-field rank remain unproved at this stage. Production has not changed.

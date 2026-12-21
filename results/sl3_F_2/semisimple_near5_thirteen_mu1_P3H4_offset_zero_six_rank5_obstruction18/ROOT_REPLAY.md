@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The written original-factor argument and the primary and independent checker sources were reviewed. Both fresh replays pass, with all frozen certificate and receipt bytes preserved. This is an analytic and finite-certificate review; complete Lean composition and production admission remain separate gates. The certified global ordinary tensor-rank interval remains **18–19**.
+
+Read complete proof and primary/peer sources/review. Exact original BKx=BKt implies BK(x+t)=0, originalBI alsozero, so paired actual image liesfull H+Z spanL. All588 physical rank5 contexts have literal positive tau(x+t,w,f)=1 with f annihL, contradicting containment without classifying paired point by assumption. Full lifts retained; separate rank4 negative and weight5 remain.
+
+The root replay began at 2026-10-16T05:55:15.181115+00:00 and finished at 2026-10-16T05:55:16.090755+00:00, taking 0.909654 seconds. It made no solver calls, so no CNF variable or clause counts apply. This packet was not admitted to the running searches, and it makes no global or extension-field rank claim.
+
+See the [complete mathematical proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_rank5_obstruction18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_rank5_obstruction18/INDEPENDENT_REVIEW.md), [frozen primary checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_rank5_obstruction18/verify.py), [independent checker](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_offset_zero_six_rank5_obstruction18/independent_audit.py), and [root receipt](parent_audit.json). The [root replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py) pins both sources and data and compares receipts apart from timing.

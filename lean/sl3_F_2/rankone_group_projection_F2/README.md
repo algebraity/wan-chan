@@ -1,0 +1,11 @@
+# Grouped product projection over F2
+
+`Main.pair_rank_six_and_injective` proves the generic nine-slot step needed by the pending FLAG `(5,4,5)` obstruction. Its hypotheses are nine nonzero AC products, independent three-dimensional B coordinate span, a zero A⊗B⊗C sum, and containment of Alt3 in the AC and BA pair-product spans. Its conclusion is that the AC pair-product span has dimension six and all nine AC products are distinct. No distinctness hypothesis is assumed. Applying the same theorem cyclically gives the corresponding conclusions for each pair when all its stated premises hold.
+
+`Incidence` gives each disjoint group an independent indicator row, by an explicit right inverse. `Groups` and `LinearGroups` turn zero group sums into the span bound `dimension + group_count ≤ slot_count`. `Sums` obtains `pair_rank + opposite_group_sum_dimension ≤ group_count` and the ordinary three-row kernel rank bound. `Products` proves binary uniqueness of the ordered factors of a nonzero product directly from its entries. `Projections` transports group sums under the actual one- and two-row maps; `Annihilators` supplies two independent annihilating rows for a subspace of dimension at most one, or one nonzero row for dimension at most two.
+
+`Nine` combines these facts with the frozen Alt3 span floor five, the six-point bound in a five-dimensional containing space, and projected span floors four/two. Pair rank is five or six. In rank five there are at most six groups. Five groups force opposite group sums zero and contradict the span floor five. Six or seven groups with group-sum dimension at most one contradict the projected span floor four. Eight groups with dimension at most two contradict the one-row floor two. Thus there are nine groups and pair rank six.
+
+All nine Lean source files compile with exactly the three standard axioms `propext`, `Classical.choice`, and `Quot.sound`. The only new finite coordinate check is the eight-vector existence of two annihilating rows, checked by the Lean kernel. No native premise or superspace catalogue is introduced.
+
+The theorem is a projected matrix statement. Instantiation from an actual full tensor decomposition and the finite AC subset/dual cover remain pending, so this package does not yet close the FLAG branch or authorize a production constraint. See [verification.json](verification.json).

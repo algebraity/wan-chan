@@ -1,0 +1,60 @@
+{
+  "package": "semisimple_near5_thirteen_mu1_P4H3_point7_double_line_obstruction18",
+  "status": "FROZEN_PRIMARY_AND_PEER_FINITE_ROOT_REPLAY_PASS",
+  "started_utc": "2026-10-16T04:53:27.570091+00:00",
+  "stopped_utc": "2026-10-16T04:53:28.673046+00:00",
+  "elapsed_s": 1.102955,
+  "pins": {
+    "data.json": "066f2263c4c2422a408279aa01a30b4b60028406f679f9771dd62d2e0fdf5192",
+    "verify.py": "4dd76b148975c602b78499fdd3ba642d81d5ec75c07c3684142e4f8e3853196a",
+    "independent_audit.py": "eab07615e68b64f7d084a2f73ce6c3fc7bb012854a8e001d80531d6fb5dd03e8",
+    "verification.json": "c07a72566f34fc89e77699c9d8670f796504640c7aa006e08c28f79f9990f82a",
+    "independent_audit.json": "d3453b04a5e6b7d626263d2d3cbd40d867e2dfea61fa051c0100077c9b707ada"
+  },
+  "primary": {
+    "status": "P4H3_OWN7_DOUBLE_LINE_IMPOSSIBLE_PASS",
+    "source_sha256": "4dd76b148975c602b78499fdd3ba642d81d5ec75c07c3684142e4f8e3853196a",
+    "data_sha256": "066f2263c4c2422a408279aa01a30b4b60028406f679f9771dd62d2e0fdf5192",
+    "rankone_P5_spaces": 7,
+    "ordered_essential_cases": 5040,
+    "case_census": {
+      "FIRST_TIGHT": 1008,
+      "FIRST_POINT": 3024,
+      "THIRD_POINT": 1008
+    },
+    "actual_middle_cells": 2016,
+    "actual_point_positive4minors": 255,
+    "active_ranks_1_1_excluded": true,
+    "own7_complete_negative_claim": false,
+    "formal_pending": true,
+    "seconds": 0.5952578261494637
+  },
+  "independent": {
+    "status": "INDEPENDENT_OWN7_DOUBLE_LINE_NEGATIVE_PASS",
+    "subject_source_sha256": "4dd76b148975c602b78499fdd3ba642d81d5ec75c07c3684142e4f8e3853196a",
+    "subject_data_sha256": "066f2263c4c2422a408279aa01a30b4b60028406f679f9771dd62d2e0fdf5192",
+    "audit_source_sha256": "eab07615e68b64f7d084a2f73ce6c3fc7bb012854a8e001d80531d6fb5dd03e8",
+    "packed_actual_helper_sha256": "ec94d8c3cb9b88e08b7884952afc59f4225be60d2d211a61a8f6d91d41dfac47",
+    "complete_quotient_planes": 651,
+    "positive_P5_spaces": 7,
+    "all_ordered_original_support_cases": 5040,
+    "support_census": {
+      "FIRST_TIGHT": 1008,
+      "FIRST_POINT": 3024,
+      "THIRD_POINT": 1008
+    },
+    "actual_centers": 28,
+    "actual_double_W_cells": 2016,
+    "actual_positive4minors": 255,
+    "primary_bytes_preserved": true,
+    "no_subject_or_subject_actual_helper_import": true,
+    "seconds": 0.37919928785413504
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "semantic_scope_reviewed_by_this_finite_driver": false,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null
+}

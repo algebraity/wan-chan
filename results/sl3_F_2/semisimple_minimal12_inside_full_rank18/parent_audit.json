@@ -1,0 +1,76 @@
+{
+  "status": "ANALYTIC_INDEPENDENT_AND_ROOT_FULL_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-15T13:34:00.657449+00:00",
+  "stopped_utc": "2026-10-15T13:34:03.955444+00:00",
+  "elapsed_s": 3.298017,
+  "pins": {
+    "data.json": "8c2b165ff12350246ab333b3cb2c398db565e22e167471d8b7ad375fd8f1e938",
+    "verify.py": "1d4eb7eaa0e68fa669903b8b69a333fece67ba1c1c58814a8b090511f9bd8934",
+    "independent_audit.py": "772eda390b598fd7e9291d42b8307e03f2c6031e326578ce65a012a35960e6ba"
+  },
+  "primary": {
+    "status": "SEM_MINIMAL12_FULL_INSIDE_RANK_DATA_PASS",
+    "data_sha256": "8c2b165ff12350246ab333b3cb2c398db565e22e167471d8b7ad375fd8f1e938",
+    "verifier_sha256": "1d4eb7eaa0e68fa669903b8b69a333fece67ba1c1c58814a8b090511f9bd8934",
+    "actual_nonzero_contraction_rank_census": {
+      "4": 49,
+      "6": 206
+    },
+    "complete_rank4_planes": 126,
+    "rank8_ruling_planes": 98,
+    "rank6_abelian_Cartan_planes": 28,
+    "actual_SEM_rank4_intersection_pairs": 1092,
+    "rank7_kernel_candidates": 336,
+    "selected_full_inside_rank_lower": 7,
+    "no_FLAG5_used": false,
+    "near5_premise_used": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "new_global_rank19_claim": false,
+    "seconds": 1.6271813591010869
+  },
+  "independent": {
+    "status": "INDEPENDENT_SEM_MINIMAL12_FULL_INSIDE_RANK_PASS",
+    "data_sha256": "8c2b165ff12350246ab333b3cb2c398db565e22e167471d8b7ad375fd8f1e938",
+    "primary_verifier_sha256": "1d4eb7eaa0e68fa669903b8b69a333fece67ba1c1c58814a8b090511f9bd8934",
+    "independent_verifier_sha256": "772eda390b598fd7e9291d42b8307e03f2c6031e326578ce65a012a35960e6ba",
+    "own_flat_matrix_helper_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "actual_nonzero_contractions": 255,
+    "actual_contraction_coefficients": 16320,
+    "complete_rank4_pencil_set": 126,
+    "pencil_type_census": {
+      "floor8_allFLAG_abelian": 14,
+      "floor8_mixed_nonabelian": 84,
+      "floor6_allSEM_abelian": 28
+    },
+    "all_SEM_inputs": 28,
+    "all_outside_rank4_intersections": 1092,
+    "restricted_matrix_rank_census": {
+      "3": 756,
+      "2": 336
+    },
+    "literal_rank7_kernel_candidates": 336,
+    "candidate_intersection_pencil_floor8_checks": 336,
+    "generic_minimality_two_dimensional_count_and_kernel_refinement_semantically_reviewed": true,
+    "selected_full_inside_rank_lower": 7,
+    "rank7_kernel_point_rank": 4,
+    "rank7_kernel_selected_weight": 4,
+    "rank7_kernel_outside_opposite_span_dimension": 6,
+    "near5_trigger_used": false,
+    "new_noFLAG5_or_allFLAGlive14_used": false,
+    "upper8_or_global_min6_used": false,
+    "original_zero_or_repeat_ansatz": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank19_claim": false,
+    "seconds": 1.5599537109956145
+  },
+  "mathematical_argument_read_and_reviewed": true,
+  "semantic_receipts_unchanged": true,
+  "original_frozen_receipts_preserved": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "476d557b213285cdc7071c4ccfbc4354aec253bbd529204285bd0a378175f75e"
+}

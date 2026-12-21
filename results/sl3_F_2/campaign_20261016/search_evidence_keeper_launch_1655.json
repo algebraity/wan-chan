@@ -1,0 +1,139 @@
+{
+  "status": "READ_ONLY_SEARCH_EVIDENCE_MEMFDS_RETAINED",
+  "started_utc": "2026-10-16T16:58:50.845569+00:00",
+  "keeper_process": {
+    "pid": 476313,
+    "start_ticks": 196194329
+  },
+  "source_sha256": "fbaffab712f440729268f280a2c31d2d5269d9e87005c9d58845a0194bd6f0c1",
+  "baseline": "/hdd/math/sl3_tensor_rank/results/sl3_F_2/campaign_20261016/live_seed23_24_authenticated_baseline_20261016.json",
+  "baseline_sha256": "d980f640a0c6515fce7f5c3c3683e605c352c3f98ad0b3c8ef6a746e25c78b99",
+  "release_marker": "/hdd/math/sl3_tensor_rank/.work/sl3_F_2/release_search_evidence_keeper_20261016_1655",
+  "searches": [
+    {
+      "seed": 23,
+      "source_status": "/hdd/math/sl3_tensor_rank/results/sl3_F_2/tensor_cnf_tau/rank18_seed23_retained_20261016_1655/status.json",
+      "original_processes": {
+        "controller_pid": {
+          "pid": 465796,
+          "start_ticks": 196172282
+        },
+        "solver_pid": {
+          "pid": 466088,
+          "start_ticks": 196172577
+        },
+        "checker_pid": {
+          "pid": 466087,
+          "start_ticks": 196172577
+        }
+      },
+      "epoch_at_launch": 21,
+      "formula_sha256_at_launch": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+      "formula_body_bytes_at_launch": 78040933,
+      "files": {
+        "compressed_proof": {
+          "keeper_path": "/proc/476313/fd/3",
+          "original_path": "/proc/465796/fd/3",
+          "device": 1,
+          "inode": 769406,
+          "bytes_at_launch": 42266996,
+          "descriptor": 3,
+          "read_only": true
+        },
+        "authenticated_axioms": {
+          "keeper_path": "/proc/476313/fd/4",
+          "original_path": "/proc/465796/fd/4",
+          "device": 1,
+          "inode": 769407,
+          "bytes_at_launch": 78040933,
+          "descriptor": 4,
+          "read_only": true
+        },
+        "solver_log": {
+          "keeper_path": "/proc/476313/fd/5",
+          "original_path": "/proc/465796/fd/5",
+          "device": 1,
+          "inode": 769408,
+          "bytes_at_launch": 1735,
+          "descriptor": 5,
+          "read_only": true
+        },
+        "checker_log": {
+          "keeper_path": "/proc/476313/fd/6",
+          "original_path": "/proc/465796/fd/6",
+          "device": 1,
+          "inode": 769409,
+          "bytes_at_launch": 0,
+          "descriptor": 6,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "seed": 24,
+      "source_status": "/hdd/math/sl3_tensor_rank/results/sl3_F_2/tensor_cnf_tau/rank18_seed24_retained_20261016_1655/status.json",
+      "original_processes": {
+        "controller_pid": {
+          "pid": 466638,
+          "start_ticks": 196173881
+        },
+        "solver_pid": {
+          "pid": 466753,
+          "start_ticks": 196174107
+        },
+        "checker_pid": {
+          "pid": 466752,
+          "start_ticks": 196174107
+        }
+      },
+      "epoch_at_launch": 21,
+      "formula_sha256_at_launch": "a67c0f7b559a8f4e30a4fa6fde48cf2f0aef73e2681e7ae7bbc225da48bebc03",
+      "formula_body_bytes_at_launch": 78040933,
+      "files": {
+        "compressed_proof": {
+          "keeper_path": "/proc/476313/fd/7",
+          "original_path": "/proc/466638/fd/3",
+          "device": 1,
+          "inode": 757263,
+          "bytes_at_launch": 79456594,
+          "descriptor": 7,
+          "read_only": true
+        },
+        "authenticated_axioms": {
+          "keeper_path": "/proc/476313/fd/8",
+          "original_path": "/proc/466638/fd/4",
+          "device": 1,
+          "inode": 757264,
+          "bytes_at_launch": 78040933,
+          "descriptor": 8,
+          "read_only": true
+        },
+        "solver_log": {
+          "keeper_path": "/proc/476313/fd/9",
+          "original_path": "/proc/466638/fd/5",
+          "device": 1,
+          "inode": 757265,
+          "bytes_at_launch": 1670,
+          "descriptor": 9,
+          "read_only": true
+        },
+        "checker_log": {
+          "keeper_path": "/proc/476313/fd/10",
+          "original_path": "/proc/466638/fd/6",
+          "device": 1,
+          "inode": 757266,
+          "bytes_at_launch": 0,
+          "descriptor": 10,
+          "read_only": true
+        }
+      }
+    }
+  ],
+  "original_inodes_shared_without_copy": true,
+  "descriptors_read_only": true,
+  "solver_commands_sent": 0,
+  "original_capture_offsets_unchanged": true,
+  "clause_or_proof_bytes_written_to_disk": false,
+  "terminal_proof_validation_performed": false,
+  "global_rank_claim": null
+}

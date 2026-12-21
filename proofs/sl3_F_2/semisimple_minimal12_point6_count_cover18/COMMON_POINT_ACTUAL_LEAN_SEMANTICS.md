@@ -1,0 +1,13 @@
+# All896 original raw common-point cases excluded
+
+`CommonPointActual.lean` completes the actual source interface for every one of the896 common-point certificate records. Its final theorem takes an ordinary actual tau decomposition of length at most18 and the corresponding original weak raw case. It has no additional physical rank, support, middle-count, parity, positive-witness or normalization premise.
+
+The frozen literal-data theorem identifies the exact original ordered profiles, both coupled points and the counted leaf for each raw key. A direct kernel check of all27 packed contraction row ranks, together with the proved matrix-rank correspondence, gives actual contraction rank4 at every relevant physical point. The source proves that the original remainder set is exactly the image of the same profile-defined six-slot subset under the original embedding.
+
+The complete witness's first off-R statement includes all original active and outside slots. At the common coupled point it therefore puts the entire original first support in that six-slot remainder. The third off-R statement gives the separate third-support containment at the same actual point. The previously checked counted-leaf theorem supplies the required original middle-point count and nonzero profile parity. The generic common-point theorem then forces the full original remainder middle sum to vanish, contradicting that literal nonzero profile parity.
+
+Finally, the frozen same-label uniqueness theorem supplies this complete witness directly from the actual weak raw case, for exactly its displayed indices. Thus every needed actual premise is derived from the original completion; a different re-extracted pair is never substituted. Full original outside factors, invisible lifts and repeated factors remain retained.
+
+The isolated fresh final source gate passes24.210431 seconds (2026-10-16 11:23:16–11:23:40 UTC), reusing the separately frozen217.867303-second finite896 key/geometry source without rebuilding. Four exact public gates pass: actual point rank, original remainder identity and complete-witness obstruction are STD3 only; final actual weak-raw-case obstruction has exactly STD3 and the two old E12/H1 restriction-rank premises. No new native premise is introduced. All frozen source/input/object/log pins are authenticated, and production is unchanged.
+
+This closes the896 literal common-point cases from the actual raw-case interface. The finite pair-orbit cover and remaining nonlinear, augmented and forced-zero families are separate, as is the final whole SEM12 point-six/completion exclusion. No intrinsic13, global19 or extension-field tensor-rank claim is made.

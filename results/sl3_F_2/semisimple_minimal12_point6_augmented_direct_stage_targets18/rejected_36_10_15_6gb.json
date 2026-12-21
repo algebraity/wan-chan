@@ -1,0 +1,38 @@
+{
+  "status": "REJECTED_ORIGINAL_AUGMENTED_RESOURCE_FAILURE",
+  "source": "lean/sl3_F_2/semisimple_minimal12_point6_augmented_direct_stage_targets18/AugmentedMinor36_10_15.lean",
+  "source_sha256": "db6bb8edf65234c21ae275a9cabff3c17f9f19b4fb17c324f5bddec24d9e969c",
+  "failure_record": {
+    "olean_path": ".work/agent3/sem12_all_augmented_direct_fresh2/lib/sl3_F_2/semisimple_minimal12_point6_augmented_direct_stage_targets18/AugmentedMinor36_10_15.olean",
+    "log_path": ".work/agent3/sem12_all_augmented_direct_fresh2/AugmentedMinor36_10_15.log",
+    "log_sha256": "d44ac7886d45237b97e003b55baccacb85c31510508d842c61ea275a7d52a761",
+    "elapsed_seconds": 186.48659712797962,
+    "cpu": 56,
+    "returncode": 1,
+    "exact_public_axiom_gates": {
+      "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_36_10_15_good": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_36_10_15_ordinary_impossible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_36_10_15_literalSourceRows_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_36_10_15_literalSourceRhs_eq": [
+        "propext"
+      ]
+    },
+    "failure_excerpt": "/hdd/math/sl3_tensor_rank/lean/sl3_F_2/semisimple_minimal12_point6_augmented_direct_stage_targets18/AugmentedMinor36_10_15.lean:43:105: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:\n\n  (kernel) excessive memory consumption detected\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_36_10_15_good' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_36_10_15_ordinary_impossible' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_36_10_15_literalSourceRows_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Sl3Rank.Sl3.Sem12SlotMinors.augmentedMinor_36_10_15_literalSourceRhs_eq' depends on axioms: [propext]\n"
+  },
+  "olean_present": false,
+  "accepted": false
+}

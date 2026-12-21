@@ -1,0 +1,29 @@
+{
+  "started_utc": "2026-10-15T16:57:21.274660+00:00",
+  "variables": 8638,
+  "clauses": 30361,
+  "cnf_sha256": "6dc494b16db3459336425552afef0a57faba4904dccf90cfbf64060e4d971670",
+  "proof_storage": "anonymous RAM pipe and transient memfd; no disk proof file",
+  "holder_pid": 558563,
+  "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+  "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "solver_pid": 559099,
+  "checker_pid": 559098,
+  "stopped_utc": "2026-10-15T16:57:31.930863+00:00",
+  "elapsed_s": 10.656,
+  "solver_exit": -13,
+  "checker_exit": 1,
+  "checker_output": "c parsed a formula with 8638 variables and 30361 clauses\nc WARNING: Verification incomplete. Last line checked = 318108\nc NOT VERIFIED\nc allocated 1024 461106 86380\nc Added clauses = 318108.  Deleted clauses = 286373.  Max live clauses = 45249\nc verification time = 10.63 secs\n",
+  "status": "CAPTURE_FAILED",
+  "capture_errors": [
+    "RuntimeError('static proof RAM cap exceeded')"
+  ],
+  "case_index": 5,
+  "parameters": {
+    "profile": 100,
+    "frame": 167,
+    "inside_nine": true
+  },
+  "global_rank_claim": null,
+  "formal_status": "PENDING_LEAN_FULL_ENCODER_AND_COMPLETE_CASE_COVER"
+}

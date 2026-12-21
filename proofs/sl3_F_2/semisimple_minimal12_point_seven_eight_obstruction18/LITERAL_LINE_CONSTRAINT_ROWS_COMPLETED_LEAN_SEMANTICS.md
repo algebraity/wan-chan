@@ -1,0 +1,7 @@
+The exact physical line-row bridge passed in Lean at 2026-10-16T18:59:30.574674+00:00 in 6.889565 seconds. The receipt is `lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/literal_line_constraint_rows_verification.json` (SHA256 `3b572f4502b6a086c4c5cc2021de0734863bd65fecc6f728d6420ffc70cd47c9`). All four public gates use only the three standard axioms; no native premise was added.
+
+Codes one through seven have checked three-row annihilator bases in the actual four-dimensional FLAG coordinates. Code zero has zero constraints and means unrestricted. The finite kernel checks cover all eight codes and all sixteen four-coordinate vectors, and all three actual FLAG radical row maps. The generic equivalence concerns the same unchanged full eight-coordinate vector. The raw-row soundness theorem combines eight original base rows with three optional three-row physical FLAG blocks.
+
+The original unaccepted draft failed only because its final zero-row `simp` made no progress. Its source, verifier, log, and rejected object are preserved in `.work/agent3/sem12_literal_line_constraint_rows_fresh/rejected_zero_row_simp_draft`. The successful source uses the existing `vec_zero` and `dotProduct_zero` lemmas. No rejected gate or `sorryAx` was accepted.
+
+The subsequent finite mode-capacity, full-domain membership, original coefficient, and literal certificate cover remain separate. This bridge makes no seven/eight-point, whole SEM12, global rank, production, or extension-field tensor-rank claim. Frozen predecessors are unchanged.

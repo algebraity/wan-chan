@@ -1,0 +1,813 @@
+{
+  "status": "INDEPENDENT_MANDATORY_TRIANGLES_VERIFIED",
+  "source_sha256": "cae4e555c743b1e6aa37acbbbc1ae1cb0bd52c2b48810e10cea46bbfce8ebab6",
+  "tensor_source": "packed actual3x3 commutators and trace",
+  "rank_method": "exhaustive row spans, no Gaussian elimination",
+  "reports": [
+    {
+      "seed": 501,
+      "A": [
+        16,
+        48,
+        8,
+        132,
+        100,
+        20,
+        12,
+        2,
+        222,
+        17,
+        177,
+        113,
+        201,
+        133,
+        51,
+        243,
+        107,
+        143
+      ],
+      "triangle": {
+        "vertices": [
+          34,
+          21,
+          104
+        ],
+        "edge_slots": [
+          1,
+          1,
+          1
+        ]
+      },
+      "all_mandatory_edge_premises_checked": true,
+      "global_rank17_lower_bound_not_used": true,
+      "edges": [
+        {
+          "x": 34,
+          "y": 21,
+          "slot": 1,
+          "near_rank_weight": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "tight_nonzero_witness": {
+            "direction": 25,
+            "slice_rank": 6,
+            "weight": 6
+          },
+          "eight_independent_labelled_radical_vectors": [
+            {
+              "vector": 25,
+              "kind": "tight",
+              "direction": 25
+            },
+            {
+              "vector": 38,
+              "kind": "tight",
+              "direction": 25
+            },
+            {
+              "vector": 3,
+              "kind": "tight",
+              "direction": 226
+            },
+            {
+              "vector": 225,
+              "kind": "tight",
+              "direction": 226
+            },
+            {
+              "vector": 1,
+              "kind": "near",
+              "direction": 34
+            },
+            {
+              "vector": 34,
+              "kind": "near",
+              "direction": 34
+            },
+            {
+              "vector": 21,
+              "kind": "near",
+              "direction": 21
+            },
+            {
+              "vector": 96,
+              "kind": "near",
+              "direction": 21
+            }
+          ]
+        },
+        {
+          "x": 21,
+          "y": 104,
+          "slot": 1,
+          "near_rank_weight": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "tight_nonzero_witness": {
+            "direction": 25,
+            "slice_rank": 6,
+            "weight": 6
+          },
+          "eight_independent_labelled_radical_vectors": [
+            {
+              "vector": 25,
+              "kind": "tight",
+              "direction": 25
+            },
+            {
+              "vector": 38,
+              "kind": "tight",
+              "direction": 25
+            },
+            {
+              "vector": 3,
+              "kind": "tight",
+              "direction": 226
+            },
+            {
+              "vector": 225,
+              "kind": "tight",
+              "direction": 226
+            },
+            {
+              "vector": 21,
+              "kind": "near",
+              "direction": 21
+            },
+            {
+              "vector": 96,
+              "kind": "near",
+              "direction": 21
+            },
+            {
+              "vector": 104,
+              "kind": "near",
+              "direction": 104
+            },
+            {
+              "vector": 128,
+              "kind": "near",
+              "direction": 104
+            }
+          ]
+        },
+        {
+          "x": 104,
+          "y": 34,
+          "slot": 1,
+          "near_rank_weight": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "tight_nonzero_witness": {
+            "direction": 25,
+            "slice_rank": 6,
+            "weight": 6
+          },
+          "eight_independent_labelled_radical_vectors": [
+            {
+              "vector": 25,
+              "kind": "tight",
+              "direction": 25
+            },
+            {
+              "vector": 38,
+              "kind": "tight",
+              "direction": 25
+            },
+            {
+              "vector": 3,
+              "kind": "tight",
+              "direction": 226
+            },
+            {
+              "vector": 225,
+              "kind": "tight",
+              "direction": 226
+            },
+            {
+              "vector": 104,
+              "kind": "near",
+              "direction": 104
+            },
+            {
+              "vector": 128,
+              "kind": "near",
+              "direction": 104
+            },
+            {
+              "vector": 1,
+              "kind": "near",
+              "direction": 34
+            },
+            {
+              "vector": 34,
+              "kind": "near",
+              "direction": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 502,
+      "A": [
+        96,
+        16,
+        48,
+        8,
+        20,
+        12,
+        2,
+        222,
+        177,
+        201,
+        5,
+        133,
+        93,
+        35,
+        243,
+        107,
+        143,
+        175
+      ],
+      "triangle": {
+        "vertices": [
+          15,
+          7,
+          45
+        ],
+        "edge_slots": [
+          6,
+          16,
+          3
+        ]
+      },
+      "all_mandatory_edge_premises_checked": true,
+      "global_rank17_lower_bound_not_used": true,
+      "edges": [
+        {
+          "x": 15,
+          "y": 7,
+          "slot": 6,
+          "near_rank_weight": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "tight_nonzero_witness": {
+            "direction": 31,
+            "slice_rank": 6,
+            "weight": 6
+          },
+          "eight_independent_labelled_radical_vectors": [
+            {
+              "vector": 31,
+              "kind": "tight",
+              "direction": 31
+            },
+            {
+              "vector": 174,
+              "kind": "tight",
+              "direction": 31
+            },
+            {
+              "vector": 1,
+              "kind": "tight",
+              "direction": 34
+            },
+            {
+              "vector": 34,
+              "kind": "tight",
+              "direction": 34
+            },
+            {
+              "vector": 72,
+              "kind": "tight",
+              "direction": 135
+            },
+            {
+              "vector": 135,
+              "kind": "tight",
+              "direction": 135
+            },
+            {
+              "vector": 15,
+              "kind": "near",
+              "direction": 15
+            },
+            {
+              "vector": 69,
+              "kind": "near",
+              "direction": 15
+            }
+          ]
+        },
+        {
+          "x": 7,
+          "y": 45,
+          "slot": 16,
+          "near_rank_weight": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "tight_nonzero_witness": {
+            "direction": 34,
+            "slice_rank": 6,
+            "weight": 6
+          },
+          "eight_independent_labelled_radical_vectors": [
+            {
+              "vector": 1,
+              "kind": "tight",
+              "direction": 34
+            },
+            {
+              "vector": 34,
+              "kind": "tight",
+              "direction": 34
+            },
+            {
+              "vector": 125,
+              "kind": "tight",
+              "direction": 125
+            },
+            {
+              "vector": 142,
+              "kind": "tight",
+              "direction": 125
+            },
+            {
+              "vector": 7,
+              "kind": "near",
+              "direction": 7
+            },
+            {
+              "vector": 72,
+              "kind": "near",
+              "direction": 7
+            },
+            {
+              "vector": 45,
+              "kind": "near",
+              "direction": 45
+            },
+            {
+              "vector": 210,
+              "kind": "near",
+              "direction": 45
+            }
+          ]
+        },
+        {
+          "x": 45,
+          "y": 15,
+          "slot": 3,
+          "near_rank_weight": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "tight_nonzero_witness": {
+            "direction": 31,
+            "slice_rank": 6,
+            "weight": 6
+          },
+          "eight_independent_labelled_radical_vectors": [
+            {
+              "vector": 31,
+              "kind": "tight",
+              "direction": 31
+            },
+            {
+              "vector": 174,
+              "kind": "tight",
+              "direction": 31
+            },
+            {
+              "vector": 125,
+              "kind": "tight",
+              "direction": 125
+            },
+            {
+              "vector": 142,
+              "kind": "tight",
+              "direction": 125
+            },
+            {
+              "vector": 210,
+              "kind": "tight",
+              "direction": 237
+            },
+            {
+              "vector": 45,
+              "kind": "near",
+              "direction": 45
+            },
+            {
+              "vector": 15,
+              "kind": "near",
+              "direction": 15
+            },
+            {
+              "vector": 69,
+              "kind": "near",
+              "direction": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 503,
+      "A": [
+        96,
+        16,
+        48,
+        8,
+        20,
+        12,
+        2,
+        222,
+        177,
+        73,
+        201,
+        133,
+        13,
+        35,
+        243,
+        107,
+        143,
+        207
+      ],
+      "triangle": {
+        "vertices": [
+          15,
+          9,
+          76
+        ],
+        "edge_slots": [
+          3,
+          3,
+          3
+        ]
+      },
+      "all_mandatory_edge_premises_checked": true,
+      "global_rank17_lower_bound_not_used": true,
+      "edges": [
+        {
+          "x": 15,
+          "y": 9,
+          "slot": 3,
+          "near_rank_weight": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "tight_nonzero_witness": {
+            "direction": 126,
+            "slice_rank": 6,
+            "weight": 6
+          },
+          "eight_independent_labelled_radical_vectors": [
+            {
+              "vector": 39,
+              "kind": "tight",
+              "direction": 126
+            },
+            {
+              "vector": 89,
+              "kind": "tight",
+              "direction": 126
+            },
+            {
+              "vector": 10,
+              "kind": "tight",
+              "direction": 137
+            },
+            {
+              "vector": 131,
+              "kind": "tight",
+              "direction": 137
+            },
+            {
+              "vector": 15,
+              "kind": "near",
+              "direction": 15
+            },
+            {
+              "vector": 69,
+              "kind": "near",
+              "direction": 15
+            },
+            {
+              "vector": 2,
+              "kind": "near",
+              "direction": 9
+            },
+            {
+              "vector": 9,
+              "kind": "near",
+              "direction": 9
+            }
+          ]
+        },
+        {
+          "x": 9,
+          "y": 76,
+          "slot": 3,
+          "near_rank_weight": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "tight_nonzero_witness": {
+            "direction": 126,
+            "slice_rank": 6,
+            "weight": 6
+          },
+          "eight_independent_labelled_radical_vectors": [
+            {
+              "vector": 39,
+              "kind": "tight",
+              "direction": 126
+            },
+            {
+              "vector": 89,
+              "kind": "tight",
+              "direction": 126
+            },
+            {
+              "vector": 10,
+              "kind": "tight",
+              "direction": 137
+            },
+            {
+              "vector": 131,
+              "kind": "tight",
+              "direction": 137
+            },
+            {
+              "vector": 2,
+              "kind": "near",
+              "direction": 9
+            },
+            {
+              "vector": 9,
+              "kind": "near",
+              "direction": 9
+            },
+            {
+              "vector": 4,
+              "kind": "near",
+              "direction": 76
+            },
+            {
+              "vector": 72,
+              "kind": "near",
+              "direction": 76
+            }
+          ]
+        },
+        {
+          "x": 76,
+          "y": 15,
+          "slot": 3,
+          "near_rank_weight": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "tight_nonzero_witness": {
+            "direction": 126,
+            "slice_rank": 6,
+            "weight": 6
+          },
+          "eight_independent_labelled_radical_vectors": [
+            {
+              "vector": 39,
+              "kind": "tight",
+              "direction": 126
+            },
+            {
+              "vector": 89,
+              "kind": "tight",
+              "direction": 126
+            },
+            {
+              "vector": 10,
+              "kind": "tight",
+              "direction": 137
+            },
+            {
+              "vector": 131,
+              "kind": "tight",
+              "direction": 137
+            },
+            {
+              "vector": 4,
+              "kind": "near",
+              "direction": 76
+            },
+            {
+              "vector": 72,
+              "kind": "near",
+              "direction": 76
+            },
+            {
+              "vector": 15,
+              "kind": "near",
+              "direction": 15
+            },
+            {
+              "vector": 69,
+              "kind": "near",
+              "direction": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "known19_positive_controls": [
+    {
+      "path": "data/D19_F2.json",
+      "mode": 0,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 17
+    },
+    {
+      "path": "data/D19_F2.json",
+      "mode": 1,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 16
+    },
+    {
+      "path": "data/D19_F2.json",
+      "mode": 2,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 17
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "mode": 0,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 17
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "mode": 1,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 19
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job1.json",
+      "mode": 2,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 18
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "mode": 0,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 10
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "mode": 1,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 12
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job11.json",
+      "mode": 2,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 12
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "mode": 0,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 10
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "mode": 1,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 12
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job13.json",
+      "mode": 2,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 12
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "mode": 0,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 10
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "mode": 1,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 12
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job16.json",
+      "mode": 2,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 12
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "mode": 0,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 26
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "mode": 1,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 26
+    },
+    {
+      "path": "results/sl3_F_2/upper_neighborhood_20261013/witnesses/walk_r19_job3.json",
+      "mode": 2,
+      "actual512_coefficients_checked": true,
+      "actual_nonzero_opposite_factors_supply_compatible_choices": true,
+      "near_direction_count": 30
+    }
+  ],
+  "proof_review": "Mandatory near-choice odd cycles exclude fixed families without a nonzero ansatz, minimality premise, or global rank lower bound.",
+  "new_global_rank_bound_admitted": false
+}

@@ -1,0 +1,7 @@
+# Lean bridge status
+
+The compact actual bridge is complete in [the matching Lean directory](../../../lean/sl3_F_2/flag_middle_ten_final_mode_reduction18/README.md). The frozen mathematical input and catalogue are unchanged. `FinalModes.actual_rep0_impossible` and `actual_rep10_impossible` accept only their actual `CompletionAt` objects; no capacity, domain, coefficient, or minor condition is left as an external premise. Their exact qualified axiom set is the standard three plus the inherited actual-tensor identity `Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1`, with no new native premise.
+
+The bridge keeps every full ordinary factor in its exact raw radical/line preimage. Its cached Boolean statistics are translated back to the original matrix capacities by proved lemmas. The finite SIMPLE witnesses use only the earlier inside point floors, inside-live eleven, or FLAG-six active support two. The final pair certificates preserve the original 224 duals and 32 ordinary single-minor leaves.
+
+All 277 new sources are kernel compiled against cached dependencies, and the exact public aliases from the fresh replay script compiled at 19:10:49 UTC on 2026-10-15. Five generators reproduce 270 Lean exports exactly. The isolated parent replay is separate. This closes only the two actual conditional representatives; the remaining three representatives and the full no-FLAG-five composition are still pending. No production formula or global rank bound changed.

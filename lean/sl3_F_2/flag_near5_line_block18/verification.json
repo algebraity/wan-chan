@@ -1,0 +1,68 @@
+{
+  "status": "ACTUAL_FLAG_FIVE_SEVEN_FIVE_OBSTRUCTION_LEAN_VERIFIED",
+  "verified_utc": "2026-10-15T01:09:26.268931+00:00",
+  "scope": "Every actual ordinary F2 decomposition of tau with r<=18; every x in21flagsL; profile(5,7,5) impossible, zero and repeated factors allowed. The general k>=7 line-block statement is not asserted by this verification.",
+  "qualified_actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "qualified_generic_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_native_premises": 0,
+  "theorems": [
+    "Sl3Rank.Sl3.FlagLine.flag_impossible",
+    "Sl3Rank.Sl3.FlagLine.line_plane_impossible",
+    "Sl3Rank.AltThree.FlagLine.two_extra_impossible"
+  ],
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_line_block18/ActivePlane.lean": "a4b6b33d42d1fd92ed2287b8ef392559ae547563a7981658c35ccdf316285b0e",
+    "lean/sl3_F_2/flag_near5_line_block18/Append.lean": "eb298e6b32c3ed8ac21e8eeabf179d3740a448752c19d5db21de586f55170463",
+    "lean/sl3_F_2/flag_near5_line_block18/BSpan.lean": "ee353e5c5b0beda5596cada89d0308ac6e6007b090875337de2d33f9949017bc",
+    "lean/sl3_F_2/flag_near5_line_block18/CanonicalLine.lean": "07f4d3ec3a6183b59e14065f1b5c8f61424d4a99f333b90bd479f85ed1a51f0c",
+    "lean/sl3_F_2/flag_near5_line_block18/Main.lean": "336ff627bb61840857853405d795e142cf773a7b3959a8c096b3f1c775e41077",
+    "lean/sl3_F_2/flag_near5_line_block18/Normal.lean": "dfce7bd08e4920d642e49d33e621d5583fbc6f00f90124032c18d228a35ad94a",
+    "lean/sl3_F_2/flag_near5_line_block18/PlaneAugmented.lean": "af9abf1acc776e2499de842cb655e3a98f5e3a2c379918822e4e202abf1fae22",
+    "lean/sl3_F_2/flag_near5_line_block18/PlaneCompression.lean": "819a454d9bb9166e49d1abe354dbd01bb29f181e03de6e0dfdccf4238c526ca6",
+    "lean/sl3_F_2/flag_near5_line_block18/PlaneCover.lean": "32a327bec0d84898db60199f5b1d84f4dd59d973788520c827021e6c1c106607",
+    "lean/sl3_F_2/flag_near5_line_block18/RankFiveLine.lean": "1da10026b33b2cb6c8ae8c394f6390bb63abbad0ee5b49e149705bfffbb7e18a",
+    "lean/sl3_F_2/flag_near5_line_block18/Seven.lean": "d4ed24e8aa0994dff303597fbb543ae84abaf35e21690f084cccf9c564c8b781",
+    "lean/sl3_F_2/flag_near5_line_block18/Sliced.lean": "ae6eb2d249fa0dfcd3621fe70439c08f2cd392df2390ebf62f068fc1e1392791"
+  },
+  "inherited_verifications": [
+    "lean/sl3_F_2/flag_near5_six_double_quotient18/verification.json",
+    "lean/sl3_F_2/flag_near5_six_double_quotient18/p5_verification.json"
+  ],
+  "finite_method": "Frozen P5rank5 classifier plus kernel-checked fixed-left uniqueness (7*8^3 cases) and all7 quotient plane coordinate decompositions; actual line/plane obtained from inherited active defect/support theorem. No new catalogue or negative SAT leaf.",
+  "reproducer": "code/sl3_F_2/verify_flag_seven_line_block18_lean.py",
+  "fresh_compile_receipt": ".work/agent3/k7_fresh_source_replay/replay.json",
+  "production_admitted": false,
+  "global_tensor_rank_claim": null,
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_ACTUAL_FLAG_FIVE_SEVEN_FIVE_REPLAY_PASS",
+    "started_utc": "2026-10-15T01:09:26.346671+00:00",
+    "stopped_utc": "2026-10-15T01:10:50.054331+00:00",
+    "elapsed_seconds": 83.70767920510843,
+    "new_sources_compiled": 12,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 12,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "24d27f21d4ae6ba79ada859aab726a7600d4aafff108ee8f471b100a683768e5"
+}

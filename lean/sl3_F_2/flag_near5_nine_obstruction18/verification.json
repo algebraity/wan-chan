@@ -1,0 +1,83 @@
+{
+  "status": "ACTUAL_FLAG_FIVE_NINE_FIVE_OBSTRUCTION_LEAN_VERIFIED",
+  "verified_utc": "2026-10-15T13:38:22.127425+00:00",
+  "scope": "Every actual ordinary F2 decomposition of tau with r<=18, every x in the 21 flagsL, point profile (5,9,5) impossible. Zeros, repetitions and all full factor lifts retained. Canonical extra theorem: two opposite FLAG weights five and middle weight>=10 force both active opposite radical restriction ranks>=3.",
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/Canonical.lean": "f076846884e24bf38e7eb83b280873b239c22bf21c65e290db556d872b307c0f",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/HighRanks.lean": "950204a33f54f5c375f3ca791c297896a8d9553b79f6cc8131e94e877057e77e",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/Main.lean": "33bc730605248d9676492f8d539067e8731762ba4d317ac3fdac6e7daa4d8bb6",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/PairCounts.lean": "e22bc34dc1bef32ba0f41e1037cde53c04d09faa71e64df060b9b25d13172147",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/RemainingPlane.lean": "9f2c91cd0f06b5c572cc916c7287bd17d7cd14cb5c4c50738bec63a7a0387184",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/SixAugmented.lean": "dc89a9ae9f03fc0a563c8d188419d5cfc8789a576d749acc27d30980cb5d960c",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/SixCompression.lean": "e80963e33f78931e39787b554d89ec04865c186833693ecf16181c9dbb801131",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/SixImpossible.lean": "42cc564dade6479350bda365c9158c34a8622519bb6752efbdcbda97c5178dc7",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/SixSliced.lean": "81cd9f63004c1f694f79c490ec1a0a758585491129a714c3611ecf8ec08864c4",
+    "lean/sl3_F_2/flag_near5_nine_obstruction18/SixSums.lean": "f5cc467b81e7d7f2064c7be53ce543eddcb451af66aa6e24d434751ccc3ee8da"
+  },
+  "compile_sources": [
+    "Canonical",
+    "HighRanks",
+    "Main",
+    "PairCounts",
+    "RemainingPlane",
+    "SixAugmented",
+    "SixCompression",
+    "SixImpossible",
+    "SixSliced",
+    "SixSums"
+  ],
+  "qualified_actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "qualified_generic_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_native_premises": 0,
+  "theorems": [
+    "Sl3Rank.Sl3.FlagNine.flag_impossible",
+    "Sl3Rank.Sl3.FlagNine.canonical_impossible",
+    "Sl3Rank.Sl3.FlagNine.remaining_left_plane",
+    "Sl3Rank.Sl3.FlagNine.middle_pair_bounds",
+    "Sl3Rank.Sl3.FlagNine.high_active_ranks_ge_three",
+    "Sl3Rank.AltThree.PlaneGeometry.six_extra_impossible"
+  ],
+  "finite_method": "Full six-column padding compresses one active quotient plane times an unrestricted three-space. If the remaining middle span had dimension3, its zero-cube and Alt3 slices would force rank-one generator span<=7 containing an eight-dimensional matrix space. Hence remaining span is the active plane. Actual paired middle weights sum9, so both are FLAG weights<=5. One opposite weight<=4 is tight4, whose proved consequence forces the middle weight>=6: contradiction. Kernel-reduced finite six-decomposition identity has 4032 scalar cases. No SAT leaf, native_decide, catalogue or supplied active-plane premise.",
+  "inherited_frozen_verifications": [
+    "lean/sl3_F_2/flag_near5_eight_obstruction18/verification.json",
+    "lean/sl3_F_2/flag_near5_line_block18/line_verification.json",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/verification.json"
+  ],
+  "reproducer": "code/sl3_F_2/verify_flag_nine_obstruction18_lean.py",
+  "fresh_compile_receipt": ".work/agent3/k9_actual_fresh_source_replay/replay.json",
+  "actual_profile_nine_exclusion_complete": true,
+  "production_admitted": false,
+  "global_tensor_rank_claim": null,
+  "fresh_compile_summary": {
+    "status": "FRESH_SOURCE_ACTUAL_FLAG_FIVE_NINE_FIVE_REPLAY_PASS",
+    "started_utc": "2026-10-15T13:38:24.415137+00:00",
+    "stopped_utc": "2026-10-15T13:39:55.801248+00:00",
+    "elapsed_seconds": 91.38612630707212,
+    "new_sources_compiled": 10,
+    "frozen_p5_sources_checked": 70,
+    "source_hashes_checked": 10,
+    "qualified_actual_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1",
+      "propext"
+    ],
+    "qualified_generic_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "production_changed": false,
+    "global_tensor_rank_claim": null
+  },
+  "reproducer_sha256": "f697c95126c876198b7fe984363433dec5a6c0484a4b4edda1608e23a10b2396"
+}

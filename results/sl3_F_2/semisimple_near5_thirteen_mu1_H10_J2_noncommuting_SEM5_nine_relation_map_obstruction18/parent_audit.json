@@ -1,0 +1,88 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T20:02:13.441297+00:00",
+  "stopped_utc": "2026-10-16T20:02:14.152413+00:00",
+  "elapsed_s": 0.7111184690147638,
+  "frozen_pins": {
+    "README.md": "a84296a0ce8b3eb3bfaef2f86ceb43bf700e5ee950878febe4ae9854f033493f",
+    "SECOND_MATHEMATICAL_REVIEW.md": "8ed4328630f67899c16eec40f2dd33bef9e23c3d0a0a1f6d848260f74e41e7ba",
+    "SECOND_SOURCE_MATHEMATICAL_REVIEW.md": "4bee193513aeebd08c213f5c50dda5da1bd450278346469f17f46f78abf28dc7",
+    "PRE_FREEZE_SOURCE_REVIEW.json": "0f7f0c12423cf17ab9ba382e86c68dace1b6c51e8df31931781a3599ed8aab19",
+    "verify.py": "1976dbc5bb3175f6fcf97ca60434a66bfa09fe170e693f547f42f72f796647b6",
+    "data.json": "3ce72095317a53a632441203245eb2adfaa2896e9c0e6e6a094494678bd5f66f",
+    "verification.json": "37b362f4698ff6305fab60fb9d291f1c96ddba77000d0d5417f8071f714c7582",
+    "ORDINARY_REPLAY.md": "ae72a780867dc979a9618d2874231a7080c4ac07d2e26f5ecbd4269a33437f65",
+    "INDEPENDENT_MATHEMATICAL_REVIEW.md": "829481824a4c15ade235609e4094d5c82449ca1596f3ec2a69b3fbdffd4a15e0",
+    "independent_audit.py": "348ec51166982fb83558ce2af6efa845066288e71453ce4c96756f4df6cd57e5",
+    "independent_verification.json": "49bd3343e588e08ee8e968347d39ccfd0f64b1bceefc1d2c8b4a25eb7236593d",
+    "INDEPENDENT_REVIEW.md": "d0e38b5dc3b96b5f608dc119e126254e5904b7690bc0aae09ace0de6e01011b7"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "PURE_BINARY_L5_NINE_RELATION_MAP_POSITIVE_COEFFICIENT_CERTIFICATES_PASS",
+      "elapsed_s": 0.22179087903350592,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "316eaede88ef90397db74b0ecf1dcf7190630703d7c280a8e38ecafcaeea869b"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "INDEPENDENT_PURE_BINARY_NINE_RELATION_MAP_POSITIVE_COEFFICIENT_PASS",
+      "elapsed_s": 0.47784986114129424,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "4042f9afaf6ec9bfdbac379cc44b86a9c10d156ae594d2287247cbaf94a11679"
+    }
+  ],
+  "root_replay_helper_sha256": "725bd4d31a3c78b5be303311a565237f0957c3810e5c18e6dc6d458d63e29c68",
+  "peer_receipt_filename": "independent_verification.json",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "historical_primary_receipt_restored_before_peer": true,
+  "scope": "PURE binary displayed L5 nine-column relation-map obstruction only. Nine distinct nonzero B columns spanning F2^4 and arbitrary C cannot give an injective map kerB5 onto L5. All5005 point supports are covered by4988 positive forbidden-line witnesses or17 exact coefficient-row cases. Eachcase has16 positive55-row XOR identities on all36 C coordinates. This packet does not supply the physical sl3 original-factor application or full L5/F3/transport calibration, an intrinsic tensor rank, wholeJ2/H10 or global/extension-field rank.",
+  "finite_census": {
+    "exact_counts": {
+      "scalar_matrices": 32,
+      "ranktwo_matrices": 15,
+      "rankthree_matrices": 8,
+      "rankfour_matrices": 8,
+      "distinct_ranktwo_middle_lines": 13,
+      "nine_point_supports": 5005,
+      "forbidden_line_support_witnesses": 4988,
+      "admissible_geometric_supports": 17,
+      "homogeneous_C_rows_per_case": 55,
+      "arbitrary_C_coordinates": 36,
+      "positive_XOR_row_witnesses": 272,
+      "exact_binary_coefficient_equalities": 9792
+    },
+    "independent_annihilator_elements": 2048,
+    "changed_original_D_bases": 17,
+    "E_generator_change_identities": 935,
+    "original_C_assignments_enumerated": 0
+  },
+  "scope_flags": {
+    "pure_nine_relation_map_obstruction_complete": true,
+    "physical_sl3_application_complete": false,
+    "even_kernel_ten_physical_application_complete": false,
+    "whole_J2_excluded": false,
+    "whole_H10_excluded": false,
+    "actual_Lean_assembly_complete": false,
+    "production_admitted": false,
+    "intrinsic_tensor_rank_claim": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "pure_nine_relation_map_obstruction_complete": true,
+  "physical_sl3_application_complete": false,
+  "even_kernel_ten_physical_application_complete": false,
+  "whole_J2_excluded": false,
+  "whole_H10_excluded": false,
+  "actual_Lean_assembly_complete": false,
+  "intrinsic_tensor_rank_claim": false
+}

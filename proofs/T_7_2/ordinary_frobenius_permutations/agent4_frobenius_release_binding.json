@@ -1,0 +1,354 @@
+{
+  "status": "INDEPENDENT_T7_FROBENIUS_FULL_RELEASE_BINDING_PASSED",
+  "ordinary_tensor": "F2[x]/(x^7), actual truncated 7x7x7 multiplication tensor",
+  "original_component_binding_sha256": "6255ccac58643d0d9010f66dc66b0d9cfb102871d3b3875ed4d4024cfa3a9406",
+  "actual_root_fresh_public_gate_sha256": "9f9e02a3c3dd678bdae4398700c3c6dad5e83e9de87f7b611faab27845c99496",
+  "arbitrary_natural_formula_lengths_independent_input_factors_arbitrary_outputs_zero_and_repeated_terms": true,
+  "actual_Frobenius_tensor_is_degree_sum_six_and_genuine_quotient_triple_top_without_wraparound": true,
+  "all_six_lexicographic_global_permutations_exhaustive": true,
+  "both_seven_coordinate_output_reversals_and_all_128_word_correspondences_retained": true,
+  "same_one_global_permutation_applied_to_all_terms_with_original_exactness_premise": true,
+  "arbitrary_per_term_permutation_or_arbitrary_partial_sum_equivalence_claimed": false,
+  "closed_universal_coefficient_and_actual_quotient_endpoints": [
+    "TanukiT72.FrobeniusPermutations.arbitrary_permutation_coefficients",
+    "TanukiT72.FrobeniusPermutations.arbitrary_permutation_quotient",
+    "TanukiT72.FrobeniusPermutations.word_coefficient_preservation",
+    "TanukiT72.FrobeniusPermutations.word_quotient_preservation"
+  ],
+  "actual_independent_fresh_release_verification": {
+    "status": "INDEPENDENT_T7_FROBENIUS_FULL_RELEASE_BINDING_PASSED",
+    "frozen_original_component_binding": "proofs/T_7_2/ordinary_frobenius_permutations/agent4_frobenius_component_binding.json",
+    "frozen_original_component_binding_sha256": "6255ccac58643d0d9010f66dc66b0d9cfb102871d3b3875ed4d4024cfa3a9406",
+    "actual_root_public_fresh_gate": "results/T_7_2/ordinary_frobenius_permutations/formal_verification.json",
+    "actual_root_public_fresh_gate_sha256": "9f9e02a3c3dd678bdae4398700c3c6dad5e83e9de87f7b611faab27845c99496",
+    "actual_original_complete_kernel_scope": {
+      "audit": "lean/T_7_2/ordinary_frobenius_permutations/complete_verification.json",
+      "audit_sha256": "fd173bc0390f54d0c6fccf46f208fefc6ac0f912dfe3fc242035716490a4d539",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_frobenius_permutations/Complete.lean"
+      ],
+      "recursive_public_project_sources": 5,
+      "fresh_successful_commands": 1,
+      "authenticated_exact_object_reuses": 4,
+      "physical_before_manifest_checks": 5,
+      "physical_original_import_pairs": 10,
+      "standard_axiom_reports": 30,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_frobenius_permutations/Complete.lean",
+          "source_sha256": "a5f40390bad0fa8788bcbedf578613ba07b663066274bae6ebdaa335a16899af",
+          "object_sha256": "87ea20cf092eafb18fd6791e6a4a871cd7a7644f90102e5b8377e9249578765e",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_frobenius_permutations/complete_verification.json",
+          "accepted_producer_audit_sha256": "fd173bc0390f54d0c6fccf46f208fefc6ac0f912dfe3fc242035716490a4d539",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/frobenius_complete_check_v1/olean/T_7_2/ordinary_frobenius_permutations/Complete.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 4,
+          "before_command_manifest": ".work/agent3/T_7_2/frobenius_complete_check_v1/olean/_verification_inputs/T_7_2/ordinary_frobenius_permutations/Complete.json",
+          "before_command_manifest_sha256": "ded33412011d9871ef15562e02c6ebf4c0af5f1e42fe718e9358cd25cd11b82d",
+          "actual_original_imported_source_object_pairs": 4,
+          "actual_original_import_tuples_sha256": "be4b6d0db9e22cddeda1f87b04199a262da7b201d77f3bee9bcc6d7368e8a6c4",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+          "accepted_producer_audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "2e400a3fbfca7b3c5169f4863be29ae12ec4e6ade4d6254f207ae402481fe359",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+          "accepted_producer_audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+          "accepted_producer_record_location": [
+            "checks",
+            2
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 4,
+          "before_command_manifest": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Masks.json",
+          "before_command_manifest_sha256": "6b0af9956e049ac1aba396fecdd58c8c50c802de13f55f15edcf3b756d5ded3b",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "eeba07102f97c615d5c583a73deb9fa83b4feb8183501fd63321e382d6edc72b",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_frobenius_permutations/Core.lean",
+          "source_sha256": "c4e6be54ce407b02993d09d81cc3a5aebe13d9577c1d30199545f3b4f0631c17",
+          "object_sha256": "4d6f04e01149b5f48d3586a85748530e00f888fc1127d70aa94dc87e103ae1b0",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_frobenius_permutations/core_verification.json",
+          "accepted_producer_audit_sha256": "4bfe33c12983cf05391794eb2485af46d42aba0a51a65121f498e2102d55d760",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/frobenius_core_check_v2/olean/T_7_2/ordinary_frobenius_permutations/Core.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 9,
+          "before_command_manifest": ".work/agent3/T_7_2/frobenius_core_check_v2/olean/_verification_inputs/T_7_2/ordinary_frobenius_permutations/Core.json",
+          "before_command_manifest_sha256": "c3485467f4f0893b50fca69afbe0362907fe8bad84261ef822b7d486c81209d3",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "0d60bbcab586dae0bb34c88a55a563703a5c2a44062d2272912e339e986c0a1d",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_frobenius_permutations/Words.lean",
+          "source_sha256": "30272cfc4deab56a1ea9c4f74eaf686928befc7d0a43d75021957967caa8419f",
+          "object_sha256": "ef752cecb5602f873ba06a45ed69406a86fb5178a23a89ba6bd618dfa8516749",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "lean/T_7_2/ordinary_frobenius_permutations/words_verification.json",
+          "accepted_producer_audit_sha256": "2e8f7bacd22e4075d588f793e15f74a38ba5e5bca8980018ba24e7779b8019ad",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent3/T_7_2/frobenius_words_check_v1/olean/T_7_2/ordinary_frobenius_permutations/Words.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 7,
+          "before_command_manifest": ".work/agent3/T_7_2/frobenius_words_check_v1/olean/_verification_inputs/T_7_2/ordinary_frobenius_permutations/Words.json",
+          "before_command_manifest_sha256": "a8e047d9f05d85066bdfaf9cbc15dd57fe7149be106ec9aa56e5fb1539b81311",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "1293ad274af8bc6daf26a16a91186074596787d7428b673fcda7baf33d75c7a1",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "actual_root_fresh_complete_kernel_scope": {
+      "audit": "results/T_7_2/ordinary_frobenius_permutations/formal_verification.json",
+      "audit_sha256": "9f9e02a3c3dd678bdae4398700c3c6dad5e83e9de87f7b611faab27845c99496",
+      "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "targets": [
+        "T_7_2/ordinary_frobenius_permutations/Complete.lean"
+      ],
+      "recursive_public_project_sources": 5,
+      "fresh_successful_commands": 3,
+      "authenticated_exact_object_reuses": 2,
+      "physical_before_manifest_checks": 5,
+      "physical_original_import_pairs": 10,
+      "standard_axiom_reports": 30,
+      "records": [
+        {
+          "source": "lean/T_7_2/ordinary_frobenius_permutations/Core.lean",
+          "source_sha256": "c4e6be54ce407b02993d09d81cc3a5aebe13d9577c1d30199545f3b4f0631c17",
+          "object_sha256": "4d6f04e01149b5f48d3586a85748530e00f888fc1127d70aa94dc87e103ae1b0",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "results/T_7_2/ordinary_frobenius_permutations/formal_verification.json",
+          "accepted_producer_audit_sha256": "9f9e02a3c3dd678bdae4398700c3c6dad5e83e9de87f7b611faab27845c99496",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/frobenius_final_gate/build/T_7_2/ordinary_frobenius_permutations/Core.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 9,
+          "before_command_manifest": ".work/agent1/T_7_2/frobenius_final_gate/build/_verification_inputs/T_7_2/ordinary_frobenius_permutations/Core.json",
+          "before_command_manifest_sha256": "1c14680bae2cfdab375028d4fd1d7cf9faa784e5db3d8c8583acd320bb8cae78",
+          "actual_original_imported_source_object_pairs": 2,
+          "actual_original_import_tuples_sha256": "84e980cd221ac1290830df31ec251df43a9e9c25b9349bad32c297092991ab90",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_frobenius_permutations/Words.lean",
+          "source_sha256": "30272cfc4deab56a1ea9c4f74eaf686928befc7d0a43d75021957967caa8419f",
+          "object_sha256": "ef752cecb5602f873ba06a45ed69406a86fb5178a23a89ba6bd618dfa8516749",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "results/T_7_2/ordinary_frobenius_permutations/formal_verification.json",
+          "accepted_producer_audit_sha256": "9f9e02a3c3dd678bdae4398700c3c6dad5e83e9de87f7b611faab27845c99496",
+          "accepted_producer_record_location": [
+            "checks",
+            1
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/frobenius_final_gate/build/T_7_2/ordinary_frobenius_permutations/Words.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 7,
+          "before_command_manifest": ".work/agent1/T_7_2/frobenius_final_gate/build/_verification_inputs/T_7_2/ordinary_frobenius_permutations/Words.json",
+          "before_command_manifest_sha256": "44924d3ce54081ae9d3b2e9c36ff761b0803d988ddebbedc30715baa34ff6bf8",
+          "actual_original_imported_source_object_pairs": 3,
+          "actual_original_import_tuples_sha256": "bbfc0b2d1c52c5680e853f9d818a03924557f82e1a5e7fa472f6d421ea0f69a2",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/ordinary_frobenius_permutations/Complete.lean",
+          "source_sha256": "a5f40390bad0fa8788bcbedf578613ba07b663066274bae6ebdaa335a16899af",
+          "object_sha256": "87ea20cf092eafb18fd6791e6a4a871cd7a7644f90102e5b8377e9249578765e",
+          "authenticated_exact_object_reuse": false,
+          "accepted_producer_audit": "results/T_7_2/ordinary_frobenius_permutations/formal_verification.json",
+          "accepted_producer_audit_sha256": "9f9e02a3c3dd678bdae4398700c3c6dad5e83e9de87f7b611faab27845c99496",
+          "accepted_producer_record_location": [
+            "checks",
+            2
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/frobenius_final_gate/build/T_7_2/ordinary_frobenius_permutations/Complete.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 4,
+          "before_command_manifest": ".work/agent1/T_7_2/frobenius_final_gate/build/_verification_inputs/T_7_2/ordinary_frobenius_permutations/Complete.json",
+          "before_command_manifest_sha256": "eaa585191c9e7d00af6d79c552745425aee635334547ce85e04f43bf7e98cc99",
+          "actual_original_imported_source_object_pairs": 4,
+          "actual_original_import_tuples_sha256": "e7d621791bab51e32955dd49cd68c3b431d45c28c06f28337afad8a44276c1dc",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+          "accepted_producer_audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+          "accepted_producer_record_location": [
+            "checks",
+            0
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 6,
+          "before_command_manifest": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Quotient.json",
+          "before_command_manifest_sha256": "2e400a3fbfca7b3c5169f4863be29ae12ec4e6ade4d6254f207ae402481fe359",
+          "actual_original_imported_source_object_pairs": 0,
+          "actual_original_import_tuples_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "actual_before_after_imports_physically_rehashed": true
+        },
+        {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+          "authenticated_exact_object_reuse": true,
+          "accepted_producer_audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+          "accepted_producer_audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+          "accepted_producer_record_location": [
+            "checks",
+            2
+          ],
+          "original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+          "original_accepted_object_bytes_rehashed": true,
+          "retained_actual_before_command_manifest": true,
+          "standard_axiom_reports": 4,
+          "before_command_manifest": ".work/agent1/T_7_2/formal/normalization_fresh/inputs/T_7_2/encoding_semantics/Masks.json",
+          "before_command_manifest_sha256": "6b0af9956e049ac1aba396fecdd58c8c50c802de13f55f15edcf3b756d5ded3b",
+          "actual_original_imported_source_object_pairs": 1,
+          "actual_original_import_tuples_sha256": "eeba07102f97c615d5c583a73deb9fa83b4feb8183501fd63321e382d6edc72b",
+          "actual_before_after_imports_physically_rehashed": true
+        }
+      ],
+      "complete_actual_recursive_project_import_closure_checked": true,
+      "all_recorded_source_and_original_object_bytes_rehashed": true,
+      "before_command_provenance_complete": true,
+      "legacy_producer_provenance_limits": []
+    },
+    "all_five_original_and_root_actual_object_byte_comparisons": [
+      {
+        "source": "lean/T_7_2/ordinary_frobenius_permutations/Core.lean",
+        "source_sha256": "c4e6be54ce407b02993d09d81cc3a5aebe13d9577c1d30199545f3b4f0631c17",
+        "actual_original_accepted_object": ".work/agent3/T_7_2/frobenius_core_check_v2/olean/T_7_2/ordinary_frobenius_permutations/Core.olean",
+        "actual_original_accepted_object_sha256": "4d6f04e01149b5f48d3586a85748530e00f888fc1127d70aa94dc87e103ae1b0",
+        "actual_root_gate_object": ".work/agent1/T_7_2/frobenius_final_gate/build/T_7_2/ordinary_frobenius_permutations/Core.olean",
+        "actual_root_gate_object_sha256": "4d6f04e01149b5f48d3586a85748530e00f888fc1127d70aa94dc87e103ae1b0",
+        "both_actual_object_byte_strings_compared_equal": true
+      },
+      {
+        "source": "lean/T_7_2/ordinary_frobenius_permutations/Words.lean",
+        "source_sha256": "30272cfc4deab56a1ea9c4f74eaf686928befc7d0a43d75021957967caa8419f",
+        "actual_original_accepted_object": ".work/agent3/T_7_2/frobenius_words_check_v1/olean/T_7_2/ordinary_frobenius_permutations/Words.olean",
+        "actual_original_accepted_object_sha256": "ef752cecb5602f873ba06a45ed69406a86fb5178a23a89ba6bd618dfa8516749",
+        "actual_root_gate_object": ".work/agent1/T_7_2/frobenius_final_gate/build/T_7_2/ordinary_frobenius_permutations/Words.olean",
+        "actual_root_gate_object_sha256": "ef752cecb5602f873ba06a45ed69406a86fb5178a23a89ba6bd618dfa8516749",
+        "both_actual_object_byte_strings_compared_equal": true
+      },
+      {
+        "source": "lean/T_7_2/ordinary_frobenius_permutations/Complete.lean",
+        "source_sha256": "a5f40390bad0fa8788bcbedf578613ba07b663066274bae6ebdaa335a16899af",
+        "actual_original_accepted_object": ".work/agent3/T_7_2/frobenius_complete_check_v1/olean/T_7_2/ordinary_frobenius_permutations/Complete.olean",
+        "actual_original_accepted_object_sha256": "87ea20cf092eafb18fd6791e6a4a871cd7a7644f90102e5b8377e9249578765e",
+        "actual_root_gate_object": ".work/agent1/T_7_2/frobenius_final_gate/build/T_7_2/ordinary_frobenius_permutations/Complete.olean",
+        "actual_root_gate_object_sha256": "87ea20cf092eafb18fd6791e6a4a871cd7a7644f90102e5b8377e9249578765e",
+        "both_actual_object_byte_strings_compared_equal": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+        "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+        "actual_original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+        "actual_original_accepted_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+        "actual_root_gate_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Quotient.olean",
+        "actual_root_gate_object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+        "both_actual_object_byte_strings_compared_equal": true
+      },
+      {
+        "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+        "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+        "actual_original_accepted_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+        "actual_original_accepted_object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+        "actual_root_gate_object": ".work/agent1/T_7_2/formal/normalization_fresh/olean/T_7_2/encoding_semantics/Masks.olean",
+        "actual_root_gate_object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+        "both_actual_object_byte_strings_compared_equal": true
+      }
+    ],
+    "all_original_component_sources_audits_semantic_review_and_checker_unchanged": true,
+    "universal_arbitrary_length_global_permutation_and_genuine_quotient_endpoints_released": true,
+    "same_one_global_permutation_original_exactness_premise_and_both_output_reversals_retained": true,
+    "finite_native_corroboration_is_the_separately_frozen_original_component_scope": true,
+    "new_native_transcript_or_improved_witness_or_rank_or_orbit_exhaustion_claimed": false,
+    "compiler_solver_or_native_construction_search_started": false
+  },
+  "all_prior_component_source_audit_semantic_review_checker_and_binding_bytes_unchanged": true,
+  "new_native_transcript_shorter_witness_rank_improvement_or_orbit_exhaustion_claimed": false,
+  "new_compiler_solver_or_construction_search_execution": false,
+  "production_state_unchanged": true,
+  "artifact_sha256": {
+    "lean/T_7_2/encoding_semantics/Masks.lean": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+    "lean/T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "lean/T_7_2/ordinary_frobenius_permutations/Complete.lean": "a5f40390bad0fa8788bcbedf578613ba07b663066274bae6ebdaa335a16899af",
+    "lean/T_7_2/ordinary_frobenius_permutations/Core.lean": "c4e6be54ce407b02993d09d81cc3a5aebe13d9577c1d30199545f3b4f0631c17",
+    "lean/T_7_2/ordinary_frobenius_permutations/Words.lean": "30272cfc4deab56a1ea9c4f74eaf686928befc7d0a43d75021957967caa8419f",
+    "lean/T_7_2/ordinary_frobenius_permutations/complete_verification.json": "fd173bc0390f54d0c6fccf46f208fefc6ac0f912dfe3fc242035716490a4d539",
+    "lean/T_7_2/ordinary_frobenius_permutations/core_verification.json": "4bfe33c12983cf05391794eb2485af46d42aba0a51a65121f498e2102d55d760",
+    "lean/T_7_2/ordinary_frobenius_permutations/semantics.md": "37456c8d548617007667d7061863cf52b7adefa5f2402743b14553454ffe9ae7",
+    "lean/T_7_2/ordinary_frobenius_permutations/words_verification.json": "2e8f7bacd22e4075d588f793e15f74a38ba5e5bca8980018ba24e7779b8019ad",
+    "proofs/T_7_2/ordinary_frobenius_permutations/agent4_frobenius_component_binding.json": "6255ccac58643d0d9010f66dc66b0d9cfb102871d3b3875ed4d4024cfa3a9406",
+    "proofs/T_7_2/ordinary_frobenius_permutations/agent4_frobenius_release_review.md": "f3f75ceebd4f948bbe7968ae24bc57263e5aa5b26da628dbc34a5f156b917b60",
+    "proofs/T_7_2/ordinary_frobenius_permutations/agent4_frobenius_review.md": "09519eb69da48feac42d7ea411c06bae4078d476e8047b5da66e31412d06dec4",
+    "proofs/T_7_2/ordinary_frobenius_permutations/proof.md": "16d2ca7cf5dd5fa7275bd6f55da338251c9ff443d6b8d0d1cf950c82f7891818",
+    "proofs/T_7_2/ordinary_frobenius_permutations/verify_frobenius_bindings.py": "2a5591db72b46d284018dff73fcb72c0bf17068771ece73599f515a158ad1575",
+    "proofs/T_7_2/ordinary_frobenius_permutations/verify_frobenius_release.py": "5b47c9f1bba95de0b50badd2c9a6413fd1e9ad692e098eeb527064f62742cd69",
+    "proofs/T_7_2/rank_18_upper_bound/witness.json": "df143f519132a23df03b741fc43bec90260590745396726b4e8b70b4e8037c41",
+    "proofs/T_7_2/residual_projection_support/verify_component_bindings.py": "33765f227606a0c51be7013262f66673b07cd684582e8be1a1177bb09e6d323d",
+    "results/T_7_2/ordinary_frobenius_permutations/formal_verification.json": "9f9e02a3c3dd678bdae4398700c3c6dad5e83e9de87f7b611faab27845c99496"
+  }
+}

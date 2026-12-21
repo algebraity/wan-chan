@@ -1,0 +1,9 @@
+# Packed tensor separator interpretation
+
+The generic `packed_bilinear_zero` theorem interprets a checked Boolean pairing as the original ordinary bilinear separator equation. Its premises explicitly require `g=packedSlotTensor q b c` and a false196-bit Boolean dot product of the functional mask and g. The conclusion is `vec7 b · (separatorMatrix mask (vec4 q) * vec7 c)=0`. The target-one companion interprets a true Boolean dot product with an arbitrary literal196-entry tensor. These are generic soundness theorems, not actual branch refutations.
+
+The packing definition records coordinate(k,i,j) at bit49k+7i+j. Its entry theorem follows from the already proved `packBits` specification and the kernel-checked196 finite index identities; all higher input bits are ignored by the dimensions. The finite product equivalence between Fin4×Fin7×Fin7 and Fin196 reindexes the tensor functional into a binary vector dot product. Expanding an outer tensor identifies the same functional with the bilinear matrix expression. The existing verified XOR-selection Boolean dot-product specification then proves both implications. Every packing equality used by a future finite certificate remains an explicit checked premise; no exporter or unchecked Boolean implementation supplies mathematical truth.
+
+Both public theorems have exactly the standard three qualified axioms and no native premise. `packed_separators_verification.json` pins the source and328 transitive source hashes. The isolated one-source build and the exact Python-generated full-premise aliases passed2026-10-15 18:29:57.886125–18:30:02.489409UTC in4.603297seconds. Reproduce using `python3 code/sl3_F_2/verify_packed_separators_lean.py`.
+
+This optional interpreter is not used in any completed actual case or production packet at this milestone. It changes no ordinary tensor-rank claim, solver, RAM holder, production formula or trust baseline.

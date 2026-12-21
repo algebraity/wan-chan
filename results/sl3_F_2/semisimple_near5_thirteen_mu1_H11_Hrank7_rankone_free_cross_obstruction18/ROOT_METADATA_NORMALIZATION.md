@@ -1,0 +1,3 @@
+# Root receipt field normalization
+
+The final mathematical replay passed unchanged. During packaging, the configuration's boolean `global_rank_claim=false` scope flag was renamed to `intrinsic_tensor_rank_claim=false`, preserving the standard `global_rank_claim=null` field. The raw emitted receipt and original configuration were preserved in scratch, with the former hash recorded in parent_audit.json. All22 frozen mathematical/source/receipt files, both full run records, exact counts and restoration checks are identical. This was a metadata naming correction; no finite failure or mathematical rerun occurred.

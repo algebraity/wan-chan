@@ -1,0 +1,9 @@
+# Exact literal common-point keys, profiles and physical point data
+
+`CommonPointRawData.lean` connects all896 frozen common-point certificate records to the current canonical original raw-layout catalogue. Every record receives bounded indices inFin40×Fin27×Fin27. Lean checks that these indices are exactly the old literal key, that the old counted leaf has the exact current ordered middle profiles, and that both coupled labels choose the same physical point. That point belongs to the actual rank-four catalogue and equals the literal linear combination of the canonical middle basis using the old counted-leaf point coordinates.
+
+This finite theorem preserves the current query order, old certificate order, both separate source choices, and exact physical point evaluation. It supplies catalogue membership and the actual point-coordinate identity. The separate short actual source derives matrix rank from the packed contraction rows and obtains whole-original-support containment from the complete same-label witness. This finite source alone does not assert any raw case impossible. The old literal parity and middle-count checks are reused from their frozen checked objects without rebuilding.
+
+The isolated fresh one-source gate passes217.867303 seconds (2026-10-16 11:17:17–11:20:55 UTC), with one exact STD3 gate and no new native premise. The complete new source matches its pinned byte exporter from the frozen master input. All prior source/input/object/log inventories are authenticated, every completed source remains unrecompiled, and production is unchanged. The receipt's rank/count data flags refer to these literal catalogue/count facts; actual matrix rank and support derivations belong to the separate final actual source.
+
+Pair symmetry, the final actual common-point obstruction, other certificate families and whole SEM12 closure remain separate. No global or extension-field rank claim is made.

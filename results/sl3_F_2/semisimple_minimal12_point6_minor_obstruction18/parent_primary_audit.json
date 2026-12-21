@@ -1,0 +1,150 @@
+{
+  "status": "FULL_STATIC_PRIMARY_ROOT_REPLAY_PASS_INDEPENDENT_REVIEW_PENDING",
+  "started_utc": "2026-10-15T16:10:34.903916+00:00",
+  "stopped_utc": "2026-10-15T16:11:37.394917+00:00",
+  "elapsed_s": 62.491003,
+  "pins": {
+    "data.json": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+    "proof.py": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+    "verify.py": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+    "cover.json": "a1dc2d8b10a987d22da617663236d5a9de47048891e53be6996034fd9c9c9c94"
+  },
+  "frozen_files": {
+    "proof.py": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+    "verify.py": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+    "cover.json": "a1dc2d8b10a987d22da617663236d5a9de47048891e53be6996034fd9c9c9c94",
+    "local_W_positive_control.json": "20ada1b0215eb051584cdc1717dec1d12bc28f726aac2dd700a0e9b5a9c4766d",
+    "certificates_shard0.json": "2a0d335648adf1731f29092a934eb9dc6789e0ce34ea9dbe73836f2b346024b4",
+    "certificates_shard1.json": "8764d8bdc6aafbb9947a0d0172791ab9961e1bc7a92efa72fe83e457cfa27e40",
+    "certificates_shard2.json": "94698dea1c3960ff06971e3a3dfb55ff159389e0727b948934b429c4a553d4ac",
+    "certificates_shard3.json": "c0ec469420d1646c07374c8507a8f81e2e34b1c50045edbf5e94fd6b59598adf"
+  },
+  "dependencies": {
+    "proofs/sl3_F_2/semisimple_minimal12_six_completion_query18/input.json": "b750cf2c422a5d535dbbed30f12d6768516b6cdcdd8c30257128bd10abd45d44",
+    "proofs/sl3_F_2/semisimple_minimal12_six_completion_query18/query.py": "c19d92e231389e45dc1c5ac28c5fa533f9293f1d992757ed653f7a501725e20e",
+    "proofs/sl3_F_2/semisimple_minimal12_active_lines18/data.json": "d1e80a4b309e20ca38d98a9478d75cd8a6681ad509bb7b26f9cf40ac1835c851",
+    "proofs/sl3_F_2/semisimple_minimal12_six_remainders_exact5_18/data.json": "4b63a3009855d8836cdd4efa423e7b43cd9d118633a400f7d6fb135c70568b14",
+    "proofs/sl3_F_2/semisimple_minimal12_six_nine_remainder_domains18/data.json": "06620f5acd611f1159ccccc796d46d871971df3bab9544e1551c9f9397557102",
+    "proofs/sl3_F_2/semisimple_minimal12_rank7_count_diagnostic18/data.json": "959685faf8bc07b68ae683a45513329dddfc07777834ebfa4f433bb19c8bf7a7"
+  },
+  "shards": [
+    {
+      "status": "SEM12_POINT6_STATIC_SHARD_PASS",
+      "shard": 0,
+      "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+      "proof_source_sha256": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+      "verifier_sha256": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+      "certificates_sha256": "2a0d335648adf1731f29092a934eb9dc6789e0ce34ea9dbe73836f2b346024b4",
+      "cases": 2241,
+      "leaf_counts": {
+        "COMMON_POINT_XOR": 236,
+        "MINOR_CONSTANT_ONE": 1731,
+        "ACTIVE_LINE_ZERO": 22,
+        "LINEAR_TARGET": 252
+      },
+      "seconds": 60.9849382948596
+    },
+    {
+      "status": "SEM12_POINT6_STATIC_SHARD_PASS",
+      "shard": 1,
+      "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+      "proof_source_sha256": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+      "verifier_sha256": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+      "certificates_sha256": "8764d8bdc6aafbb9947a0d0172791ab9961e1bc7a92efa72fe83e457cfa27e40",
+      "cases": 2241,
+      "leaf_counts": {
+        "MINOR_CONSTANT_ONE": 1750,
+        "COMMON_POINT_XOR": 216,
+        "ACTIVE_LINE_ZERO": 19,
+        "LINEAR_TARGET": 256
+      },
+      "seconds": 56.11503022094257
+    },
+    {
+      "status": "SEM12_POINT6_STATIC_SHARD_PASS",
+      "shard": 2,
+      "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+      "proof_source_sha256": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+      "verifier_sha256": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+      "certificates_sha256": "94698dea1c3960ff06971e3a3dfb55ff159389e0727b948934b429c4a553d4ac",
+      "cases": 2241,
+      "leaf_counts": {
+        "MINOR_CONSTANT_ONE": 1746,
+        "COMMON_POINT_XOR": 225,
+        "ACTIVE_LINE_ZERO": 13,
+        "LINEAR_TARGET": 257
+      },
+      "seconds": 55.92919856496155
+    },
+    {
+      "status": "SEM12_POINT6_STATIC_SHARD_PASS",
+      "shard": 3,
+      "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+      "proof_source_sha256": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+      "verifier_sha256": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+      "certificates_sha256": "c0ec469420d1646c07374c8507a8f81e2e34b1c50045edbf5e94fd6b59598adf",
+      "cases": 2241,
+      "leaf_counts": {
+        "ACTIVE_LINE_ZERO": 22,
+        "MINOR_CONSTANT_ONE": 1747,
+        "COMMON_POINT_XOR": 219,
+        "LINEAR_TARGET": 253
+      },
+      "seconds": 55.15837924508378
+    }
+  ],
+  "aggregate": {
+    "status": "SEM12_POINT6_COMPLETE_STATIC_OBSTRUCTION_PASS",
+    "data_sha256": "4a48a319b381d657cd8c77ddf3ab4157c3feb7c5b838c8998731a9b805932f71",
+    "proof_source_sha256": "5dee5b74e214d19b9373fd0bfc6328f33ea51ec550fd07e1b697109f3f6cd983",
+    "verifier_sha256": "e0934e3793e1361ec19021fad6653836b54054a3d9ec2e5d209c8137f6e626cc",
+    "geometry": {
+      "actual_tensor_cells": 512,
+      "actual_symmetries": 12,
+      "complete_raw_cases": 29160,
+      "certificate_representatives": 8964,
+      "common_point_support_patterns": 57,
+      "zero_line_factor_truth_cases": 1024,
+      "local_positive_actual_cells": 256
+    },
+    "certificate_leaf_counts": {
+      "ACTIVE_LINE_ZERO": 76,
+      "COMMON_POINT_XOR": 896,
+      "LINEAR_TARGET": 1018,
+      "MINOR_CONSTANT_ONE": 6974
+    },
+    "raw_transported_leaf_counts": {
+      "ACTIVE_LINE_ZERO": 396,
+      "COMMON_POINT_XOR": 1836,
+      "LINEAR_TARGET": 4158,
+      "MINOR_CONSTANT_ONE": 22770
+    },
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_certified_interval": [
+      18,
+      19
+    ],
+    "seconds": 1.2187056511174887
+  },
+  "frozen_receipts_preserved": true,
+  "full_ordinary_necessity_argument_read_and_reviewed": true,
+  "common_point_all_six_lemma_reviewed": true,
+  "zero_line_nonzero_opposite_factor_lemma_reviewed": true,
+  "exact_affine_preimage_converse_reviewed": true,
+  "all_zero_rank_one_slots_retained": true,
+  "raw_case_count": 29160,
+  "actual_symmetry_representatives": 8964,
+  "conditional_on_analytic_noFLAG5_for_first_profile_cover": true,
+  "binary_boolean_square_reduction": true,
+  "extension_field_claim": false,
+  "solver_calls": 0,
+  "Lean_composition_pending": true,
+  "production_admitted": false,
+  "certified_global_interval": [
+    18,
+    19
+  ],
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "7d1a008218fc3409d7875eb6550ef28d0d9cd0e161cdeeab332589957a41b203"
+}

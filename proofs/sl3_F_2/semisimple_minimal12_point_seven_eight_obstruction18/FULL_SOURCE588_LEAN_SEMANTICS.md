@@ -1,0 +1,13 @@
+# Same original full factors give588-variable packed source equations
+
+Three further sources now connect the seven-coordinate ordinary slot-minor core to the same original full decomposition. They preserve all eight physical coordinates of each opposite factor and all256 coefficients of the selected four-input restriction. Their588 unknown entries are products of the original twelve first/third coefficient vectors in the displayed seven-element full-domain spanning families.
+
+`CoefficientRows` proves that the slot-coordinate equivalence agrees with `49*t+7*i+j`, expands the original full factors, and derives every displayed linear source row from their exact tensor expression. `ActualRestriction` obtains that expression directly from `D.eval=tau`, an equivalence between the same original selected12 indices and a finite selected set, and full outside middle-factor vanishing on the four displayed physical inputs. Full-domain memberships produce genuine original factor-coordinate vectors. Arbitrary affine matrix solutions are never promoted to ordinary factors.
+
+`EncodedRows` proves that Boolean packed generation has exactly these coefficient meanings and returns all256 source rows and target bits with the correct indexing. Future literal finite exports must still prove their exact target/basis/profile matches. The theorem retains the displayed domain memberships and outside vanishing; it does not yet extract those domains from the point7/8 normal forms.
+
+All eleven public gates passed in 9.101105 seconds from 2026-10-16T14:36:26.899376+00:00 to 2026-10-16T14:36:36.000476+00:00 on CPU48 with a6 GB cap. Ten gates have exactlySTD3, and the finite `getD` helper uses only `propext`. No new native premise is introduced. The previously accepted588-slot product core was authenticated and reused. All generated source bytes match the pinned exact analogue of the preserved300-coordinate source core; the old sources were not changed.
+
+Receipt [full_factor_source_verification.json](../../../lean/sl3_F_2/semisimple_minimal12_point_seven_eight_obstruction18/full_factor_source_verification.json), SHA256 `2cec2e94d4b0139076c0792ad5a7b49afdc62981e9b2bed00a5287237db53f1c`. Reproducer [verify_sem12_seven_eight_full_source_lean.py](../../../code/sl3_F_2/verify_sem12_seven_eight_full_source_lean.py), exporter [generate_sem12_seven_eight_full_source_lean.py](../../../code/sl3_F_2/generate_sem12_seven_eight_full_source_lean.py).
+
+Actual normalized profile/domain extraction, complete count/frame/near/line coverage, and literal linear/minor obstructions remain separate. This result alone excludes no point7/8 case and makes no whole SEM12, extension-field, production or global-rank claim.

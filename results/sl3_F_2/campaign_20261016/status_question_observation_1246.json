@@ -1,0 +1,116 @@
+{
+  "observed_utc": "2026-10-16T12:46:02.618021+00:00",
+  "certified_interval": [
+    18,
+    19
+  ],
+  "exact_rank_resolved": false,
+  "searches": [
+    {
+      "rank": 18,
+      "seed": 19,
+      "status": "RUNNING",
+      "observed_utc": "2026-10-16T12:45:51.978803+00:00",
+      "started_utc": "2026-10-16T08:51:06.347325+00:00",
+      "elapsed_s": 14085.6,
+      "epoch": 20,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "controller_pid": 3206697,
+      "solver_pid": 3206779,
+      "checker_pid": 3206778,
+      "new_rank_claim": null
+    },
+    {
+      "rank": 18,
+      "seed": 20,
+      "status": "RUNNING",
+      "observed_utc": "2026-10-16T12:45:50.212987+00:00",
+      "started_utc": "2026-10-16T08:51:20.692973+00:00",
+      "elapsed_s": 14069.5,
+      "epoch": 20,
+      "variables": 1235953,
+      "clauses": 3401743,
+      "cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+      "controller_pid": 3207187,
+      "solver_pid": 3207278,
+      "checker_pid": 3207277,
+      "new_rank_claim": null
+    }
+  ],
+  "original_processes": [
+    {
+      "pid": 3206697,
+      "state": "S",
+      "start_ticks": 193267698,
+      "original_identity_matches": true
+    },
+    {
+      "pid": 3206779,
+      "state": "R",
+      "start_ticks": 193267938,
+      "original_identity_matches": true
+    },
+    {
+      "pid": 3206778,
+      "state": "S",
+      "start_ticks": 193267938,
+      "original_identity_matches": true
+    },
+    {
+      "pid": 3207187,
+      "state": "S",
+      "start_ticks": 193269155,
+      "original_identity_matches": true
+    },
+    {
+      "pid": 3207278,
+      "state": "R",
+      "start_ticks": 193269372,
+      "original_identity_matches": true
+    },
+    {
+      "pid": 3207277,
+      "state": "S",
+      "start_ticks": 193269372,
+      "original_identity_matches": true
+    },
+    {
+      "pid": 3211092,
+      "state": "S",
+      "start_ticks": 193278489,
+      "original_identity_matches": true
+    },
+    {
+      "pid": 3058159,
+      "state": "S",
+      "start_ticks": 192950819,
+      "original_identity_matches": true
+    },
+    {
+      "pid": 3019015,
+      "state": "S",
+      "start_ticks": 192857810,
+      "original_identity_matches": true
+    },
+    {
+      "pid": 2606401,
+      "state": "S",
+      "start_ticks": 192008523,
+      "original_identity_matches": true
+    }
+  ],
+  "formal_agent_report": {
+    "multiple_minor_compiled": 3282,
+    "multiple_minor_total": 3426,
+    "forced_zero_literal_compiled": 22,
+    "forced_zero_literal_total": 76,
+    "counts_are_agent_reported": true,
+    "complete_1018_actual_primary_and_independent_pass": true,
+    "complete_924_actual_primary_and_independent_pass": true
+  },
+  "no_proof_bytes_read_or_written": true,
+  "no_releases_or_restarts": true,
+  "global_rank_claim": null
+}

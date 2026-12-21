@@ -1,0 +1,7425 @@
+{
+  "scope": "Actualordinaryr<=18SEMlive12andownpoint5impossible;allfullfactorsfree",
+  "dependencies": {
+    "proofs/sl3_F_2/sem12_three_FLAG4_obstruction18/verify.py": "11d69cf009b0e3a8d007707d9ac12673e6c865bf25cfc4a481ec0cc9b02215c9",
+    "proofs/sl3_F_2/cross_mode_rank4_18/verify.py": "bef0c71578fcf30001665344697414c96fec49b80be1f3a2f84a91975d4deb91",
+    "proofs/sl3_F_2/minimal_restriction_live18/data.json": "d75ef3d7ddc71e3e4bb907d574323cb3b58ce861449105fe154fba7b61ed9482",
+    "proofs/sl3_F_2/pencil_capacity18/data.json": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788",
+    "lean/Sl3RankComp/PencilData.lean": "8f0baa4806129f4bb05af49f8371a80b61e5eee9b94a7c45e96b6b2db2579b8f",
+    "code/search/packets/pencil_ranks.json": "9afa46a0c01de0c5d85ca2617b6fad7686df44e087582d801a2eee4b6c271ccf"
+  },
+  "source_sha256": "c0c96dac2d19de1b9e6936af4163d7b69be337c589411541479076fbb483fdc7",
+  "all28_actual_SEM_records": [
+    {
+      "SEM_input": 63,
+      "radical_basis": [
+        25,
+        38,
+        69,
+        142
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            25,
+            69,
+            92
+          ],
+          "lower": 8,
+          "witness": 3113
+        },
+        {
+          "points": [
+            25,
+            99,
+            122
+          ],
+          "lower": 10,
+          "witness": 20856
+        },
+        {
+          "points": [
+            25,
+            142,
+            151
+          ],
+          "lower": 10,
+          "witness": 20848
+        },
+        {
+          "points": [
+            25,
+            168,
+            177
+          ],
+          "lower": 8,
+          "witness": 3064
+        },
+        {
+          "points": [
+            25,
+            203,
+            210
+          ],
+          "lower": 8,
+          "witness": 3129
+        },
+        {
+          "points": [
+            25,
+            237,
+            244
+          ],
+          "lower": 10,
+          "witness": 20880
+        },
+        {
+          "points": [
+            38,
+            69,
+            99
+          ],
+          "lower": 8,
+          "witness": 3112
+        },
+        {
+          "points": [
+            38,
+            92,
+            122
+          ],
+          "lower": 10,
+          "witness": 20896
+        },
+        {
+          "points": [
+            38,
+            142,
+            168
+          ],
+          "lower": 8,
+          "witness": 3065
+        },
+        {
+          "points": [
+            38,
+            151,
+            177
+          ],
+          "lower": 10,
+          "witness": 20832
+        },
+        {
+          "points": [
+            38,
+            203,
+            237
+          ],
+          "lower": 10,
+          "witness": 20840
+        },
+        {
+          "points": [
+            38,
+            210,
+            244
+          ],
+          "lower": 8,
+          "witness": 3128
+        },
+        {
+          "points": [
+            69,
+            142,
+            203
+          ],
+          "lower": 8,
+          "witness": 5128
+        },
+        {
+          "points": [
+            69,
+            151,
+            210
+          ],
+          "lower": 8,
+          "witness": 4792
+        },
+        {
+          "points": [
+            69,
+            168,
+            237
+          ],
+          "lower": 8,
+          "witness": 4744
+        },
+        {
+          "points": [
+            69,
+            177,
+            244
+          ],
+          "lower": 8,
+          "witness": 5224
+        },
+        {
+          "points": [
+            92,
+            142,
+            210
+          ],
+          "lower": 8,
+          "witness": 5144
+        },
+        {
+          "points": [
+            92,
+            151,
+            203
+          ],
+          "lower": 8,
+          "witness": 21726
+        },
+        {
+          "points": [
+            92,
+            168,
+            244
+          ],
+          "lower": 8,
+          "witness": 5176
+        },
+        {
+          "points": [
+            92,
+            177,
+            237
+          ],
+          "lower": 8,
+          "witness": 21737
+        },
+        {
+          "points": [
+            99,
+            142,
+            237
+          ],
+          "lower": 8,
+          "witness": 21722
+        },
+        {
+          "points": [
+            99,
+            151,
+            244
+          ],
+          "lower": 8,
+          "witness": 21741
+        },
+        {
+          "points": [
+            99,
+            168,
+            203
+          ],
+          "lower": 8,
+          "witness": 5080
+        },
+        {
+          "points": [
+            99,
+            177,
+            210
+          ],
+          "lower": 8,
+          "witness": 5208
+        },
+        {
+          "points": [
+            122,
+            142,
+            244
+          ],
+          "lower": 8,
+          "witness": 21788
+        },
+        {
+          "points": [
+            122,
+            151,
+            237
+          ],
+          "lower": 10,
+          "witness": 21386
+        },
+        {
+          "points": [
+            122,
+            168,
+            210
+          ],
+          "lower": 8,
+          "witness": 4745
+        },
+        {
+          "points": [
+            122,
+            177,
+            203
+          ],
+          "lower": 8,
+          "witness": 21772
+        }
+      ]
+    },
+    {
+      "SEM_input": 64,
+      "radical_basis": [
+        1,
+        4,
+        64,
+        128
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            1,
+            4,
+            5
+          ],
+          "lower": 8,
+          "witness": 4739
+        },
+        {
+          "points": [
+            1,
+            68,
+            69
+          ],
+          "lower": 8,
+          "witness": 4738
+        },
+        {
+          "points": [
+            1,
+            128,
+            129
+          ],
+          "lower": 8,
+          "witness": 5058
+        },
+        {
+          "points": [
+            1,
+            132,
+            133
+          ],
+          "lower": 8,
+          "witness": 3058
+        },
+        {
+          "points": [
+            1,
+            192,
+            193
+          ],
+          "lower": 8,
+          "witness": 5186
+        },
+        {
+          "points": [
+            1,
+            196,
+            197
+          ],
+          "lower": 8,
+          "witness": 3059
+        },
+        {
+          "points": [
+            4,
+            65,
+            69
+          ],
+          "lower": 8,
+          "witness": 4802
+        },
+        {
+          "points": [
+            4,
+            128,
+            132
+          ],
+          "lower": 8,
+          "witness": 5154
+        },
+        {
+          "points": [
+            4,
+            129,
+            133
+          ],
+          "lower": 8,
+          "witness": 3123
+        },
+        {
+          "points": [
+            4,
+            192,
+            196
+          ],
+          "lower": 8,
+          "witness": 5110
+        },
+        {
+          "points": [
+            4,
+            193,
+            197
+          ],
+          "lower": 8,
+          "witness": 3122
+        },
+        {
+          "points": [
+            5,
+            65,
+            68
+          ],
+          "lower": 10,
+          "witness": 21194
+        },
+        {
+          "points": [
+            5,
+            128,
+            133
+          ],
+          "lower": 10,
+          "witness": 21103
+        },
+        {
+          "points": [
+            5,
+            129,
+            132
+          ],
+          "lower": 8,
+          "witness": 21530
+        },
+        {
+          "points": [
+            5,
+            192,
+            197
+          ],
+          "lower": 10,
+          "witness": 21147
+        },
+        {
+          "points": [
+            5,
+            193,
+            196
+          ],
+          "lower": 8,
+          "witness": 21570
+        },
+        {
+          "points": [
+            65,
+            128,
+            193
+          ],
+          "lower": 8,
+          "witness": 21591
+        },
+        {
+          "points": [
+            65,
+            129,
+            192
+          ],
+          "lower": 8,
+          "witness": 21578
+        },
+        {
+          "points": [
+            65,
+            132,
+            197
+          ],
+          "lower": 10,
+          "witness": 21083
+        },
+        {
+          "points": [
+            65,
+            133,
+            196
+          ],
+          "lower": 10,
+          "witness": 21099
+        },
+        {
+          "points": [
+            68,
+            128,
+            196
+          ],
+          "lower": 8,
+          "witness": 21535
+        },
+        {
+          "points": [
+            68,
+            129,
+            197
+          ],
+          "lower": 10,
+          "witness": 21087
+        },
+        {
+          "points": [
+            68,
+            132,
+            192
+          ],
+          "lower": 8,
+          "witness": 21587
+        },
+        {
+          "points": [
+            68,
+            133,
+            193
+          ],
+          "lower": 10,
+          "witness": 21115
+        },
+        {
+          "points": [
+            69,
+            128,
+            197
+          ],
+          "lower": 8,
+          "witness": 3239
+        },
+        {
+          "points": [
+            69,
+            129,
+            196
+          ],
+          "lower": 8,
+          "witness": 5226
+        },
+        {
+          "points": [
+            69,
+            132,
+            193
+          ],
+          "lower": 8,
+          "witness": 5130
+        },
+        {
+          "points": [
+            69,
+            133,
+            192
+          ],
+          "lower": 8,
+          "witness": 3238
+        }
+      ]
+    },
+    {
+      "SEM_input": 66,
+      "radical_basis": [
+        1,
+        12,
+        66,
+        130
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            1,
+            12,
+            13
+          ],
+          "lower": 8,
+          "witness": 4737
+        },
+        {
+          "points": [
+            1,
+            78,
+            79
+          ],
+          "lower": 8,
+          "witness": 4736
+        },
+        {
+          "points": [
+            1,
+            130,
+            131
+          ],
+          "lower": 8,
+          "witness": 5056
+        },
+        {
+          "points": [
+            1,
+            142,
+            143
+          ],
+          "lower": 8,
+          "witness": 3056
+        },
+        {
+          "points": [
+            1,
+            192,
+            193
+          ],
+          "lower": 8,
+          "witness": 5186
+        },
+        {
+          "points": [
+            1,
+            204,
+            205
+          ],
+          "lower": 8,
+          "witness": 3057
+        },
+        {
+          "points": [
+            12,
+            67,
+            79
+          ],
+          "lower": 8,
+          "witness": 4758
+        },
+        {
+          "points": [
+            12,
+            130,
+            142
+          ],
+          "lower": 8,
+          "witness": 5330
+        },
+        {
+          "points": [
+            12,
+            131,
+            143
+          ],
+          "lower": 8,
+          "witness": 3077
+        },
+        {
+          "points": [
+            12,
+            192,
+            204
+          ],
+          "lower": 8,
+          "witness": 5093
+        },
+        {
+          "points": [
+            12,
+            193,
+            205
+          ],
+          "lower": 8,
+          "witness": 3078
+        },
+        {
+          "points": [
+            13,
+            67,
+            78
+          ],
+          "lower": 10,
+          "witness": 21192
+        },
+        {
+          "points": [
+            13,
+            130,
+            143
+          ],
+          "lower": 10,
+          "witness": 21058
+        },
+        {
+          "points": [
+            13,
+            131,
+            142
+          ],
+          "lower": 8,
+          "witness": 21528
+        },
+        {
+          "points": [
+            13,
+            192,
+            205
+          ],
+          "lower": 10,
+          "witness": 20970
+        },
+        {
+          "points": [
+            13,
+            193,
+            204
+          ],
+          "lower": 8,
+          "witness": 21571
+        },
+        {
+          "points": [
+            67,
+            130,
+            193
+          ],
+          "lower": 8,
+          "witness": 21589
+        },
+        {
+          "points": [
+            67,
+            131,
+            192
+          ],
+          "lower": 8,
+          "witness": 21577
+        },
+        {
+          "points": [
+            67,
+            142,
+            205
+          ],
+          "lower": 10,
+          "witness": 21010
+        },
+        {
+          "points": [
+            67,
+            143,
+            204
+          ],
+          "lower": 10,
+          "witness": 20958
+        },
+        {
+          "points": [
+            78,
+            130,
+            204
+          ],
+          "lower": 8,
+          "witness": 21532
+        },
+        {
+          "points": [
+            78,
+            131,
+            205
+          ],
+          "lower": 10,
+          "witness": 20967
+        },
+        {
+          "points": [
+            78,
+            142,
+            192
+          ],
+          "lower": 8,
+          "witness": 21586
+        },
+        {
+          "points": [
+            78,
+            143,
+            193
+          ],
+          "lower": 10,
+          "witness": 20950
+        },
+        {
+          "points": [
+            79,
+            130,
+            205
+          ],
+          "lower": 8,
+          "witness": 3224
+        },
+        {
+          "points": [
+            79,
+            131,
+            204
+          ],
+          "lower": 8,
+          "witness": 5318
+        },
+        {
+          "points": [
+            79,
+            142,
+            193
+          ],
+          "lower": 8,
+          "witness": 5132
+        },
+        {
+          "points": [
+            79,
+            143,
+            192
+          ],
+          "lower": 8,
+          "witness": 3226
+        }
+      ]
+    },
+    {
+      "SEM_input": 72,
+      "radical_basis": [
+        3,
+        4,
+        72,
+        128
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            3,
+            4,
+            7
+          ],
+          "lower": 8,
+          "witness": 4709
+        },
+        {
+          "points": [
+            3,
+            76,
+            79
+          ],
+          "lower": 8,
+          "witness": 4711
+        },
+        {
+          "points": [
+            3,
+            128,
+            131
+          ],
+          "lower": 8,
+          "witness": 5045
+        },
+        {
+          "points": [
+            3,
+            132,
+            135
+          ],
+          "lower": 8,
+          "witness": 3031
+        },
+        {
+          "points": [
+            3,
+            200,
+            203
+          ],
+          "lower": 8,
+          "witness": 5282
+        },
+        {
+          "points": [
+            3,
+            204,
+            207
+          ],
+          "lower": 8,
+          "witness": 3029
+        },
+        {
+          "points": [
+            4,
+            75,
+            79
+          ],
+          "lower": 8,
+          "witness": 4800
+        },
+        {
+          "points": [
+            4,
+            128,
+            132
+          ],
+          "lower": 8,
+          "witness": 5154
+        },
+        {
+          "points": [
+            4,
+            131,
+            135
+          ],
+          "lower": 8,
+          "witness": 3121
+        },
+        {
+          "points": [
+            4,
+            200,
+            204
+          ],
+          "lower": 8,
+          "witness": 5108
+        },
+        {
+          "points": [
+            4,
+            203,
+            207
+          ],
+          "lower": 8,
+          "witness": 3120
+        },
+        {
+          "points": [
+            7,
+            75,
+            76
+          ],
+          "lower": 10,
+          "witness": 21195
+        },
+        {
+          "points": [
+            7,
+            128,
+            135
+          ],
+          "lower": 10,
+          "witness": 21002
+        },
+        {
+          "points": [
+            7,
+            131,
+            132
+          ],
+          "lower": 8,
+          "witness": 21531
+        },
+        {
+          "points": [
+            7,
+            200,
+            207
+          ],
+          "lower": 10,
+          "witness": 21059
+        },
+        {
+          "points": [
+            7,
+            203,
+            204
+          ],
+          "lower": 8,
+          "witness": 21568
+        },
+        {
+          "points": [
+            75,
+            128,
+            203
+          ],
+          "lower": 8,
+          "witness": 21590
+        },
+        {
+          "points": [
+            75,
+            131,
+            200
+          ],
+          "lower": 8,
+          "witness": 21576
+        },
+        {
+          "points": [
+            75,
+            132,
+            207
+          ],
+          "lower": 10,
+          "witness": 20987
+        },
+        {
+          "points": [
+            75,
+            135,
+            204
+          ],
+          "lower": 10,
+          "witness": 20999
+        },
+        {
+          "points": [
+            76,
+            128,
+            204
+          ],
+          "lower": 8,
+          "witness": 21533
+        },
+        {
+          "points": [
+            76,
+            131,
+            207
+          ],
+          "lower": 10,
+          "witness": 20991
+        },
+        {
+          "points": [
+            76,
+            132,
+            200
+          ],
+          "lower": 8,
+          "witness": 21585
+        },
+        {
+          "points": [
+            76,
+            135,
+            203
+          ],
+          "lower": 10,
+          "witness": 21014
+        },
+        {
+          "points": [
+            79,
+            128,
+            207
+          ],
+          "lower": 8,
+          "witness": 3227
+        },
+        {
+          "points": [
+            79,
+            131,
+            204
+          ],
+          "lower": 8,
+          "witness": 5318
+        },
+        {
+          "points": [
+            79,
+            132,
+            203
+          ],
+          "lower": 8,
+          "witness": 5133
+        },
+        {
+          "points": [
+            79,
+            135,
+            200
+          ],
+          "lower": 8,
+          "witness": 3225
+        }
+      ]
+    },
+    {
+      "SEM_input": 74,
+      "radical_basis": [
+        3,
+        12,
+        69,
+        129
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            3,
+            12,
+            15
+          ],
+          "lower": 8,
+          "witness": 4710
+        },
+        {
+          "points": [
+            3,
+            69,
+            70
+          ],
+          "lower": 8,
+          "witness": 4708
+        },
+        {
+          "points": [
+            3,
+            129,
+            130
+          ],
+          "lower": 8,
+          "witness": 5044
+        },
+        {
+          "points": [
+            3,
+            141,
+            142
+          ],
+          "lower": 8,
+          "witness": 3028
+        },
+        {
+          "points": [
+            3,
+            196,
+            199
+          ],
+          "lower": 8,
+          "witness": 3030
+        },
+        {
+          "points": [
+            3,
+            200,
+            203
+          ],
+          "lower": 8,
+          "witness": 5282
+        },
+        {
+          "points": [
+            12,
+            69,
+            73
+          ],
+          "lower": 8,
+          "witness": 4756
+        },
+        {
+          "points": [
+            12,
+            129,
+            141
+          ],
+          "lower": 8,
+          "witness": 3079
+        },
+        {
+          "points": [
+            12,
+            130,
+            142
+          ],
+          "lower": 8,
+          "witness": 5330
+        },
+        {
+          "points": [
+            12,
+            196,
+            200
+          ],
+          "lower": 8,
+          "witness": 5092
+        },
+        {
+          "points": [
+            12,
+            199,
+            203
+          ],
+          "lower": 8,
+          "witness": 3076
+        },
+        {
+          "points": [
+            15,
+            70,
+            73
+          ],
+          "lower": 10,
+          "witness": 21193
+        },
+        {
+          "points": [
+            15,
+            129,
+            142
+          ],
+          "lower": 8,
+          "witness": 21529
+        },
+        {
+          "points": [
+            15,
+            130,
+            141
+          ],
+          "lower": 10,
+          "witness": 20983
+        },
+        {
+          "points": [
+            15,
+            196,
+            203
+          ],
+          "lower": 8,
+          "witness": 21569
+        },
+        {
+          "points": [
+            15,
+            199,
+            200
+          ],
+          "lower": 10,
+          "witness": 20955
+        },
+        {
+          "points": [
+            69,
+            129,
+            196
+          ],
+          "lower": 8,
+          "witness": 5226
+        },
+        {
+          "points": [
+            69,
+            130,
+            199
+          ],
+          "lower": 8,
+          "witness": 3210
+        },
+        {
+          "points": [
+            69,
+            141,
+            200
+          ],
+          "lower": 8,
+          "witness": 3211
+        },
+        {
+          "points": [
+            69,
+            142,
+            203
+          ],
+          "lower": 8,
+          "witness": 5128
+        },
+        {
+          "points": [
+            70,
+            129,
+            199
+          ],
+          "lower": 10,
+          "witness": 20951
+        },
+        {
+          "points": [
+            70,
+            130,
+            196
+          ],
+          "lower": 8,
+          "witness": 21534
+        },
+        {
+          "points": [
+            70,
+            141,
+            203
+          ],
+          "lower": 10,
+          "witness": 20965
+        },
+        {
+          "points": [
+            70,
+            142,
+            200
+          ],
+          "lower": 8,
+          "witness": 21584
+        },
+        {
+          "points": [
+            73,
+            129,
+            200
+          ],
+          "lower": 8,
+          "witness": 21579
+        },
+        {
+          "points": [
+            73,
+            130,
+            203
+          ],
+          "lower": 8,
+          "witness": 21588
+        },
+        {
+          "points": [
+            73,
+            141,
+            196
+          ],
+          "lower": 10,
+          "witness": 20973
+        },
+        {
+          "points": [
+            73,
+            142,
+            199
+          ],
+          "lower": 10,
+          "witness": 20997
+        }
+      ]
+    },
+    {
+      "SEM_input": 80,
+      "radical_basis": [
+        4,
+        33,
+        80,
+        144
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            4,
+            33,
+            37
+          ],
+          "lower": 8,
+          "witness": 4717
+        },
+        {
+          "points": [
+            4,
+            113,
+            117
+          ],
+          "lower": 8,
+          "witness": 4775
+        },
+        {
+          "points": [
+            4,
+            144,
+            148
+          ],
+          "lower": 8,
+          "witness": 5152
+        },
+        {
+          "points": [
+            4,
+            177,
+            181
+          ],
+          "lower": 8,
+          "witness": 3094
+        },
+        {
+          "points": [
+            4,
+            192,
+            196
+          ],
+          "lower": 8,
+          "witness": 5110
+        },
+        {
+          "points": [
+            4,
+            225,
+            229
+          ],
+          "lower": 8,
+          "witness": 3095
+        },
+        {
+          "points": [
+            33,
+            84,
+            117
+          ],
+          "lower": 8,
+          "witness": 4718
+        },
+        {
+          "points": [
+            33,
+            144,
+            177
+          ],
+          "lower": 8,
+          "witness": 5332
+        },
+        {
+          "points": [
+            33,
+            148,
+            181
+          ],
+          "lower": 8,
+          "witness": 3037
+        },
+        {
+          "points": [
+            33,
+            192,
+            225
+          ],
+          "lower": 8,
+          "witness": 5053
+        },
+        {
+          "points": [
+            33,
+            196,
+            229
+          ],
+          "lower": 8,
+          "witness": 3038
+        },
+        {
+          "points": [
+            37,
+            84,
+            113
+          ],
+          "lower": 10,
+          "witness": 21275
+        },
+        {
+          "points": [
+            37,
+            144,
+            181
+          ],
+          "lower": 10,
+          "witness": 21041
+        },
+        {
+          "points": [
+            37,
+            148,
+            177
+          ],
+          "lower": 8,
+          "witness": 21624
+        },
+        {
+          "points": [
+            37,
+            192,
+            229
+          ],
+          "lower": 10,
+          "witness": 20874
+        },
+        {
+          "points": [
+            37,
+            196,
+            225
+          ],
+          "lower": 8,
+          "witness": 21611
+        },
+        {
+          "points": [
+            84,
+            144,
+            196
+          ],
+          "lower": 8,
+          "witness": 21685
+        },
+        {
+          "points": [
+            84,
+            148,
+            192
+          ],
+          "lower": 8,
+          "witness": 21661
+        },
+        {
+          "points": [
+            84,
+            177,
+            229
+          ],
+          "lower": 10,
+          "witness": 20914
+        },
+        {
+          "points": [
+            84,
+            181,
+            225
+          ],
+          "lower": 10,
+          "witness": 20862
+        },
+        {
+          "points": [
+            113,
+            144,
+            225
+          ],
+          "lower": 8,
+          "witness": 21628
+        },
+        {
+          "points": [
+            113,
+            148,
+            229
+          ],
+          "lower": 10,
+          "witness": 20871
+        },
+        {
+          "points": [
+            113,
+            177,
+            192
+          ],
+          "lower": 8,
+          "witness": 21615
+        },
+        {
+          "points": [
+            113,
+            181,
+            196
+          ],
+          "lower": 10,
+          "witness": 20854
+        },
+        {
+          "points": [
+            117,
+            144,
+            229
+          ],
+          "lower": 8,
+          "witness": 3228
+        },
+        {
+          "points": [
+            117,
+            148,
+            225
+          ],
+          "lower": 8,
+          "witness": 5300
+        },
+        {
+          "points": [
+            117,
+            177,
+            196
+          ],
+          "lower": 8,
+          "witness": 5228
+        },
+        {
+          "points": [
+            117,
+            181,
+            192
+          ],
+          "lower": 8,
+          "witness": 3230
+        }
+      ]
+    },
+    {
+      "SEM_input": 92,
+      "radical_basis": [
+        4,
+        59,
+        88,
+        144
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            4,
+            59,
+            63
+          ],
+          "lower": 8,
+          "witness": 3092
+        },
+        {
+          "points": [
+            4,
+            99,
+            103
+          ],
+          "lower": 8,
+          "witness": 3093
+        },
+        {
+          "points": [
+            4,
+            144,
+            148
+          ],
+          "lower": 8,
+          "witness": 5152
+        },
+        {
+          "points": [
+            4,
+            171,
+            175
+          ],
+          "lower": 8,
+          "witness": 4750
+        },
+        {
+          "points": [
+            4,
+            200,
+            204
+          ],
+          "lower": 8,
+          "witness": 5108
+        },
+        {
+          "points": [
+            4,
+            243,
+            247
+          ],
+          "lower": 8,
+          "witness": 4773
+        },
+        {
+          "points": [
+            59,
+            88,
+            99
+          ],
+          "lower": 10,
+          "witness": 20860
+        },
+        {
+          "points": [
+            59,
+            144,
+            171
+          ],
+          "lower": 8,
+          "witness": 3070
+        },
+        {
+          "points": [
+            59,
+            148,
+            175
+          ],
+          "lower": 10,
+          "witness": 20977
+        },
+        {
+          "points": [
+            59,
+            200,
+            243
+          ],
+          "lower": 8,
+          "witness": 3198
+        },
+        {
+          "points": [
+            59,
+            204,
+            247
+          ],
+          "lower": 10,
+          "witness": 20849
+        },
+        {
+          "points": [
+            63,
+            88,
+            103
+          ],
+          "lower": 10,
+          "witness": 20912
+        },
+        {
+          "points": [
+            63,
+            144,
+            175
+          ],
+          "lower": 8,
+          "witness": 21641
+        },
+        {
+          "points": [
+            63,
+            148,
+            171
+          ],
+          "lower": 8,
+          "witness": 5272
+        },
+        {
+          "points": [
+            63,
+            200,
+            247
+          ],
+          "lower": 8,
+          "witness": 21609
+        },
+        {
+          "points": [
+            63,
+            204,
+            243
+          ],
+          "lower": 8,
+          "witness": 5260
+        },
+        {
+          "points": [
+            88,
+            144,
+            200
+          ],
+          "lower": 8,
+          "witness": 21758
+        },
+        {
+          "points": [
+            88,
+            148,
+            204
+          ],
+          "lower": 8,
+          "witness": 21784
+        },
+        {
+          "points": [
+            88,
+            171,
+            243
+          ],
+          "lower": 8,
+          "witness": 4749
+        },
+        {
+          "points": [
+            88,
+            175,
+            247
+          ],
+          "lower": 10,
+          "witness": 21273
+        },
+        {
+          "points": [
+            99,
+            144,
+            243
+          ],
+          "lower": 8,
+          "witness": 5212
+        },
+        {
+          "points": [
+            99,
+            148,
+            247
+          ],
+          "lower": 8,
+          "witness": 21644
+        },
+        {
+          "points": [
+            99,
+            171,
+            200
+          ],
+          "lower": 8,
+          "witness": 5085
+        },
+        {
+          "points": [
+            99,
+            175,
+            204
+          ],
+          "lower": 8,
+          "witness": 21613
+        },
+        {
+          "points": [
+            103,
+            144,
+            247
+          ],
+          "lower": 10,
+          "witness": 20834
+        },
+        {
+          "points": [
+            103,
+            148,
+            243
+          ],
+          "lower": 8,
+          "witness": 3196
+        },
+        {
+          "points": [
+            103,
+            171,
+            204
+          ],
+          "lower": 8,
+          "witness": 3069
+        },
+        {
+          "points": [
+            103,
+            175,
+            200
+          ],
+          "lower": 10,
+          "witness": 20842
+        }
+      ]
+    },
+    {
+      "SEM_input": 96,
+      "radical_basis": [
+        1,
+        20,
+        96,
+        128
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            1,
+            20,
+            21
+          ],
+          "lower": 8,
+          "witness": 4722
+        },
+        {
+          "points": [
+            1,
+            116,
+            117
+          ],
+          "lower": 8,
+          "witness": 4723
+        },
+        {
+          "points": [
+            1,
+            128,
+            129
+          ],
+          "lower": 8,
+          "witness": 5058
+        },
+        {
+          "points": [
+            1,
+            148,
+            149
+          ],
+          "lower": 8,
+          "witness": 3043
+        },
+        {
+          "points": [
+            1,
+            224,
+            225
+          ],
+          "lower": 8,
+          "witness": 5184
+        },
+        {
+          "points": [
+            1,
+            244,
+            245
+          ],
+          "lower": 8,
+          "witness": 3042
+        },
+        {
+          "points": [
+            20,
+            97,
+            117
+          ],
+          "lower": 8,
+          "witness": 4767
+        },
+        {
+          "points": [
+            20,
+            128,
+            148
+          ],
+          "lower": 8,
+          "witness": 5101
+        },
+        {
+          "points": [
+            20,
+            129,
+            149
+          ],
+          "lower": 8,
+          "witness": 3087
+        },
+        {
+          "points": [
+            20,
+            224,
+            244
+          ],
+          "lower": 8,
+          "witness": 5284
+        },
+        {
+          "points": [
+            20,
+            225,
+            245
+          ],
+          "lower": 8,
+          "witness": 3085
+        },
+        {
+          "points": [
+            21,
+            97,
+            116
+          ],
+          "lower": 10,
+          "witness": 21211
+        },
+        {
+          "points": [
+            21,
+            128,
+            149
+          ],
+          "lower": 10,
+          "witness": 20927
+        },
+        {
+          "points": [
+            21,
+            129,
+            148
+          ],
+          "lower": 8,
+          "witness": 21547
+        },
+        {
+          "points": [
+            21,
+            224,
+            245
+          ],
+          "lower": 10,
+          "witness": 21043
+        },
+        {
+          "points": [
+            21,
+            225,
+            244
+          ],
+          "lower": 8,
+          "witness": 21652
+        },
+        {
+          "points": [
+            97,
+            128,
+            225
+          ],
+          "lower": 8,
+          "witness": 21629
+        },
+        {
+          "points": [
+            97,
+            129,
+            224
+          ],
+          "lower": 8,
+          "witness": 21681
+        },
+        {
+          "points": [
+            97,
+            148,
+            245
+          ],
+          "lower": 10,
+          "witness": 20907
+        },
+        {
+          "points": [
+            97,
+            149,
+            244
+          ],
+          "lower": 10,
+          "witness": 20918
+        },
+        {
+          "points": [
+            116,
+            128,
+            244
+          ],
+          "lower": 8,
+          "witness": 21551
+        },
+        {
+          "points": [
+            116,
+            129,
+            245
+          ],
+          "lower": 10,
+          "witness": 20911
+        },
+        {
+          "points": [
+            116,
+            148,
+            224
+          ],
+          "lower": 8,
+          "witness": 21660
+        },
+        {
+          "points": [
+            116,
+            149,
+            225
+          ],
+          "lower": 10,
+          "witness": 20935
+        },
+        {
+          "points": [
+            117,
+            128,
+            245
+          ],
+          "lower": 8,
+          "witness": 3231
+        },
+        {
+          "points": [
+            117,
+            129,
+            244
+          ],
+          "lower": 8,
+          "witness": 5229
+        },
+        {
+          "points": [
+            117,
+            148,
+            225
+          ],
+          "lower": 8,
+          "witness": 5300
+        },
+        {
+          "points": [
+            117,
+            149,
+            224
+          ],
+          "lower": 8,
+          "witness": 3229
+        }
+      ]
+    },
+    {
+      "SEM_input": 99,
+      "radical_basis": [
+        1,
+        62,
+        92,
+        130
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            1,
+            62,
+            63
+          ],
+          "lower": 8,
+          "witness": 3040
+        },
+        {
+          "points": [
+            1,
+            92,
+            93
+          ],
+          "lower": 8,
+          "witness": 3041
+        },
+        {
+          "points": [
+            1,
+            130,
+            131
+          ],
+          "lower": 8,
+          "witness": 5056
+        },
+        {
+          "points": [
+            1,
+            188,
+            189
+          ],
+          "lower": 8,
+          "witness": 4721
+        },
+        {
+          "points": [
+            1,
+            222,
+            223
+          ],
+          "lower": 8,
+          "witness": 4720
+        },
+        {
+          "points": [
+            1,
+            224,
+            225
+          ],
+          "lower": 8,
+          "witness": 5184
+        },
+        {
+          "points": [
+            62,
+            92,
+            98
+          ],
+          "lower": 10,
+          "witness": 20904
+        },
+        {
+          "points": [
+            62,
+            130,
+            188
+          ],
+          "lower": 8,
+          "witness": 3166
+        },
+        {
+          "points": [
+            62,
+            131,
+            189
+          ],
+          "lower": 10,
+          "witness": 20901
+        },
+        {
+          "points": [
+            62,
+            222,
+            224
+          ],
+          "lower": 8,
+          "witness": 3134
+        },
+        {
+          "points": [
+            62,
+            223,
+            225
+          ],
+          "lower": 10,
+          "witness": 20945
+        },
+        {
+          "points": [
+            63,
+            93,
+            98
+          ],
+          "lower": 10,
+          "witness": 20916
+        },
+        {
+          "points": [
+            63,
+            130,
+            189
+          ],
+          "lower": 8,
+          "witness": 21545
+        },
+        {
+          "points": [
+            63,
+            131,
+            188
+          ],
+          "lower": 8,
+          "witness": 5257
+        },
+        {
+          "points": [
+            63,
+            222,
+            225
+          ],
+          "lower": 8,
+          "witness": 5276
+        },
+        {
+          "points": [
+            63,
+            223,
+            224
+          ],
+          "lower": 8,
+          "witness": 21673
+        },
+        {
+          "points": [
+            92,
+            130,
+            222
+          ],
+          "lower": 8,
+          "witness": 5149
+        },
+        {
+          "points": [
+            92,
+            131,
+            223
+          ],
+          "lower": 8,
+          "witness": 21549
+        },
+        {
+          "points": [
+            92,
+            188,
+            224
+          ],
+          "lower": 8,
+          "witness": 5180
+        },
+        {
+          "points": [
+            92,
+            189,
+            225
+          ],
+          "lower": 8,
+          "witness": 21676
+        },
+        {
+          "points": [
+            93,
+            130,
+            223
+          ],
+          "lower": 10,
+          "witness": 20890
+        },
+        {
+          "points": [
+            93,
+            131,
+            222
+          ],
+          "lower": 8,
+          "witness": 3133
+        },
+        {
+          "points": [
+            93,
+            188,
+            225
+          ],
+          "lower": 8,
+          "witness": 3164
+        },
+        {
+          "points": [
+            93,
+            189,
+            224
+          ],
+          "lower": 10,
+          "witness": 20882
+        },
+        {
+          "points": [
+            98,
+            130,
+            224
+          ],
+          "lower": 8,
+          "witness": 21754
+        },
+        {
+          "points": [
+            98,
+            131,
+            225
+          ],
+          "lower": 8,
+          "witness": 21768
+        },
+        {
+          "points": [
+            98,
+            188,
+            222
+          ],
+          "lower": 8,
+          "witness": 4813
+        },
+        {
+          "points": [
+            98,
+            189,
+            223
+          ],
+          "lower": 10,
+          "witness": 21209
+        }
+      ]
+    },
+    {
+      "SEM_input": 112,
+      "radical_basis": [
+        20,
+        33,
+        69,
+        132
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            20,
+            33,
+            53
+          ],
+          "lower": 8,
+          "witness": 4719
+        },
+        {
+          "points": [
+            20,
+            69,
+            81
+          ],
+          "lower": 8,
+          "witness": 4764
+        },
+        {
+          "points": [
+            20,
+            132,
+            144
+          ],
+          "lower": 8,
+          "witness": 5100
+        },
+        {
+          "points": [
+            20,
+            165,
+            177
+          ],
+          "lower": 8,
+          "witness": 3084
+        },
+        {
+          "points": [
+            20,
+            193,
+            213
+          ],
+          "lower": 8,
+          "witness": 3086
+        },
+        {
+          "points": [
+            20,
+            224,
+            244
+          ],
+          "lower": 8,
+          "witness": 5284
+        },
+        {
+          "points": [
+            33,
+            69,
+            100
+          ],
+          "lower": 8,
+          "witness": 4716
+        },
+        {
+          "points": [
+            33,
+            132,
+            165
+          ],
+          "lower": 8,
+          "witness": 3039
+        },
+        {
+          "points": [
+            33,
+            144,
+            177
+          ],
+          "lower": 8,
+          "witness": 5332
+        },
+        {
+          "points": [
+            33,
+            193,
+            224
+          ],
+          "lower": 8,
+          "witness": 5052
+        },
+        {
+          "points": [
+            33,
+            213,
+            244
+          ],
+          "lower": 8,
+          "witness": 3036
+        },
+        {
+          "points": [
+            53,
+            81,
+            100
+          ],
+          "lower": 10,
+          "witness": 21289
+        },
+        {
+          "points": [
+            53,
+            132,
+            177
+          ],
+          "lower": 8,
+          "witness": 21625
+        },
+        {
+          "points": [
+            53,
+            144,
+            165
+          ],
+          "lower": 10,
+          "witness": 20899
+        },
+        {
+          "points": [
+            53,
+            193,
+            244
+          ],
+          "lower": 8,
+          "witness": 21653
+        },
+        {
+          "points": [
+            53,
+            213,
+            224
+          ],
+          "lower": 10,
+          "witness": 20859
+        },
+        {
+          "points": [
+            69,
+            132,
+            193
+          ],
+          "lower": 8,
+          "witness": 5130
+        },
+        {
+          "points": [
+            69,
+            144,
+            213
+          ],
+          "lower": 8,
+          "witness": 3114
+        },
+        {
+          "points": [
+            69,
+            165,
+            224
+          ],
+          "lower": 8,
+          "witness": 3115
+        },
+        {
+          "points": [
+            69,
+            177,
+            244
+          ],
+          "lower": 8,
+          "witness": 5224
+        },
+        {
+          "points": [
+            81,
+            132,
+            213
+          ],
+          "lower": 10,
+          "witness": 20855
+        },
+        {
+          "points": [
+            81,
+            144,
+            193
+          ],
+          "lower": 8,
+          "witness": 21630
+        },
+        {
+          "points": [
+            81,
+            165,
+            244
+          ],
+          "lower": 10,
+          "witness": 20869
+        },
+        {
+          "points": [
+            81,
+            177,
+            224
+          ],
+          "lower": 8,
+          "witness": 21680
+        },
+        {
+          "points": [
+            100,
+            132,
+            224
+          ],
+          "lower": 8,
+          "witness": 21663
+        },
+        {
+          "points": [
+            100,
+            144,
+            244
+          ],
+          "lower": 8,
+          "witness": 21684
+        },
+        {
+          "points": [
+            100,
+            165,
+            193
+          ],
+          "lower": 10,
+          "witness": 20876
+        },
+        {
+          "points": [
+            100,
+            177,
+            213
+          ],
+          "lower": 10,
+          "witness": 20933
+        }
+      ]
+    },
+    {
+      "SEM_input": 128,
+      "radical_basis": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            8,
+            32,
+            40
+          ],
+          "lower": 8,
+          "witness": 4791
+        },
+        {
+          "points": [
+            8,
+            64,
+            72
+          ],
+          "lower": 8,
+          "witness": 5066
+        },
+        {
+          "points": [
+            8,
+            96,
+            104
+          ],
+          "lower": 8,
+          "witness": 3110
+        },
+        {
+          "points": [
+            8,
+            160,
+            168
+          ],
+          "lower": 8,
+          "witness": 4790
+        },
+        {
+          "points": [
+            8,
+            192,
+            200
+          ],
+          "lower": 8,
+          "witness": 5090
+        },
+        {
+          "points": [
+            8,
+            224,
+            232
+          ],
+          "lower": 8,
+          "witness": 3111
+        },
+        {
+          "points": [
+            32,
+            64,
+            96
+          ],
+          "lower": 8,
+          "witness": 5162
+        },
+        {
+          "points": [
+            32,
+            72,
+            104
+          ],
+          "lower": 8,
+          "witness": 3191
+        },
+        {
+          "points": [
+            32,
+            136,
+            168
+          ],
+          "lower": 8,
+          "witness": 4870
+        },
+        {
+          "points": [
+            32,
+            192,
+            224
+          ],
+          "lower": 8,
+          "witness": 5050
+        },
+        {
+          "points": [
+            32,
+            200,
+            232
+          ],
+          "lower": 8,
+          "witness": 3190
+        },
+        {
+          "points": [
+            40,
+            64,
+            104
+          ],
+          "lower": 10,
+          "witness": 21055
+        },
+        {
+          "points": [
+            40,
+            72,
+            96
+          ],
+          "lower": 8,
+          "witness": 21522
+        },
+        {
+          "points": [
+            40,
+            136,
+            160
+          ],
+          "lower": 10,
+          "witness": 21170
+        },
+        {
+          "points": [
+            40,
+            192,
+            232
+          ],
+          "lower": 10,
+          "witness": 21143
+        },
+        {
+          "points": [
+            40,
+            200,
+            224
+          ],
+          "lower": 8,
+          "witness": 21506
+        },
+        {
+          "points": [
+            64,
+            136,
+            200
+          ],
+          "lower": 8,
+          "witness": 21539
+        },
+        {
+          "points": [
+            64,
+            160,
+            224
+          ],
+          "lower": 8,
+          "witness": 21527
+        },
+        {
+          "points": [
+            64,
+            168,
+            232
+          ],
+          "lower": 8,
+          "witness": 3291
+        },
+        {
+          "points": [
+            72,
+            136,
+            192
+          ],
+          "lower": 8,
+          "witness": 21509
+        },
+        {
+          "points": [
+            72,
+            160,
+            232
+          ],
+          "lower": 10,
+          "witness": 21039
+        },
+        {
+          "points": [
+            72,
+            168,
+            224
+          ],
+          "lower": 8,
+          "witness": 5178
+        },
+        {
+          "points": [
+            96,
+            136,
+            232
+          ],
+          "lower": 10,
+          "witness": 21035
+        },
+        {
+          "points": [
+            96,
+            160,
+            192
+          ],
+          "lower": 8,
+          "witness": 21543
+        },
+        {
+          "points": [
+            96,
+            168,
+            200
+          ],
+          "lower": 8,
+          "witness": 5082
+        },
+        {
+          "points": [
+            104,
+            136,
+            224
+          ],
+          "lower": 10,
+          "witness": 21047
+        },
+        {
+          "points": [
+            104,
+            160,
+            200
+          ],
+          "lower": 10,
+          "witness": 21063
+        },
+        {
+          "points": [
+            104,
+            168,
+            192
+          ],
+          "lower": 8,
+          "witness": 3290
+        }
+      ]
+    },
+    {
+      "SEM_input": 129,
+      "radical_basis": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            10,
+            32,
+            42
+          ],
+          "lower": 8,
+          "witness": 4778
+        },
+        {
+          "points": [
+            10,
+            64,
+            74
+          ],
+          "lower": 8,
+          "witness": 5070
+        },
+        {
+          "points": [
+            10,
+            96,
+            106
+          ],
+          "lower": 8,
+          "witness": 3099
+        },
+        {
+          "points": [
+            10,
+            161,
+            171
+          ],
+          "lower": 8,
+          "witness": 4779
+        },
+        {
+          "points": [
+            10,
+            193,
+            203
+          ],
+          "lower": 8,
+          "witness": 5234
+        },
+        {
+          "points": [
+            10,
+            225,
+            235
+          ],
+          "lower": 8,
+          "witness": 3098
+        },
+        {
+          "points": [
+            32,
+            64,
+            96
+          ],
+          "lower": 8,
+          "witness": 5162
+        },
+        {
+          "points": [
+            32,
+            74,
+            106
+          ],
+          "lower": 8,
+          "witness": 3147
+        },
+        {
+          "points": [
+            32,
+            139,
+            171
+          ],
+          "lower": 8,
+          "witness": 4827
+        },
+        {
+          "points": [
+            32,
+            193,
+            225
+          ],
+          "lower": 8,
+          "witness": 5048
+        },
+        {
+          "points": [
+            32,
+            203,
+            235
+          ],
+          "lower": 8,
+          "witness": 3146
+        },
+        {
+          "points": [
+            42,
+            64,
+            106
+          ],
+          "lower": 10,
+          "witness": 20939
+        },
+        {
+          "points": [
+            42,
+            74,
+            96
+          ],
+          "lower": 8,
+          "witness": 21523
+        },
+        {
+          "points": [
+            42,
+            139,
+            161
+          ],
+          "lower": 10,
+          "witness": 21168
+        },
+        {
+          "points": [
+            42,
+            193,
+            235
+          ],
+          "lower": 10,
+          "witness": 21105
+        },
+        {
+          "points": [
+            42,
+            203,
+            225
+          ],
+          "lower": 8,
+          "witness": 21504
+        },
+        {
+          "points": [
+            64,
+            139,
+            203
+          ],
+          "lower": 8,
+          "witness": 21538
+        },
+        {
+          "points": [
+            64,
+            161,
+            225
+          ],
+          "lower": 8,
+          "witness": 21526
+        },
+        {
+          "points": [
+            64,
+            171,
+            235
+          ],
+          "lower": 8,
+          "witness": 3275
+        },
+        {
+          "points": [
+            74,
+            139,
+            193
+          ],
+          "lower": 8,
+          "witness": 21508
+        },
+        {
+          "points": [
+            74,
+            161,
+            235
+          ],
+          "lower": 10,
+          "witness": 20895
+        },
+        {
+          "points": [
+            74,
+            171,
+            225
+          ],
+          "lower": 8,
+          "witness": 5274
+        },
+        {
+          "points": [
+            96,
+            139,
+            235
+          ],
+          "lower": 10,
+          "witness": 20887
+        },
+        {
+          "points": [
+            96,
+            161,
+            193
+          ],
+          "lower": 8,
+          "witness": 21541
+        },
+        {
+          "points": [
+            96,
+            171,
+            203
+          ],
+          "lower": 8,
+          "witness": 5084
+        },
+        {
+          "points": [
+            106,
+            139,
+            225
+          ],
+          "lower": 10,
+          "witness": 20931
+        },
+        {
+          "points": [
+            106,
+            161,
+            203
+          ],
+          "lower": 10,
+          "witness": 20962
+        },
+        {
+          "points": [
+            106,
+            171,
+            193
+          ],
+          "lower": 8,
+          "witness": 3272
+        }
+      ]
+    },
+    {
+      "SEM_input": 130,
+      "radical_basis": [
+        8,
+        33,
+        66,
+        130
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            8,
+            33,
+            41
+          ],
+          "lower": 8,
+          "witness": 4754
+        },
+        {
+          "points": [
+            8,
+            66,
+            74
+          ],
+          "lower": 8,
+          "witness": 5064
+        },
+        {
+          "points": [
+            8,
+            99,
+            107
+          ],
+          "lower": 8,
+          "witness": 3074
+        },
+        {
+          "points": [
+            8,
+            163,
+            171
+          ],
+          "lower": 8,
+          "witness": 4755
+        },
+        {
+          "points": [
+            8,
+            192,
+            200
+          ],
+          "lower": 8,
+          "witness": 5090
+        },
+        {
+          "points": [
+            8,
+            225,
+            233
+          ],
+          "lower": 8,
+          "witness": 3075
+        },
+        {
+          "points": [
+            33,
+            66,
+            99
+          ],
+          "lower": 8,
+          "witness": 5334
+        },
+        {
+          "points": [
+            33,
+            74,
+            107
+          ],
+          "lower": 8,
+          "witness": 3178
+        },
+        {
+          "points": [
+            33,
+            138,
+            171
+          ],
+          "lower": 8,
+          "witness": 4857
+        },
+        {
+          "points": [
+            33,
+            192,
+            225
+          ],
+          "lower": 8,
+          "witness": 5053
+        },
+        {
+          "points": [
+            33,
+            200,
+            233
+          ],
+          "lower": 8,
+          "witness": 3177
+        },
+        {
+          "points": [
+            41,
+            66,
+            107
+          ],
+          "lower": 10,
+          "witness": 21030
+        },
+        {
+          "points": [
+            41,
+            74,
+            99
+          ],
+          "lower": 8,
+          "witness": 21520
+        },
+        {
+          "points": [
+            41,
+            138,
+            163
+          ],
+          "lower": 10,
+          "witness": 21171
+        },
+        {
+          "points": [
+            41,
+            192,
+            233
+          ],
+          "lower": 10,
+          "witness": 20974
+        },
+        {
+          "points": [
+            41,
+            200,
+            225
+          ],
+          "lower": 8,
+          "witness": 21507
+        },
+        {
+          "points": [
+            66,
+            138,
+            200
+          ],
+          "lower": 8,
+          "witness": 21537
+        },
+        {
+          "points": [
+            66,
+            163,
+            225
+          ],
+          "lower": 8,
+          "witness": 21524
+        },
+        {
+          "points": [
+            66,
+            171,
+            233
+          ],
+          "lower": 8,
+          "witness": 3258
+        },
+        {
+          "points": [
+            74,
+            138,
+            192
+          ],
+          "lower": 8,
+          "witness": 21510
+        },
+        {
+          "points": [
+            74,
+            163,
+            233
+          ],
+          "lower": 10,
+          "witness": 21011
+        },
+        {
+          "points": [
+            74,
+            171,
+            225
+          ],
+          "lower": 8,
+          "witness": 5274
+        },
+        {
+          "points": [
+            99,
+            138,
+            233
+          ],
+          "lower": 10,
+          "witness": 20966
+        },
+        {
+          "points": [
+            99,
+            163,
+            192
+          ],
+          "lower": 8,
+          "witness": 21542
+        },
+        {
+          "points": [
+            99,
+            171,
+            200
+          ],
+          "lower": 8,
+          "witness": 5085
+        },
+        {
+          "points": [
+            107,
+            138,
+            225
+          ],
+          "lower": 10,
+          "witness": 20949
+        },
+        {
+          "points": [
+            107,
+            163,
+            200
+          ],
+          "lower": 10,
+          "witness": 20957
+        },
+        {
+          "points": [
+            107,
+            171,
+            192
+          ],
+          "lower": 8,
+          "witness": 3259
+        }
+      ]
+    },
+    {
+      "SEM_input": 131,
+      "radical_basis": [
+        10,
+        33,
+        66,
+        131
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            10,
+            33,
+            43
+          ],
+          "lower": 8,
+          "witness": 4777
+        },
+        {
+          "points": [
+            10,
+            66,
+            72
+          ],
+          "lower": 8,
+          "witness": 5068
+        },
+        {
+          "points": [
+            10,
+            99,
+            105
+          ],
+          "lower": 8,
+          "witness": 3096
+        },
+        {
+          "points": [
+            10,
+            162,
+            168
+          ],
+          "lower": 8,
+          "witness": 4776
+        },
+        {
+          "points": [
+            10,
+            193,
+            203
+          ],
+          "lower": 8,
+          "witness": 5234
+        },
+        {
+          "points": [
+            10,
+            224,
+            234
+          ],
+          "lower": 8,
+          "witness": 3097
+        },
+        {
+          "points": [
+            33,
+            66,
+            99
+          ],
+          "lower": 8,
+          "witness": 5334
+        },
+        {
+          "points": [
+            33,
+            72,
+            105
+          ],
+          "lower": 8,
+          "witness": 3179
+        },
+        {
+          "points": [
+            33,
+            137,
+            168
+          ],
+          "lower": 8,
+          "witness": 4842
+        },
+        {
+          "points": [
+            33,
+            193,
+            224
+          ],
+          "lower": 8,
+          "witness": 5052
+        },
+        {
+          "points": [
+            33,
+            203,
+            234
+          ],
+          "lower": 8,
+          "witness": 3176
+        },
+        {
+          "points": [
+            43,
+            66,
+            105
+          ],
+          "lower": 10,
+          "witness": 20891
+        },
+        {
+          "points": [
+            43,
+            72,
+            99
+          ],
+          "lower": 8,
+          "witness": 21521
+        },
+        {
+          "points": [
+            43,
+            137,
+            162
+          ],
+          "lower": 10,
+          "witness": 21169
+        },
+        {
+          "points": [
+            43,
+            193,
+            234
+          ],
+          "lower": 10,
+          "witness": 20947
+        },
+        {
+          "points": [
+            43,
+            203,
+            224
+          ],
+          "lower": 8,
+          "witness": 21505
+        },
+        {
+          "points": [
+            66,
+            137,
+            203
+          ],
+          "lower": 8,
+          "witness": 21536
+        },
+        {
+          "points": [
+            66,
+            162,
+            224
+          ],
+          "lower": 8,
+          "witness": 21525
+        },
+        {
+          "points": [
+            66,
+            168,
+            234
+          ],
+          "lower": 8,
+          "witness": 3162
+        },
+        {
+          "points": [
+            72,
+            137,
+            193
+          ],
+          "lower": 8,
+          "witness": 21511
+        },
+        {
+          "points": [
+            72,
+            162,
+            234
+          ],
+          "lower": 10,
+          "witness": 20941
+        },
+        {
+          "points": [
+            72,
+            168,
+            224
+          ],
+          "lower": 8,
+          "witness": 5178
+        },
+        {
+          "points": [
+            99,
+            137,
+            234
+          ],
+          "lower": 10,
+          "witness": 20929
+        },
+        {
+          "points": [
+            99,
+            162,
+            193
+          ],
+          "lower": 8,
+          "witness": 21540
+        },
+        {
+          "points": [
+            99,
+            168,
+            203
+          ],
+          "lower": 8,
+          "witness": 5080
+        },
+        {
+          "points": [
+            105,
+            137,
+            224
+          ],
+          "lower": 10,
+          "witness": 20885
+        },
+        {
+          "points": [
+            105,
+            162,
+            203
+          ],
+          "lower": 10,
+          "witness": 21009
+        },
+        {
+          "points": [
+            105,
+            168,
+            193
+          ],
+          "lower": 8,
+          "witness": 3163
+        }
+      ]
+    },
+    {
+      "SEM_input": 132,
+      "radical_basis": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            8,
+            48,
+            56
+          ],
+          "lower": 8,
+          "witness": 4730
+        },
+        {
+          "points": [
+            8,
+            64,
+            72
+          ],
+          "lower": 8,
+          "witness": 5066
+        },
+        {
+          "points": [
+            8,
+            112,
+            120
+          ],
+          "lower": 8,
+          "witness": 3051
+        },
+        {
+          "points": [
+            8,
+            180,
+            188
+          ],
+          "lower": 8,
+          "witness": 4731
+        },
+        {
+          "points": [
+            8,
+            196,
+            204
+          ],
+          "lower": 8,
+          "witness": 5088
+        },
+        {
+          "points": [
+            8,
+            244,
+            252
+          ],
+          "lower": 8,
+          "witness": 3050
+        },
+        {
+          "points": [
+            48,
+            64,
+            112
+          ],
+          "lower": 8,
+          "witness": 5166
+        },
+        {
+          "points": [
+            48,
+            72,
+            120
+          ],
+          "lower": 8,
+          "witness": 3183
+        },
+        {
+          "points": [
+            48,
+            140,
+            188
+          ],
+          "lower": 8,
+          "witness": 4863
+        },
+        {
+          "points": [
+            48,
+            196,
+            244
+          ],
+          "lower": 8,
+          "witness": 5236
+        },
+        {
+          "points": [
+            48,
+            204,
+            252
+          ],
+          "lower": 8,
+          "witness": 3182
+        },
+        {
+          "points": [
+            56,
+            64,
+            120
+          ],
+          "lower": 10,
+          "witness": 20879
+        },
+        {
+          "points": [
+            56,
+            72,
+            112
+          ],
+          "lower": 8,
+          "witness": 21595
+        },
+        {
+          "points": [
+            56,
+            140,
+            180
+          ],
+          "lower": 10,
+          "witness": 21224
+        },
+        {
+          "points": [
+            56,
+            196,
+            252
+          ],
+          "lower": 10,
+          "witness": 21091
+        },
+        {
+          "points": [
+            56,
+            204,
+            244
+          ],
+          "lower": 8,
+          "witness": 21560
+        },
+        {
+          "points": [
+            64,
+            140,
+            204
+          ],
+          "lower": 8,
+          "witness": 21622
+        },
+        {
+          "points": [
+            64,
+            180,
+            244
+          ],
+          "lower": 8,
+          "witness": 21599
+        },
+        {
+          "points": [
+            64,
+            188,
+            252
+          ],
+          "lower": 8,
+          "witness": 3279
+        },
+        {
+          "points": [
+            72,
+            140,
+            196
+          ],
+          "lower": 8,
+          "witness": 21637
+        },
+        {
+          "points": [
+            72,
+            180,
+            252
+          ],
+          "lower": 10,
+          "witness": 20847
+        },
+        {
+          "points": [
+            72,
+            188,
+            244
+          ],
+          "lower": 8,
+          "witness": 5181
+        },
+        {
+          "points": [
+            112,
+            140,
+            252
+          ],
+          "lower": 10,
+          "witness": 20839
+        },
+        {
+          "points": [
+            112,
+            180,
+            196
+          ],
+          "lower": 8,
+          "witness": 21564
+        },
+        {
+          "points": [
+            112,
+            188,
+            204
+          ],
+          "lower": 8,
+          "witness": 5256
+        },
+        {
+          "points": [
+            120,
+            140,
+            244
+          ],
+          "lower": 10,
+          "witness": 20866
+        },
+        {
+          "points": [
+            120,
+            180,
+            204
+          ],
+          "lower": 10,
+          "witness": 20995
+        },
+        {
+          "points": [
+            120,
+            188,
+            196
+          ],
+          "lower": 8,
+          "witness": 3277
+        }
+      ]
+    },
+    {
+      "SEM_input": 142,
+      "radical_basis": [
+        8,
+        55,
+        66,
+        134
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            8,
+            55,
+            63
+          ],
+          "lower": 8,
+          "witness": 3048
+        },
+        {
+          "points": [
+            8,
+            66,
+            74
+          ],
+          "lower": 8,
+          "witness": 5064
+        },
+        {
+          "points": [
+            8,
+            117,
+            125
+          ],
+          "lower": 8,
+          "witness": 4729
+        },
+        {
+          "points": [
+            8,
+            177,
+            185
+          ],
+          "lower": 8,
+          "witness": 3049
+        },
+        {
+          "points": [
+            8,
+            196,
+            204
+          ],
+          "lower": 8,
+          "witness": 5088
+        },
+        {
+          "points": [
+            8,
+            243,
+            251
+          ],
+          "lower": 8,
+          "witness": 4728
+        },
+        {
+          "points": [
+            55,
+            66,
+            117
+          ],
+          "lower": 8,
+          "witness": 3214
+        },
+        {
+          "points": [
+            55,
+            74,
+            125
+          ],
+          "lower": 10,
+          "witness": 20841
+        },
+        {
+          "points": [
+            55,
+            134,
+            177
+          ],
+          "lower": 10,
+          "witness": 20836
+        },
+        {
+          "points": [
+            55,
+            196,
+            243
+          ],
+          "lower": 8,
+          "witness": 3199
+        },
+        {
+          "points": [
+            55,
+            204,
+            251
+          ],
+          "lower": 10,
+          "witness": 20953
+        },
+        {
+          "points": [
+            63,
+            66,
+            125
+          ],
+          "lower": 8,
+          "witness": 21592
+        },
+        {
+          "points": [
+            63,
+            74,
+            117
+          ],
+          "lower": 8,
+          "witness": 5301
+        },
+        {
+          "points": [
+            63,
+            134,
+            185
+          ],
+          "lower": 10,
+          "witness": 20864
+        },
+        {
+          "points": [
+            63,
+            196,
+            251
+          ],
+          "lower": 8,
+          "witness": 21608
+        },
+        {
+          "points": [
+            63,
+            204,
+            243
+          ],
+          "lower": 8,
+          "witness": 5260
+        },
+        {
+          "points": [
+            66,
+            134,
+            196
+          ],
+          "lower": 8,
+          "witness": 21706
+        },
+        {
+          "points": [
+            66,
+            177,
+            243
+          ],
+          "lower": 8,
+          "witness": 5213
+        },
+        {
+          "points": [
+            66,
+            185,
+            251
+          ],
+          "lower": 10,
+          "witness": 20873
+        },
+        {
+          "points": [
+            74,
+            134,
+            204
+          ],
+          "lower": 8,
+          "witness": 21717
+        },
+        {
+          "points": [
+            74,
+            177,
+            251
+          ],
+          "lower": 8,
+          "witness": 21596
+        },
+        {
+          "points": [
+            74,
+            185,
+            243
+          ],
+          "lower": 8,
+          "witness": 3197
+        },
+        {
+          "points": [
+            117,
+            134,
+            243
+          ],
+          "lower": 8,
+          "witness": 4877
+        },
+        {
+          "points": [
+            117,
+            177,
+            196
+          ],
+          "lower": 8,
+          "witness": 5228
+        },
+        {
+          "points": [
+            117,
+            185,
+            204
+          ],
+          "lower": 8,
+          "witness": 3212
+        },
+        {
+          "points": [
+            125,
+            134,
+            251
+          ],
+          "lower": 10,
+          "witness": 21256
+        },
+        {
+          "points": [
+            125,
+            177,
+            204
+          ],
+          "lower": 8,
+          "witness": 21612
+        },
+        {
+          "points": [
+            125,
+            185,
+            196
+          ],
+          "lower": 10,
+          "witness": 20968
+        }
+      ]
+    },
+    {
+      "SEM_input": 144,
+      "radical_basis": [
+        12,
+        32,
+        80,
+        144
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            12,
+            32,
+            44
+          ],
+          "lower": 8,
+          "witness": 4714
+        },
+        {
+          "points": [
+            12,
+            80,
+            92
+          ],
+          "lower": 8,
+          "witness": 5328
+        },
+        {
+          "points": [
+            12,
+            112,
+            124
+          ],
+          "lower": 8,
+          "witness": 3102
+        },
+        {
+          "points": [
+            12,
+            176,
+            188
+          ],
+          "lower": 8,
+          "witness": 4781
+        },
+        {
+          "points": [
+            12,
+            192,
+            204
+          ],
+          "lower": 8,
+          "witness": 5093
+        },
+        {
+          "points": [
+            12,
+            224,
+            236
+          ],
+          "lower": 8,
+          "witness": 3101
+        },
+        {
+          "points": [
+            32,
+            80,
+            112
+          ],
+          "lower": 8,
+          "witness": 5160
+        },
+        {
+          "points": [
+            32,
+            92,
+            124
+          ],
+          "lower": 8,
+          "witness": 3034
+        },
+        {
+          "points": [
+            32,
+            156,
+            188
+          ],
+          "lower": 8,
+          "witness": 4715
+        },
+        {
+          "points": [
+            32,
+            192,
+            224
+          ],
+          "lower": 8,
+          "witness": 5050
+        },
+        {
+          "points": [
+            32,
+            204,
+            236
+          ],
+          "lower": 8,
+          "witness": 3035
+        },
+        {
+          "points": [
+            44,
+            80,
+            124
+          ],
+          "lower": 10,
+          "witness": 21025
+        },
+        {
+          "points": [
+            44,
+            92,
+            112
+          ],
+          "lower": 8,
+          "witness": 21616
+        },
+        {
+          "points": [
+            44,
+            156,
+            176
+          ],
+          "lower": 10,
+          "witness": 21227
+        },
+        {
+          "points": [
+            44,
+            192,
+            236
+          ],
+          "lower": 10,
+          "witness": 20878
+        },
+        {
+          "points": [
+            44,
+            204,
+            224
+          ],
+          "lower": 8,
+          "witness": 21563
+        },
+        {
+          "points": [
+            80,
+            156,
+            204
+          ],
+          "lower": 8,
+          "witness": 21620
+        },
+        {
+          "points": [
+            80,
+            176,
+            224
+          ],
+          "lower": 8,
+          "witness": 21633
+        },
+        {
+          "points": [
+            80,
+            188,
+            236
+          ],
+          "lower": 8,
+          "witness": 3240
+        },
+        {
+          "points": [
+            92,
+            156,
+            192
+          ],
+          "lower": 8,
+          "witness": 21638
+        },
+        {
+          "points": [
+            92,
+            176,
+            236
+          ],
+          "lower": 10,
+          "witness": 20870
+        },
+        {
+          "points": [
+            92,
+            188,
+            224
+          ],
+          "lower": 8,
+          "witness": 5180
+        },
+        {
+          "points": [
+            112,
+            156,
+            236
+          ],
+          "lower": 10,
+          "witness": 20915
+        },
+        {
+          "points": [
+            112,
+            176,
+            192
+          ],
+          "lower": 8,
+          "witness": 21566
+        },
+        {
+          "points": [
+            112,
+            188,
+            204
+          ],
+          "lower": 8,
+          "witness": 5256
+        },
+        {
+          "points": [
+            124,
+            156,
+            224
+          ],
+          "lower": 10,
+          "witness": 20861
+        },
+        {
+          "points": [
+            124,
+            176,
+            204
+          ],
+          "lower": 10,
+          "witness": 20853
+        },
+        {
+          "points": [
+            124,
+            188,
+            192
+          ],
+          "lower": 8,
+          "witness": 3243
+        }
+      ]
+    },
+    {
+      "SEM_input": 148,
+      "radical_basis": [
+        12,
+        48,
+        80,
+        148
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            12,
+            48,
+            60
+          ],
+          "lower": 8,
+          "witness": 4783
+        },
+        {
+          "points": [
+            12,
+            80,
+            92
+          ],
+          "lower": 8,
+          "witness": 5328
+        },
+        {
+          "points": [
+            12,
+            96,
+            108
+          ],
+          "lower": 8,
+          "witness": 3103
+        },
+        {
+          "points": [
+            12,
+            164,
+            168
+          ],
+          "lower": 8,
+          "witness": 4746
+        },
+        {
+          "points": [
+            12,
+            196,
+            200
+          ],
+          "lower": 8,
+          "witness": 5092
+        },
+        {
+          "points": [
+            12,
+            244,
+            248
+          ],
+          "lower": 8,
+          "witness": 3100
+        },
+        {
+          "points": [
+            48,
+            80,
+            96
+          ],
+          "lower": 8,
+          "witness": 5164
+        },
+        {
+          "points": [
+            48,
+            92,
+            108
+          ],
+          "lower": 8,
+          "witness": 3180
+        },
+        {
+          "points": [
+            48,
+            152,
+            168
+          ],
+          "lower": 8,
+          "witness": 4747
+        },
+        {
+          "points": [
+            48,
+            196,
+            244
+          ],
+          "lower": 8,
+          "witness": 5236
+        },
+        {
+          "points": [
+            48,
+            200,
+            248
+          ],
+          "lower": 8,
+          "witness": 3181
+        },
+        {
+          "points": [
+            60,
+            80,
+            108
+          ],
+          "lower": 10,
+          "witness": 20835
+        },
+        {
+          "points": [
+            60,
+            92,
+            96
+          ],
+          "lower": 8,
+          "witness": 21617
+        },
+        {
+          "points": [
+            60,
+            152,
+            164
+          ],
+          "lower": 10,
+          "witness": 21225
+        },
+        {
+          "points": [
+            60,
+            196,
+            248
+          ],
+          "lower": 10,
+          "witness": 20851
+        },
+        {
+          "points": [
+            60,
+            200,
+            244
+          ],
+          "lower": 8,
+          "witness": 21561
+        },
+        {
+          "points": [
+            80,
+            152,
+            200
+          ],
+          "lower": 8,
+          "witness": 21621
+        },
+        {
+          "points": [
+            80,
+            164,
+            244
+          ],
+          "lower": 8,
+          "witness": 21632
+        },
+        {
+          "points": [
+            80,
+            168,
+            248
+          ],
+          "lower": 8,
+          "witness": 3066
+        },
+        {
+          "points": [
+            92,
+            152,
+            196
+          ],
+          "lower": 8,
+          "witness": 21636
+        },
+        {
+          "points": [
+            92,
+            164,
+            248
+          ],
+          "lower": 10,
+          "witness": 20993
+        },
+        {
+          "points": [
+            92,
+            168,
+            244
+          ],
+          "lower": 8,
+          "witness": 5176
+        },
+        {
+          "points": [
+            96,
+            152,
+            248
+          ],
+          "lower": 10,
+          "witness": 20863
+        },
+        {
+          "points": [
+            96,
+            164,
+            196
+          ],
+          "lower": 8,
+          "witness": 21567
+        },
+        {
+          "points": [
+            96,
+            168,
+            200
+          ],
+          "lower": 8,
+          "witness": 5082
+        },
+        {
+          "points": [
+            108,
+            152,
+            244
+          ],
+          "lower": 10,
+          "witness": 20913
+        },
+        {
+          "points": [
+            108,
+            164,
+            200
+          ],
+          "lower": 10,
+          "witness": 20845
+        },
+        {
+          "points": [
+            108,
+            168,
+            196
+          ],
+          "lower": 8,
+          "witness": 3067
+        }
+      ]
+    },
+    {
+      "SEM_input": 177,
+      "radical_basis": [
+        31,
+        32,
+        79,
+        142
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            31,
+            32,
+            63
+          ],
+          "lower": 8,
+          "witness": 3032
+        },
+        {
+          "points": [
+            31,
+            79,
+            80
+          ],
+          "lower": 8,
+          "witness": 3118
+        },
+        {
+          "points": [
+            31,
+            111,
+            112
+          ],
+          "lower": 10,
+          "witness": 20881
+        },
+        {
+          "points": [
+            31,
+            142,
+            145
+          ],
+          "lower": 10,
+          "witness": 20852
+        },
+        {
+          "points": [
+            31,
+            193,
+            222
+          ],
+          "lower": 8,
+          "witness": 3135
+        },
+        {
+          "points": [
+            31,
+            225,
+            254
+          ],
+          "lower": 10,
+          "witness": 20857
+        },
+        {
+          "points": [
+            32,
+            79,
+            111
+          ],
+          "lower": 8,
+          "witness": 4712
+        },
+        {
+          "points": [
+            32,
+            80,
+            112
+          ],
+          "lower": 8,
+          "witness": 5160
+        },
+        {
+          "points": [
+            32,
+            142,
+            174
+          ],
+          "lower": 8,
+          "witness": 3033
+        },
+        {
+          "points": [
+            32,
+            193,
+            225
+          ],
+          "lower": 8,
+          "witness": 5048
+        },
+        {
+          "points": [
+            32,
+            222,
+            254
+          ],
+          "lower": 8,
+          "witness": 4713
+        },
+        {
+          "points": [
+            63,
+            79,
+            112
+          ],
+          "lower": 8,
+          "witness": 5316
+        },
+        {
+          "points": [
+            63,
+            80,
+            111
+          ],
+          "lower": 8,
+          "witness": 21688
+        },
+        {
+          "points": [
+            63,
+            145,
+            174
+          ],
+          "lower": 10,
+          "witness": 20868
+        },
+        {
+          "points": [
+            63,
+            193,
+            254
+          ],
+          "lower": 8,
+          "witness": 21672
+        },
+        {
+          "points": [
+            63,
+            222,
+            225
+          ],
+          "lower": 8,
+          "witness": 5276
+        },
+        {
+          "points": [
+            79,
+            142,
+            193
+          ],
+          "lower": 8,
+          "witness": 5132
+        },
+        {
+          "points": [
+            79,
+            145,
+            222
+          ],
+          "lower": 8,
+          "witness": 4796
+        },
+        {
+          "points": [
+            79,
+            174,
+            225
+          ],
+          "lower": 8,
+          "witness": 3116
+        },
+        {
+          "points": [
+            80,
+            142,
+            222
+          ],
+          "lower": 8,
+          "witness": 5148
+        },
+        {
+          "points": [
+            80,
+            145,
+            193
+          ],
+          "lower": 8,
+          "witness": 21710
+        },
+        {
+          "points": [
+            80,
+            174,
+            254
+          ],
+          "lower": 10,
+          "witness": 20898
+        },
+        {
+          "points": [
+            111,
+            142,
+            225
+          ],
+          "lower": 8,
+          "witness": 21677
+        },
+        {
+          "points": [
+            111,
+            145,
+            254
+          ],
+          "lower": 10,
+          "witness": 21336
+        },
+        {
+          "points": [
+            111,
+            174,
+            193
+          ],
+          "lower": 10,
+          "witness": 20872
+        },
+        {
+          "points": [
+            112,
+            142,
+            254
+          ],
+          "lower": 8,
+          "witness": 21692
+        },
+        {
+          "points": [
+            112,
+            145,
+            225
+          ],
+          "lower": 8,
+          "witness": 21733
+        },
+        {
+          "points": [
+            112,
+            174,
+            222
+          ],
+          "lower": 8,
+          "witness": 3132
+        }
+      ]
+    },
+    {
+      "SEM_input": 192,
+      "radical_basis": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            2,
+            16,
+            18
+          ],
+          "lower": 8,
+          "witness": 4743
+        },
+        {
+          "points": [
+            2,
+            64,
+            66
+          ],
+          "lower": 8,
+          "witness": 5106
+        },
+        {
+          "points": [
+            2,
+            80,
+            82
+          ],
+          "lower": 8,
+          "witness": 3063
+        },
+        {
+          "points": [
+            2,
+            128,
+            130
+          ],
+          "lower": 8,
+          "witness": 5042
+        },
+        {
+          "points": [
+            2,
+            144,
+            146
+          ],
+          "lower": 8,
+          "witness": 3062
+        },
+        {
+          "points": [
+            2,
+            208,
+            210
+          ],
+          "lower": 8,
+          "witness": 4742
+        },
+        {
+          "points": [
+            16,
+            64,
+            80
+          ],
+          "lower": 8,
+          "witness": 5190
+        },
+        {
+          "points": [
+            16,
+            66,
+            82
+          ],
+          "lower": 8,
+          "witness": 3159
+        },
+        {
+          "points": [
+            16,
+            128,
+            144
+          ],
+          "lower": 8,
+          "witness": 5098
+        },
+        {
+          "points": [
+            16,
+            130,
+            146
+          ],
+          "lower": 8,
+          "witness": 3158
+        },
+        {
+          "points": [
+            16,
+            194,
+            210
+          ],
+          "lower": 8,
+          "witness": 4838
+        },
+        {
+          "points": [
+            18,
+            64,
+            82
+          ],
+          "lower": 10,
+          "witness": 21051
+        },
+        {
+          "points": [
+            18,
+            66,
+            80
+          ],
+          "lower": 8,
+          "witness": 21574
+        },
+        {
+          "points": [
+            18,
+            128,
+            146
+          ],
+          "lower": 10,
+          "witness": 21095
+        },
+        {
+          "points": [
+            18,
+            130,
+            144
+          ],
+          "lower": 8,
+          "witness": 21514
+        },
+        {
+          "points": [
+            18,
+            194,
+            208
+          ],
+          "lower": 10,
+          "witness": 21178
+        },
+        {
+          "points": [
+            64,
+            130,
+            194
+          ],
+          "lower": 8,
+          "witness": 21603
+        },
+        {
+          "points": [
+            64,
+            144,
+            208
+          ],
+          "lower": 8,
+          "witness": 21582
+        },
+        {
+          "points": [
+            64,
+            146,
+            210
+          ],
+          "lower": 8,
+          "witness": 3343
+        },
+        {
+          "points": [
+            66,
+            128,
+            194
+          ],
+          "lower": 8,
+          "witness": 21557
+        },
+        {
+          "points": [
+            66,
+            144,
+            210
+          ],
+          "lower": 8,
+          "witness": 5210
+        },
+        {
+          "points": [
+            66,
+            146,
+            208
+          ],
+          "lower": 10,
+          "witness": 21038
+        },
+        {
+          "points": [
+            80,
+            128,
+            208
+          ],
+          "lower": 8,
+          "witness": 21517
+        },
+        {
+          "points": [
+            80,
+            130,
+            210
+          ],
+          "lower": 8,
+          "witness": 5146
+        },
+        {
+          "points": [
+            80,
+            146,
+            194
+          ],
+          "lower": 10,
+          "witness": 21034
+        },
+        {
+          "points": [
+            82,
+            128,
+            210
+          ],
+          "lower": 8,
+          "witness": 3342
+        },
+        {
+          "points": [
+            82,
+            130,
+            208
+          ],
+          "lower": 10,
+          "witness": 21062
+        },
+        {
+          "points": [
+            82,
+            144,
+            194
+          ],
+          "lower": 10,
+          "witness": 21046
+        }
+      ]
+    },
+    {
+      "SEM_input": 193,
+      "radical_basis": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            2,
+            48,
+            50
+          ],
+          "lower": 8,
+          "witness": 4741
+        },
+        {
+          "points": [
+            2,
+            64,
+            66
+          ],
+          "lower": 8,
+          "witness": 5106
+        },
+        {
+          "points": [
+            2,
+            112,
+            114
+          ],
+          "lower": 8,
+          "witness": 3061
+        },
+        {
+          "points": [
+            2,
+            129,
+            131
+          ],
+          "lower": 8,
+          "witness": 5040
+        },
+        {
+          "points": [
+            2,
+            177,
+            179
+          ],
+          "lower": 8,
+          "witness": 3060
+        },
+        {
+          "points": [
+            2,
+            241,
+            243
+          ],
+          "lower": 8,
+          "witness": 4740
+        },
+        {
+          "points": [
+            48,
+            64,
+            112
+          ],
+          "lower": 8,
+          "witness": 5166
+        },
+        {
+          "points": [
+            48,
+            66,
+            114
+          ],
+          "lower": 8,
+          "witness": 3150
+        },
+        {
+          "points": [
+            48,
+            129,
+            177
+          ],
+          "lower": 8,
+          "witness": 5237
+        },
+        {
+          "points": [
+            48,
+            131,
+            179
+          ],
+          "lower": 8,
+          "witness": 3151
+        },
+        {
+          "points": [
+            48,
+            195,
+            243
+          ],
+          "lower": 8,
+          "witness": 4830
+        },
+        {
+          "points": [
+            50,
+            64,
+            114
+          ],
+          "lower": 10,
+          "witness": 20943
+        },
+        {
+          "points": [
+            50,
+            66,
+            112
+          ],
+          "lower": 8,
+          "witness": 21594
+        },
+        {
+          "points": [
+            50,
+            129,
+            179
+          ],
+          "lower": 10,
+          "witness": 21077
+        },
+        {
+          "points": [
+            50,
+            131,
+            177
+          ],
+          "lower": 8,
+          "witness": 21512
+        },
+        {
+          "points": [
+            50,
+            195,
+            241
+          ],
+          "lower": 10,
+          "witness": 21176
+        },
+        {
+          "points": [
+            64,
+            131,
+            195
+          ],
+          "lower": 8,
+          "witness": 21659
+        },
+        {
+          "points": [
+            64,
+            177,
+            241
+          ],
+          "lower": 8,
+          "witness": 21598
+        },
+        {
+          "points": [
+            64,
+            179,
+            243
+          ],
+          "lower": 8,
+          "witness": 3311
+        },
+        {
+          "points": [
+            66,
+            129,
+            195
+          ],
+          "lower": 8,
+          "witness": 21669
+        },
+        {
+          "points": [
+            66,
+            177,
+            243
+          ],
+          "lower": 8,
+          "witness": 5213
+        },
+        {
+          "points": [
+            66,
+            179,
+            241
+          ],
+          "lower": 10,
+          "witness": 20894
+        },
+        {
+          "points": [
+            112,
+            129,
+            241
+          ],
+          "lower": 8,
+          "witness": 21516
+        },
+        {
+          "points": [
+            112,
+            131,
+            243
+          ],
+          "lower": 8,
+          "witness": 5261
+        },
+        {
+          "points": [
+            112,
+            179,
+            195
+          ],
+          "lower": 10,
+          "witness": 20886
+        },
+        {
+          "points": [
+            114,
+            129,
+            243
+          ],
+          "lower": 8,
+          "witness": 3309
+        },
+        {
+          "points": [
+            114,
+            131,
+            241
+          ],
+          "lower": 10,
+          "witness": 20963
+        },
+        {
+          "points": [
+            114,
+            177,
+            195
+          ],
+          "lower": 10,
+          "witness": 20930
+        }
+      ]
+    },
+    {
+      "SEM_input": 196,
+      "radical_basis": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            10,
+            16,
+            26
+          ],
+          "lower": 8,
+          "witness": 4735
+        },
+        {
+          "points": [
+            10,
+            64,
+            74
+          ],
+          "lower": 8,
+          "witness": 5070
+        },
+        {
+          "points": [
+            10,
+            80,
+            90
+          ],
+          "lower": 8,
+          "witness": 3054
+        },
+        {
+          "points": [
+            10,
+            132,
+            142
+          ],
+          "lower": 8,
+          "witness": 5232
+        },
+        {
+          "points": [
+            10,
+            148,
+            158
+          ],
+          "lower": 8,
+          "witness": 3055
+        },
+        {
+          "points": [
+            10,
+            212,
+            222
+          ],
+          "lower": 8,
+          "witness": 4734
+        },
+        {
+          "points": [
+            16,
+            64,
+            80
+          ],
+          "lower": 8,
+          "witness": 5190
+        },
+        {
+          "points": [
+            16,
+            74,
+            90
+          ],
+          "lower": 8,
+          "witness": 3157
+        },
+        {
+          "points": [
+            16,
+            132,
+            148
+          ],
+          "lower": 8,
+          "witness": 5096
+        },
+        {
+          "points": [
+            16,
+            142,
+            158
+          ],
+          "lower": 8,
+          "witness": 3156
+        },
+        {
+          "points": [
+            16,
+            206,
+            222
+          ],
+          "lower": 8,
+          "witness": 4836
+        },
+        {
+          "points": [
+            26,
+            64,
+            90
+          ],
+          "lower": 10,
+          "witness": 20875
+        },
+        {
+          "points": [
+            26,
+            74,
+            80
+          ],
+          "lower": 8,
+          "witness": 21575
+        },
+        {
+          "points": [
+            26,
+            132,
+            158
+          ],
+          "lower": 10,
+          "witness": 21075
+        },
+        {
+          "points": [
+            26,
+            142,
+            148
+          ],
+          "lower": 8,
+          "witness": 21552
+        },
+        {
+          "points": [
+            26,
+            206,
+            212
+          ],
+          "lower": 10,
+          "witness": 21216
+        },
+        {
+          "points": [
+            64,
+            142,
+            206
+          ],
+          "lower": 8,
+          "witness": 21602
+        },
+        {
+          "points": [
+            64,
+            148,
+            212
+          ],
+          "lower": 8,
+          "witness": 21583
+        },
+        {
+          "points": [
+            64,
+            158,
+            222
+          ],
+          "lower": 8,
+          "witness": 3295
+        },
+        {
+          "points": [
+            74,
+            132,
+            206
+          ],
+          "lower": 8,
+          "witness": 21556
+        },
+        {
+          "points": [
+            74,
+            148,
+            222
+          ],
+          "lower": 8,
+          "witness": 5278
+        },
+        {
+          "points": [
+            74,
+            158,
+            212
+          ],
+          "lower": 10,
+          "witness": 20846
+        },
+        {
+          "points": [
+            80,
+            132,
+            212
+          ],
+          "lower": 8,
+          "witness": 21605
+        },
+        {
+          "points": [
+            80,
+            142,
+            222
+          ],
+          "lower": 8,
+          "witness": 5148
+        },
+        {
+          "points": [
+            80,
+            158,
+            206
+          ],
+          "lower": 10,
+          "witness": 20838
+        },
+        {
+          "points": [
+            90,
+            132,
+            222
+          ],
+          "lower": 8,
+          "witness": 3294
+        },
+        {
+          "points": [
+            90,
+            142,
+            212
+          ],
+          "lower": 10,
+          "witness": 20994
+        },
+        {
+          "points": [
+            90,
+            148,
+            206
+          ],
+          "lower": 10,
+          "witness": 20867
+        }
+      ]
+    },
+    {
+      "SEM_input": 200,
+      "radical_basis": [
+        2,
+        20,
+        72,
+        128
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            2,
+            20,
+            22
+          ],
+          "lower": 8,
+          "witness": 4706
+        },
+        {
+          "points": [
+            2,
+            72,
+            74
+          ],
+          "lower": 8,
+          "witness": 5104
+        },
+        {
+          "points": [
+            2,
+            92,
+            94
+          ],
+          "lower": 8,
+          "witness": 3026
+        },
+        {
+          "points": [
+            2,
+            128,
+            130
+          ],
+          "lower": 8,
+          "witness": 5042
+        },
+        {
+          "points": [
+            2,
+            148,
+            150
+          ],
+          "lower": 8,
+          "witness": 3027
+        },
+        {
+          "points": [
+            2,
+            220,
+            222
+          ],
+          "lower": 8,
+          "witness": 4707
+        },
+        {
+          "points": [
+            20,
+            72,
+            92
+          ],
+          "lower": 8,
+          "witness": 5286
+        },
+        {
+          "points": [
+            20,
+            74,
+            94
+          ],
+          "lower": 8,
+          "witness": 3143
+        },
+        {
+          "points": [
+            20,
+            128,
+            148
+          ],
+          "lower": 8,
+          "witness": 5101
+        },
+        {
+          "points": [
+            20,
+            130,
+            150
+          ],
+          "lower": 8,
+          "witness": 3141
+        },
+        {
+          "points": [
+            20,
+            202,
+            222
+          ],
+          "lower": 8,
+          "witness": 4821
+        },
+        {
+          "points": [
+            22,
+            72,
+            94
+          ],
+          "lower": 10,
+          "witness": 21031
+        },
+        {
+          "points": [
+            22,
+            74,
+            92
+          ],
+          "lower": 8,
+          "witness": 21572
+        },
+        {
+          "points": [
+            22,
+            128,
+            150
+          ],
+          "lower": 10,
+          "witness": 21006
+        },
+        {
+          "points": [
+            22,
+            130,
+            148
+          ],
+          "lower": 8,
+          "witness": 21546
+        },
+        {
+          "points": [
+            22,
+            202,
+            220
+          ],
+          "lower": 10,
+          "witness": 21210
+        },
+        {
+          "points": [
+            72,
+            130,
+            202
+          ],
+          "lower": 8,
+          "witness": 21601
+        },
+        {
+          "points": [
+            72,
+            148,
+            220
+          ],
+          "lower": 8,
+          "witness": 21580
+        },
+        {
+          "points": [
+            72,
+            150,
+            222
+          ],
+          "lower": 8,
+          "witness": 3262
+        },
+        {
+          "points": [
+            74,
+            128,
+            202
+          ],
+          "lower": 8,
+          "witness": 21559
+        },
+        {
+          "points": [
+            74,
+            148,
+            222
+          ],
+          "lower": 8,
+          "witness": 5278
+        },
+        {
+          "points": [
+            74,
+            150,
+            220
+          ],
+          "lower": 10,
+          "witness": 21015
+        },
+        {
+          "points": [
+            92,
+            128,
+            220
+          ],
+          "lower": 8,
+          "witness": 21550
+        },
+        {
+          "points": [
+            92,
+            130,
+            222
+          ],
+          "lower": 8,
+          "witness": 5149
+        },
+        {
+          "points": [
+            92,
+            150,
+            202
+          ],
+          "lower": 10,
+          "witness": 20998
+        },
+        {
+          "points": [
+            94,
+            128,
+            222
+          ],
+          "lower": 8,
+          "witness": 3263
+        },
+        {
+          "points": [
+            94,
+            130,
+            220
+          ],
+          "lower": 10,
+          "witness": 20989
+        },
+        {
+          "points": [
+            94,
+            148,
+            202
+          ],
+          "lower": 10,
+          "witness": 20985
+        }
+      ]
+    },
+    {
+      "SEM_input": 203,
+      "radical_basis": [
+        2,
+        61,
+        72,
+        129
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            2,
+            61,
+            63
+          ],
+          "lower": 8,
+          "witness": 3024
+        },
+        {
+          "points": [
+            2,
+            72,
+            74
+          ],
+          "lower": 8,
+          "witness": 5104
+        },
+        {
+          "points": [
+            2,
+            117,
+            119
+          ],
+          "lower": 8,
+          "witness": 4704
+        },
+        {
+          "points": [
+            2,
+            129,
+            131
+          ],
+          "lower": 8,
+          "witness": 5040
+        },
+        {
+          "points": [
+            2,
+            188,
+            190
+          ],
+          "lower": 8,
+          "witness": 4705
+        },
+        {
+          "points": [
+            2,
+            244,
+            246
+          ],
+          "lower": 8,
+          "witness": 3025
+        },
+        {
+          "points": [
+            61,
+            72,
+            117
+          ],
+          "lower": 8,
+          "witness": 3215
+        },
+        {
+          "points": [
+            61,
+            74,
+            119
+          ],
+          "lower": 10,
+          "witness": 20889
+        },
+        {
+          "points": [
+            61,
+            129,
+            188
+          ],
+          "lower": 8,
+          "witness": 3167
+        },
+        {
+          "points": [
+            61,
+            131,
+            190
+          ],
+          "lower": 10,
+          "witness": 20981
+        },
+        {
+          "points": [
+            61,
+            201,
+            244
+          ],
+          "lower": 10,
+          "witness": 20884
+        },
+        {
+          "points": [
+            63,
+            72,
+            119
+          ],
+          "lower": 8,
+          "witness": 21593
+        },
+        {
+          "points": [
+            63,
+            74,
+            117
+          ],
+          "lower": 8,
+          "witness": 5301
+        },
+        {
+          "points": [
+            63,
+            129,
+            190
+          ],
+          "lower": 8,
+          "witness": 21544
+        },
+        {
+          "points": [
+            63,
+            131,
+            188
+          ],
+          "lower": 8,
+          "witness": 5257
+        },
+        {
+          "points": [
+            63,
+            201,
+            246
+          ],
+          "lower": 10,
+          "witness": 20928
+        },
+        {
+          "points": [
+            72,
+            129,
+            201
+          ],
+          "lower": 8,
+          "witness": 21707
+        },
+        {
+          "points": [
+            72,
+            188,
+            244
+          ],
+          "lower": 8,
+          "witness": 5181
+        },
+        {
+          "points": [
+            72,
+            190,
+            246
+          ],
+          "lower": 10,
+          "witness": 20937
+        },
+        {
+          "points": [
+            74,
+            131,
+            201
+          ],
+          "lower": 8,
+          "witness": 21716
+        },
+        {
+          "points": [
+            74,
+            188,
+            246
+          ],
+          "lower": 8,
+          "witness": 3165
+        },
+        {
+          "points": [
+            74,
+            190,
+            244
+          ],
+          "lower": 8,
+          "witness": 21597
+        },
+        {
+          "points": [
+            117,
+            129,
+            244
+          ],
+          "lower": 8,
+          "witness": 5229
+        },
+        {
+          "points": [
+            117,
+            131,
+            246
+          ],
+          "lower": 8,
+          "witness": 3213
+        },
+        {
+          "points": [
+            117,
+            188,
+            201
+          ],
+          "lower": 8,
+          "witness": 4845
+        },
+        {
+          "points": [
+            119,
+            129,
+            246
+          ],
+          "lower": 10,
+          "witness": 20946
+        },
+        {
+          "points": [
+            119,
+            131,
+            244
+          ],
+          "lower": 8,
+          "witness": 21548
+        },
+        {
+          "points": [
+            119,
+            190,
+            201
+          ],
+          "lower": 10,
+          "witness": 21208
+        }
+      ]
+    },
+    {
+      "SEM_input": 204,
+      "radical_basis": [
+        10,
+        20,
+        66,
+        132
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            10,
+            20,
+            30
+          ],
+          "lower": 8,
+          "witness": 4733
+        },
+        {
+          "points": [
+            10,
+            66,
+            72
+          ],
+          "lower": 8,
+          "witness": 5068
+        },
+        {
+          "points": [
+            10,
+            86,
+            92
+          ],
+          "lower": 8,
+          "witness": 3052
+        },
+        {
+          "points": [
+            10,
+            132,
+            142
+          ],
+          "lower": 8,
+          "witness": 5232
+        },
+        {
+          "points": [
+            10,
+            144,
+            154
+          ],
+          "lower": 8,
+          "witness": 3053
+        },
+        {
+          "points": [
+            10,
+            210,
+            216
+          ],
+          "lower": 8,
+          "witness": 4732
+        },
+        {
+          "points": [
+            20,
+            66,
+            86
+          ],
+          "lower": 8,
+          "witness": 3142
+        },
+        {
+          "points": [
+            20,
+            72,
+            92
+          ],
+          "lower": 8,
+          "witness": 5286
+        },
+        {
+          "points": [
+            20,
+            132,
+            144
+          ],
+          "lower": 8,
+          "witness": 5100
+        },
+        {
+          "points": [
+            20,
+            142,
+            154
+          ],
+          "lower": 8,
+          "witness": 3140
+        },
+        {
+          "points": [
+            20,
+            198,
+            210
+          ],
+          "lower": 8,
+          "witness": 4820
+        },
+        {
+          "points": [
+            30,
+            66,
+            92
+          ],
+          "lower": 8,
+          "witness": 21573
+        },
+        {
+          "points": [
+            30,
+            72,
+            86
+          ],
+          "lower": 10,
+          "witness": 20843
+        },
+        {
+          "points": [
+            30,
+            132,
+            154
+          ],
+          "lower": 10,
+          "witness": 20979
+        },
+        {
+          "points": [
+            30,
+            142,
+            144
+          ],
+          "lower": 8,
+          "witness": 21553
+        },
+        {
+          "points": [
+            30,
+            198,
+            216
+          ],
+          "lower": 10,
+          "witness": 21217
+        },
+        {
+          "points": [
+            66,
+            132,
+            198
+          ],
+          "lower": 8,
+          "witness": 21558
+        },
+        {
+          "points": [
+            66,
+            144,
+            210
+          ],
+          "lower": 8,
+          "witness": 5210
+        },
+        {
+          "points": [
+            66,
+            154,
+            216
+          ],
+          "lower": 10,
+          "witness": 20877
+        },
+        {
+          "points": [
+            72,
+            142,
+            198
+          ],
+          "lower": 8,
+          "witness": 21600
+        },
+        {
+          "points": [
+            72,
+            144,
+            216
+          ],
+          "lower": 8,
+          "witness": 21581
+        },
+        {
+          "points": [
+            72,
+            154,
+            210
+          ],
+          "lower": 8,
+          "witness": 3194
+        },
+        {
+          "points": [
+            86,
+            132,
+            210
+          ],
+          "lower": 8,
+          "witness": 3195
+        },
+        {
+          "points": [
+            86,
+            142,
+            216
+          ],
+          "lower": 10,
+          "witness": 21013
+        },
+        {
+          "points": [
+            86,
+            144,
+            198
+          ],
+          "lower": 10,
+          "witness": 20837
+        },
+        {
+          "points": [
+            92,
+            132,
+            216
+          ],
+          "lower": 8,
+          "witness": 21604
+        },
+        {
+          "points": [
+            92,
+            142,
+            210
+          ],
+          "lower": 8,
+          "witness": 5144
+        },
+        {
+          "points": [
+            92,
+            154,
+            198
+          ],
+          "lower": 10,
+          "witness": 20865
+        }
+      ]
+    },
+    {
+      "SEM_input": 224,
+      "radical_basis": [
+        3,
+        16,
+        96,
+        128
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            3,
+            16,
+            19
+          ],
+          "lower": 8,
+          "witness": 4727
+        },
+        {
+          "points": [
+            3,
+            96,
+            99
+          ],
+          "lower": 8,
+          "witness": 5280
+        },
+        {
+          "points": [
+            3,
+            112,
+            115
+          ],
+          "lower": 8,
+          "witness": 3047
+        },
+        {
+          "points": [
+            3,
+            128,
+            131
+          ],
+          "lower": 8,
+          "witness": 5045
+        },
+        {
+          "points": [
+            3,
+            144,
+            147
+          ],
+          "lower": 8,
+          "witness": 3045
+        },
+        {
+          "points": [
+            3,
+            240,
+            243
+          ],
+          "lower": 8,
+          "witness": 4725
+        },
+        {
+          "points": [
+            16,
+            96,
+            112
+          ],
+          "lower": 8,
+          "witness": 5188
+        },
+        {
+          "points": [
+            16,
+            99,
+            115
+          ],
+          "lower": 8,
+          "witness": 3082
+        },
+        {
+          "points": [
+            16,
+            128,
+            144
+          ],
+          "lower": 8,
+          "witness": 5098
+        },
+        {
+          "points": [
+            16,
+            131,
+            147
+          ],
+          "lower": 8,
+          "witness": 3083
+        },
+        {
+          "points": [
+            16,
+            227,
+            243
+          ],
+          "lower": 8,
+          "witness": 4763
+        },
+        {
+          "points": [
+            19,
+            96,
+            115
+          ],
+          "lower": 10,
+          "witness": 21027
+        },
+        {
+          "points": [
+            19,
+            99,
+            112
+          ],
+          "lower": 8,
+          "witness": 21648
+        },
+        {
+          "points": [
+            19,
+            128,
+            147
+          ],
+          "lower": 10,
+          "witness": 20923
+        },
+        {
+          "points": [
+            19,
+            131,
+            144
+          ],
+          "lower": 8,
+          "witness": 21515
+        },
+        {
+          "points": [
+            19,
+            227,
+            240
+          ],
+          "lower": 10,
+          "witness": 21179
+        },
+        {
+          "points": [
+            96,
+            131,
+            227
+          ],
+          "lower": 8,
+          "witness": 21656
+        },
+        {
+          "points": [
+            96,
+            144,
+            240
+          ],
+          "lower": 8,
+          "witness": 21665
+        },
+        {
+          "points": [
+            96,
+            147,
+            243
+          ],
+          "lower": 8,
+          "witness": 3245
+        },
+        {
+          "points": [
+            99,
+            128,
+            227
+          ],
+          "lower": 8,
+          "witness": 21646
+        },
+        {
+          "points": [
+            99,
+            144,
+            243
+          ],
+          "lower": 8,
+          "witness": 5212
+        },
+        {
+          "points": [
+            99,
+            147,
+            240
+          ],
+          "lower": 10,
+          "witness": 20934
+        },
+        {
+          "points": [
+            112,
+            128,
+            240
+          ],
+          "lower": 8,
+          "witness": 21519
+        },
+        {
+          "points": [
+            112,
+            131,
+            243
+          ],
+          "lower": 8,
+          "witness": 5261
+        },
+        {
+          "points": [
+            112,
+            147,
+            227
+          ],
+          "lower": 10,
+          "witness": 20919
+        },
+        {
+          "points": [
+            115,
+            128,
+            243
+          ],
+          "lower": 8,
+          "witness": 3247
+        },
+        {
+          "points": [
+            115,
+            131,
+            240
+          ],
+          "lower": 10,
+          "witness": 20909
+        },
+        {
+          "points": [
+            115,
+            144,
+            227
+          ],
+          "lower": 10,
+          "witness": 20905
+        }
+      ]
+    },
+    {
+      "SEM_input": 225,
+      "radical_basis": [
+        3,
+        48,
+        80,
+        129
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            3,
+            48,
+            51
+          ],
+          "lower": 8,
+          "witness": 4726
+        },
+        {
+          "points": [
+            3,
+            80,
+            83
+          ],
+          "lower": 8,
+          "witness": 3046
+        },
+        {
+          "points": [
+            3,
+            96,
+            99
+          ],
+          "lower": 8,
+          "witness": 5280
+        },
+        {
+          "points": [
+            3,
+            129,
+            130
+          ],
+          "lower": 8,
+          "witness": 5044
+        },
+        {
+          "points": [
+            3,
+            177,
+            178
+          ],
+          "lower": 8,
+          "witness": 3044
+        },
+        {
+          "points": [
+            3,
+            209,
+            210
+          ],
+          "lower": 8,
+          "witness": 4724
+        },
+        {
+          "points": [
+            48,
+            80,
+            96
+          ],
+          "lower": 8,
+          "witness": 5164
+        },
+        {
+          "points": [
+            48,
+            83,
+            99
+          ],
+          "lower": 8,
+          "witness": 3148
+        },
+        {
+          "points": [
+            48,
+            129,
+            177
+          ],
+          "lower": 8,
+          "witness": 5237
+        },
+        {
+          "points": [
+            48,
+            130,
+            178
+          ],
+          "lower": 8,
+          "witness": 3149
+        },
+        {
+          "points": [
+            48,
+            210,
+            226
+          ],
+          "lower": 8,
+          "witness": 4811
+        },
+        {
+          "points": [
+            51,
+            80,
+            99
+          ],
+          "lower": 8,
+          "witness": 21649
+        },
+        {
+          "points": [
+            51,
+            83,
+            96
+          ],
+          "lower": 10,
+          "witness": 20883
+        },
+        {
+          "points": [
+            51,
+            129,
+            178
+          ],
+          "lower": 10,
+          "witness": 20903
+        },
+        {
+          "points": [
+            51,
+            130,
+            177
+          ],
+          "lower": 8,
+          "witness": 21513
+        },
+        {
+          "points": [
+            51,
+            209,
+            226
+          ],
+          "lower": 10,
+          "witness": 21177
+        },
+        {
+          "points": [
+            80,
+            129,
+            209
+          ],
+          "lower": 8,
+          "witness": 21518
+        },
+        {
+          "points": [
+            80,
+            130,
+            210
+          ],
+          "lower": 8,
+          "witness": 5146
+        },
+        {
+          "points": [
+            80,
+            178,
+            226
+          ],
+          "lower": 10,
+          "witness": 20906
+        },
+        {
+          "points": [
+            83,
+            129,
+            210
+          ],
+          "lower": 8,
+          "witness": 3131
+        },
+        {
+          "points": [
+            83,
+            130,
+            209
+          ],
+          "lower": 10,
+          "witness": 20893
+        },
+        {
+          "points": [
+            83,
+            177,
+            226
+          ],
+          "lower": 10,
+          "witness": 20917
+        },
+        {
+          "points": [
+            96,
+            130,
+            226
+          ],
+          "lower": 8,
+          "witness": 21657
+        },
+        {
+          "points": [
+            96,
+            177,
+            209
+          ],
+          "lower": 8,
+          "witness": 21664
+        },
+        {
+          "points": [
+            96,
+            178,
+            210
+          ],
+          "lower": 8,
+          "witness": 3130
+        },
+        {
+          "points": [
+            99,
+            129,
+            226
+          ],
+          "lower": 8,
+          "witness": 21668
+        },
+        {
+          "points": [
+            99,
+            177,
+            210
+          ],
+          "lower": 8,
+          "witness": 5208
+        },
+        {
+          "points": [
+            99,
+            178,
+            209
+          ],
+          "lower": 10,
+          "witness": 20961
+        }
+      ]
+    },
+    {
+      "SEM_input": 244,
+      "radical_basis": [
+        16,
+        47,
+        79,
+        132
+      ],
+      "all28_avoiding_pencils": [
+        {
+          "points": [
+            16,
+            47,
+            63
+          ],
+          "lower": 8,
+          "witness": 3080
+        },
+        {
+          "points": [
+            16,
+            79,
+            95
+          ],
+          "lower": 8,
+          "witness": 4760
+        },
+        {
+          "points": [
+            16,
+            96,
+            112
+          ],
+          "lower": 8,
+          "witness": 5188
+        },
+        {
+          "points": [
+            16,
+            132,
+            148
+          ],
+          "lower": 8,
+          "witness": 5096
+        },
+        {
+          "points": [
+            16,
+            171,
+            187
+          ],
+          "lower": 8,
+          "witness": 4751
+        },
+        {
+          "points": [
+            16,
+            203,
+            219
+          ],
+          "lower": 8,
+          "witness": 3081
+        },
+        {
+          "points": [
+            47,
+            79,
+            96
+          ],
+          "lower": 8,
+          "witness": 3119
+        },
+        {
+          "points": [
+            47,
+            95,
+            112
+          ],
+          "lower": 10,
+          "witness": 20833
+        },
+        {
+          "points": [
+            47,
+            132,
+            171
+          ],
+          "lower": 8,
+          "witness": 3071
+        },
+        {
+          "points": [
+            47,
+            148,
+            187
+          ],
+          "lower": 10,
+          "witness": 20897
+        },
+        {
+          "points": [
+            47,
+            203,
+            228
+          ],
+          "lower": 10,
+          "witness": 20844
+        },
+        {
+          "points": [
+            63,
+            79,
+            112
+          ],
+          "lower": 8,
+          "witness": 5316
+        },
+        {
+          "points": [
+            63,
+            95,
+            96
+          ],
+          "lower": 8,
+          "witness": 21689
+        },
+        {
+          "points": [
+            63,
+            132,
+            187
+          ],
+          "lower": 8,
+          "witness": 21640
+        },
+        {
+          "points": [
+            63,
+            148,
+            171
+          ],
+          "lower": 8,
+          "witness": 5272
+        },
+        {
+          "points": [
+            63,
+            219,
+            228
+          ],
+          "lower": 10,
+          "witness": 20932
+        },
+        {
+          "points": [
+            79,
+            132,
+            203
+          ],
+          "lower": 8,
+          "witness": 5133
+        },
+        {
+          "points": [
+            79,
+            148,
+            219
+          ],
+          "lower": 8,
+          "witness": 3117
+        },
+        {
+          "points": [
+            79,
+            171,
+            228
+          ],
+          "lower": 8,
+          "witness": 4748
+        },
+        {
+          "points": [
+            95,
+            132,
+            219
+          ],
+          "lower": 10,
+          "witness": 20850
+        },
+        {
+          "points": [
+            95,
+            148,
+            203
+          ],
+          "lower": 8,
+          "witness": 21645
+        },
+        {
+          "points": [
+            95,
+            187,
+            228
+          ],
+          "lower": 10,
+          "witness": 21304
+        },
+        {
+          "points": [
+            96,
+            132,
+            228
+          ],
+          "lower": 8,
+          "witness": 21711
+        },
+        {
+          "points": [
+            96,
+            171,
+            203
+          ],
+          "lower": 8,
+          "witness": 5084
+        },
+        {
+          "points": [
+            96,
+            187,
+            219
+          ],
+          "lower": 10,
+          "witness": 20858
+        },
+        {
+          "points": [
+            112,
+            148,
+            228
+          ],
+          "lower": 8,
+          "witness": 21732
+        },
+        {
+          "points": [
+            112,
+            171,
+            219
+          ],
+          "lower": 8,
+          "witness": 3068
+        },
+        {
+          "points": [
+            112,
+            187,
+            203
+          ],
+          "lower": 8,
+          "witness": 21693
+        }
+      ]
+    }
+  ],
+  "outside_slot_count_cases": [
+    {
+      "outside_slots": 0,
+      "outside_span_upper": 0,
+      "common_kernel_lower": 8,
+      "remaining_J_minus_K": 7
+    },
+    {
+      "outside_slots": 1,
+      "outside_span_upper": 1,
+      "common_kernel_lower": 7,
+      "remaining_J_minus_K": 7
+    },
+    {
+      "outside_slots": 2,
+      "outside_span_upper": 2,
+      "common_kernel_lower": 6,
+      "remaining_J_minus_K": 7
+    },
+    {
+      "outside_slots": 3,
+      "outside_span_upper": 3,
+      "common_kernel_lower": 5,
+      "remaining_J_minus_K": 7
+    },
+    {
+      "outside_slots": 4,
+      "outside_span_upper": 4,
+      "common_kernel_lower": 4,
+      "remaining_J_minus_K": 7
+    },
+    {
+      "outside_slots": 5,
+      "outside_span_upper": 5,
+      "common_kernel_lower": 3,
+      "remaining_J_minus_K": 7
+    },
+    {
+      "outside_slots": 6,
+      "outside_span_upper": 6,
+      "common_kernel_lower": 2,
+      "remaining_J_minus_K": 7
+    }
+  ],
+  "uses_global_lower18": false,
+  "uses_noFLAG5": false,
+  "global_minimum_six_assumed": false
+}

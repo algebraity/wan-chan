@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "field": 2,
+  "tensor": "truncated",
+  "dimension": 7,
+  "output_dimension": 7,
+  "rank": 17,
+  "tensor_dimensions": [
+    7,
+    7,
+    7
+  ],
+  "primary_variables": 357,
+  "variables": 12166,
+  "clauses": 41258,
+  "counts": {
+    "pair_and": 833,
+    "term_and": 5831,
+    "xor_auxiliary": 5145,
+    "final_parity_clauses": 686,
+    "coefficient_equations": 343,
+    "nonzero_target_coefficients": 28
+  },
+  "all_ordered_clauses_and_gate_allocations_match": true,
+  "every_gate_truth_table_checked": true,
+  "fresh_disjoint_auxiliaries_in_topological_order": true,
+  "all_actual_truncated_basis_products_checked": true,
+  "baseline_sorting_or_nonzero_clauses": false,
+  "independent_input_factors": true,
+  "cnf_sha256": "d67e71b46a6c3538e5dec7675b15ee2fef21e5854252420e1f665158769ae734",
+  "sources_sha256": {
+    "code/C_6_2/encode.py": "cf7a91993138a5841208471be1538513a437398be78008eacabb6d9cf30394cb",
+    "code/T_7_2/encode.py": "b475373caaf26c7b66d46e6e823e6f24305c06d936965f91295ef33c2bf28a5d",
+    "code/T_7_2/audit_encoding.py": "e129539e619f4adffa298c12d4ffe628f08b41f9a599cbd499b514221340d194",
+    "lean/T_7_2/encoding_semantics/ActualForms.lean": "ad30cb7216ad1998cec2a196dabf17f26abd79288bea8308ff6dc8918654a504",
+    "lean/T_7_2/encoding_semantics/BooleanField.lean": "cc3a9b91129e78416d3928d5839fc37eede37724f00f2887d58d16e2b946cd3c",
+    "lean/T_7_2/encoding_semantics/Circuit.lean": "a5be6a9bbcf8e1f9ae2047e738d8b4ebdfc82c70cdaaaacc62e209b3c4d5ddba",
+    "lean/T_7_2/encoding_semantics/Complete.lean": "746368f78d59d02e185b0a2e3a7280f0fde99c367eb4e024ec28dd555b92016a",
+    "lean/T_7_2/encoding_semantics/Gates.lean": "368406568583c6442e23ca0b0f441ccae1e9bcb6eff7964a5073504b99d27d9b",
+    "lean/T_7_2/encoding_semantics/LinearForms.lean": "e5fe2d5e8746c7dacd9b74b838c62abc3e67a88cc98afc4e9e12c62b11c3aae9",
+    "lean/T_7_2/encoding_semantics/Parity.lean": "53f43cc60a57095049130c58676632794723d9a4c708c9fdcd0cb900a106feb9",
+    "lean/T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "lean/T_7_2/encoding_semantics/ZeroPadding.lean": "dcd2123f81f8f77fb3feacfbe70ff0e9c12294757419e740f573551fa3ec081c"
+  },
+  "scope": "Exact binary emitter layout and truth tables. Ordinary quotient semantics, functional completeness and circuit equivalence require separate successful Lean checks. No rank bound or search outcome is asserted."
+}

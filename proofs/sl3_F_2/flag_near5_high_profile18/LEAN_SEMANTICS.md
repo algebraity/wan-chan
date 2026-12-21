@@ -1,0 +1,5 @@
+# Lean milestone: exact middle ten
+
+The actual at-most-eighteen lower-ten and exact-ten implications are now `Sl3Rank.Sl3.FlagHighProfile.two_fives_middle_ge_ten` and `two_fives_middle_eq_ten` in the matching Lean directory. `all_two_fives_lower` exposes all three modes for the proposed positive CNF guards. These depend on the fully instantiated actual obstructions for middle4/6/7/8/9, the earlier profile excluding5, the physical matrix floor4, and the independently proved upper10 theorem. All premises refer to the same actual decomposition and actual FLAG input. No active-plane, normalization, catalogue or full-lift restriction is supplied by a caller.
+
+The larger proposed high-profile theorem in README also discusses commuting strictness and ranks. This milestone only certifies exact middle10 and its point-profile/minimum-live corollaries; it does not yet formalize that entire larger DAG. See the Lean verification receipt for scope and exact inherited four axioms. No new native premise is used.

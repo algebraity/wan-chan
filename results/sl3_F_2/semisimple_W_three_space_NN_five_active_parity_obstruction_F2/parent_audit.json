@@ -1,0 +1,60 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T17:21:53.604698+00:00",
+  "stopped_utc": "2026-10-16T17:21:58.691580+00:00",
+  "elapsed_s": 5.0868816340807825,
+  "frozen_pins": {
+    "verify.py": "f7ec75860194299e741bb964d1a8bb1569fed6cd82d9a29c8e850f78428a58c4",
+    "README.md": "29d978ed9c829e047866a1f00d4564a22ad238497e4db5a6c3ed9e09e4eb7c6a",
+    "data.json": "075535e711125b85a68af548f6c8231ad3dfd2545d364cccfac7f952dcf487ae",
+    "verification.json": "545904441e5eaf97c118ea1f985599bd9b19e7c13ab7a09887a0f49bd49c79dd",
+    "independent_audit.py": "2c99241db83a9435b4da350b862d465069ca3135f3da34f733843ea1498eae35",
+    "independent_audit.json": "33927ff3638899af0082b530fc00257e5f74a2f5ee039aff73b02ba1bf3224ac",
+    "INDEPENDENT_REVIEW.md": "20017ab8a7252ee0fdf3f60850e912f131bfa1750e45aa4acb7e79e72170e01a",
+    "SECOND_MATHEMATICAL_REVIEW.md": "d4ee6f81c6b09a9f6a552ba3cec6034078c0f0ce62db8e0e68fc0cbd2339fe7c"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "BINARY_E3_NN_FIVE_ORIGINAL_SOURCE_ACTIVE_PARITY_OBSTRUCTION_PASS",
+      "elapsed_s": 1.316300705075264,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "a7bb3be9f99f6e54c8243674276a8a7539d3eecf05ef7ae453821dceee777acb"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "SEPARATE_BINARY_E3_NN_FIVE_ORIGINAL_SOURCE_ACTIVE_PARITY_OBSTRUCTION_REVIEW_PASS",
+      "elapsed_s": 3.740209377836436,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "dff2f864ca9c1ffa3e881a70c468b8352f28209ff8df75e36cc6b4ae5974e5c6"
+    }
+  ],
+  "root_replay_helper_sha256": "339a5ba49223a2970b8f2a4b65ce6ae96dc45b83d6fd421640e8ab39bd7b67d3",
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "For every actual binary E3 inside W through specified semisimple x, tau(E3,N,N) has no five-term expression whose five original first forms all have value one at x. Allows all zero/repeated opposite factors and repeated first forms. Conditional same-original S5/CG application only.",
+  "finite_census": {
+    "W_points": 16,
+    "block_commutators": 256,
+    "offblock_coefficients": 4096,
+    "E3_domains": 7,
+    "ordered_five_activity_patterns": 7168,
+    "positive_failure_minors": 7168,
+    "actual_centers": 28
+  },
+  "scope_flags": {
+    "five_source_active_restricted_expression_excluded": true,
+    "whole_H9_excluded": false
+  },
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ],
+  "five_source_active_restricted_expression_excluded": true,
+  "whole_H9_excluded": false
+}

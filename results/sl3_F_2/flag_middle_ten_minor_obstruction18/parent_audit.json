@@ -1,0 +1,154 @@
+{
+  "status": "INDEPENDENT_AND_ROOT_FULL_AFFINE_MINOR_CERTIFICATES_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-14T22:45:31.204947+00:00",
+  "pins": {
+    "data.json": "bb023e39a2ad1757df9a36d31df5ef2d56ccd183f4a399f9dbd3e8b2ae9f3fce",
+    "verify.py": "91a2945ce51d6f06e8c5b7242ca2ed83e259afef536db245f4301a6800988c36",
+    "independent_audit.py": "00b40af389a31cd12810a029dad75322b9d2a09eceb1195b1c0f0983d4ac9449"
+  },
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "9a203717d975ad9a0ed5e6b10e0563e464f7fee6c205af71c81cfb7ca0439ca5",
+  "mathematical_argument_read_and_reviewed": true,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "primary": {
+    "status": "STATIC_F2_MINOR_OBSTRUCTION_PASS",
+    "scope": "Only two complete first-code representatives; no global rank bound",
+    "data_sha256": "bb023e39a2ad1757df9a36d31df5ef2d56ccd183f4a399f9dbd3e8b2ae9f3fce",
+    "verifier_sha256": "91a2945ce51d6f06e8c5b7242ca2ed83e259afef536db245f4301a6800988c36",
+    "cases": [
+      {
+        "index": 3,
+        "near": [],
+        "orientations": 1,
+        "kinds": {
+          "CAPACITY": 0,
+          "LINEAR_SEPARATOR": 0,
+          "MINOR_CONTRADICTION": 1
+        },
+        "minor_polynomials": 17199,
+        "linear_xors": 33
+      },
+      {
+        "index": 27,
+        "near": [
+          8,
+          10,
+          11,
+          12,
+          14,
+          15
+        ],
+        "orientations": 64,
+        "kinds": {
+          "CAPACITY": 50,
+          "LINEAR_SEPARATOR": 4,
+          "MINOR_CONTRADICTION": 10
+        },
+        "minor_polynomials": 114660,
+        "linear_xors": 186
+      }
+    ],
+    "seconds": 1.2267225340474397,
+    "solver_calls": 0
+  },
+  "independent": {
+    "status": "INDEPENDENT_ACTUAL_DOMAIN_AFFINE_COVER_AND_BOOLEAN_MINOR_PASS",
+    "data_sha256": "bb023e39a2ad1757df9a36d31df5ef2d56ccd183f4a399f9dbd3e8b2ae9f3fce",
+    "primary_verifier_sha256": "91a2945ce51d6f06e8c5b7242ca2ed83e259afef536db245f4301a6800988c36",
+    "audit_sha256": "00b40af389a31cd12810a029dad75322b9d2a09eceb1195b1c0f0983d4ac9449",
+    "cases": [
+      {
+        "representative": 3,
+        "near_inputs": [],
+        "orientations": 1,
+        "kinds": {
+          "CAPACITY": 0,
+          "LINEAR_SEPARATOR": 0,
+          "MINOR_CONTRADICTION": 1
+        }
+      },
+      {
+        "representative": 27,
+        "near_inputs": [
+          8,
+          10,
+          11,
+          12,
+          14,
+          15
+        ],
+        "orientations": 64,
+        "kinds": {
+          "CAPACITY": 50,
+          "LINEAR_SEPARATOR": 4,
+          "MINOR_CONTRADICTION": 10
+        }
+      }
+    ],
+    "transported_first_lists_from_reviewed_cover": [
+      3,
+      15,
+      16,
+      18,
+      20,
+      27,
+      32,
+      45,
+      53,
+      54,
+      62,
+      63
+    ],
+    "affine_systems": 23,
+    "certified_pivot_rows": 1288,
+    "original_affine_rows": 2364,
+    "free_coordinate_units": 2413,
+    "minor_rounds": 23,
+    "minor_xors": 219,
+    "minor_mask_terms": 1408,
+    "distinct_minor_polynomials_rebuilt": 996,
+    "capacity_line_failures": 272,
+    "domain_sets": 1690,
+    "separator_pairings": 836,
+    "actual_target_coefficients": 196,
+    "actual_geometry_points": 15,
+    "all_domain_factors_including_zero_retained": true,
+    "all_affine_preimages_retained": true,
+    "boolean_squares_used_explicitly": true,
+    "primary_verifier_imported": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank19_claim": false,
+    "seconds": 0.7787787020206451
+  },
+  "excluded_representatives": [
+    3,
+    27
+  ],
+  "transported_first_lists": [
+    3,
+    15,
+    16,
+    18,
+    20,
+    27,
+    32,
+    45,
+    53,
+    54,
+    62,
+    63
+  ],
+  "complete_orientation_counts": [
+    1,
+    64
+  ],
+  "all_full_factor_extensions_retained": true,
+  "certificate_field": "F2; explicit Boolean square reductions",
+  "previous_timeout_run_outcomes_unchanged": true,
+  "solver_calls": 0,
+  "complete_middle10_excluded": false,
+  "stopped_utc": "2026-10-14T22:45:33.428649+00:00",
+  "elapsed_s": 2.223672
+}

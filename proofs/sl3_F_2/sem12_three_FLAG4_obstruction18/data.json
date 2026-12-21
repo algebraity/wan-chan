@@ -1,0 +1,4775 @@
+{
+  "scope": "SEM12-liveandthreeFLAG4subcaseobstruction; no completeSEM12/globalrankclaim",
+  "dependencies": {
+    "proofs/sl3_F_2/cross_mode_rank4_18/verify.py": "bef0c71578fcf30001665344697414c96fec49b80be1f3a2f84a91975d4deb91",
+    "proofs/sl3_F_2/minimal_restriction_live18/data.json": "d75ef3d7ddc71e3e4bb907d574323cb3b58ce861449105fe154fba7b61ed9482",
+    "proofs/sl3_F_2/semisimple_three_FLAG_tight_supports18/data.json": "0d1d28e3d4dfcfcf79f1fdb989abc5d56ce4f535f3c4eae404ae4cfe573fb0c1",
+    "proofs/sl3_F_2/semisimple_three_FLAG_tight_supports18/verify.py": "89c24c8aaac0526062148b57623afdeef945c1ec9dabf093a7141ca84f49a5a8",
+    "proofs/sl3_F_2/rank4_tight_frames18/frames.json": "fbae69afeda593997e169f80e08682e7b3b01ca962ab4e4030efd82003316867",
+    "proofs/sl3_F_2/pencil_capacity18/data.json": "478ab05cfd6bd458ef192d730794a195c9c095835d4f94ced2ec22f004d8c788",
+    "lean/Sl3RankComp/PencilData.lean": "8f0baa4806129f4bb05af49f8371a80b61e5eee9b94a7c45e96b6b2db2579b8f",
+    "code/search/packets/pencil_ranks.json": "9afa46a0c01de0c5d85ca2617b6fad7686df44e087582d801a2eee4b6c271ccf"
+  },
+  "verifier_sha256": "11d69cf009b0e3a8d007707d9ac12673e6c865bf25cfc4a481ec0cc9b02215c9",
+  "canonical_SEM_input": 64,
+  "W_basis": [
+    1,
+    4,
+    64,
+    128
+  ],
+  "geometry": {
+    "point_floors": [
+      {
+        "local": 1,
+        "physical": 1,
+        "rank": 4,
+        "FLAG": true
+      },
+      {
+        "local": 2,
+        "physical": 4,
+        "rank": 4,
+        "FLAG": true
+      },
+      {
+        "local": 3,
+        "physical": 5,
+        "rank": 6,
+        "FLAG": false
+      },
+      {
+        "local": 4,
+        "physical": 64,
+        "rank": 4,
+        "FLAG": false
+      },
+      {
+        "local": 5,
+        "physical": 65,
+        "rank": 6,
+        "FLAG": false
+      },
+      {
+        "local": 6,
+        "physical": 68,
+        "rank": 6,
+        "FLAG": false
+      },
+      {
+        "local": 7,
+        "physical": 69,
+        "rank": 4,
+        "FLAG": true
+      },
+      {
+        "local": 8,
+        "physical": 128,
+        "rank": 4,
+        "FLAG": false
+      },
+      {
+        "local": 9,
+        "physical": 129,
+        "rank": 4,
+        "FLAG": false
+      },
+      {
+        "local": 10,
+        "physical": 132,
+        "rank": 4,
+        "FLAG": false
+      },
+      {
+        "local": 11,
+        "physical": 133,
+        "rank": 6,
+        "FLAG": false
+      },
+      {
+        "local": 12,
+        "physical": 192,
+        "rank": 4,
+        "FLAG": false
+      },
+      {
+        "local": 13,
+        "physical": 193,
+        "rank": 4,
+        "FLAG": false
+      },
+      {
+        "local": 14,
+        "physical": 196,
+        "rank": 4,
+        "FLAG": false
+      },
+      {
+        "local": 15,
+        "physical": 197,
+        "rank": 6,
+        "FLAG": false
+      }
+    ],
+    "planes": [
+      {
+        "local_points": [
+          1,
+          2,
+          3
+        ],
+        "physical_points": [
+          1,
+          4,
+          5
+        ],
+        "floor": 8,
+        "witness": 4739,
+        "zero_covectors": [
+          4,
+          8,
+          12
+        ]
+      },
+      {
+        "local_points": [
+          1,
+          4,
+          5
+        ],
+        "physical_points": [
+          1,
+          64,
+          65
+        ],
+        "floor": 8,
+        "witness": 5394,
+        "zero_covectors": [
+          2,
+          8,
+          10
+        ]
+      },
+      {
+        "local_points": [
+          1,
+          6,
+          7
+        ],
+        "physical_points": [
+          1,
+          68,
+          69
+        ],
+        "floor": 8,
+        "witness": 4738,
+        "zero_covectors": [
+          6,
+          8,
+          14
+        ]
+      },
+      {
+        "local_points": [
+          1,
+          8,
+          9
+        ],
+        "physical_points": [
+          1,
+          128,
+          129
+        ],
+        "floor": 8,
+        "witness": 5058,
+        "zero_covectors": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "local_points": [
+          1,
+          10,
+          11
+        ],
+        "physical_points": [
+          1,
+          132,
+          133
+        ],
+        "floor": 8,
+        "witness": 3058,
+        "zero_covectors": [
+          4,
+          10,
+          14
+        ]
+      },
+      {
+        "local_points": [
+          1,
+          12,
+          13
+        ],
+        "physical_points": [
+          1,
+          192,
+          193
+        ],
+        "floor": 8,
+        "witness": 5186,
+        "zero_covectors": [
+          2,
+          12,
+          14
+        ]
+      },
+      {
+        "local_points": [
+          1,
+          14,
+          15
+        ],
+        "physical_points": [
+          1,
+          196,
+          197
+        ],
+        "floor": 8,
+        "witness": 3059,
+        "zero_covectors": [
+          6,
+          10,
+          12
+        ]
+      },
+      {
+        "local_points": [
+          2,
+          4,
+          6
+        ],
+        "physical_points": [
+          4,
+          64,
+          68
+        ],
+        "floor": 8,
+        "witness": 5446,
+        "zero_covectors": [
+          1,
+          8,
+          9
+        ]
+      },
+      {
+        "local_points": [
+          2,
+          5,
+          7
+        ],
+        "physical_points": [
+          4,
+          65,
+          69
+        ],
+        "floor": 8,
+        "witness": 4802,
+        "zero_covectors": [
+          5,
+          8,
+          13
+        ]
+      },
+      {
+        "local_points": [
+          2,
+          8,
+          10
+        ],
+        "physical_points": [
+          4,
+          128,
+          132
+        ],
+        "floor": 8,
+        "witness": 5154,
+        "zero_covectors": [
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "local_points": [
+          2,
+          9,
+          11
+        ],
+        "physical_points": [
+          4,
+          129,
+          133
+        ],
+        "floor": 8,
+        "witness": 3123,
+        "zero_covectors": [
+          4,
+          9,
+          13
+        ]
+      },
+      {
+        "local_points": [
+          2,
+          12,
+          14
+        ],
+        "physical_points": [
+          4,
+          192,
+          196
+        ],
+        "floor": 8,
+        "witness": 5110,
+        "zero_covectors": [
+          1,
+          12,
+          13
+        ]
+      },
+      {
+        "local_points": [
+          2,
+          13,
+          15
+        ],
+        "physical_points": [
+          4,
+          193,
+          197
+        ],
+        "floor": 8,
+        "witness": 3122,
+        "zero_covectors": [
+          5,
+          9,
+          12
+        ]
+      },
+      {
+        "local_points": [
+          3,
+          4,
+          7
+        ],
+        "physical_points": [
+          5,
+          64,
+          69
+        ],
+        "floor": 8,
+        "witness": 5466,
+        "zero_covectors": [
+          3,
+          8,
+          11
+        ]
+      },
+      {
+        "local_points": [
+          3,
+          5,
+          6
+        ],
+        "physical_points": [
+          5,
+          65,
+          68
+        ],
+        "floor": 10,
+        "witness": 21194,
+        "zero_covectors": [
+          7,
+          8,
+          15
+        ]
+      },
+      {
+        "local_points": [
+          3,
+          8,
+          11
+        ],
+        "physical_points": [
+          5,
+          128,
+          133
+        ],
+        "floor": 10,
+        "witness": 21103,
+        "zero_covectors": [
+          3,
+          4,
+          7
+        ]
+      },
+      {
+        "local_points": [
+          3,
+          9,
+          10
+        ],
+        "physical_points": [
+          5,
+          129,
+          132
+        ],
+        "floor": 8,
+        "witness": 21530,
+        "zero_covectors": [
+          4,
+          11,
+          15
+        ]
+      },
+      {
+        "local_points": [
+          3,
+          12,
+          15
+        ],
+        "physical_points": [
+          5,
+          192,
+          197
+        ],
+        "floor": 10,
+        "witness": 21147,
+        "zero_covectors": [
+          3,
+          12,
+          15
+        ]
+      },
+      {
+        "local_points": [
+          3,
+          13,
+          14
+        ],
+        "physical_points": [
+          5,
+          193,
+          196
+        ],
+        "floor": 8,
+        "witness": 21570,
+        "zero_covectors": [
+          7,
+          11,
+          12
+        ]
+      },
+      {
+        "local_points": [
+          4,
+          8,
+          12
+        ],
+        "physical_points": [
+          64,
+          128,
+          192
+        ],
+        "floor": 6,
+        "witness": 22851,
+        "zero_covectors": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "local_points": [
+          4,
+          9,
+          13
+        ],
+        "physical_points": [
+          64,
+          129,
+          193
+        ],
+        "floor": 6,
+        "witness": 22849,
+        "zero_covectors": [
+          2,
+          9,
+          11
+        ]
+      },
+      {
+        "local_points": [
+          4,
+          10,
+          14
+        ],
+        "physical_points": [
+          64,
+          132,
+          196
+        ],
+        "floor": 6,
+        "witness": 22897,
+        "zero_covectors": [
+          1,
+          10,
+          11
+        ]
+      },
+      {
+        "local_points": [
+          4,
+          11,
+          15
+        ],
+        "physical_points": [
+          64,
+          133,
+          197
+        ],
+        "floor": 8,
+        "witness": 19739,
+        "zero_covectors": [
+          3,
+          9,
+          10
+        ]
+      },
+      {
+        "local_points": [
+          5,
+          8,
+          13
+        ],
+        "physical_points": [
+          65,
+          128,
+          193
+        ],
+        "floor": 8,
+        "witness": 21591,
+        "zero_covectors": [
+          2,
+          5,
+          7
+        ]
+      },
+      {
+        "local_points": [
+          5,
+          9,
+          12
+        ],
+        "physical_points": [
+          65,
+          129,
+          192
+        ],
+        "floor": 8,
+        "witness": 21578,
+        "zero_covectors": [
+          2,
+          13,
+          15
+        ]
+      },
+      {
+        "local_points": [
+          5,
+          10,
+          15
+        ],
+        "physical_points": [
+          65,
+          132,
+          197
+        ],
+        "floor": 10,
+        "witness": 21083,
+        "zero_covectors": [
+          5,
+          10,
+          15
+        ]
+      },
+      {
+        "local_points": [
+          5,
+          11,
+          14
+        ],
+        "physical_points": [
+          65,
+          133,
+          196
+        ],
+        "floor": 10,
+        "witness": 21099,
+        "zero_covectors": [
+          7,
+          10,
+          13
+        ]
+      },
+      {
+        "local_points": [
+          6,
+          8,
+          14
+        ],
+        "physical_points": [
+          68,
+          128,
+          196
+        ],
+        "floor": 8,
+        "witness": 21535,
+        "zero_covectors": [
+          1,
+          6,
+          7
+        ]
+      },
+      {
+        "local_points": [
+          6,
+          9,
+          15
+        ],
+        "physical_points": [
+          68,
+          129,
+          197
+        ],
+        "floor": 10,
+        "witness": 21087,
+        "zero_covectors": [
+          6,
+          9,
+          15
+        ]
+      },
+      {
+        "local_points": [
+          6,
+          10,
+          12
+        ],
+        "physical_points": [
+          68,
+          132,
+          192
+        ],
+        "floor": 8,
+        "witness": 21587,
+        "zero_covectors": [
+          1,
+          14,
+          15
+        ]
+      },
+      {
+        "local_points": [
+          6,
+          11,
+          13
+        ],
+        "physical_points": [
+          68,
+          133,
+          193
+        ],
+        "floor": 10,
+        "witness": 21115,
+        "zero_covectors": [
+          7,
+          9,
+          14
+        ]
+      },
+      {
+        "local_points": [
+          7,
+          8,
+          15
+        ],
+        "physical_points": [
+          69,
+          128,
+          197
+        ],
+        "floor": 8,
+        "witness": 3239,
+        "zero_covectors": [
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "local_points": [
+          7,
+          9,
+          14
+        ],
+        "physical_points": [
+          69,
+          129,
+          196
+        ],
+        "floor": 8,
+        "witness": 5226,
+        "zero_covectors": [
+          6,
+          11,
+          13
+        ]
+      },
+      {
+        "local_points": [
+          7,
+          10,
+          13
+        ],
+        "physical_points": [
+          69,
+          132,
+          193
+        ],
+        "floor": 8,
+        "witness": 5130,
+        "zero_covectors": [
+          5,
+          11,
+          14
+        ]
+      },
+      {
+        "local_points": [
+          7,
+          11,
+          12
+        ],
+        "physical_points": [
+          69,
+          133,
+          192
+        ],
+        "floor": 8,
+        "witness": 3238,
+        "zero_covectors": [
+          3,
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  "all125_profiles": [
+    {
+      "splits": [
+        0,
+        0,
+        0
+      ],
+      "first": [
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        0,
+        0,
+        1
+      ],
+      "first": [
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        0,
+        0,
+        2
+      ],
+      "first": [
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 12,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        0,
+        3
+      ],
+      "first": [
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 12,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        0,
+        4
+      ],
+      "first": [
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 0,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        1,
+        0
+      ],
+      "first": [
+        5,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        0,
+        1,
+        1
+      ],
+      "first": [
+        5,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 12,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        1,
+        2
+      ],
+      "first": [
+        5,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 12,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        1,
+        3
+      ],
+      "first": [
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        1,
+        4
+      ],
+      "first": [
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 1,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        2,
+        0
+      ],
+      "first": [
+        5,
+        5,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 12,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        2,
+        1
+      ],
+      "first": [
+        5,
+        5,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 12,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        2,
+        2
+      ],
+      "first": [
+        5,
+        5,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        0,
+        2,
+        3
+      ],
+      "first": [
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        2,
+        4
+      ],
+      "first": [
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        3,
+        0
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        12,
+        12,
+        12,
+        12,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 12,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        3,
+        1
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        3,
+        2
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        3,
+        3
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 2,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        0,
+        3,
+        4
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        4,
+        0
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        5,
+        12,
+        12,
+        12,
+        12,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 0,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        4,
+        1
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        5,
+        6,
+        12,
+        12,
+        12,
+        12,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 1,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        4,
+        2
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        4,
+        3
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        0,
+        4,
+        4
+      ],
+      "first": [
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 0,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        0,
+        0
+      ],
+      "first": [
+        4,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 3,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        0,
+        1
+      ],
+      "first": [
+        4,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        0,
+        2
+      ],
+      "first": [
+        4,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        0,
+        3
+      ],
+      "first": [
+        4,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        0,
+        4
+      ],
+      "first": [
+        4,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        1,
+        0
+      ],
+      "first": [
+        4,
+        5,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        1,
+        1
+      ],
+      "first": [
+        4,
+        5,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        1,
+        2
+      ],
+      "first": [
+        4,
+        5,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "PENCIL",
+        "points": [
+          1,
+          12,
+          13
+        ],
+        "live": 7,
+        "lower": 8,
+        "witness": 5186
+      }
+    },
+    {
+      "splits": [
+        1,
+        1,
+        3
+      ],
+      "first": [
+        4,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        1,
+        4
+      ],
+      "first": [
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        2,
+        0
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        2,
+        1
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "PENCIL",
+        "points": [
+          1,
+          12,
+          13
+        ],
+        "live": 6,
+        "lower": 8,
+        "witness": 5186
+      }
+    },
+    {
+      "splits": [
+        1,
+        2,
+        2
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        2,
+        3
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        2,
+        4
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 14,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        3,
+        0
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        12,
+        12,
+        12,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        3,
+        1
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        6,
+        12,
+        12,
+        12,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        3,
+        2
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        3,
+        3
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 3,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        3,
+        4
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 2,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        4,
+        0
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        12,
+        12,
+        12,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        4,
+        1
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        12,
+        12,
+        12,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        4,
+        2
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        12,
+        12,
+        12,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 13,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        1,
+        4,
+        3
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 2,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        1,
+        4,
+        4
+      ],
+      "first": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        12
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        2,
+        0,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 2,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        0,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        6,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 3,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        0,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        6,
+        6,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        0,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        6,
+        6,
+        6,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        2,
+        0,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        2,
+        1,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 3,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        1,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        6,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        1,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        6,
+        6,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        1,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "PENCIL",
+        "points": [
+          1,
+          8,
+          9
+        ],
+        "live": 7,
+        "lower": 8,
+        "witness": 5058
+      }
+    },
+    {
+      "splits": [
+        2,
+        1,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        2,
+        2,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        2,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        6,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        2,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14
+      ]
+    },
+    {
+      "splits": [
+        2,
+        2,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        2,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        3,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        12,
+        12,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        2,
+        3,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        12,
+        12,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "PENCIL",
+        "points": [
+          1,
+          10,
+          11
+        ],
+        "live": 7,
+        "lower": 8,
+        "witness": 3058
+      }
+    },
+    {
+      "splits": [
+        2,
+        3,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        12,
+        12,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        3,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        3,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        2,
+        4,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        12,
+        12,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        2,
+        4,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        12,
+        12,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        2,
+        4,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        12,
+        12,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 15,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        2,
+        4,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        12,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        2,
+        4,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        12
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        0,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 1,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        3,
+        0,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        6,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 2,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        3,
+        0,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        6,
+        6,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        0,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        12,
+        13,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        0,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        6,
+        12,
+        13,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 1,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        1,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 2,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        3,
+        1,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        6,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 3,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        3,
+        1,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        12,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        3,
+        1,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        12,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        1,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        2,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        12,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        2,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        12,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        3,
+        2,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        12,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 5,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        3,
+        2,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "PENCIL",
+        "points": [
+          1,
+          8,
+          9
+        ],
+        "live": 6,
+        "lower": 8,
+        "witness": 5058
+      }
+    },
+    {
+      "splits": [
+        3,
+        2,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        3,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        12,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        3,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        12,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        3,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        12,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "PENCIL",
+        "points": [
+          1,
+          8,
+          9
+        ],
+        "live": 7,
+        "lower": 8,
+        "witness": 5058
+      }
+    },
+    {
+      "splits": [
+        3,
+        3,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        3,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        4,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        12,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 1,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        4,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        12,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        4,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        12,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        4,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        12,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        3,
+        4,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        12
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 1,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        0,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 0,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        4,
+        0,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        6,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        0,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        6,
+        6,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        0,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        13,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 1,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        0,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        6,
+        13,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 0,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        1,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        1,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 2,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        4,
+        1,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        1,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        13,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 9,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        1,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        13,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        2,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        2,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        13,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        2,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        13,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 11,
+        "weight": 4,
+        "lower": 6
+      }
+    },
+    {
+      "splits": [
+        4,
+        2,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        13,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        2,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        13,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        3,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 1,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        3,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        13,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        3,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        13,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        3,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        13,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        3,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        13
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 1,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        4,
+        0
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        14,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 10,
+        "weight": 0,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        4,
+        1
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        14,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 3,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        4,
+        2
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        14,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 2,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        4,
+        3
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        14
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 1,
+        "lower": 4
+      }
+    },
+    {
+      "splits": [
+        4,
+        4,
+        4
+      ],
+      "first": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6
+      ],
+      "exclusion": {
+        "kind": "POINT",
+        "input": 8,
+        "weight": 0,
+        "lower": 4
+      }
+    }
+  ],
+  "surviving_linear_obstruction": {
+    "first": [
+      4,
+      4,
+      5,
+      5,
+      6,
+      6,
+      12,
+      12,
+      13,
+      13,
+      14,
+      14
+    ],
+    "tight_local_inputs": [
+      1,
+      2,
+      7,
+      11,
+      15
+    ],
+    "opposite_input_basis": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      128
+    ],
+    "full_allowed_covectors8": [
+      [
+        0,
+        5,
+        10,
+        15,
+        48,
+        53,
+        58,
+        63
+      ],
+      [
+        0,
+        5,
+        10,
+        15,
+        48,
+        53,
+        58,
+        63
+      ],
+      [
+        0,
+        8,
+        16,
+        24,
+        132,
+        140,
+        148,
+        156
+      ],
+      [
+        0,
+        8,
+        16,
+        24,
+        132,
+        140,
+        148,
+        156
+      ],
+      [
+        0,
+        2,
+        32,
+        34,
+        129,
+        131,
+        161,
+        163
+      ],
+      [
+        0,
+        2,
+        32,
+        34,
+        129,
+        131,
+        161,
+        163
+      ],
+      [
+        0,
+        5,
+        10,
+        15,
+        48,
+        53,
+        58,
+        63
+      ],
+      [
+        0,
+        5,
+        10,
+        15,
+        48,
+        53,
+        58,
+        63
+      ],
+      [
+        0,
+        8,
+        16,
+        24,
+        132,
+        140,
+        148,
+        156
+      ],
+      [
+        0,
+        8,
+        16,
+        24,
+        132,
+        140,
+        148,
+        156
+      ],
+      [
+        0,
+        2,
+        32,
+        34,
+        129,
+        131,
+        161,
+        163
+      ],
+      [
+        0,
+        2,
+        32,
+        34,
+        129,
+        131,
+        161,
+        163
+      ]
+    ],
+    "domain_bases7": [
+      [
+        5,
+        10,
+        48
+      ],
+      [
+        5,
+        10,
+        48
+      ],
+      [
+        8,
+        16,
+        68
+      ],
+      [
+        8,
+        16,
+        68
+      ],
+      [
+        2,
+        32,
+        65
+      ],
+      [
+        2,
+        32,
+        65
+      ],
+      [
+        5,
+        10,
+        48
+      ],
+      [
+        5,
+        10,
+        48
+      ],
+      [
+        8,
+        16,
+        68
+      ],
+      [
+        8,
+        16,
+        68
+      ],
+      [
+        2,
+        32,
+        65
+      ],
+      [
+        2,
+        32,
+        65
+      ]
+    ],
+    "actual_target196": 95784260396513198227354780913325802979316598238609408,
+    "separator196": 49135638279012561521114501558006788199775823105011744768,
+    "generator_count": 108,
+    "actual_two_coefficients": [
+      1,
+      0
+    ]
+  },
+  "all28_actual_normalizations": [
+    {
+      "point": 63,
+      "images": [
+        69,
+        79,
+        168,
+        188,
+        171,
+        117,
+        63,
+        203
+      ]
+    },
+    {
+      "point": 64,
+      "images": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "point": 66,
+      "images": [
+        1,
+        2,
+        12,
+        8,
+        210,
+        33,
+        66,
+        130
+      ]
+    },
+    {
+      "point": 72,
+      "images": [
+        3,
+        2,
+        4,
+        8,
+        20,
+        168,
+        72,
+        128
+      ]
+    },
+    {
+      "point": 74,
+      "images": [
+        3,
+        2,
+        12,
+        8,
+        222,
+        171,
+        74,
+        130
+      ]
+    },
+    {
+      "point": 80,
+      "images": [
+        4,
+        12,
+        33,
+        210,
+        32,
+        16,
+        80,
+        192
+      ]
+    },
+    {
+      "point": 92,
+      "images": [
+        4,
+        12,
+        171,
+        222,
+        168,
+        20,
+        92,
+        200
+      ]
+    },
+    {
+      "point": 96,
+      "images": [
+        1,
+        3,
+        20,
+        168,
+        16,
+        32,
+        96,
+        128
+      ]
+    },
+    {
+      "point": 99,
+      "images": [
+        1,
+        3,
+        188,
+        168,
+        243,
+        33,
+        99,
+        131
+      ]
+    },
+    {
+      "point": 112,
+      "images": [
+        20,
+        16,
+        33,
+        32,
+        243,
+        188,
+        112,
+        144
+      ]
+    },
+    {
+      "point": 128,
+      "images": [
+        8,
+        2,
+        32,
+        1,
+        16,
+        4,
+        128,
+        64
+      ]
+    },
+    {
+      "point": 129,
+      "images": [
+        10,
+        2,
+        32,
+        1,
+        48,
+        69,
+        129,
+        64
+      ]
+    },
+    {
+      "point": 130,
+      "images": [
+        8,
+        2,
+        33,
+        1,
+        210,
+        12,
+        130,
+        66
+      ]
+    },
+    {
+      "point": 131,
+      "images": [
+        10,
+        2,
+        33,
+        1,
+        243,
+        79,
+        131,
+        66
+      ]
+    },
+    {
+      "point": 132,
+      "images": [
+        8,
+        4,
+        48,
+        16,
+        69,
+        10,
+        132,
+        196
+      ]
+    },
+    {
+      "point": 142,
+      "images": [
+        8,
+        10,
+        117,
+        69,
+        222,
+        12,
+        142,
+        74
+      ]
+    },
+    {
+      "point": 144,
+      "images": [
+        12,
+        4,
+        32,
+        16,
+        33,
+        210,
+        144,
+        192
+      ]
+    },
+    {
+      "point": 148,
+      "images": [
+        12,
+        4,
+        48,
+        16,
+        117,
+        222,
+        148,
+        196
+      ]
+    },
+    {
+      "point": 177,
+      "images": [
+        32,
+        33,
+        79,
+        243,
+        69,
+        48,
+        177,
+        193
+      ]
+    },
+    {
+      "point": 192,
+      "images": [
+        2,
+        1,
+        16,
+        32,
+        4,
+        8,
+        192,
+        128
+      ]
+    },
+    {
+      "point": 193,
+      "images": [
+        2,
+        1,
+        48,
+        32,
+        69,
+        10,
+        193,
+        129
+      ]
+    },
+    {
+      "point": 196,
+      "images": [
+        10,
+        8,
+        16,
+        4,
+        48,
+        69,
+        196,
+        64
+      ]
+    },
+    {
+      "point": 200,
+      "images": [
+        2,
+        3,
+        20,
+        168,
+        4,
+        8,
+        200,
+        128
+      ]
+    },
+    {
+      "point": 203,
+      "images": [
+        2,
+        3,
+        117,
+        171,
+        69,
+        10,
+        203,
+        129
+      ]
+    },
+    {
+      "point": 204,
+      "images": [
+        10,
+        8,
+        20,
+        4,
+        188,
+        79,
+        204,
+        72
+      ]
+    },
+    {
+      "point": 224,
+      "images": [
+        3,
+        1,
+        16,
+        32,
+        20,
+        168,
+        224,
+        128
+      ]
+    },
+    {
+      "point": 225,
+      "images": [
+        3,
+        1,
+        48,
+        32,
+        117,
+        171,
+        225,
+        129
+      ]
+    },
+    {
+      "point": 244,
+      "images": [
+        16,
+        20,
+        79,
+        188,
+        69,
+        48,
+        244,
+        132
+      ]
+    }
+  ],
+  "support_necessity": "semisimple_three_FLAG_tight_supports18",
+  "ordinary_decomposition_term_limit": 18,
+  "global_minimum_six_assumed": false
+}

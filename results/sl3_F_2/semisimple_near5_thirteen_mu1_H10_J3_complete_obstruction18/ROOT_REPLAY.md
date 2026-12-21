@@ -1,0 +1,11 @@
+# Final root mathematical and finite review
+
+The [full specification](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H10_J3_complete_obstruction18/README.md), complete primary source and helpers, [separate review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H10_J3_complete_obstruction18/INDEPENDENT_REVIEW.md), separate source and helpers were read in full before these fresh replays. The original-factor mathematical scope was reviewed separately from its finite counts.
+
+Both complete implementations passed in 4.767811 seconds total, with complete semantic receipts matching the historical receipts except timing. Every frozen pin and historical receipt was restored and authenticated. The [root receipt](parent_audit.json) records exact pins and individual runtimes.
+
+Scope: Complete binary precise original I5/H10/G3 J3 exclusion with full AH rank6, BH_Wx rank4 and every BH_Wx nonzero. Exact same S6/E/Q original-role partition36=27mixed+9regular and1008=756+252physicalplanes. All31 outsideP/all6familyroles retained; J2, J4prefix, wholeH10/wholemu1/global remain separate.
+
+Agent2 supplied the full written original-factor specifications. Root read all specifications, wrote the clean two-leaf physical composition and both clean primaries, and completed their separate root gates before master freezing. Agent4 provided a full separate mathematical review and independent tuple-matrix/annihilator-domain composition: all24 leaf dependency files and five subject anchors, exact physical127/36/1008sets, same original roles and full inverse/dual transports were checked without importing or executing a negative leaf. Root read the complete259-line master, full separate source/helper, mathematical report and independent report before this final gate. Shared literal arithmetic and earlier reviewer-owned helper are disclosed. The exact1018987...replay protocol copy and full separate documentary read-only record are pinned, adding no mathematical negative premise. All historical receipt bytes and all constituent dependencies remain frozen; no actual Lean, production admission, selected-own floor or global-rank assertion is supplied.
+
+Actual Lean assembly and production admission remain pending. No global or extension-field rank result follows. The certified ordinary binary interval remains18–19.

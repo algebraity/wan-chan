@@ -1,0 +1,35 @@
+{
+  "status": "FRESH_NATIVE_LEAVES_AND_NORMALIZED_336_COVER_PARENT_VERIFIED",
+  "started_utc": "2026-10-14T19:42:22.078110+00:00",
+  "global_rank_claim": null,
+  "complete_code_classification": false,
+  "attempts": [
+    {
+      "kind": 0,
+      "source_sha256": "c0d32ae50b88909240f53891fb3fb2154c66f347019d76ae739e44882971fee2",
+      "proof_sha256": "2c380b5b25d01a14c999739fb3651172c026a3790beb2b066889d545b6ede21a",
+      "lean_output": "'Sl3Rank.RamBlockedLifts0.unsat' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1]\n"
+    },
+    {
+      "kind": 1,
+      "source_sha256": "81e5eb7fef114b26622ad709a79e79bbedbf870880f786e078256d71ddfc5b72",
+      "proof_sha256": "ad239000cd3e68b61ac6a3cb53e106dd99a1400f740e36aa58f22525851762e6",
+      "lean_output": "'Sl3Rank.RamBlockedLifts1.unsat' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1]\n"
+    }
+  ],
+  "final_lean_output": "'Sl3Rank.RamBlockedLifts18.normalized_lifts' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1,\n Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1,\n Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1]\n",
+  "fully_qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.RamAffineCap12.verified._native.native_decide.ax_1_1",
+    "Sl3Rank.RamBlockedLifts0.verified._native.native_decide.ax_1_1",
+    "Sl3Rank.RamBlockedLifts1.verified._native.native_decide.ax_1_1",
+    "propext"
+  ],
+  "total_classification_native_premises": 3,
+  "production_baseline124_unchanged": true,
+  "final_source_transform": "Only native-module imports point to the fresh parent compilations",
+  "parent_final_source_sha256": "b61c004e865a4d634723285be0da4699b2dd6f3bc76b871157b0b45ff840f3a8",
+  "stopped_utc": "2026-10-14T19:42:31.804006+00:00",
+  "elapsed_s": 9.725913
+}

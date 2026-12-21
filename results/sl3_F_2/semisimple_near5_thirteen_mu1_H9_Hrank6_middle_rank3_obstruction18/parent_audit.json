@@ -1,0 +1,45 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T17:14:08.127248+00:00",
+  "stopped_utc": "2026-10-16T17:14:10.951060+00:00",
+  "elapsed_s": 2.8238104830961674,
+  "frozen_pins": {
+    "verify.py": "0788eeb60ea9a6405d43ea0aea760e4713cae137a697cdbbbb01580cada0e424",
+    "README.md": "9aaa8b6aaa3f612f01dec854eeebcd3805ec680b5e74850cc6d67f513eac67c9",
+    "data.json": "c0ed6db3e870401a1d2b263a6ec26a04ce7ee1c1231553c5897118a2d44fbea8",
+    "verification.json": "a0f98e863042c8c5bd80671cf7a416505a5fa7f8f4ca3a769ca9bc092e8da6b1",
+    "independent_audit.py": "77360294015a2e61ea490f08f9d32be037ddbd5302f736ca4f06a5f343b81f57",
+    "independent_audit.json": "94fc0c74e39f4f746ba0a58a8c59a3cca2682e55c0814b41eab6e8f83bf08c97",
+    "INDEPENDENT_REVIEW.md": "75916f3c04923d750484448a9576ea2827b097dd8b49a392dbc7c0339d64aa9d"
+  },
+  "runs": [
+    {
+      "source": "verify.py",
+      "status": "PRECISE_H9_AH6_BH3_TIGHT_POINT_ALL_ORIGINAL_LIFTS_PASS",
+      "elapsed_s": 2.1179370230529457,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "12236972c2b9a94e2cb4b73501de9358a8c28549c6d9524ae35af0ff8eaaa13f"
+    },
+    {
+      "source": "independent_audit.py",
+      "status": "INDEPENDENT_PRECISE_H9_AH6_BHW3_COMPLETE_TIGHT_POINT_AND_FULL_LIFT_PASS",
+      "elapsed_s": 0.6560396088752896,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "d7d92c1e254f8a7cae133d0efdb0bdb31fde7f44a5ec27d81b6ea46de6965839"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scoped_H9_AH6_BHW3_excluded": true,
+  "whole_H9_excluded": false,
+  "scope": "Precise ordinary binary mu1 H9/G4 with full original AH rank6 and BH restricted-to-W rank3, every P and full factor lift, same tight middle-u/full A_G and C_G images.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "extension_field_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

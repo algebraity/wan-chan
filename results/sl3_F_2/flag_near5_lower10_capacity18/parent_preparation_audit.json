@@ -1,0 +1,238 @@
+{
+  "status": "INDEPENDENT_AND_ROOT_LOWER10_POSITIVE_PACKET_PREPARATION_PASS_LEAN_MODEL_PENDING",
+  "started_utc": "2026-10-15T13:44:38.867091+00:00",
+  "stopped_utc": "2026-10-15T13:44:39.765055+00:00",
+  "elapsed_s": 0.897995,
+  "independent": {
+    "status": "INDEPENDENT_FLAG_LOWER10_POSITIVE_COUNTER_PACKET_PASS",
+    "source_sha256": "86711ca96bc62a1e0e8e7a64ee6c1854dc867f2950f18627a9c209b08de53c4c",
+    "packet_sha256": "2fb8f64ae681c23e801d2d428edc087306ba0cab115551c917cb6580cea0520a",
+    "audit_sha256": "021ab8d4073b60d9934cdb3ce5379a8e82d7d030a6f4d28f46c251a605cffcc5",
+    "independent_counter_helper_sha256": "b2a4c44b074dc782313f4b6c62e983cdb1d7b8ae9735fc58faabbcebb8324b7d",
+    "actual_flag_inputs": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      10,
+      12,
+      16,
+      20,
+      32,
+      33,
+      48,
+      69,
+      79,
+      117,
+      168,
+      171,
+      188,
+      210,
+      222,
+      243
+    ],
+    "new_variables": 20754,
+    "clauses_reconstructed": 43515,
+    "circuit_clauses": 43452,
+    "guards": 63,
+    "raw_variables": 432,
+    "free_witness_inputs": 0,
+    "counter_guard_uses_all_positive": true,
+    "raw_plus_fresh_only": true,
+    "local_truth_cases": 24,
+    "complete_weight_triple_mode_cases": 20577,
+    "synthetic_intended_controls": [
+      {
+        "point1_weights": [
+          10,
+          5,
+          5
+        ],
+        "all_raw_and_fresh_bits_assigned": true,
+        "clauses_checked": 43515,
+        "failed_guards": 0,
+        "expected_positive": true
+      },
+      {
+        "point1_weights": [
+          5,
+          10,
+          5
+        ],
+        "all_raw_and_fresh_bits_assigned": true,
+        "clauses_checked": 43515,
+        "failed_guards": 0,
+        "expected_positive": true
+      },
+      {
+        "point1_weights": [
+          5,
+          5,
+          10
+        ],
+        "all_raw_and_fresh_bits_assigned": true,
+        "clauses_checked": 43515,
+        "failed_guards": 0,
+        "expected_positive": true
+      },
+      {
+        "point1_weights": [
+          6,
+          7,
+          8
+        ],
+        "all_raw_and_fresh_bits_assigned": true,
+        "clauses_checked": 43515,
+        "failed_guards": 0,
+        "expected_positive": true
+      },
+      {
+        "point1_weights": [
+          4,
+          5,
+          6
+        ],
+        "all_raw_and_fresh_bits_assigned": true,
+        "clauses_checked": 43515,
+        "failed_guards": 0,
+        "expected_positive": true
+      },
+      {
+        "point1_weights": [
+          9,
+          5,
+          5
+        ],
+        "all_raw_and_fresh_bits_assigned": true,
+        "clauses_checked": 43515,
+        "failed_guards": 8,
+        "expected_positive": false
+      }
+    ],
+    "full_bit_control_all21point_weights": [
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        10,
+        7,
+        11
+      ],
+      [
+        11,
+        6,
+        12
+      ],
+      [
+        10,
+        6,
+        10
+      ],
+      [
+        8,
+        10,
+        11
+      ],
+      [
+        6,
+        11,
+        6
+      ],
+      [
+        8,
+        10,
+        5
+      ],
+      [
+        12,
+        8,
+        8
+      ],
+      [
+        12,
+        8,
+        8
+      ],
+      [
+        9,
+        7,
+        13
+      ],
+      [
+        10,
+        8,
+        10
+      ],
+      [
+        9,
+        7,
+        7
+      ],
+      [
+        11,
+        9,
+        11
+      ],
+      [
+        9,
+        8,
+        9
+      ],
+      [
+        8,
+        8,
+        14
+      ],
+      [
+        7,
+        9,
+        7
+      ],
+      [
+        10,
+        9,
+        11
+      ],
+      [
+        7,
+        7,
+        5
+      ],
+      [
+        10,
+        9,
+        10
+      ],
+      [
+        6,
+        9,
+        9
+      ],
+      [
+        8,
+        9,
+        12
+      ]
+    ],
+    "all_control_clause_checks": 304605,
+    "full_bit_control_pass": true,
+    "negative_intended_control_only_not_UNSAT": true,
+    "actual_tensor_witness_claim": false,
+    "formal_actual_lower10_bridge_pending": true,
+    "full_CNF_bridge_pending": true,
+    "production_admitted": false,
+    "solver_calls": 0,
+    "global_rank_claim": null,
+    "seconds": 0.8218079719226807
+  },
+  "packet_and_counter_semantics_read_and_reviewed": true,
+  "actual_lower10_Lean_completed": true,
+  "full_CNF_model_Lean_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "6281e7bc4c4cdc6b02a5f2f19c620b47e2176101c45ecc19d16f136dba4284cc",
+  "frozen_independent_receipt_preserved": true
+}

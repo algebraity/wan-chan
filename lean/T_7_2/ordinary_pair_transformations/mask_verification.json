@@ -1,0 +1,140 @@
+{
+  "status": "CHECKED",
+  "started_utc": "2026-10-12T07:07:41.839897+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "targets": [
+    "T_7_2/ordinary_pair_transformations/MaskArithmetic.lean"
+  ],
+  "checks": [
+    {
+      "source": "lean/T_7_2/ordinary_pair_transformations/MaskArithmetic.lean",
+      "source_sha256": "de58911fc7245f81f4cdf9bfb8e5cc09a20274772a265a6ae18c474bc3d5fd00",
+      "command": [
+        "/hdd/math/wan-chan-ranks/.work/agent3/lean-4.34.1-linux/bin/lean",
+        "-j1",
+        "-R",
+        "/hdd/math/wan-chan-ranks/lean",
+        "-DmaxRecDepth=100000",
+        "-DmaxHeartbeats=0",
+        "-o",
+        "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_masks_check_v1/olean/T_7_2/ordinary_pair_transformations/MaskArithmetic.olean",
+        "/hdd/math/wan-chan-ranks/lean/T_7_2/ordinary_pair_transformations/MaskArithmetic.lean"
+      ],
+      "exitcode": 0,
+      "started_utc": "2026-10-12T07:07:41.896154+00:00",
+      "checked_utc": "2026-10-12T07:10:30.317388+00:00",
+      "source_unchanged_during_check": true,
+      "olean_sha256": "403649bab8639605edcf3fe1dc93cdcad05cefc267cbf26d7afb55d757e456f5",
+      "stdout": "'TanukiT72.PairTransformations.xor_word_value' depends on axioms: [propext]\n'TanukiT72.PairTransformations.mask_xor' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "inputs_before_compilation": ".work/agent3/T_7_2/pair_masks_check_v1/olean/_verification_inputs/T_7_2/ordinary_pair_transformations/MaskArithmetic.json",
+      "inputs_before_compilation_sha256": "16146a47d9b346ab665208be533cae2826566ed5d8e08354488567ec632c3932",
+      "actual_imports_before_compilation": {
+        "T_7_2.encoding_semantics.Masks": {
+          "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+          "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_masks_check_v1/olean/T_7_2/encoding_semantics/Masks.olean",
+          "object_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a"
+        },
+        "T_7_2.encoding_semantics.Quotient": {
+          "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+          "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_masks_check_v1/olean/T_7_2/encoding_semantics/Quotient.olean",
+          "object_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc"
+        },
+        "T_7_2.ordinary_pair_transformations.Flips": {
+          "source": "lean/T_7_2/ordinary_pair_transformations/Flips.lean",
+          "source_sha256": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_masks_check_v1/olean/T_7_2/ordinary_pair_transformations/Flips.olean",
+          "object_sha256": "a9abc2c80ba60d54741f7eb317103967786a0b05a9d5bdd33e579e5dd8844ff6"
+        },
+        "T_7_2.ordinary_pair_transformations.Semantics": {
+          "source": "lean/T_7_2/ordinary_pair_transformations/Semantics.lean",
+          "source_sha256": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+          "object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_masks_check_v1/olean/T_7_2/ordinary_pair_transformations/Semantics.olean",
+          "object_sha256": "66f0585291a217cd97c35b931e994dd17a02deefccc71de887c63d4fc3f7a6ec"
+        }
+      },
+      "inputs_unchanged_after_compilation": true
+    }
+  ],
+  "reused_compilations": [
+    {
+      "source": "lean/T_7_2/encoding_semantics/Quotient.lean",
+      "source_sha256": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+      "olean_sha256": "74aac4a7eb6ea68daae85051ec2b5d78f042120c0f3b4a3b45e756087b7988fc",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_masks_check_v1/olean/T_7_2/encoding_semantics/Quotient.olean",
+      "audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+      "audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    },
+    {
+      "source": "lean/T_7_2/encoding_semantics/Masks.lean",
+      "source_sha256": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+      "olean_sha256": "6a8cf106fd147c50acdb2188c83422c537720440e2d30b81341fddd7b87bc02a",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_masks_check_v1/olean/T_7_2/encoding_semantics/Masks.olean",
+      "audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+      "audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+      "exact_record_location": [
+        "checks",
+        2
+      ]
+    },
+    {
+      "source": "lean/T_7_2/ordinary_pair_transformations/Semantics.lean",
+      "source_sha256": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+      "olean_sha256": "66f0585291a217cd97c35b931e994dd17a02deefccc71de887c63d4fc3f7a6ec",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_masks_check_v1/olean/T_7_2/ordinary_pair_transformations/Semantics.olean",
+      "audit": "lean/T_7_2/ordinary_pair_transformations/semantics_verification.json",
+      "audit_sha256": "7cd0619b909d0c6e1df091a9b1b14446125662b04a1c7ecf1352f15c0a6e3034",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    },
+    {
+      "source": "lean/T_7_2/ordinary_pair_transformations/Flips.lean",
+      "source_sha256": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+      "olean_sha256": "a9abc2c80ba60d54741f7eb317103967786a0b05a9d5bdd33e579e5dd8844ff6",
+      "authenticated_copy_object": "/hdd/math/wan-chan-ranks/.work/agent3/T_7_2/pair_masks_check_v1/olean/T_7_2/ordinary_pair_transformations/Flips.olean",
+      "audit": "lean/T_7_2/ordinary_pair_transformations/flips_verification.json",
+      "audit_sha256": "e26f558ccd6584040fd37ac8f5fb1271a3d9b13c38ab1d5476a2124830d79201",
+      "exact_record_location": [
+        "checks",
+        0
+      ]
+    }
+  ],
+  "project_import_graph": {
+    "T_7_2/encoding_semantics/Quotient.lean": [],
+    "T_7_2/encoding_semantics/Masks.lean": [
+      "T_7_2/encoding_semantics/Quotient.lean"
+    ],
+    "T_7_2/ordinary_pair_transformations/Semantics.lean": [
+      "T_7_2/encoding_semantics/Masks.lean"
+    ],
+    "T_7_2/ordinary_pair_transformations/Flips.lean": [
+      "T_7_2/ordinary_pair_transformations/Semantics.lean"
+    ],
+    "T_7_2/ordinary_pair_transformations/MaskArithmetic.lean": [
+      "T_7_2/ordinary_pair_transformations/Flips.lean"
+    ]
+  },
+  "all_project_sources_pinned_before_commands": {
+    "T_7_2/encoding_semantics/Quotient.lean": "0135e6ad5855f02c683535c7de99e5d792f36c285e746de58146d9faa14cf72c",
+    "T_7_2/encoding_semantics/Masks.lean": "f744d1e9d0ca838137312c4b0d8573f5bf415d3976847b9270f47f5e5cef9853",
+    "T_7_2/ordinary_pair_transformations/Semantics.lean": "72092b317cd7b6e3ab13cbe9b0709506df430521cba0f052b4611299a0b090b4",
+    "T_7_2/ordinary_pair_transformations/Flips.lean": "32692e12078e35fa4d2c780cea9e89d94c86b35f7404fff11daab06c94740be7",
+    "T_7_2/ordinary_pair_transformations/MaskArithmetic.lean": "de58911fc7245f81f4cdf9bfb8e5cc09a20274772a265a6ae18c474bc3d5fd00"
+  },
+  "scope": "Complete actual project import closure, source pins made before commands, fresh kernel checks or exact accepted source/object reuse, actual imported objects fixed before and rehashed after every new command. Numeric literal emission and solver conclusions remain separate.",
+  "stopped_utc": "2026-10-12T07:10:30.318838+00:00",
+  "project_source_count": 5,
+  "fresh_kernel_checks": 1,
+  "authenticated_reuse_count": 4,
+  "all_project_sources_and_objects_unchanged_at_completion": true
+}

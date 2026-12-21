@@ -1,0 +1,59 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T05:37:59.401933+00:00",
+  "stopped_utc": "2026-10-16T05:38:00.678744+00:00",
+  "elapsed_s": 1.276827,
+  "mathematical_scope_reviewed": "Read complete conditional original-code proof and peer sources/review. Rank4 codes coincide in the full H10 first kernel4, giving a graph with anchor and invertible quotient. Binary matching cancels H; actual cross image lies AnnE, so only residual intersection Z cap AnnE must be at most2. All168 actual pairs and quotient maps checked independently, including43008full cross values. No actual application premises or field-extension result assumed.",
+  "mathematical_argument_read_and_reviewed": true,
+  "pins": {
+    "data.json": "8e1a7464e9344fd42b6e8c24062ebac53d0e295f7e340ae3fc9f0c93285aec08",
+    "verify.py": "17ee258b2fcef66c245359214eb0c899d18490dc797760103758aca1ad9c50bc",
+    "independent_audit.py": "f6099c7bc492aeb3afa10833c5d6a5b8057b2f0a61025d8f206693d3b650fa6d"
+  },
+  "primary": {
+    "status": "CARTAN_EFFECTIVE_RESIDUAL_INTERSECTION_OBSTRUCTION_PASS",
+    "data_sha256": "8e1a7464e9344fd42b6e8c24062ebac53d0e295f7e340ae3fc9f0c93285aec08",
+    "source_sha256": "17ee258b2fcef66c245359214eb0c899d18490dc797760103758aca1ad9c50bc",
+    "actual_ordered_pairs": 168,
+    "actual_cross_basis_pairs": 2688,
+    "invertible_graphs": 168,
+    "minimum_actual_graph_image": 3,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "seconds": 0.344813205068931
+  },
+  "independent": {
+    "status": "INDEPENDENT_CARTAN_EFFECTIVE_RESIDUAL_INTERSECTION_OBSTRUCTION_PASS",
+    "subject_data_sha256": "8e1a7464e9344fd42b6e8c24062ebac53d0e295f7e340ae3fc9f0c93285aec08",
+    "subject_source_sha256": "17ee258b2fcef66c245359214eb0c899d18490dc797760103758aca1ad9c50bc",
+    "audit_source_sha256": "f6099c7bc492aeb3afa10833c5d6a5b8057b2f0a61025d8f206693d3b650fa6d",
+    "packed_actual_helper_sha256": "ec94d8c3cb9b88e08b7884952afc59f4225be60d2d211a61a8f6d91d41dfac47",
+    "fresh_ordered_SEM_pairs": 168,
+    "actual_full_radical_cross_cells": 43008,
+    "actual_matching_axes_cells": 1512,
+    "invertible_graphs": 168,
+    "graph_image_rank_census": {
+      "3": 1,
+      "4": 18,
+      "5": 87,
+      "6": 62
+    },
+    "effective_three_space_controls": 168,
+    "graph_anchor_quotient_and_binary_square_semantics_reviewed": true,
+    "only_effective_residual_dimension_assumed": true,
+    "no_application_or_global_exclusion_claimed": true,
+    "primary_bytes_preserved": true,
+    "no_subject_import": true,
+    "formal_pending": true,
+    "global_rank_claim": null,
+    "seconds": 0.8298978609964252
+  },
+  "frozen_receipts_preserved": true,
+  "semantic_receipts_unchanged": true,
+  "solver_calls": 0,
+  "formal_composition_pending": true,
+  "production_admitted": false,
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "c3235cd4e2a9c6e0a8df26162868ce0bda862dcb329cc15a30dd46401f755a2c"
+}

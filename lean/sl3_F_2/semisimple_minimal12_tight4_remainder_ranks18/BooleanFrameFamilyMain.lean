@@ -1,0 +1,531 @@
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck000
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck001
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck002
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck003
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck004
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck005
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck006
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck007
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck008
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck009
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck010
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck011
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck012
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck013
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck014
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck015
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck016
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck017
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck018
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck019
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck020
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck021
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck022
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck023
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck024
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck025
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck026
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck027
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck028
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck029
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck030
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck031
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck032
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck033
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck034
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck035
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck036
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck037
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck038
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck039
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck040
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck041
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck042
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck043
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck044
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck045
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck046
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck047
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck048
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck049
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck050
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck051
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck052
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck053
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck054
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck055
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck056
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck057
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck058
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck059
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck060
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck061
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck062
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck063
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck064
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck065
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck066
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck067
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck068
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck069
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck070
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck071
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck072
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck073
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck074
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck075
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck076
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck077
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck078
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck079
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck080
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck081
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck082
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck083
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck084
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck085
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck086
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck087
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck088
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck089
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck090
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck091
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck092
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck093
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck094
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck095
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck096
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck097
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck098
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck099
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck100
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck101
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck102
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck103
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck104
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck105
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck106
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck107
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck108
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck109
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck110
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck111
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck112
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck113
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck114
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck115
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck116
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck117
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck118
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck119
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck120
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck121
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck122
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck123
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck124
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck125
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck126
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck127
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck128
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck129
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck130
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck131
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck132
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck133
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck134
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck135
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck136
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck137
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck138
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck139
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck140
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck141
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck142
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck143
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck144
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck145
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck146
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck147
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck148
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck149
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck150
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck151
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck152
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck153
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck154
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck155
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck156
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck157
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck158
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck159
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck160
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck161
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck162
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck163
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck164
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck165
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck166
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck167
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck168
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck169
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck170
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck171
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck172
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck173
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck174
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck175
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck176
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck177
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck178
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck179
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck180
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck181
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck182
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck183
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck184
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck185
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck186
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck187
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck188
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck189
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck190
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck191
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck192
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck193
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck194
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck195
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck196
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck197
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck198
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck199
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck200
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck201
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck202
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck203
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck204
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck205
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck206
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck207
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck208
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck209
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck210
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck211
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck212
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck213
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck214
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck215
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck216
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck217
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck218
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck219
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck220
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck221
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck222
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck223
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck224
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck225
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck226
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck227
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck228
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck229
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck230
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck231
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck232
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck233
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck234
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck235
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck236
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck237
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck238
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck239
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck240
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck241
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck242
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck243
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck244
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck245
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck246
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck247
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck248
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck249
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck250
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck251
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck252
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck253
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck254
+import sl3_F_2.semisimple_minimal12_tight4_remainder_ranks18.BooleanFrameCheck255
+
+namespace Sl3Rank.BooleanFrameControls
+set_option maxHeartbeats 100000000
+set_option maxRecDepth 100000
+
+theorem all_boolean_frame_blocks : ∀ block : Fin 256, FrameBlockGood block.val := by
+  intro block
+  fin_cases block
+  · exact boolean_frame_block_000
+  · exact boolean_frame_block_001
+  · exact boolean_frame_block_002
+  · exact boolean_frame_block_003
+  · exact boolean_frame_block_004
+  · exact boolean_frame_block_005
+  · exact boolean_frame_block_006
+  · exact boolean_frame_block_007
+  · exact boolean_frame_block_008
+  · exact boolean_frame_block_009
+  · exact boolean_frame_block_010
+  · exact boolean_frame_block_011
+  · exact boolean_frame_block_012
+  · exact boolean_frame_block_013
+  · exact boolean_frame_block_014
+  · exact boolean_frame_block_015
+  · exact boolean_frame_block_016
+  · exact boolean_frame_block_017
+  · exact boolean_frame_block_018
+  · exact boolean_frame_block_019
+  · exact boolean_frame_block_020
+  · exact boolean_frame_block_021
+  · exact boolean_frame_block_022
+  · exact boolean_frame_block_023
+  · exact boolean_frame_block_024
+  · exact boolean_frame_block_025
+  · exact boolean_frame_block_026
+  · exact boolean_frame_block_027
+  · exact boolean_frame_block_028
+  · exact boolean_frame_block_029
+  · exact boolean_frame_block_030
+  · exact boolean_frame_block_031
+  · exact boolean_frame_block_032
+  · exact boolean_frame_block_033
+  · exact boolean_frame_block_034
+  · exact boolean_frame_block_035
+  · exact boolean_frame_block_036
+  · exact boolean_frame_block_037
+  · exact boolean_frame_block_038
+  · exact boolean_frame_block_039
+  · exact boolean_frame_block_040
+  · exact boolean_frame_block_041
+  · exact boolean_frame_block_042
+  · exact boolean_frame_block_043
+  · exact boolean_frame_block_044
+  · exact boolean_frame_block_045
+  · exact boolean_frame_block_046
+  · exact boolean_frame_block_047
+  · exact boolean_frame_block_048
+  · exact boolean_frame_block_049
+  · exact boolean_frame_block_050
+  · exact boolean_frame_block_051
+  · exact boolean_frame_block_052
+  · exact boolean_frame_block_053
+  · exact boolean_frame_block_054
+  · exact boolean_frame_block_055
+  · exact boolean_frame_block_056
+  · exact boolean_frame_block_057
+  · exact boolean_frame_block_058
+  · exact boolean_frame_block_059
+  · exact boolean_frame_block_060
+  · exact boolean_frame_block_061
+  · exact boolean_frame_block_062
+  · exact boolean_frame_block_063
+  · exact boolean_frame_block_064
+  · exact boolean_frame_block_065
+  · exact boolean_frame_block_066
+  · exact boolean_frame_block_067
+  · exact boolean_frame_block_068
+  · exact boolean_frame_block_069
+  · exact boolean_frame_block_070
+  · exact boolean_frame_block_071
+  · exact boolean_frame_block_072
+  · exact boolean_frame_block_073
+  · exact boolean_frame_block_074
+  · exact boolean_frame_block_075
+  · exact boolean_frame_block_076
+  · exact boolean_frame_block_077
+  · exact boolean_frame_block_078
+  · exact boolean_frame_block_079
+  · exact boolean_frame_block_080
+  · exact boolean_frame_block_081
+  · exact boolean_frame_block_082
+  · exact boolean_frame_block_083
+  · exact boolean_frame_block_084
+  · exact boolean_frame_block_085
+  · exact boolean_frame_block_086
+  · exact boolean_frame_block_087
+  · exact boolean_frame_block_088
+  · exact boolean_frame_block_089
+  · exact boolean_frame_block_090
+  · exact boolean_frame_block_091
+  · exact boolean_frame_block_092
+  · exact boolean_frame_block_093
+  · exact boolean_frame_block_094
+  · exact boolean_frame_block_095
+  · exact boolean_frame_block_096
+  · exact boolean_frame_block_097
+  · exact boolean_frame_block_098
+  · exact boolean_frame_block_099
+  · exact boolean_frame_block_100
+  · exact boolean_frame_block_101
+  · exact boolean_frame_block_102
+  · exact boolean_frame_block_103
+  · exact boolean_frame_block_104
+  · exact boolean_frame_block_105
+  · exact boolean_frame_block_106
+  · exact boolean_frame_block_107
+  · exact boolean_frame_block_108
+  · exact boolean_frame_block_109
+  · exact boolean_frame_block_110
+  · exact boolean_frame_block_111
+  · exact boolean_frame_block_112
+  · exact boolean_frame_block_113
+  · exact boolean_frame_block_114
+  · exact boolean_frame_block_115
+  · exact boolean_frame_block_116
+  · exact boolean_frame_block_117
+  · exact boolean_frame_block_118
+  · exact boolean_frame_block_119
+  · exact boolean_frame_block_120
+  · exact boolean_frame_block_121
+  · exact boolean_frame_block_122
+  · exact boolean_frame_block_123
+  · exact boolean_frame_block_124
+  · exact boolean_frame_block_125
+  · exact boolean_frame_block_126
+  · exact boolean_frame_block_127
+  · exact boolean_frame_block_128
+  · exact boolean_frame_block_129
+  · exact boolean_frame_block_130
+  · exact boolean_frame_block_131
+  · exact boolean_frame_block_132
+  · exact boolean_frame_block_133
+  · exact boolean_frame_block_134
+  · exact boolean_frame_block_135
+  · exact boolean_frame_block_136
+  · exact boolean_frame_block_137
+  · exact boolean_frame_block_138
+  · exact boolean_frame_block_139
+  · exact boolean_frame_block_140
+  · exact boolean_frame_block_141
+  · exact boolean_frame_block_142
+  · exact boolean_frame_block_143
+  · exact boolean_frame_block_144
+  · exact boolean_frame_block_145
+  · exact boolean_frame_block_146
+  · exact boolean_frame_block_147
+  · exact boolean_frame_block_148
+  · exact boolean_frame_block_149
+  · exact boolean_frame_block_150
+  · exact boolean_frame_block_151
+  · exact boolean_frame_block_152
+  · exact boolean_frame_block_153
+  · exact boolean_frame_block_154
+  · exact boolean_frame_block_155
+  · exact boolean_frame_block_156
+  · exact boolean_frame_block_157
+  · exact boolean_frame_block_158
+  · exact boolean_frame_block_159
+  · exact boolean_frame_block_160
+  · exact boolean_frame_block_161
+  · exact boolean_frame_block_162
+  · exact boolean_frame_block_163
+  · exact boolean_frame_block_164
+  · exact boolean_frame_block_165
+  · exact boolean_frame_block_166
+  · exact boolean_frame_block_167
+  · exact boolean_frame_block_168
+  · exact boolean_frame_block_169
+  · exact boolean_frame_block_170
+  · exact boolean_frame_block_171
+  · exact boolean_frame_block_172
+  · exact boolean_frame_block_173
+  · exact boolean_frame_block_174
+  · exact boolean_frame_block_175
+  · exact boolean_frame_block_176
+  · exact boolean_frame_block_177
+  · exact boolean_frame_block_178
+  · exact boolean_frame_block_179
+  · exact boolean_frame_block_180
+  · exact boolean_frame_block_181
+  · exact boolean_frame_block_182
+  · exact boolean_frame_block_183
+  · exact boolean_frame_block_184
+  · exact boolean_frame_block_185
+  · exact boolean_frame_block_186
+  · exact boolean_frame_block_187
+  · exact boolean_frame_block_188
+  · exact boolean_frame_block_189
+  · exact boolean_frame_block_190
+  · exact boolean_frame_block_191
+  · exact boolean_frame_block_192
+  · exact boolean_frame_block_193
+  · exact boolean_frame_block_194
+  · exact boolean_frame_block_195
+  · exact boolean_frame_block_196
+  · exact boolean_frame_block_197
+  · exact boolean_frame_block_198
+  · exact boolean_frame_block_199
+  · exact boolean_frame_block_200
+  · exact boolean_frame_block_201
+  · exact boolean_frame_block_202
+  · exact boolean_frame_block_203
+  · exact boolean_frame_block_204
+  · exact boolean_frame_block_205
+  · exact boolean_frame_block_206
+  · exact boolean_frame_block_207
+  · exact boolean_frame_block_208
+  · exact boolean_frame_block_209
+  · exact boolean_frame_block_210
+  · exact boolean_frame_block_211
+  · exact boolean_frame_block_212
+  · exact boolean_frame_block_213
+  · exact boolean_frame_block_214
+  · exact boolean_frame_block_215
+  · exact boolean_frame_block_216
+  · exact boolean_frame_block_217
+  · exact boolean_frame_block_218
+  · exact boolean_frame_block_219
+  · exact boolean_frame_block_220
+  · exact boolean_frame_block_221
+  · exact boolean_frame_block_222
+  · exact boolean_frame_block_223
+  · exact boolean_frame_block_224
+  · exact boolean_frame_block_225
+  · exact boolean_frame_block_226
+  · exact boolean_frame_block_227
+  · exact boolean_frame_block_228
+  · exact boolean_frame_block_229
+  · exact boolean_frame_block_230
+  · exact boolean_frame_block_231
+  · exact boolean_frame_block_232
+  · exact boolean_frame_block_233
+  · exact boolean_frame_block_234
+  · exact boolean_frame_block_235
+  · exact boolean_frame_block_236
+  · exact boolean_frame_block_237
+  · exact boolean_frame_block_238
+  · exact boolean_frame_block_239
+  · exact boolean_frame_block_240
+  · exact boolean_frame_block_241
+  · exact boolean_frame_block_242
+  · exact boolean_frame_block_243
+  · exact boolean_frame_block_244
+  · exact boolean_frame_block_245
+  · exact boolean_frame_block_246
+  · exact boolean_frame_block_247
+  · exact boolean_frame_block_248
+  · exact boolean_frame_block_249
+  · exact boolean_frame_block_250
+  · exact boolean_frame_block_251
+  · exact boolean_frame_block_252
+  · exact boolean_frame_block_253
+  · exact boolean_frame_block_254
+  · exact boolean_frame_block_255
+
+theorem all_65536_boolean_frame_controls : ∀ code : Fin 65536,
+    ∃ kernel partner w, WitnessCheck code.val kernel partner w := by
+  intro code
+  obtain ⟨block, i, h⟩ := bounded_frame_code_block code
+  obtain ⟨kernel, partner, w, hc⟩ := all_boolean_frame_blocks block i
+  exact ⟨kernel, partner, w, h ▸ hc⟩
+
+end Sl3Rank.BooleanFrameControls
+#print axioms Sl3Rank.BooleanFrameControls.all_boolean_frame_blocks
+#print axioms Sl3Rank.BooleanFrameControls.all_65536_boolean_frame_controls

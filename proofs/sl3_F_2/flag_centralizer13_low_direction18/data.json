@@ -1,0 +1,1901 @@
+{
+  "scope": "Binary selected thirteen-live flag-centralizer branch; necessary local low-direction cut only",
+  "W_basis": [
+    1,
+    2,
+    32,
+    64
+  ],
+  "actual_W_point_table": [
+    {
+      "W_input": 1,
+      "physical_input": 1,
+      "contraction_rows": [
+        0,
+        0,
+        128,
+        16,
+        8,
+        0,
+        0,
+        4
+      ],
+      "rank": 4,
+      "type": "FLAG"
+    },
+    {
+      "W_input": 2,
+      "physical_input": 2,
+      "contraction_rows": [
+        0,
+        0,
+        32,
+        0,
+        192,
+        4,
+        16,
+        16
+      ],
+      "rank": 4,
+      "type": "FLAG"
+    },
+    {
+      "W_input": 3,
+      "physical_input": 3,
+      "contraction_rows": [
+        0,
+        0,
+        160,
+        16,
+        200,
+        4,
+        16,
+        20
+      ],
+      "rank": 4,
+      "type": "FLAG"
+    },
+    {
+      "W_input": 4,
+      "physical_input": 32,
+      "contraction_rows": [
+        0,
+        4,
+        2,
+        64,
+        0,
+        0,
+        8,
+        0
+      ],
+      "rank": 4,
+      "type": "FLAG"
+    },
+    {
+      "W_input": 5,
+      "physical_input": 33,
+      "contraction_rows": [
+        0,
+        4,
+        130,
+        80,
+        8,
+        0,
+        8,
+        4
+      ],
+      "rank": 4,
+      "type": "FLAG"
+    },
+    {
+      "W_input": 6,
+      "physical_input": 34,
+      "contraction_rows": [
+        0,
+        4,
+        34,
+        64,
+        192,
+        4,
+        24,
+        16
+      ],
+      "rank": 6,
+      "type": "REG"
+    },
+    {
+      "W_input": 7,
+      "physical_input": 35,
+      "contraction_rows": [
+        0,
+        4,
+        162,
+        80,
+        200,
+        4,
+        24,
+        20
+      ],
+      "rank": 6,
+      "type": "REG"
+    },
+    {
+      "W_input": 8,
+      "physical_input": 64,
+      "contraction_rows": [
+        0,
+        16,
+        0,
+        32,
+        2,
+        8,
+        0,
+        0
+      ],
+      "rank": 4,
+      "type": "SEM"
+    },
+    {
+      "W_input": 9,
+      "physical_input": 65,
+      "contraction_rows": [
+        0,
+        16,
+        128,
+        48,
+        10,
+        8,
+        0,
+        4
+      ],
+      "rank": 6,
+      "type": "REG"
+    },
+    {
+      "W_input": 10,
+      "physical_input": 66,
+      "contraction_rows": [
+        0,
+        16,
+        32,
+        32,
+        194,
+        12,
+        16,
+        16
+      ],
+      "rank": 4,
+      "type": "SEM"
+    },
+    {
+      "W_input": 11,
+      "physical_input": 67,
+      "contraction_rows": [
+        0,
+        16,
+        160,
+        48,
+        202,
+        12,
+        16,
+        20
+      ],
+      "rank": 6,
+      "type": "REG"
+    },
+    {
+      "W_input": 12,
+      "physical_input": 96,
+      "contraction_rows": [
+        0,
+        20,
+        2,
+        96,
+        2,
+        8,
+        8,
+        0
+      ],
+      "rank": 4,
+      "type": "SEM"
+    },
+    {
+      "W_input": 13,
+      "physical_input": 97,
+      "contraction_rows": [
+        0,
+        20,
+        130,
+        112,
+        10,
+        8,
+        8,
+        4
+      ],
+      "rank": 6,
+      "type": "REG"
+    },
+    {
+      "W_input": 14,
+      "physical_input": 98,
+      "contraction_rows": [
+        0,
+        20,
+        34,
+        96,
+        194,
+        12,
+        24,
+        16
+      ],
+      "rank": 6,
+      "type": "REG"
+    },
+    {
+      "W_input": 15,
+      "physical_input": 99,
+      "contraction_rows": [
+        0,
+        20,
+        162,
+        112,
+        202,
+        12,
+        24,
+        20
+      ],
+      "rank": 4,
+      "type": "SEM"
+    }
+  ],
+  "rank4_W_inputs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    10,
+    12,
+    15
+  ],
+  "regular_W_inputs": [
+    6,
+    7,
+    9,
+    11,
+    13,
+    14
+  ],
+  "nonzero_column_count": 13,
+  "total_weight_identity": 104,
+  "parity_cases": [
+    {
+      "parity_covector": 0,
+      "minimum_weights": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        6,
+        6,
+        8,
+        6,
+        8,
+        6,
+        8,
+        6,
+        6,
+        8
+      ],
+      "minimum_sum": 108
+    },
+    {
+      "parity_covector": 1,
+      "minimum_weights": [
+        7,
+        8,
+        7,
+        8,
+        7,
+        6,
+        7,
+        8,
+        7,
+        8,
+        7,
+        8,
+        7,
+        6,
+        7
+      ],
+      "minimum_sum": 108
+    },
+    {
+      "parity_covector": 2,
+      "minimum_weights": [
+        8,
+        7,
+        7,
+        8,
+        8,
+        7,
+        7,
+        8,
+        6,
+        7,
+        7,
+        8,
+        6,
+        7,
+        7
+      ],
+      "minimum_sum": 108
+    },
+    {
+      "parity_covector": 3,
+      "minimum_weights": [
+        7,
+        7,
+        8,
+        8,
+        7,
+        7,
+        6,
+        8,
+        7,
+        7,
+        6,
+        8,
+        7,
+        7,
+        8
+      ],
+      "minimum_sum": 108
+    },
+    {
+      "parity_covector": 4,
+      "minimum_weights": [
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        8,
+        6,
+        8,
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "minimum_sum": 108
+    },
+    {
+      "parity_covector": 5,
+      "minimum_weights": [
+        7,
+        8,
+        7,
+        7,
+        8,
+        7,
+        6,
+        8,
+        7,
+        8,
+        7,
+        7,
+        6,
+        7,
+        8
+      ],
+      "minimum_sum": 108
+    },
+    {
+      "parity_covector": 6,
+      "minimum_weights": [
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        8,
+        6,
+        7,
+        7,
+        7,
+        7,
+        6,
+        8
+      ],
+      "minimum_sum": 104,
+      "forced_equality_weights": [
+        0,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        8,
+        6,
+        7,
+        7,
+        7,
+        7,
+        6,
+        8
+      ],
+      "multiplicity_numerator_q": 2,
+      "multiplicity_numerator": 4
+    },
+    {
+      "parity_covector": 7,
+      "minimum_weights": [
+        7,
+        7,
+        8,
+        7,
+        8,
+        6,
+        7,
+        8,
+        7,
+        7,
+        6,
+        7,
+        6,
+        6,
+        7
+      ],
+      "minimum_sum": 104,
+      "forced_equality_weights": [
+        0,
+        7,
+        7,
+        8,
+        7,
+        8,
+        6,
+        7,
+        8,
+        7,
+        7,
+        6,
+        7,
+        6,
+        6,
+        7
+      ],
+      "multiplicity_numerator_q": 2,
+      "multiplicity_numerator": 4
+    },
+    {
+      "parity_covector": 8,
+      "minimum_weights": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "minimum_sum": 108
+    },
+    {
+      "parity_covector": 9,
+      "minimum_weights": [
+        7,
+        8,
+        7,
+        8,
+        7,
+        6,
+        7,
+        7,
+        6,
+        7,
+        6,
+        7,
+        6,
+        7,
+        8
+      ],
+      "minimum_sum": 104,
+      "forced_equality_weights": [
+        0,
+        7,
+        8,
+        7,
+        8,
+        7,
+        6,
+        7,
+        7,
+        6,
+        7,
+        6,
+        7,
+        6,
+        7,
+        8
+      ],
+      "multiplicity_numerator_q": 1,
+      "multiplicity_numerator": 4
+    },
+    {
+      "parity_covector": 10,
+      "minimum_weights": [
+        8,
+        7,
+        7,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        8,
+        6,
+        7,
+        7,
+        6,
+        8
+      ],
+      "minimum_sum": 108
+    },
+    {
+      "parity_covector": 11,
+      "minimum_weights": [
+        7,
+        7,
+        8,
+        8,
+        7,
+        7,
+        6,
+        7,
+        6,
+        8,
+        7,
+        7,
+        6,
+        6,
+        7
+      ],
+      "minimum_sum": 104,
+      "forced_equality_weights": [
+        0,
+        7,
+        7,
+        8,
+        8,
+        7,
+        7,
+        6,
+        7,
+        6,
+        8,
+        7,
+        7,
+        6,
+        6,
+        7
+      ],
+      "multiplicity_numerator_q": 1,
+      "multiplicity_numerator": 4
+    },
+    {
+      "parity_covector": 12,
+      "minimum_weights": [
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        6,
+        6,
+        8
+      ],
+      "minimum_sum": 108
+    },
+    {
+      "parity_covector": 13,
+      "minimum_weights": [
+        7,
+        8,
+        7,
+        7,
+        8,
+        7,
+        6,
+        7,
+        6,
+        7,
+        6,
+        8,
+        7,
+        6,
+        7
+      ],
+      "minimum_sum": 104,
+      "forced_equality_weights": [
+        0,
+        7,
+        8,
+        7,
+        7,
+        8,
+        7,
+        6,
+        7,
+        6,
+        7,
+        6,
+        8,
+        7,
+        6,
+        7
+      ],
+      "multiplicity_numerator_q": 1,
+      "multiplicity_numerator": 4
+    },
+    {
+      "parity_covector": 14,
+      "minimum_weights": [
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        7,
+        7,
+        8,
+        6,
+        8,
+        6,
+        7,
+        7
+      ],
+      "minimum_sum": 104,
+      "forced_equality_weights": [
+        0,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        7,
+        7,
+        8,
+        6,
+        8,
+        6,
+        7,
+        7
+      ],
+      "multiplicity_numerator_q": 1,
+      "multiplicity_numerator": 4
+    },
+    {
+      "parity_covector": 15,
+      "minimum_weights": [
+        7,
+        7,
+        8,
+        7,
+        8,
+        6,
+        7,
+        7,
+        6,
+        8,
+        7,
+        8,
+        7,
+        7,
+        8
+      ],
+      "minimum_sum": 108
+    }
+  ],
+  "integer_multiplicity_identities": [
+    {
+      "column": 1,
+      "frequency": 1,
+      "signed_sum": 8
+    },
+    {
+      "column": 1,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 1,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 2,
+      "signed_sum": 8
+    },
+    {
+      "column": 2,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 2,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 3,
+      "signed_sum": 8
+    },
+    {
+      "column": 3,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 3,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 4,
+      "signed_sum": 8
+    },
+    {
+      "column": 4,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 4,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 5,
+      "signed_sum": 8
+    },
+    {
+      "column": 5,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 5,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 6,
+      "signed_sum": 8
+    },
+    {
+      "column": 6,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 6,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 7,
+      "signed_sum": 8
+    },
+    {
+      "column": 7,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 7,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 8,
+      "signed_sum": 8
+    },
+    {
+      "column": 8,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 8,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 9,
+      "signed_sum": 8
+    },
+    {
+      "column": 9,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 9,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 10,
+      "signed_sum": 8
+    },
+    {
+      "column": 10,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 10,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 11,
+      "signed_sum": 8
+    },
+    {
+      "column": 11,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 11,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 12,
+      "signed_sum": 8
+    },
+    {
+      "column": 12,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 12,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 13,
+      "signed_sum": 8
+    },
+    {
+      "column": 13,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 13,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 14,
+      "frequency": 14,
+      "signed_sum": 8
+    },
+    {
+      "column": 14,
+      "frequency": 15,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 1,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 2,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 3,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 4,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 5,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 6,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 7,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 8,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 9,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 10,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 11,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 12,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 13,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 14,
+      "signed_sum": 0
+    },
+    {
+      "column": 15,
+      "frequency": 15,
+      "signed_sum": 8
+    }
+  ],
+  "positive_control_source_sha256": "c54f5c50a8d98636d7f94777721324d9c04e1e4e978d0b756c18b5a65579943b",
+  "positive_control_W_columns": [
+    4,
+    12,
+    12,
+    2,
+    10,
+    10,
+    1,
+    1,
+    1,
+    9,
+    3,
+    15,
+    15
+  ],
+  "positive_control_weights": [
+    7,
+    6,
+    7,
+    5,
+    8,
+    7,
+    12,
+    7,
+    8,
+    5,
+    8,
+    4,
+    9,
+    6,
+    5
+  ],
+  "positive_control_rank4_inputs_weight_at_most6": [
+    2,
+    4,
+    10,
+    12,
+    15
+  ],
+  "positive_control_restricted_tensor_cells": 256,
+  "formalization_pending": true,
+  "near5_exclusion_claim": false,
+  "global_rank_claim": false
+}

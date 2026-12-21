@@ -1,0 +1,72 @@
+{
+  "started_utc": "2026-10-13T21:59:37.010199+00:00",
+  "variables": 8319,
+  "clauses": 24860,
+  "cnf_sha256": "a48c4b2882a318045e1504bb44925e7f838a0a8ec41628e2468228fd90613097",
+  "proof_storage": "anonymous RAM pipe and transient memfd; no disk proof file",
+  "holder_pid": 1468709,
+  "solver_sha256": "699d9253edfae3caf1fc68d055cfca49c4935d480b38d36c747c1e7a2f40b094",
+  "checker_sha256": "ee46a002bb144cb73a97747b0c4f920ed576e55a650f8332dafb762f6aec4a1b",
+  "solver_pid": 1468727,
+  "checker_pid": 1468726,
+  "stopped_utc": "2026-10-13T21:59:37.069598+00:00",
+  "elapsed_s": 0.059,
+  "solver_exit": 10,
+  "checker_exit": 1,
+  "checker_output": "c parsed a formula with 8319 variables and 24860 clauses\nc WARNING: Verification incomplete. Last line checked = 30820\nc NOT VERIFIED\nc allocated 1024 167805 83190\nc Added clauses = 30820.  Deleted clauses = 66.  Max live clauses = 30754\nc verification time = 0.04 secs\n",
+  "status": "ACTUAL19_EXTENSION192_CONTROL_VERIFIED",
+  "restricted_coefficients_checked": 192,
+  "raw_bits_fixed": 318,
+  "query_metadata": {
+    "scope": "Necessary actual3D extension restriction; not a full tensor decomposition",
+    "plane_index": 0,
+    "plane": [
+      27,
+      230,
+      253
+    ],
+    "physical_basis": [
+      27,
+      230,
+      1,
+      2,
+      4,
+      8,
+      32,
+      64
+    ],
+    "counts": [
+      4,
+      5,
+      5
+    ],
+    "length": 19,
+    "normalized": false,
+    "raw_factor_variables": 304,
+    "restricted_tensor_equations": 192,
+    "variables": 8319,
+    "clauses": 24542,
+    "formal_coverage_status": "PENDING",
+    "extension_index": 0,
+    "extension_vector": 3,
+    "first_extension_ids": [
+      5682,
+      5683,
+      5684,
+      5685,
+      5686,
+      5687,
+      5688,
+      5689,
+      5690,
+      5691,
+      5692,
+      5693,
+      5694,
+      5695
+    ],
+    "total_raw_factor_bits": 318,
+    "first_orientation_choice_variables": 12
+  },
+  "encoder_sha256": "55ca10e3b195e0735e07784ef83b4cf1cfd5f1bf4e3207742de40f5596b50d9e"
+}

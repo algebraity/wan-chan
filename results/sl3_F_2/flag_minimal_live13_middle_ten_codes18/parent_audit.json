@@ -1,0 +1,113 @@
+{
+  "status": "COMPLETE_MIDDLE10_FIRST_CODE_AND_ACTUAL_ORBITS_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-14T22:19:12.647272+00:00",
+  "pins": {
+    "data.json": "08bd58af9e92bd8232427b3621e82750dbe8d099d2a2ebddbda04ed76cab5861",
+    "verify.py": "79c68c9cdd351d5fc7559545fbfd938a95f5f66f285f980d2db84dc3f76a1dc9",
+    "analytic_independent_audit.py": "5cbe8cc38cd7b4dbb03f27fa6eb9b9270458dbf603615606ea33792e20450c38"
+  },
+  "global_rank_claim": null,
+  "production_admitted": false,
+  "formal_status": "PENDING",
+  "full_necessary_cover_and_actual_transport_proof_reviewed": true,
+  "primary": {
+    "elapsed_s": 4.234978647902608,
+    "result": {
+      "status": "COMPLETE_MIDDLE10_FIRST_CODE11520_TO64_AND_TEN_ACTUAL_ORBITS_PASS",
+      "data_sha256": "08bd58af9e92bd8232427b3621e82750dbe8d099d2a2ebddbda04ed76cab5861",
+      "source_sha256": "79c68c9cdd351d5fc7559545fbfd938a95f5f66f285f980d2db84dc3f76a1dc9",
+      "complete_source_multisets": 11520,
+      "exclusions": {
+        "POINT": 10172,
+        "PENCIL": 1196,
+        "COMMUTING_FLAG5": 88
+      },
+      "surviving_first_codes": 64,
+      "actual_stabilizer": 16,
+      "actual_orbits": 10,
+      "orbit_representatives": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        14,
+        26,
+        27
+      ],
+      "orbit_sizes": [
+        4,
+        8,
+        8,
+        8,
+        8,
+        4,
+        8,
+        8,
+        4,
+        4
+      ],
+      "whole_term_transports": 64,
+      "actual_FLAG_normalizations": 21,
+      "actual_aut_cells": 24064,
+      "full_opposite_covector_coupling_checks": 14336,
+      "generic_free_factor_query_hashes": 64,
+      "all_full_opposite_coordinates_free": true,
+      "query_negative_claim": false,
+      "formal_pending": true,
+      "global_rank19_claim": false,
+      "solver_calls": 0,
+      "seconds": 4.174769466044381
+    }
+  },
+  "independent": {
+    "elapsed_s": 4.257907668827102,
+    "result": {
+      "status": "ANALYTIC_INDEPENDENT_COMPLETE_MIDDLE10_COVER_PASS",
+      "data_sha256": "08bd58af9e92bd8232427b3621e82750dbe8d099d2a2ebddbda04ed76cab5861",
+      "primary_source_sha256": "79c68c9cdd351d5fc7559545fbfd938a95f5f66f285f980d2db84dc3f76a1dc9",
+      "audit_source_sha256": "5cbe8cc38cd7b4dbb03f27fa6eb9b9270458dbf603615606ea33792e20450c38",
+      "complete_parameter_keys": 11520,
+      "unique_source_multisets": 11520,
+      "exclusions": {
+        "POINT": 10172,
+        "PENCIL": 1196,
+        "COMMUTING_FLAG5": 88
+      },
+      "surviving_first_codes": 64,
+      "actual_orbits": 10,
+      "whole_term_transports": 64,
+      "actual_FLAG_normalizations": 21,
+      "actual_tensor_transport_cells": 24064,
+      "full_Annx_coupling_identities": 14336,
+      "generic_free_factor_query_hashes": 64,
+      "semantic_no_commuting_FLAG5_reviewed": true,
+      "solver_calls": 0,
+      "global_rank19_claim": false,
+      "seconds": 4.194108528783545
+    }
+  },
+  "stopped_utc": "2026-10-14T22:19:21.168647+00:00",
+  "elapsed_s": 8.521382953971624,
+  "complete_initial_sources": 11520,
+  "necessary_first_codes": 64,
+  "actual_symmetry_orbits": 10,
+  "representatives": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    14,
+    26,
+    27
+  ],
+  "whole_term_permutations_only": true,
+  "all_opposite_factor_coordinates_free": true,
+  "first_codes_excluded_by_query": 0,
+  "solver_calls": 0
+}

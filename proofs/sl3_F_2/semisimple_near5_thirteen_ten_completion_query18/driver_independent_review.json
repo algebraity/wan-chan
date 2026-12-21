@@ -1,0 +1,27 @@
+{
+  "status": "INDEPENDENT_BALANCED_SEM13_TEN_BOUNDED_DRIVER_STATIC_RETENTION_CONTROL_AND_SCOPE_PASS",
+  "scope": "Static source review only; no solver or holder operation",
+  "source_pins": {
+    "code/sl3_F_2/hold_balanced_sem13_ten_completion_ram.py": "a28a9ae70a3014a7c6f0361a7d6a1222d58a9821723c426450b2cc7e555c051a",
+    "code/sl3_F_2/ram_capture.py": "2f59623f01976fc6cbae8e42494a298029b9dc58863f130f54e5def94a16eda5",
+    "code/sl3_F_2/ram_cdcl.py": "5e9e43226e111c920b67c52d360e1973067d0af0641bc743452c64bb1a5023d9",
+    ".work/sl3_F_2/check_positive_lrat": "3ab378b24de5f68200f4d1ae413c0bac200f1b7850523fbeb0af7a258d5ea04d"
+  },
+  "exact_factor_bits": 248,
+  "shared_outside_bits": 14,
+  "actual_equations": 512,
+  "root_review_required": true,
+  "proof_fd_registered_before_hash_or_strict": true,
+  "cnf_fd_registered_before_serialization_or_write": true,
+  "proof_only_RAM_cap": true,
+  "private_capture_per_case": true,
+  "all_available_negatives_retained_on_exception": true,
+  "strict_failures_retained": true,
+  "SAT_full512_rechecked": true,
+  "genuine19_control_is_generic_only": true,
+  "bounded_selection_is_not_full_case_cover": true,
+  "release_marker_created_by_reviewer": false,
+  "new_solver_calls": 0,
+  "formal_encoder_and_case_cover_pending": true,
+  "global_rank_claim": null
+}

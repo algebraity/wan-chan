@@ -1,0 +1,7 @@
+# Planned packed residual-pencil input preparation
+
+Prospective finite-input specification; no accepted Lean finite cover is claimed.
+
+Read the immutable canonical59paired frames and the immutable six-core cover data. Use a self-contained3x3 binary trace computation in the stated eight-element basis to reconstruct the three actual Z×U×Z target slices. Retain all four original paired frame columns. For each of the59frames and all4096ordered three rows of four selected point-active bits, form the exact three packed4x4 residual slices by XOR. Read the existing positive stacked4-minor tag; check its four original row/column vectors have rank4. For the39zero tags, check both complete stacked ranks are exactly3 and match the exact existing frame/bits/matrices record. Zero/repeated factors and all coefficient choices remain present.
+
+This preparation is intended to supply small natural-number expressions and literal positive witnesses for a later kernel-checked pencil cover. It will preserve all frozen input bytes and separately pin its own source and output. It invokes no original verifier, compiler, solver, CNF exporter or production tool. Python reconstruction is not a Lean theorem or an independent peer review. Actual frame normalization, the original residual-pencil expression, the numerical-to-field matrix semantics and the complete finite Lean checks remain distinct obligations.

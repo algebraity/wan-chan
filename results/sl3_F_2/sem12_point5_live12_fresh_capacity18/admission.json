@@ -1,0 +1,88 @@
+{
+  "status": "ADMITTED_SCOPED_SEM_POINT5_LIVE12_AFTER_FRESH_MODEL_AND_EXACT_FULL_CNF_ROOT_PASS",
+  "started_utc": "2026-10-16T07:45:16.194701+00:00",
+  "stopped_utc": "2026-10-16T07:45:26.508988+00:00",
+  "elapsed_s": 10.314294103067368,
+  "root_audit_sha256": "0c3ea652e488a6fe3481e5b3c35cb54e3b01e1f3023013e7171dd647bd13c48f",
+  "packet_sha256": "e58d13ab9e8f4f65b50212a5003985fd26e7f63b0e228f9419b2385cc14847c1",
+  "holder_record_sha256": "b360171b3bad4af6a196369376a929346d8e45aaf9fe464246b3ded461a783c5",
+  "packet_path": "/proc/3019015/fd/3",
+  "holder_pid": 3019015,
+  "holder_start_ticks": 192857810,
+  "packet_seals": 15,
+  "dependency_policy": {
+    "policy": "RAW_INPUTS_AND_FRESH_VARIABLES",
+    "cached_variables": 0
+  },
+  "variables": 1235953,
+  "clauses": 3401743,
+  "full_cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1",
+  "manifest_before_sha256": "e4e8976e1b49e1084ed79199a4373f6aa9a331d55fc18f996d7dd517c7454f1f",
+  "pinned_inputs": {
+    "code/sl3_F_2/sem12_point5_live12_fresh_capacity18.py": "5c9062b195c3eb3cfc06116ddc500238dae2ca372a4a77c935c7abb2189cce00",
+    "code/sl3_F_2/verify_sem12_point5_live12_fresh_capacity18_lean_ram.py": "ebaa025031f6d045cb8f34e2ef9584cea5d28c79d4a37f99c76bc462e8275522",
+    "lean/sl3_F_2/sem12_point5_live12_fresh_capacity18/verification.json": "573bc4f4874b276f5a982fc12b5d8967c6a67d9c4bc740ec3ce0fce519687d0c",
+    "proofs/sl3_F_2/sem12_point5_live12_fresh_capacity18/independent_audit.py": "afe728110aaa96aad5b8ae30ef64563254ac4d365badf1d1686d1fbee2783571",
+    "proofs/sl3_F_2/sem12_point5_live12_fresh_capacity18/independent_audit.json": "507fd0078e2f1456f268d3d98df8ddd0d9d787ed5535fe0d90282eac55cddbdb",
+    "lean/sl3_F_2/semisimple_minimal12_point5_obstruction18/verification.json": "43b3174bb20702e6ce1230cce912d105ede6a8cc10dfc40656849c20bf416afa",
+    "results/sl3_F_2/semisimple_minimal12_point5_obstruction18/root_fresh_actual_lean_0724.json": "8ecddcd24165288dc4de7cd93fc7889df6b80b85f8576fa4c9ecc69f58c3ac4c",
+    "proofs/sl3_F_2/semisimple_minimal12_point5_obstruction18/independent_lean_audit.json": "0710a7c694ef258b695fce4b42dd8b9c753a35d1b357b0ac00b21cfa59aaab10"
+  },
+  "admission_script_sha256": "20a936866663ff3044dcd22863fb2242c36cc4dc4dc0af4d5469c34c7b8443ac",
+  "production_admitted": true,
+  "clause_bytes_written_to_disk": false,
+  "global_rank_claim": null,
+  "admitted_utc": "2026-10-16T07:45:26.509981+00:00",
+  "epoch": 20,
+  "entry": {
+    "name": "sem12_point5_live12_fresh_capacity18",
+    "admitted_by": "Agent1",
+    "lean_verified": true,
+    "clauses_file": "/proc/3019015/fd/3",
+    "clauses_sha256": "e58d13ab9e8f4f65b50212a5003985fd26e7f63b0e228f9419b2385cc14847c1",
+    "formalization": "lean/sl3_F_2/sem12_point5_live12_fresh_capacity18/Main.lean",
+    "semantic_review": "proofs/sl3_F_2/sem12_point5_live12_fresh_capacity18/LEAN_SEMANTICS.md",
+    "verification": "lean/sl3_F_2/sem12_point5_live12_fresh_capacity18/verification.json",
+    "full_cnf_sha256": "8b1ad88603291b17f14b4ceb9826b10b7a3fb970d63cc52e08851573a7ca7de1"
+  },
+  "manifest_after_sha256": "df596c0106f6fb96b5abbc0392ea17bf132628a891d4f708a608087a92c0d952",
+  "original_live_processes": [
+    {
+      "directory": "results/sl3_F_2/tensor_cnf_tau/rank18_seed17_retained_20261016_0453",
+      "seed": 17,
+      "processes": {
+        "controller_pid": {
+          "pid": 2473334,
+          "start_ticks": 191814547
+        },
+        "solver_pid": {
+          "pid": 2473431,
+          "start_ticks": 191814806
+        },
+        "checker_pid": {
+          "pid": 2473430,
+          "start_ticks": 191814806
+        }
+      }
+    },
+    {
+      "directory": "results/sl3_F_2/tensor_cnf_tau/rank18_seed18_retained_20261016_0453",
+      "seed": 18,
+      "processes": {
+        "controller_pid": {
+          "pid": 2474452,
+          "start_ticks": 191817110
+        },
+        "solver_pid": {
+          "pid": 2474610,
+          "start_ticks": 191817324
+        },
+        "checker_pid": {
+          "pid": 2474609,
+          "start_ticks": 191817324
+        }
+      }
+    }
+  ],
+  "live_search_confirmation_pending": true
+}

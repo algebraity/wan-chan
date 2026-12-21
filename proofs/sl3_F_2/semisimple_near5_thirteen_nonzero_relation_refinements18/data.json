@@ -1,0 +1,736 @@
+{
+  "scope": "SEM13 nonzero restricted-pair relation forces full defect rank>=2, support>=3 and fullJspans7/8/8; mu1 opposite6 has two possible matrix rank splits, not excluded.",
+  "field": "F2",
+  "source_sha256": "6b63e2261aaf0c04f87b8a291a85e5f3895de40603702bc48411ccc603ea8317",
+  "immutable_dependencies": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_zero_mu_small_support18/verify.py": "baec63b5f498c328e509b35940f75537366ce588ff19524b6b9b5ff852fcebbb",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_defect18/data.json": "abf9bbe0ce4b2846aff391db240b4ddcaf69cf9e9c1c9bbb1d4977c605aa93ae",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_defect18/verify.py": "d50c48a02c6941442a4a221e0f0bf9dd2ae07c80d31335b7e3125e9a1707b6b0",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_fullspan18/data.json": "017503a899075737ad8e5a82e1ff51731a083cfcddc1477be0529f87990579cd",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_fullspan18/verify.py": "7e675a5d87d6a44ad810f2f9a64f9759ed29b0c5874fddee87d21bf23da95369",
+    "proofs/sl3_F_2/semisimple_minimal12_exclusion18/data.json": "025f19b00b5b435b6971731a37b054c4b029d7df14f17a0a60a13a1c7edc9945",
+    "proofs/sl3_F_2/semisimple_minimal12_exclusion18/verify.py": "77e204306c1af908e3ca1035d2dfb9b2da06bfa71440bd8b4a2babfd967df389",
+    "proofs/sl3_F_2/minimal_restriction_live18/data.json": "d75ef3d7ddc71e3e4bb907d574323cb3b58ce861449105fe154fba7b61ed9482"
+  },
+  "all28_unique_SEM_radical_records": [
+    {
+      "SEM_input": 63,
+      "W_basis": [
+        25,
+        38,
+        69,
+        142
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        63
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 64,
+      "W_basis": [
+        1,
+        4,
+        64,
+        128
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        64
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 66,
+      "W_basis": [
+        1,
+        12,
+        66,
+        130
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        66
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 72,
+      "W_basis": [
+        3,
+        4,
+        72,
+        128
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        72
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 74,
+      "W_basis": [
+        3,
+        12,
+        69,
+        129
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        74
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 80,
+      "W_basis": [
+        4,
+        33,
+        80,
+        144
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        80
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 92,
+      "W_basis": [
+        4,
+        59,
+        88,
+        144
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        92
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 96,
+      "W_basis": [
+        1,
+        20,
+        96,
+        128
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        96
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 99,
+      "W_basis": [
+        1,
+        62,
+        92,
+        130
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        99
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 112,
+      "W_basis": [
+        20,
+        33,
+        69,
+        132
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        112
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 128,
+      "W_basis": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        128
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 129,
+      "W_basis": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        129
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 130,
+      "W_basis": [
+        8,
+        33,
+        66,
+        130
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        130
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 131,
+      "W_basis": [
+        10,
+        33,
+        66,
+        131
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        131
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 132,
+      "W_basis": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        132
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 142,
+      "W_basis": [
+        8,
+        55,
+        66,
+        134
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        142
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 144,
+      "W_basis": [
+        12,
+        32,
+        80,
+        144
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        144
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 148,
+      "W_basis": [
+        12,
+        48,
+        80,
+        148
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        148
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 177,
+      "W_basis": [
+        31,
+        32,
+        79,
+        142
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        177
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 192,
+      "W_basis": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        192
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 193,
+      "W_basis": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        193
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 196,
+      "W_basis": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        196
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 200,
+      "W_basis": [
+        2,
+        20,
+        72,
+        128
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        200
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 203,
+      "W_basis": [
+        2,
+        61,
+        72,
+        129
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        203
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 204,
+      "W_basis": [
+        10,
+        20,
+        66,
+        132
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        204
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 224,
+      "W_basis": [
+        3,
+        16,
+        96,
+        128
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        224
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 225,
+      "W_basis": [
+        3,
+        48,
+        80,
+        129
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        225
+      ],
+      "actual_point_rank": 4
+    },
+    {
+      "SEM_input": 244,
+      "W_basis": [
+        16,
+        47,
+        79,
+        132
+      ],
+      "all_nonzero_inputs_with_identical_radical": [
+        244
+      ],
+      "actual_point_rank": 4
+    }
+  ],
+  "all6_complementary_outside_point_weights": [
+    {
+      "outside_first_weight_at_v": 0,
+      "outside_first_weight_at_x_plus_v": 5,
+      "both_actual_point_floors_can_hold": false
+    },
+    {
+      "outside_first_weight_at_v": 1,
+      "outside_first_weight_at_x_plus_v": 4,
+      "both_actual_point_floors_can_hold": false
+    },
+    {
+      "outside_first_weight_at_v": 2,
+      "outside_first_weight_at_x_plus_v": 3,
+      "both_actual_point_floors_can_hold": false
+    },
+    {
+      "outside_first_weight_at_v": 3,
+      "outside_first_weight_at_x_plus_v": 2,
+      "both_actual_point_floors_can_hold": false
+    },
+    {
+      "outside_first_weight_at_v": 4,
+      "outside_first_weight_at_x_plus_v": 1,
+      "both_actual_point_floors_can_hold": false
+    },
+    {
+      "outside_first_weight_at_v": 5,
+      "outside_first_weight_at_x_plus_v": 0,
+      "both_actual_point_floors_can_hold": false
+    }
+  ],
+  "all_weight1_or2_relation_rank_bounds": [
+    {
+      "inside_relation_weight": 1,
+      "selected_radical_rank": 1,
+      "opposite_full_rank_upper": 0,
+      "full_defect_rank_upper": 0,
+      "absorption_term_upper": 17,
+      "new_selected_radical_live_upper": 12
+    },
+    {
+      "inside_relation_weight": 2,
+      "selected_radical_rank": 1,
+      "opposite_full_rank_upper": 1,
+      "full_defect_rank_upper": 1,
+      "absorption_term_upper": 18,
+      "new_selected_radical_live_upper": 12
+    },
+    {
+      "inside_relation_weight": 2,
+      "selected_radical_rank": 2,
+      "opposite_full_rank_upper": 0,
+      "full_defect_rank_upper": 0,
+      "absorption_term_upper": 17,
+      "new_selected_radical_live_upper": 12
+    }
+  ],
+  "mu1_other_point6_remaining_splits": [
+    {
+      "outside_kernel_weight": 2,
+      "inside_relation_weight": 4,
+      "E_rank": 1,
+      "D_rank": 3,
+      "sum_matrix_rank": 4,
+      "both_blocks_in_AnnW_tensor_AnnW": true,
+      "row_and_column_images_complementary": true
+    },
+    {
+      "outside_kernel_weight": 3,
+      "inside_relation_weight": 3,
+      "E_rank": 2,
+      "D_rank": 2,
+      "sum_matrix_rank": 4,
+      "both_blocks_in_AnnW_tensor_AnnW": true,
+      "row_and_column_images_complementary": true
+    }
+  ],
+  "all4_partial_matrix_positive_controls": [
+    {
+      "outside_kernel_weight": 2,
+      "inside_relation_weight": 4,
+      "beta": 16,
+      "A_on_P": [
+        16,
+        17
+      ],
+      "B_on_P": [
+        2,
+        2
+      ],
+      "A_on_H": [
+        2,
+        4,
+        8,
+        14
+      ],
+      "B_on_H": [
+        17,
+        24,
+        20,
+        16
+      ],
+      "E_matrix_rows8": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "D_matrix_rows8": [
+        0,
+        1,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum_matrix_rows8": [
+        2,
+        1,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_active_ranks": [
+        5,
+        5
+      ],
+      "active_radical_ranks": [
+        1,
+        1
+      ],
+      "scope": "partial ordinary rank-four six-term matrix control only, not a full tensor control"
+    },
+    {
+      "outside_kernel_weight": 2,
+      "inside_relation_weight": 4,
+      "beta": 32,
+      "A_on_P": [
+        16,
+        17
+      ],
+      "B_on_P": [
+        2,
+        2
+      ],
+      "A_on_H": [
+        2,
+        4,
+        8,
+        14
+      ],
+      "B_on_H": [
+        33,
+        40,
+        36,
+        32
+      ],
+      "E_matrix_rows8": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "D_matrix_rows8": [
+        0,
+        1,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum_matrix_rows8": [
+        2,
+        1,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_active_ranks": [
+        5,
+        5
+      ],
+      "active_radical_ranks": [
+        1,
+        1
+      ],
+      "scope": "partial ordinary rank-four six-term matrix control only, not a full tensor control"
+    },
+    {
+      "outside_kernel_weight": 3,
+      "inside_relation_weight": 3,
+      "beta": 16,
+      "A_on_P": [
+        17,
+        18,
+        16
+      ],
+      "B_on_P": [
+        2,
+        1,
+        3
+      ],
+      "A_on_H": [
+        4,
+        8,
+        12
+      ],
+      "B_on_H": [
+        24,
+        20,
+        16
+      ],
+      "E_matrix_rows8": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "D_matrix_rows8": [
+        0,
+        0,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum_matrix_rows8": [
+        2,
+        1,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_active_ranks": [
+        5,
+        5
+      ],
+      "active_radical_ranks": [
+        1,
+        1
+      ],
+      "scope": "partial ordinary rank-four six-term matrix control only, not a full tensor control"
+    },
+    {
+      "outside_kernel_weight": 3,
+      "inside_relation_weight": 3,
+      "beta": 32,
+      "A_on_P": [
+        17,
+        18,
+        16
+      ],
+      "B_on_P": [
+        2,
+        1,
+        3
+      ],
+      "A_on_H": [
+        4,
+        8,
+        12
+      ],
+      "B_on_H": [
+        40,
+        36,
+        32
+      ],
+      "E_matrix_rows8": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "D_matrix_rows8": [
+        0,
+        0,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum_matrix_rows8": [
+        2,
+        1,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_active_ranks": [
+        5,
+        5
+      ],
+      "active_radical_ranks": [
+        1,
+        1
+      ],
+      "scope": "partial ordinary rank-four six-term matrix control only, not a full tensor control"
+    }
+  ],
+  "full_A_J_rank": 7,
+  "full_B_J_rank": 8,
+  "full_C_J_rank_if_h_nonzero": 8,
+  "full_defect_rank_interval": [
+    2,
+    4
+  ],
+  "inside_relation_weight_lower": 3,
+  "uses_analytic_SEM12_closure_for_defect_rank_lower": true,
+  "uses_global_lower18_only_to_exclude_unit_outside_kernel_in_point6_split": true,
+  "outside_full_factor_lifts_free": true,
+  "whole_mu1_branch_excluded": false,
+  "global_minimum_six_assumed": false,
+  "solver_calls": 0,
+  "formal_pending": true,
+  "global_certified_interval": [
+    18,
+    19
+  ]
+}

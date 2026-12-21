@@ -1,0 +1,65 @@
+{
+  "status": "PAIRED_HIGH_FORCE_FRAME_Q_ZERO_INDEPENDENT_AND_ROOT_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-14T22:13:29.064338+00:00",
+  "pins": {
+    "data.json": "4791c18a38876f8f0a0d4638cf629d648765f98fef400a3b7f990d610163db3f",
+    "verify.py": "2e2495321ec24dc54165be2372741f49e4188ff4745eb02cd6ba6e5d8d458cf4",
+    "analytic_independent_audit.py": "ff3d53232f09da3972c3970f139d26e585618903f741ffc15b39a041e6e4f4d6"
+  },
+  "global_rank_claim": null,
+  "production_admitted": false,
+  "formal_status": "PENDING",
+  "complete_full_extension_and_two_absorption_proof_reviewed": true,
+  "primary": {
+    "elapsed_s": 3.9371691232081503,
+    "result": {
+      "status": "PAIRED_HIGH_TWO_ABSORPTIONS_FORCE_BOTH_FRAME_Q_ZERO_PASS",
+      "data_sha256": "4791c18a38876f8f0a0d4638cf629d648765f98fef400a3b7f990d610163db3f",
+      "source_sha256": "2e2495321ec24dc54165be2372741f49e4188ff4745eb02cd6ba6e5d8d458cf4",
+      "ordered_actual_K6_transports": 84,
+      "actual_K6_tensor_cells": 18144,
+      "ordinary_rank_upper_from_R8": 6,
+      "nonzero_residual_cases_rank_at_least7": 15,
+      "superspace_candidates_per_case": 25426,
+      "explicit_separator_checks": 381390,
+      "rankone_annihilation_checks": 1121421,
+      "rank5_zero_residual_positive_control": true,
+      "full_five_frame_preimages": 168,
+      "both_frame_Q_forced_zero": true,
+      "full_paired_branch_excluded": false,
+      "formal_pending": true,
+      "global_rank19_claim": false,
+      "solver_calls": 0,
+      "seconds": 3.873261644039303
+    }
+  },
+  "independent": {
+    "elapsed_s": 4.186868798919022,
+    "result": {
+      "status": "ANALYTIC_INDEPENDENT_PAIRED_HIGH_RESIDUAL_PASS",
+      "data_sha256": "4791c18a38876f8f0a0d4638cf629d648765f98fef400a3b7f990d610163db3f",
+      "primary_source_sha256": "2e2495321ec24dc54165be2372741f49e4188ff4745eb02cd6ba6e5d8d458cf4",
+      "audit_source_sha256": "ff3d53232f09da3972c3970f139d26e585618903f741ffc15b39a041e6e4f4d6",
+      "actual_K6_entries": 18144,
+      "residual_nonzero_masks": 15,
+      "candidate_superspaces_per_mask": 25426,
+      "static_separator_leaves": 381390,
+      "rankone_scalar_checks": 1121421,
+      "full_frame_preimages": 168,
+      "zero_residual_rank5_control": true,
+      "two_absorptions_reviewed": true,
+      "full_paired_branch_excluded": false,
+      "global_rank19_claim": false,
+      "seconds": 4.118598588043824
+    }
+  },
+  "stopped_utc": "2026-10-14T22:13:37.212060+00:00",
+  "elapsed_s": 8.147721387911588,
+  "nonzero_residual_masks_rank_at_least7": 15,
+  "complete_superspace_candidates_per_mask": 25426,
+  "static_separator_checks": 381390,
+  "two_absorption_rank_upper": 6,
+  "both_frame_Q_forced_zero": true,
+  "full_paired_branch_excluded": false,
+  "solver_calls": 0
+}

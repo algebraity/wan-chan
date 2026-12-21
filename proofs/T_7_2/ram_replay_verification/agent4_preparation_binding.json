@@ -1,0 +1,388 @@
+{
+  "status": "INDEPENDENT_T7_RAM_REPLAY_PREPARATION_BINDING_PASSED",
+  "tensor_dimensions": [
+    7,
+    7,
+    7
+  ],
+  "field": 2,
+  "ordinary_formula_term_bound": 17,
+  "reviewed_packet_prefix_last_epoch": 5,
+  "epoch_five_variables": 12352,
+  "epoch_five_clauses": 80440,
+  "epoch_five_dimacs_sha256": "ca0675c297470518d8c9900257fae94735fd18ec2a903def767ed0e318b35629",
+  "independent_actual_preparation_checks": {
+    "status": "INDEPENDENT_T7_RAM_REPLAY_PREPARATION_REVIEW_PASSED",
+    "reviewed_packet_prefix_last_epoch": 5,
+    "observed_search_manifest_sha256": "76ef5b8343a02e86769c469f2581cc0494454723421a1ecc0d8d329ac0d2babd",
+    "observed_search_manifest_status": "RUNNING",
+    "build_authentication": {
+      "status": "EXACT_ACTUAL_REPLAY_BUILD_ARTIFACTS_AUTHENTICATED",
+      "actual_build_receipt": ".work/agent1/T_7_2/verification-bin/build_receipt.json",
+      "actual_build_receipt_sha256": "7beea804c50cd6da11be1a6560940cf0831fda09fbaba1e1ed9254783cfd604e",
+      "actual_checker_source": "code/C_6_2/rup_check.cpp",
+      "actual_unlimited_adapter_source": "code/T_6_2/replay_cadical.cpp",
+      "checker_compile_command_links_no_CaDiCaL_library": true,
+      "successful_original_commands": [
+        {
+          "command": [
+            "c++",
+            "-O2",
+            "-std=c++17",
+            "/hdd/math/wan-chan-ranks/code/C_6_2/rup_check.cpp",
+            "-o",
+            "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/verification-bin/rup_check"
+          ],
+          "started_utc": "2026-10-12T05:40:57.267850+00:00",
+          "stopped_utc": "2026-10-12T05:40:58.518247+00:00",
+          "exitcode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "c++",
+            "-O2",
+            "-std=c++17",
+            "-I/hdd/math/f2-sat/tools/cadical/src",
+            "/hdd/math/wan-chan-ranks/code/T_6_2/replay_cadical.cpp",
+            "/hdd/math/f2-sat/tools/cadical/build/libcadical.a",
+            "-o",
+            "/hdd/math/wan-chan-ranks/.work/agent1/T_7_2/verification-bin/replay_cadical"
+          ],
+          "started_utc": "2026-10-12T05:40:58.518271+00:00",
+          "stopped_utc": "2026-10-12T05:40:59.188415+00:00",
+          "exitcode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "all_original_input_sha256": {
+        "/hdd/math/wan-chan-ranks/code/C_6_2/rup_check.cpp": "a03b389a57b486bb5d03ed810d12195b9dc23e14ba0081d153a9d4e70e7b35e1",
+        "/hdd/math/wan-chan-ranks/code/T_6_2/replay_cadical.cpp": "c3fc64fbb39bdb5c2cb46db35cd87a2d61c5b1c4934193359c7ff884a7679c98",
+        "/hdd/math/f2-sat/tools/cadical/src/cadical.hpp": "b7111690c61935b9c096d3701be59b3c3d26c555eab8e070f19eb2a97dc5d38c",
+        "/hdd/math/f2-sat/tools/cadical/src/tracer.hpp": "44987f602fffe77b629724de316c5fb8c7b61814a08c4fae2498942e8cff165c",
+        "/hdd/math/f2-sat/tools/cadical/build/libcadical.a": "ada27367133ada8041b7fb5352c181e786e85db4751ffce8afa0ea68d6c77da9"
+      },
+      "actual_binary_sha256": {
+        "rup_check": "65f11a908551e981abcbbf38fed627eb30d85019bf929c612ad89754144d351d",
+        "replay_cadical": "21eccedc715d93c720cdf4775a69ff8da91c44c75e79ff629c59759c3ef0885d"
+      },
+      "compiler_version": "c++ (GCC) 16.2.1 20260810"
+    },
+    "independent_reconstruction": {
+      "status": "INDEPENDENT_EXACT_FIVE_PACKET_PREFIX_RECONSTRUCTION_PASSED",
+      "prefixes": [
+        {
+          "epoch": 0,
+          "variables": 12166,
+          "clauses": 41258,
+          "cnf_sha256": "d67e71b46a6c3538e5dec7675b15ee2fef21e5854252420e1f665158769ae734"
+        },
+        {
+          "epoch": 1,
+          "variables": 12292,
+          "clauses": 41892,
+          "cnf_sha256": "9034b4a15bd62f8738aef021ecf106e2bc319d7fd904350dc039016612da2a1d"
+        },
+        {
+          "epoch": 2,
+          "variables": 12292,
+          "clauses": 42347,
+          "cnf_sha256": "576051d563eeac4f7a4c9dfd98864395929f7167503e1f06e69d3533b3050e7e"
+        },
+        {
+          "epoch": 3,
+          "variables": 12292,
+          "clauses": 64548,
+          "cnf_sha256": "d482f913b18d0bac4498513d794107d8c6968501ce4a29d301d07ec2dbf3ae48"
+        },
+        {
+          "epoch": 4,
+          "variables": 12292,
+          "clauses": 68188,
+          "cnf_sha256": "7f8f8db3b7ec76fb152c77bf5a90c73bb3dfe7e654b682f1dc3a567b2bfcfcc2"
+        },
+        {
+          "epoch": 5,
+          "variables": 12352,
+          "clauses": 80440,
+          "cnf_sha256": "ca0675c297470518d8c9900257fae94735fd18ec2a903def767ed0e318b35629"
+        }
+      ],
+      "public_receipt_bindings": [
+        {
+          "epoch": 1,
+          "public_insertion_receipt": "results/T_7_2/rank17/normalization_injection.json",
+          "public_insertion_receipt_sha256": "c24b1d7f4d0a78a7d3dcdcb5ac6e7e0c678e41f56af0231917311d65c47b476b",
+          "literal_certificate": "proofs/T_7_2/bilateral_socle_normalization/packet_literal_certificate.json",
+          "literal_certificate_sha256": "4328ea4c393fbd1ebce46b0fa41539f077a263172f3449c69a7e4d08ef5c11ec",
+          "independent_binding": "proofs/T_7_2/bilateral_socle_normalization/agent4_packet_binding.json",
+          "independent_binding_sha256": "e3f1387339a10782a8e9ded19a89e36f932c617135d9f5fccc0b74828cb3e798",
+          "formal_audit": "results/T_7_2/rank17/normalization_formal_verification.json",
+          "formal_audit_sha256": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+          "mathematical_packet_sha256": "b986d26c16ea81be165aee376aeadaf779d3360edfbf977eb53f426082768a1c",
+          "applied_packet_sha256": "7411dbec3324e46faa725d8e6a89410539ef000368559ed067c53a78c43913f3"
+        },
+        {
+          "epoch": 2,
+          "public_insertion_receipt": "results/T_7_2/rank17/residual_projection_injection.json",
+          "public_insertion_receipt_sha256": "8b18a6011d7ff9e3e17de20f58969a0768bee4f416e1ad8476b68bcd3e903d54",
+          "literal_certificate": "proofs/T_7_2/residual_projection_support/packet_literal_certificate.json",
+          "literal_certificate_sha256": "dd5cd6aeb5715bb4902b065cd770b054af7ee576ec34a9545b8797dfbda63514",
+          "independent_binding": "proofs/T_7_2/residual_projection_support/agent4_packet_binding.json",
+          "independent_binding_sha256": "2c64e2da110c41b71ec347880e58ddf2e333623da1f5e05859a631e14523c2fb",
+          "formal_audit": "results/T_7_2/rank17/residual_projection_formal_verification.json",
+          "formal_audit_sha256": "aabdb14a9f75650b3186da7b4b1658a8814c2e2e2d745ec28a4f0803ec9976f9",
+          "mathematical_packet_sha256": "9a664d16840928b7467b921dfdf5dcb025e500e9b9ab2da3182ec040d2bdf284",
+          "applied_packet_sha256": "c1dc0b508c1d95985cfe74695772093c502115ef13dca92c81a6ad807f7727af"
+        },
+        {
+          "epoch": 3,
+          "public_insertion_receipt": "results/T_7_2/rank17/residual_monomial_injection.json",
+          "public_insertion_receipt_sha256": "b3c4233a22a4e8fcb6e3ae7a45e9b869b3c4e375e23a388a5ec0fe53af001bc8",
+          "literal_certificate": "proofs/T_7_2/normalized_residual_support/monomial_literal_certificate.json",
+          "literal_certificate_sha256": "8996667b7d38120a71df34e864199954b7bfc0229d7a2264eb1285e96190c655",
+          "independent_binding": "proofs/T_7_2/normalized_residual_support/agent4_monomial_binding.json",
+          "independent_binding_sha256": "7f802979cf2449e4fffcadaa4fc8643a25de812919fff2c50cd9d744cf4842bd",
+          "formal_audit": "results/T_7_2/rank17/residual_monomial_formal_verification.json",
+          "formal_audit_sha256": "1f3298385174271c8f001e3cb7aeba6a89a20d900fab7fd0cd17d9f8cb965076",
+          "mathematical_packet_sha256": "4153ad39e8eb8a0c999b238851f39041626852cbd0114eb22ea2d2ecf4b8a036",
+          "applied_packet_sha256": "fd3e4c075c16f35f6a228132987fbc2734cad7ade06fe3c079c28150df194ed6"
+        },
+        {
+          "epoch": 4,
+          "public_insertion_receipt": "results/T_7_2/rank17/residual_input_injection.json",
+          "public_insertion_receipt_sha256": "b23fd82a261b57778f408025bbf7fa35a76b9222cd2182677f6bef7b3f0b6406",
+          "literal_certificate": "proofs/T_7_2/residual_hyperplane_multiplicities/input_literal_certificate.json",
+          "literal_certificate_sha256": "84874c939a3f8ddf575d23affccb868567b1db56097fd32dfbcb1e644e3b53d4",
+          "independent_binding": "proofs/T_7_2/residual_hyperplane_multiplicities/agent4_input_binding.json",
+          "independent_binding_sha256": "580c8a1e6a511699be4937178a0eec3ca8f2f5b441a36755706966cd33a44baa",
+          "formal_audit": "results/T_7_2/rank17/residual_input_formal_verification.json",
+          "formal_audit_sha256": "360e596d6cf7cd65eed3e7d31e78426c804fb338229b0bc428588610ce6a2f72",
+          "mathematical_packet_sha256": "ffabde7af4fc9811ed041a24c04f08e2cb40a03b87b44692b32083739d5ec094",
+          "applied_packet_sha256": "4de5bd7f31076952c0b13239a8eeda6136ff395c9a77636c8433d7ccf5391447"
+        },
+        {
+          "epoch": 5,
+          "public_insertion_receipt": "results/T_7_2/rank17/small_output_injection.json",
+          "public_insertion_receipt_sha256": "7a65e90cc66c540fcc7f8be6f24f7aa4315e2d74e00355021816d28f4de39846",
+          "literal_certificate": "proofs/T_7_2/normalized_residual_support/small_output_literal_certificate.json",
+          "literal_certificate_sha256": "aa26491c54460844126f663da325f5909a4f6ddb4f023d3f66d4897cfb603943",
+          "independent_binding": "proofs/T_7_2/normalized_residual_support/agent4_small_output_binding.json",
+          "independent_binding_sha256": "b347c5a075d07ea7de952331d8cac32262bac657499153c0c2c5817010e5d4b7",
+          "formal_audit": "results/T_7_2/rank17/small_output_formal_verification.json",
+          "formal_audit_sha256": "6b6aef88d6a8045e15ab2c20e8907aa16e89a41fb4973edc4d3265040d52f5a0",
+          "mathematical_packet_sha256": "a32c73521b9e253b2978f28211c58f74c23dfc144399c64358542271dcdd7b25",
+          "applied_packet_sha256": "e522d0f368c76c33d02f5bdf6a7b8e562eee6c8abb2785af7c1b26edfa688e78"
+        }
+      ],
+      "closed_index_baseline_reconstructed_without_importing_emitter": true,
+      "all_ordered_original_clauses_and_exact_dimacs_bytes_compared": true,
+      "all_six_public_only_prefixes_checked": true,
+      "all_six_retained_approved_packet_prefixes_checked": true,
+      "older_decisive_epoch_memory_only_copy_selected": 4,
+      "malformed_manifest_cases": {
+        "wrong_field": "REJECTED",
+        "wrong_tensor": "REJECTED",
+        "wrong_dimensions": "REJECTED",
+        "wrong_primary_allocation": "REJECTED",
+        "changed_base_hash": "REJECTED",
+        "wrong_current_counts": "REJECTED",
+        "negative_epoch": "REJECTED"
+      },
+      "synthetic_older_status_is_not_a_T7_UNSAT_result": true
+    },
+    "actual_entry_refusal_checks": {
+      "status": "ACTUAL_STREAM_ENTRY_REFUSALS_CHECKED_IN_MEMORY_ONLY",
+      "manifest_statuses": {
+        "RUNNING": "REFUSED_BEFORE_ANY_SOLVER_OR_CHECKER_PROCESS",
+        "SAT_VERIFIED": "REFUSED_BEFORE_ANY_SOLVER_OR_CHECKER_PROCESS",
+        "UNSAT_UNVERIFIED": "REFUSED_BEFORE_ANY_SOLVER_OR_CHECKER_PROCESS"
+      },
+      "any_production_process_started": false,
+      "any_fake_manifest_or_replay_report_written": false
+    },
+    "synthetic_only_calibration": {
+      "status": "SYNTHETIC_ONLY_RAM_CHECKER_AND_ADAPTER_CALIBRATION_PASSED",
+      "checker_cases": {
+        "valid_contradictory_units": {
+          "expected_exitcode": 0,
+          "actual_exitcode": 0,
+          "statistics": "UNSAT_RUP_RAM_CHECKED originals=2 derived=1 deletions=0 live=3\n",
+          "diagnostic": ""
+        },
+        "unauthorized_original": {
+          "expected_exitcode": 1,
+          "actual_exitcode": 1,
+          "statistics": "",
+          "diagnostic": "REJECTED: unauthorized original\n"
+        },
+        "unknown_hint": {
+          "expected_exitcode": 1,
+          "actual_exitcode": 1,
+          "statistics": "",
+          "diagnostic": "REJECTED: unknown or nonpositive antecedent\n"
+        },
+        "unproved_empty": {
+          "expected_exitcode": 1,
+          "actual_exitcode": 1,
+          "statistics": "",
+          "diagnostic": "REJECTED: RUP check failed\n"
+        },
+        "omitted_original": {
+          "expected_exitcode": 1,
+          "actual_exitcode": 1,
+          "statistics": "",
+          "diagnostic": "REJECTED: omitted original clauses\n"
+        },
+        "nonunit_antecedent": {
+          "expected_exitcode": 1,
+          "actual_exitcode": 1,
+          "statistics": "",
+          "diagnostic": "REJECTED: antecedent is not unit\n"
+        },
+        "no_checked_empty": {
+          "expected_exitcode": 1,
+          "actual_exitcode": 1,
+          "statistics": "",
+          "diagnostic": "REJECTED: no checked empty clause\n"
+        },
+        "events_after_conclusion": {
+          "expected_exitcode": 1,
+          "actual_exitcode": 1,
+          "statistics": "",
+          "diagnostic": "REJECTED: events after conclusion\n"
+        },
+        "valid_saved_restoration": {
+          "expected_exitcode": 0,
+          "actual_exitcode": 0,
+          "statistics": "UNSAT_RUP_RAM_CHECKED originals=3 derived=2 deletions=1 live=5\n",
+          "diagnostic": ""
+        },
+        "changed_saved_restoration": {
+          "expected_exitcode": 1,
+          "actual_exitcode": 1,
+          "statistics": "",
+          "diagnostic": "REJECTED: invalid restoration\n"
+        }
+      },
+      "actual_memfd_seals_and_write_rejection_checked": true,
+      "actual_observed_descriptors": [
+        "checker: anonymous_pipe_stdin; sealed_original_memfd",
+        "adapter: anonymous_pipe_proof_output"
+      ],
+      "tiny_synthetic_adapter_roundtrip": {
+        "status": "UNSAT_INDEPENDENT_RUP_RAM_CHECKED",
+        "variables": 1,
+        "clauses": 2,
+        "solver_exitcode": 20,
+        "checker_exitcode": 0,
+        "solver_statistics": "result 20 conflicts 0\n",
+        "checker_statistics": "UNSAT_RUP_RAM_CHECKED originals=2 derived=1 deletions=1 live=2\n",
+        "proof_transport": "anonymous pipe; authenticated axioms in sealed memfd; no proof bytes stored"
+      },
+      "actual_adapter_source": "code/T_6_2/replay_cadical.cpp",
+      "all_synthetic_events_generated_and_consumed_in_memory": true,
+      "proof_bytes_written_to_disk": false,
+      "any_T7_unsat_or_rank_conclusion_claimed": false
+    },
+    "source_pinned_before_checks_and_unchanged_at_completion": {
+      "code/T_7_2/reconstruct.py": "b19cd9d4fe3f0ad35730cea3bf5ae84481c6c2c4f45142f930fc698c941b88c9",
+      "code/T_7_2/build_replay.py": "c1202f0cfaa5cb94927cc0815e038e872689b1fc07c1b39a7bf8b12c989cf680",
+      "code/T_7_2/stream_verify.py": "d5bbfae4e49c952f74fd7b48483e4f472a81f9ffc8317476bd51d5b6d1cf74cd",
+      "code/T_7_2/encode.py": "b475373caaf26c7b66d46e6e823e6f24305c06d936965f91295ef33c2bf28a5d",
+      "code/C_6_2/encode.py": "cf7a91993138a5841208471be1538513a437398be78008eacabb6d9cf30394cb",
+      "code/C_6_2/stream_verify.py": "197f1977f2d10de74b0c5f0f343d6e766855208b84de0f44f6893dc24d8ae663",
+      "code/C_6_2/rup_check.cpp": "a03b389a57b486bb5d03ed810d12195b9dc23e14ba0081d153a9d4e70e7b35e1",
+      "code/T_6_2/replay_cadical.cpp": "c3fc64fbb39bdb5c2cb46db35cd87a2d61c5b1c4934193359c7ff884a7679c98"
+    },
+    "all_build_inputs_and_binary_bytes_rehashed_after_calibration": true,
+    "production_T7_replay_started": false,
+    "T7_UNSAT_or_tensor_rank_claimed": false,
+    "scope": "Actual code/protocol and concrete five-packet reconstruction preparation, plus explicitly synthetic-only native calibration. A decisive production replay and final ordinary-rank composition require separate actual receipts."
+  },
+  "original_preparation_evidence_hash_commitments": {
+    ".work/agent1/T_7_2/reconstruction/preparation_checks.json": {
+      "sha256": "8ae6b8f97d0a9c967c1e13803861ea7c8ba5489eed82e3a6df85e8c11a7f19c2",
+      "status": "RECONSTRUCTION_AND_SYNTHETIC_RAM_TRANSPORT_CHECKS_PASSED",
+      "scope": "Observed original preparation or synthetic calibration receipt; independently reproduced preparation checks are recorded separately."
+    },
+    ".work/agent1/T_7_2/reconstruction/checker_calibration.json": {
+      "sha256": "0f93973084fe63691e1bfd8a267969027a954c4485ebb8ed5cc9daedf10f6514",
+      "status": "SYNTHETIC_RAM_CHECKER_CALIBRATION_PASSED",
+      "scope": "Observed original preparation or synthetic calibration receipt; independently reproduced preparation checks are recorded separately."
+    },
+    ".work/agent1/T_7_2/reconstruction/epoch5_public_only.json": {
+      "sha256": "33ffa0df44244537ff3052d16aa317de74d80e4231259d0bf4123d0f6a4cdea5",
+      "status": "EXACT_ORIGINAL_CLAUSE_RECONSTRUCTION_CHECKED",
+      "scope": "Observed original preparation or synthetic calibration receipt; independently reproduced preparation checks are recorded separately.",
+      "epoch": 5,
+      "variables": 12352,
+      "clauses": 80440,
+      "cnf_sha256": "ca0675c297470518d8c9900257fae94735fd18ec2a903def767ed0e318b35629"
+    },
+    ".work/agent1/T_7_2/reconstruction/epoch5_private_and_public.json": {
+      "sha256": "e39f2f485e9e22f12fd586c8e556a6af2e13b90254870e8e1b69f6e508ebc48a",
+      "status": "EXACT_ORIGINAL_CLAUSE_RECONSTRUCTION_CHECKED",
+      "scope": "Observed original preparation or synthetic calibration receipt; independently reproduced preparation checks are recorded separately.",
+      "epoch": 5,
+      "variables": 12352,
+      "clauses": 80440,
+      "cnf_sha256": "ca0675c297470518d8c9900257fae94735fd18ec2a903def767ed0e318b35629"
+    }
+  },
+  "reconstruction_uses_public_immutable_insertion_receipts_and_exact_nine_field_certificates": true,
+  "all_six_epoch_prefixes_exact_ordered_originals_independently_reconstructed": true,
+  "actual_decisive_epoch_selection_and_counts_supported": true,
+  "retained_approved_packet_byte_comparison_independently_passed": true,
+  "actual_production_stream_requires_UNSAT_VERIFIED": true,
+  "all_native_source_dependency_and_actual_binary_hashes_physically_rechecked": true,
+  "actual_native_checker_compiles_without_CaDiCaL_link": true,
+  "actual_unlimited_adapter_source": "code/T_6_2/replay_cadical.cpp",
+  "shared_sealed_memfd_and_anonymous_pipe_transport_semantically_reviewed": true,
+  "derived_RUP_consequence_and_saved_restoration_protocol_semantically_reviewed": true,
+  "accepted_empty_clause_original_EOF_and_proof_EOF_all_required": true,
+  "unsupported_RAT_or_incomplete_stream_can_never_return_an_accepted_replay_status": true,
+  "all_runtime_and_native_hashes_for_independent_calibration_checked_before_and_after": true,
+  "synthetic_calibration_is_separate_from_every_T7_solver_or_rank_conclusion": true,
+  "proof_clauses_saved_to_disk": false,
+  "production_T7_replay_started": false,
+  "actual_T7_UNSAT_receipt_authenticated": false,
+  "tensor_rank_result_claimed": false,
+  "scope": "Concrete replay preparation and code/protocol review for the five accepted packet prefix. A future actual decisive-epoch replay receipt and complete mathematical rank composition require separate independent binding.",
+  "artifact_sha256": {
+    "proofs/T_7_2/ram_replay_verification/verify_preparation.py": "4e38c06e70422e068d940046eef6919f916b96b3617f2c859aa732bd40897e1b",
+    "proofs/T_7_2/ram_replay_verification/agent4_preparation_review.md": "d320ab2ee7ddc811d19d36df8fa16ee0fcd5f297ef560299ed39dd0fe7fb1749",
+    "proofs/T_7_2/encoding_semantics/verify_baseline_literals.py": "329ff530b31ff6622f61914bd9c7f2c09254055e3e50efca70b17b0baf4ba0bc",
+    "proofs/T_7_2/encoding_semantics/agent4_baseline_binding.json": "7a8e8968c0af1551e5883f30bac574143e39ca2bb14c3c2db757241451780a44",
+    "code/T_7_2/reconstruct.py": "b19cd9d4fe3f0ad35730cea3bf5ae84481c6c2c4f45142f930fc698c941b88c9",
+    "code/T_7_2/build_replay.py": "c1202f0cfaa5cb94927cc0815e038e872689b1fc07c1b39a7bf8b12c989cf680",
+    "code/T_7_2/stream_verify.py": "d5bbfae4e49c952f74fd7b48483e4f472a81f9ffc8317476bd51d5b6d1cf74cd",
+    "code/T_7_2/encode.py": "b475373caaf26c7b66d46e6e823e6f24305c06d936965f91295ef33c2bf28a5d",
+    "code/C_6_2/encode.py": "cf7a91993138a5841208471be1538513a437398be78008eacabb6d9cf30394cb",
+    "code/C_6_2/stream_verify.py": "197f1977f2d10de74b0c5f0f343d6e766855208b84de0f44f6893dc24d8ae663",
+    "code/C_6_2/rup_check.cpp": "a03b389a57b486bb5d03ed810d12195b9dc23e14ba0081d153a9d4e70e7b35e1",
+    "code/T_6_2/replay_cadical.cpp": "c3fc64fbb39bdb5c2cb46db35cd87a2d61c5b1c4934193359c7ff884a7679c98",
+    "results/T_7_2/rank17/normalization_injection.json": "c24b1d7f4d0a78a7d3dcdcb5ac6e7e0c678e41f56af0231917311d65c47b476b",
+    "proofs/T_7_2/bilateral_socle_normalization/packet_literal_certificate.json": "4328ea4c393fbd1ebce46b0fa41539f077a263172f3449c69a7e4d08ef5c11ec",
+    "proofs/T_7_2/bilateral_socle_normalization/agent4_packet_binding.json": "e3f1387339a10782a8e9ded19a89e36f932c617135d9f5fccc0b74828cb3e798",
+    "results/T_7_2/rank17/normalization_formal_verification.json": "efdbd11e9146cfff0c846bc9551a82ece9f87e3b1745ff4db827adbaade0bcb9",
+    "results/T_7_2/rank17/residual_projection_injection.json": "8b18a6011d7ff9e3e17de20f58969a0768bee4f416e1ad8476b68bcd3e903d54",
+    "proofs/T_7_2/residual_projection_support/packet_literal_certificate.json": "dd5cd6aeb5715bb4902b065cd770b054af7ee576ec34a9545b8797dfbda63514",
+    "proofs/T_7_2/residual_projection_support/agent4_packet_binding.json": "2c64e2da110c41b71ec347880e58ddf2e333623da1f5e05859a631e14523c2fb",
+    "results/T_7_2/rank17/residual_projection_formal_verification.json": "aabdb14a9f75650b3186da7b4b1658a8814c2e2e2d745ec28a4f0803ec9976f9",
+    "results/T_7_2/rank17/residual_monomial_injection.json": "b3c4233a22a4e8fcb6e3ae7a45e9b869b3c4e375e23a388a5ec0fe53af001bc8",
+    "proofs/T_7_2/normalized_residual_support/monomial_literal_certificate.json": "8996667b7d38120a71df34e864199954b7bfc0229d7a2264eb1285e96190c655",
+    "proofs/T_7_2/normalized_residual_support/agent4_monomial_binding.json": "7f802979cf2449e4fffcadaa4fc8643a25de812919fff2c50cd9d744cf4842bd",
+    "results/T_7_2/rank17/residual_monomial_formal_verification.json": "1f3298385174271c8f001e3cb7aeba6a89a20d900fab7fd0cd17d9f8cb965076",
+    "results/T_7_2/rank17/residual_input_injection.json": "b23fd82a261b57778f408025bbf7fa35a76b9222cd2182677f6bef7b3f0b6406",
+    "proofs/T_7_2/residual_hyperplane_multiplicities/input_literal_certificate.json": "84874c939a3f8ddf575d23affccb868567b1db56097fd32dfbcb1e644e3b53d4",
+    "proofs/T_7_2/residual_hyperplane_multiplicities/agent4_input_binding.json": "580c8a1e6a511699be4937178a0eec3ca8f2f5b441a36755706966cd33a44baa",
+    "results/T_7_2/rank17/residual_input_formal_verification.json": "360e596d6cf7cd65eed3e7d31e78426c804fb338229b0bc428588610ce6a2f72",
+    "results/T_7_2/rank17/small_output_injection.json": "7a65e90cc66c540fcc7f8be6f24f7aa4315e2d74e00355021816d28f4de39846",
+    "proofs/T_7_2/normalized_residual_support/small_output_literal_certificate.json": "aa26491c54460844126f663da325f5909a4f6ddb4f023d3f66d4897cfb603943",
+    "proofs/T_7_2/normalized_residual_support/agent4_small_output_binding.json": "b347c5a075d07ea7de952331d8cac32262bac657499153c0c2c5817010e5d4b7",
+    "results/T_7_2/rank17/small_output_formal_verification.json": "6b6aef88d6a8045e15ab2c20e8907aa16e89a41fb4973edc4d3265040d52f5a0"
+  }
+}

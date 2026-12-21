@@ -1,0 +1,32 @@
+{
+  "status": "ACTUAL_FLAG_545_NINE_SLOT_NECESSITIES_LEAN_VERIFIED",
+  "theorems": [
+    "Sl3Rank.Sl3.FlagFour.canonical_pair_spaces",
+    "Sl3Rank.Sl3.FlagFour.canonical_ac_rank_and_distinct"
+  ],
+  "qualified_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1"
+  ],
+  "new_native_premises": 0,
+  "formal_source_hashes": {
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/Actual.lean": "45758787d476a567b72fc0d491514279205bb4bc800893ac5014e9c3e460a5de",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/Blocks.lean": "ad0e2e46cb0a6e3c72d9f01081eb3b66a005572799e25d82538c99955ac48789",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/Canonical.lean": "d85c302725dcdcd2251cf24c521a4061d7d1584483e034f591232ecb55c6d8d0",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/Common.lean": "7892bf9c505621967805afcf2e4287e1e8b9255fdf19504e34010f45cdef4e30",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/FactorSpan.lean": "bf5eef131b6d24bb2e5160ca9737fbd75a3b8df8dca96ffb29a017477e064f77",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/Frame.lean": "ac101b373f7e06f7459772afbf8c9db3a9514e639ae8e34b149d0300a4dcc542",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/FrameCommon.lean": "91b85b5432da1caf4cf97275885aa8aa4e515d885fab4e59df5ad248c56fa7c0",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/Partition.lean": "10a3138790d9d7fac1ad85bd5c64c749cb73945bbb1b7b8173459ec07e7b427a",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/ProjectionTerms.lean": "704a1939ea3b92a23bcfd6df9ebe6ff9a6777d448eb488814c5eb73c937de2e5",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/Reduced.lean": "c0db45bfd201e83b8817257e9c559e602c49b58e5fc0ba29e46aa0c32ee9bbe0",
+    "lean/sl3_F_2/flag_near5_tight_four_obstruction18/Support.lean": "2c535b0e01ae5174ce9f42b80987ffdbfaa6d641ce93a1adaf92491bbe8f5297"
+  },
+  "lean_output": "'Sl3Rank.Sl3.FlagFour.shared_five_block' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.tight_four_block' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.remaining_card' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.remaining_facts' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.canonical_radical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.Sl3.FlagFour.remaining_quotient_nonzero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.uniform_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\nlean/sl3_F_2/flag_near5_tight_four_obstruction18/FrameCommon.lean:17:24: warning: This simp argument is unused:\n  radicalRows\n\nHint: Omit it from the simp argument list.\n  [apply] simp [ofRows, radicalCodes]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nlean/sl3_F_2/flag_near5_tight_four_obstruction18/FrameCommon.lean:17:36: warning: This simp argument is unused:\n  ofRows\n\nHint: Omit it from the simp argument list.\n  [apply] simp [radicalRows, radicalCodes]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nlean/sl3_F_2/flag_near5_tight_four_obstruction18/FrameCommon.lean:30:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'Sl3Rank.Sl3.FlagFour.frame_common_third' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.frame_common_both' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.frame_middle_sum_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.sum_remaining' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.sum_all_eq_remaining' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.ac_sum_I_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.first_factor_span_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.Sl3.FlagFour.nonzero_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sl3Rank.Sl3.FlagFour.acDecomp_eval' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.baDecomp_eval' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.bcDecomp_eval' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.cubeDecomp_eval' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.canonical_pair_spaces' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n'Sl3Rank.Sl3.FlagFour.canonical_ac_rank_and_distinct' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n Sl3Rank.Sl3.verify_E12_t12._native.native_decide.ax_1_1]\n",
+  "full_FLAG_completion_pending": true,
+  "finite_AC_source_and_dual_cover_pending": true,
+  "all_FLAG_contradiction_transport_pending": true,
+  "production_admitted": false
+}

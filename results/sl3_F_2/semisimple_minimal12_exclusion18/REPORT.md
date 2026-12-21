@@ -1,0 +1,5 @@
+Every SEM radical is at least thirteen-live in all three families, conditional on the reviewed analytic FLAG-five exclusion. The complete point-weight union four through eight excludes selected live count twelve in all 84 actual input/mode cases. This is a full-decomposition completion theorem; the sharp ordinary rank-twelve restriction witnesses remain valid.
+
+The complete written necessity argument, primary finite checks and independent implementation have been reviewed and freshly replayed by root. The parent replay ran from 2026-10-15T16:28:23.344716+00:00 to 2026-10-15T16:28:25.220090+00:00, in 1.875387 seconds, preserving every frozen receipt byte. No solver was used; CDCL variables and clauses do not apply. Lean composition is pending, no production clauses are admitted from this package, and the certified global interval remains 18–19.
+
+See the [written proof](../../../proofs/sl3_F_2/semisimple_minimal12_exclusion18/README.md), [independent review](../../../proofs/sl3_F_2/semisimple_minimal12_exclusion18/INDEPENDENT_REVIEW.md), and [parent audit](parent_audit.json).

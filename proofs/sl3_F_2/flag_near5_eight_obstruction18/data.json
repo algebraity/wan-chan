@@ -1,0 +1,3892 @@
+{
+  "scope": "Full binary ordinary length\u226418 FLAG (5,8,5) impossible; no global bound",
+  "dependencies": {
+    "flag_near5_live_profile18": {
+      "data_sha256": "cddf743cd135e897bd610af81cd663e3592e7b3752138de8395f3915275d2b50",
+      "source_sha256": "77e2302b4ef28d9a87c626b7a542ccfc79c997246e03f38bc7eed90fed724449"
+    },
+    "flag_near5_line_block18": {
+      "data_sha256": "097b7f4dd0d7f15ce9e7be3ae1ea5318fa9d2d1d3ddd32ebb690a1f1e5138e8a",
+      "source_sha256": "995f844b0f4962d3cf6e91a6871994c256629384aebebb4e0d9cc99a5320ce6d"
+    },
+    "flag_near5_tight_four_obstruction18": {
+      "data_sha256": "d60e3ef00388f58cc18dcbc6cffe3858121e768928cc564107f2faf15f15f2ed",
+      "source_sha256": "ca6b6abe7df373d876b86eb0a18b7f544d35810cc2651f26c3d9eb54f0079b8e"
+    },
+    "flag_minimal_live13_pair_weights18": {
+      "data_sha256": "dab3bcef588ebf6ddf4ccb50e1bc866c22671093cc1dd2601bc7cee53de880c5",
+      "source_sha256": "69bdcab70f19d0aca63179c2c6ff6fd681e9340342819b0ad0ffb5358b1a635c"
+    },
+    "cross_mode_rank4_pairs19": {
+      "data_sha256": "11dca339a5a054bc2a14dc6d76ad922cb00197cc911798215a6c49afd312231e",
+      "source_sha256": "7778c730809c908cbd86e15db96ffd719bd7b3c931196ec7da0fcb78e0d5c9bf"
+    },
+    "alternating_three_rank5_F2": {
+      "data_sha256": "526ed0e0ba32ac83ddbf85d06f07528383604de687cd30cc223265286c562c52",
+      "source_sha256": "9018ec367a5b44683010e8c35774a513d4fca2d296035ca57d32d8dbc9a26a70"
+    }
+  },
+  "actual_geometry_source_sha256": "452a627e44b705946038d8876c4fad843a0cc03eff8893b9068c86600de18053",
+  "W_basis": [
+    1,
+    2,
+    32,
+    64
+  ],
+  "U_basis": [
+    2,
+    32,
+    64
+  ],
+  "planes": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      6,
+      7
+    ],
+    [
+      0,
+      2,
+      4,
+      6
+    ],
+    [
+      0,
+      2,
+      5,
+      7
+    ],
+    [
+      0,
+      3,
+      4,
+      7
+    ],
+    [
+      0,
+      3,
+      5,
+      6
+    ]
+  ],
+  "all_ordered_plane_intersections": [
+    {
+      "P": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "Q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "alternating_intersection": [
+        0,
+        10
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "Q": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "Q": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "Q": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "Q": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "Q": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "Q": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "Q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "Q": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "alternating_intersection": [
+        0,
+        68
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "Q": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "Q": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "Q": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "Q": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "Q": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "Q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "Q": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "Q": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "alternating_intersection": [
+        0,
+        78
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "Q": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "Q": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "Q": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "Q": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "Q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "Q": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "Q": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "Q": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "alternating_intersection": [
+        0,
+        160
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "Q": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "Q": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "Q": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "Q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "Q": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "Q": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "Q": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "Q": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "alternating_intersection": [
+        0,
+        170
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "Q": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "Q": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "Q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "Q": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "Q": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "Q": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "Q": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "Q": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "alternating_intersection": [
+        0,
+        228
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "Q": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "Q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "Q": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "Q": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "Q": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "Q": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "Q": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "alternating_intersection": [
+        0
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "Q": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "alternating_intersection": [
+        0,
+        238
+      ]
+    }
+  ],
+  "all_shared_plane_formal_preimages": [
+    {
+      "P": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "quadratic_image": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        11
+      ],
+      "rankone_preimages": [
+        {
+          "a": 1,
+          "c": 1,
+          "matrix": 1
+        },
+        {
+          "a": 1,
+          "c": 2,
+          "matrix": 2
+        },
+        {
+          "a": 1,
+          "c": 3,
+          "matrix": 3
+        },
+        {
+          "a": 2,
+          "c": 1,
+          "matrix": 8
+        },
+        {
+          "a": 2,
+          "c": 2,
+          "matrix": 16
+        },
+        {
+          "a": 2,
+          "c": 3,
+          "matrix": 24
+        },
+        {
+          "a": 3,
+          "c": 1,
+          "matrix": 9
+        },
+        {
+          "a": 3,
+          "c": 2,
+          "matrix": 18
+        },
+        {
+          "a": 3,
+          "c": 3,
+          "matrix": 27
+        }
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "quadratic_image": [
+        0,
+        1,
+        4,
+        5,
+        16,
+        17,
+        20,
+        21
+      ],
+      "rankone_preimages": [
+        {
+          "a": 1,
+          "c": 1,
+          "matrix": 1
+        },
+        {
+          "a": 1,
+          "c": 4,
+          "matrix": 4
+        },
+        {
+          "a": 1,
+          "c": 5,
+          "matrix": 5
+        },
+        {
+          "a": 4,
+          "c": 1,
+          "matrix": 64
+        },
+        {
+          "a": 4,
+          "c": 4,
+          "matrix": 256
+        },
+        {
+          "a": 4,
+          "c": 5,
+          "matrix": 320
+        },
+        {
+          "a": 5,
+          "c": 1,
+          "matrix": 65
+        },
+        {
+          "a": 5,
+          "c": 4,
+          "matrix": 260
+        },
+        {
+          "a": 5,
+          "c": 5,
+          "matrix": 325
+        }
+      ]
+    },
+    {
+      "P": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "quadratic_image": [
+        0,
+        1,
+        6,
+        7,
+        24,
+        25,
+        30,
+        31
+      ],
+      "rankone_preimages": [
+        {
+          "a": 1,
+          "c": 1,
+          "matrix": 1
+        },
+        {
+          "a": 1,
+          "c": 6,
+          "matrix": 6
+        },
+        {
+          "a": 1,
+          "c": 7,
+          "matrix": 7
+        },
+        {
+          "a": 6,
+          "c": 1,
+          "matrix": 72
+        },
+        {
+          "a": 6,
+          "c": 6,
+          "matrix": 432
+        },
+        {
+          "a": 6,
+          "c": 7,
+          "matrix": 504
+        },
+        {
+          "a": 7,
+          "c": 1,
+          "matrix": 73
+        },
+        {
+          "a": 7,
+          "c": 6,
+          "matrix": 438
+        },
+        {
+          "a": 7,
+          "c": 7,
+          "matrix": 511
+        }
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "quadratic_image": [
+        0,
+        2,
+        4,
+        6,
+        32,
+        34,
+        36,
+        38
+      ],
+      "rankone_preimages": [
+        {
+          "a": 2,
+          "c": 2,
+          "matrix": 16
+        },
+        {
+          "a": 2,
+          "c": 4,
+          "matrix": 32
+        },
+        {
+          "a": 2,
+          "c": 6,
+          "matrix": 48
+        },
+        {
+          "a": 4,
+          "c": 2,
+          "matrix": 128
+        },
+        {
+          "a": 4,
+          "c": 4,
+          "matrix": 256
+        },
+        {
+          "a": 4,
+          "c": 6,
+          "matrix": 384
+        },
+        {
+          "a": 6,
+          "c": 2,
+          "matrix": 144
+        },
+        {
+          "a": 6,
+          "c": 4,
+          "matrix": 288
+        },
+        {
+          "a": 6,
+          "c": 6,
+          "matrix": 432
+        }
+      ]
+    },
+    {
+      "P": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "quadratic_image": [
+        0,
+        2,
+        5,
+        7,
+        40,
+        42,
+        45,
+        47
+      ],
+      "rankone_preimages": [
+        {
+          "a": 2,
+          "c": 2,
+          "matrix": 16
+        },
+        {
+          "a": 2,
+          "c": 5,
+          "matrix": 40
+        },
+        {
+          "a": 2,
+          "c": 7,
+          "matrix": 56
+        },
+        {
+          "a": 5,
+          "c": 2,
+          "matrix": 130
+        },
+        {
+          "a": 5,
+          "c": 5,
+          "matrix": 325
+        },
+        {
+          "a": 5,
+          "c": 7,
+          "matrix": 455
+        },
+        {
+          "a": 7,
+          "c": 2,
+          "matrix": 146
+        },
+        {
+          "a": 7,
+          "c": 5,
+          "matrix": 365
+        },
+        {
+          "a": 7,
+          "c": 7,
+          "matrix": 511
+        }
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "quadratic_image": [
+        0,
+        3,
+        4,
+        7,
+        48,
+        51,
+        52,
+        55
+      ],
+      "rankone_preimages": [
+        {
+          "a": 3,
+          "c": 3,
+          "matrix": 27
+        },
+        {
+          "a": 3,
+          "c": 4,
+          "matrix": 36
+        },
+        {
+          "a": 3,
+          "c": 7,
+          "matrix": 63
+        },
+        {
+          "a": 4,
+          "c": 3,
+          "matrix": 192
+        },
+        {
+          "a": 4,
+          "c": 4,
+          "matrix": 256
+        },
+        {
+          "a": 4,
+          "c": 7,
+          "matrix": 448
+        },
+        {
+          "a": 7,
+          "c": 3,
+          "matrix": 219
+        },
+        {
+          "a": 7,
+          "c": 4,
+          "matrix": 292
+        },
+        {
+          "a": 7,
+          "c": 7,
+          "matrix": 511
+        }
+      ]
+    },
+    {
+      "P": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "quadratic_image": [
+        0,
+        3,
+        5,
+        6,
+        57,
+        58,
+        60,
+        63
+      ],
+      "rankone_preimages": [
+        {
+          "a": 3,
+          "c": 3,
+          "matrix": 27
+        },
+        {
+          "a": 3,
+          "c": 5,
+          "matrix": 45
+        },
+        {
+          "a": 3,
+          "c": 6,
+          "matrix": 54
+        },
+        {
+          "a": 5,
+          "c": 3,
+          "matrix": 195
+        },
+        {
+          "a": 5,
+          "c": 5,
+          "matrix": 325
+        },
+        {
+          "a": 5,
+          "c": 6,
+          "matrix": 390
+        },
+        {
+          "a": 6,
+          "c": 3,
+          "matrix": 216
+        },
+        {
+          "a": 6,
+          "c": 5,
+          "matrix": 360
+        },
+        {
+          "a": 6,
+          "c": 6,
+          "matrix": 432
+        }
+      ]
+    }
+  ],
+  "middle8_active_rank_pairs": [
+    [
+      2,
+      2
+    ]
+  ],
+  "canonical_paired_input_floors": [
+    {
+      "quotient_input": 1,
+      "physical_inputs": [
+        2,
+        3
+      ],
+      "ranks": [
+        4,
+        4
+      ],
+      "types": [
+        "FLAG",
+        "FLAG"
+      ]
+    },
+    {
+      "quotient_input": 2,
+      "physical_inputs": [
+        32,
+        33
+      ],
+      "ranks": [
+        4,
+        4
+      ],
+      "types": [
+        "FLAG",
+        "FLAG"
+      ]
+    },
+    {
+      "quotient_input": 3,
+      "physical_inputs": [
+        34,
+        35
+      ],
+      "ranks": [
+        6,
+        6
+      ],
+      "types": [
+        "OTHER",
+        "OTHER"
+      ]
+    },
+    {
+      "quotient_input": 4,
+      "physical_inputs": [
+        64,
+        65
+      ],
+      "ranks": [
+        4,
+        6
+      ],
+      "types": [
+        "OTHER",
+        "OTHER"
+      ]
+    },
+    {
+      "quotient_input": 5,
+      "physical_inputs": [
+        66,
+        67
+      ],
+      "ranks": [
+        4,
+        6
+      ],
+      "types": [
+        "OTHER",
+        "OTHER"
+      ]
+    },
+    {
+      "quotient_input": 6,
+      "physical_inputs": [
+        96,
+        97
+      ],
+      "ranks": [
+        4,
+        6
+      ],
+      "types": [
+        "OTHER",
+        "OTHER"
+      ]
+    },
+    {
+      "quotient_input": 7,
+      "physical_inputs": [
+        98,
+        99
+      ],
+      "ranks": [
+        6,
+        4
+      ],
+      "types": [
+        "OTHER",
+        "OTHER"
+      ]
+    }
+  ],
+  "allowed_plane_annihilators": [
+    1,
+    2
+  ],
+  "all_actual_FLAG_radical_pair_types": [
+    {
+      "x": 1,
+      "radical_basis": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            2,
+            3
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            32,
+            33
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            34,
+            35
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            64,
+            65
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            66,
+            67
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            96,
+            97
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            98,
+            99
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 2,
+      "radical_basis": [
+        1,
+        2,
+        8,
+        192
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            1,
+            3
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            8,
+            10
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            9,
+            11
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            192,
+            194
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            193,
+            195
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            200,
+            202
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            201,
+            203
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 3,
+      "radical_basis": [
+        1,
+        2,
+        72,
+        168
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            1,
+            2
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            72,
+            75
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            73,
+            74
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            168,
+            171
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            169,
+            170
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            224,
+            227
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            225,
+            226
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 4,
+      "radical_basis": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            8,
+            12
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            16,
+            20
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            24,
+            28
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            64,
+            68
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            72,
+            76
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            80,
+            84
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            88,
+            92
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 8,
+      "radical_basis": [
+        2,
+        4,
+        8,
+        128
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            2,
+            10
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            4,
+            12
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            6,
+            14
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            128,
+            136
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            130,
+            138
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            132,
+            140
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            134,
+            142
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 10,
+      "radical_basis": [
+        2,
+        8,
+        69,
+        129
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            2,
+            8
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            69,
+            79
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            71,
+            77
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            129,
+            139
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            131,
+            137
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            196,
+            206
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            198,
+            204
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 12,
+      "radical_basis": [
+        4,
+        8,
+        66,
+        144
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            4,
+            8
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            66,
+            78
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            70,
+            74
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            144,
+            156
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            148,
+            152
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            210,
+            222
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            214,
+            218
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 16,
+      "radical_basis": [
+        4,
+        16,
+        32,
+        192
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            4,
+            20
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            32,
+            48
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            36,
+            52
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            192,
+            208
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            196,
+            212
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            224,
+            240
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            228,
+            244
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 20,
+      "radical_basis": [
+        4,
+        16,
+        96,
+        168
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            4,
+            16
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            96,
+            116
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            100,
+            112
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            168,
+            188
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            172,
+            184
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            200,
+            220
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            204,
+            216
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 32,
+      "radical_basis": [
+        1,
+        16,
+        32,
+        128
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            1,
+            33
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            16,
+            48
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            17,
+            49
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            128,
+            160
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            129,
+            161
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            144,
+            176
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            145,
+            177
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 33,
+      "radical_basis": [
+        1,
+        32,
+        80,
+        130
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            1,
+            32
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            80,
+            113
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            81,
+            112
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            130,
+            163
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            131,
+            162
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            210,
+            243
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            211,
+            242
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 48,
+      "radical_basis": [
+        16,
+        32,
+        69,
+        132
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            16,
+            32
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            69,
+            117
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            85,
+            101
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            132,
+            180
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            148,
+            164
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            193,
+            241
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            209,
+            225
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 69,
+      "radical_basis": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            5,
+            64
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            10,
+            79
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            15,
+            74
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            48,
+            117
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            53,
+            112
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            58,
+            127
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            63,
+            122
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 79,
+      "radical_basis": [
+        7,
+        10,
+        66,
+        177
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            7,
+            72
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            10,
+            69
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            13,
+            66
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            177,
+            254
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            182,
+            249
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            187,
+            244
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            188,
+            243
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 117,
+      "radical_basis": [
+        21,
+        37,
+        69,
+        142
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            21,
+            96
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            37,
+            80
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            48,
+            69
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            142,
+            251
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            155,
+            238
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            171,
+            222
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            190,
+            203
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 168,
+      "radical_basis": [
+        3,
+        20,
+        40,
+        128
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            3,
+            171
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            20,
+            188
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            23,
+            191
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            40,
+            128
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            43,
+            131
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            60,
+            148
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            63,
+            151
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 171,
+      "radical_basis": [
+        3,
+        41,
+        92,
+        129
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            3,
+            168
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            41,
+            130
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            42,
+            129
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            92,
+            247
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            95,
+            244
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            117,
+            222
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            118,
+            221
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 188,
+      "radical_basis": [
+        20,
+        44,
+        79,
+        132
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            20,
+            168
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            44,
+            144
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            56,
+            132
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            79,
+            243
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            91,
+            231
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            99,
+            223
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            119,
+            203
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 210,
+      "radical_basis": [
+        12,
+        18,
+        33,
+        192
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            12,
+            222
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            18,
+            192
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            30,
+            204
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            33,
+            243
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            45,
+            255
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            51,
+            225
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            63,
+            237
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 222,
+      "radical_basis": [
+        12,
+        22,
+        99,
+        167
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            12,
+            210
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            22,
+            200
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            26,
+            196
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            99,
+            189
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            111,
+            177
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            117,
+            171
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            121,
+            167
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    },
+    {
+      "x": 243,
+      "radical_basis": [
+        19,
+        33,
+        79,
+        142
+      ],
+      "pairs": [
+        {
+          "inputs": [
+            19,
+            224
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            33,
+            210
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            50,
+            193
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            79,
+            188
+          ],
+          "ranks": [
+            4,
+            4
+          ],
+          "types": [
+            "FLAG",
+            "FLAG"
+          ]
+        },
+        {
+          "inputs": [
+            92,
+            175
+          ],
+          "ranks": [
+            4,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            110,
+            157
+          ],
+          "ranks": [
+            6,
+            6
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        {
+          "inputs": [
+            125,
+            142
+          ],
+          "ranks": [
+            6,
+            4
+          ],
+          "types": [
+            "OTHER",
+            "OTHER"
+          ]
+        }
+      ]
+    }
+  ],
+  "opposite_paired_weights": [
+    {
+      "R_weight": 0,
+      "I_line_value": 0,
+      "weights": [
+        0,
+        5
+      ]
+    },
+    {
+      "R_weight": 0,
+      "I_line_value": 1,
+      "weights": [
+        5,
+        0
+      ]
+    },
+    {
+      "R_weight": 1,
+      "I_line_value": 0,
+      "weights": [
+        1,
+        6
+      ]
+    },
+    {
+      "R_weight": 1,
+      "I_line_value": 1,
+      "weights": [
+        6,
+        1
+      ]
+    },
+    {
+      "R_weight": 2,
+      "I_line_value": 0,
+      "weights": [
+        2,
+        7
+      ]
+    },
+    {
+      "R_weight": 2,
+      "I_line_value": 1,
+      "weights": [
+        7,
+        2
+      ]
+    },
+    {
+      "R_weight": 3,
+      "I_line_value": 0,
+      "weights": [
+        3,
+        8
+      ]
+    },
+    {
+      "R_weight": 3,
+      "I_line_value": 1,
+      "weights": [
+        8,
+        3
+      ]
+    },
+    {
+      "R_weight": 4,
+      "I_line_value": 0,
+      "weights": [
+        4,
+        9
+      ]
+    },
+    {
+      "R_weight": 4,
+      "I_line_value": 1,
+      "weights": [
+        9,
+        4
+      ]
+    },
+    {
+      "R_weight": 5,
+      "I_line_value": 0,
+      "weights": [
+        5,
+        10
+      ]
+    },
+    {
+      "R_weight": 5,
+      "I_line_value": 1,
+      "weights": [
+        10,
+        5
+      ]
+    }
+  ],
+  "formal_pending": true,
+  "global_rank19_claim": false
+}

@@ -1,0 +1,73 @@
+{
+  "status": "BALANCED_SEM13_ANALYTIC_PRIMARY_INDEPENDENT_AND_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "package": "semisimple_near5_thirteen_balanced_point8_obstruction18",
+  "started_utc": "2026-10-15T16:23:36.435158+00:00",
+  "stopped_utc": "2026-10-15T16:23:37.298141+00:00",
+  "elapsed_s": 0.862994,
+  "pins": {
+    "semisimple_near5_thirteen_balanced_point8_obstruction18": {
+      "data.json": "ea58313d2c731955551b2072d40be47f5173c13e088f0f67f3f4deabe16a58ec",
+      "verify.py": "55200246d7cabf7b1a0a714809bbce0453032a034fc104aac2bc7783e5242d33",
+      "independent_audit.py": "90beeba65e8195dd048944061c4a87ceaa5eb3f67e8de6824c7c87e31474ed5e",
+      "independent_audit.json": "6dca19a89cd9ae3b634cd9948d1a31739bcaef516e1937c564c43eb095e59e34"
+    },
+    "semisimple_near5_thirteen_balanced_point_upper10_18": {
+      "data.json": "a6fd449f2bbc6a0a5991591f6af4aa76562bbe4df66e53907e03cfecb9a46d7a",
+      "verify.py": "91a420c0be3dff7507e24efefb531e33dbdcf51cea928abdf8d65c63499b41e6",
+      "independent_audit.json": "15836e83f5a0e02e5b6ba594781d96f23c683a570eeef8455b5153be649976f5"
+    }
+  },
+  "full_ordinary_necessity_argument_read_and_reviewed": true,
+  "primary": {
+    "status": "BALANCED_SEM13_POINT8_IMAGE_SPAN_OBSTRUCTION_PASS",
+    "data_sha256": "ea58313d2c731955551b2072d40be47f5173c13e088f0f67f3f4deabe16a58ec",
+    "source_sha256": "55200246d7cabf7b1a0a714809bbce0453032a034fc104aac2bc7783e5242d33",
+    "actual_SEM_inputs": 28,
+    "unordered_point_pairs": 1008,
+    "independent_full_covector_witnesses": 6048,
+    "radical_intersection_dimension_histogram": {
+      "1": 420,
+      "2": 588
+    },
+    "uses_noFLAG5": false,
+    "uses_new_SEM12_point6_obstruction": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 0.13588133896701038
+  },
+  "independent": {
+    "status": "INDEPENDENT_BALANCED_SEM13_POINT8_IMAGE_OBSTRUCTION_PASS",
+    "data_sha256": "ea58313d2c731955551b2072d40be47f5173c13e088f0f67f3f4deabe16a58ec",
+    "primary_source_sha256": "55200246d7cabf7b1a0a714809bbce0453032a034fc104aac2bc7783e5242d33",
+    "audit_source_sha256": "90beeba65e8195dd048944061c4a87ceaa5eb3f67e8de6824c7c87e31474ed5e",
+    "actual_helper_sha256": "12d5504711889aa56cf9970579c7476a4fe406e1974d08e322b5cc9550f1f1ef",
+    "actual_SEM_inputs": 28,
+    "complete_unordered_point_pairs": 1008,
+    "literal_six_covector_nonzero_XOR_checks": 63504,
+    "radical_intersection_dimension_histogram": {
+      "1": 420,
+      "2": 588
+    },
+    "full_selected_R_space_contains_both_actual_images": true,
+    "distinct_point_dependency_read_semantically": true,
+    "complementary_points_excluded_here_by_image_sum_not_pencil_guess": true,
+    "uses_noFLAG5": false,
+    "uses_new_SEM12_point6_obstruction": false,
+    "solver_calls": 0,
+    "formal_pending": true,
+    "seconds": 0.45568817714229226
+  },
+  "all_frozen_receipts_preserved": true,
+  "solver_calls": 0,
+  "uses_universal_noFLAG5": false,
+  "uses_global_minimum_six": false,
+  "uses_new_SEM12_point6_obstruction": false,
+  "Lean_composition_pending": true,
+  "production_admitted": false,
+  "certified_global_interval": [
+    18,
+    19
+  ],
+  "global_rank_claim": null,
+  "parent_auditor_sha256": "f73f3a9f3e253e1b93eb4d08034bab93b7143974f28768b780bd17ada5156382"
+}

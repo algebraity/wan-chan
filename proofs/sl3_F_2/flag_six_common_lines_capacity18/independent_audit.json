@@ -1,0 +1,57 @@
+{
+  "status": "INDEPENDENT_WEIGHT6_FREE_LINES_POSITIVE_COUNTER_AND_PACKET_PASS",
+  "source_sha256": "0eb0800a723adb581bd2d5de234ee551ab02fb66a86de143ba1e6ba0ebc53c7d",
+  "packet_sha256": "89193e090ee613b226e1b964a942b436016c27128d7a1c2c9ecd0e03e59b59a4",
+  "audit_sha256": "b2a4c44b074dc782313f4b6c62e983cdb1d7b8ae9735fc58faabbcebb8324b7d",
+  "new_variables": 34470,
+  "clauses_reconstructed": 104679,
+  "guard_clauses": 27531,
+  "raw_bits": 432,
+  "free_line_bits": 504,
+  "free_marker_bits": 2268,
+  "actual_flag_inputs": 21,
+  "actual_matrix_cells": 1344,
+  "local_truth_cases": 94,
+  "exact_trigger_weight_cases": 19,
+  "one_direction_counters": 252,
+  "all_counter_guard_uses_positive": true,
+  "controls": [
+    {
+      "point1_weights": [
+        6,
+        6,
+        6
+      ],
+      "all_flag_mode_weight6_events": 24,
+      "all_104679_clauses_checked": true
+    },
+    {
+      "point1_weights": [
+        6,
+        7,
+        8
+      ],
+      "all_flag_mode_weight6_events": 8,
+      "all_104679_clauses_checked": true
+    },
+    {
+      "point1_weights": [
+        5,
+        7,
+        8
+      ],
+      "all_flag_mode_weight6_events": 0,
+      "all_104679_clauses_checked": true
+    }
+  ],
+  "synthetic_control_clauses_checked": 314037,
+  "odd_intersection_negative_control_rejected": true,
+  "full_existential_lines_and_markers_retained": true,
+  "nontrigger_intended_bypass_available": true,
+  "weight7_not_constrained_by_trigger": true,
+  "formal_bridge_pending": true,
+  "production_admitted": false,
+  "solver_calls": 0,
+  "global_rank_claim": null,
+  "seconds": 1.6178960280958563
+}

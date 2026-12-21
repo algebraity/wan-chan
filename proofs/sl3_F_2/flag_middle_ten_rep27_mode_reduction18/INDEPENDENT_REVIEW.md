@@ -1,0 +1,11 @@
+# Independent review: representative27 mode reduction
+
+PASS. Independent replay took 0.843 seconds. Source `independent_audit.py` SHA256 `75c9a09778818f5f2791c8c7b371dbf10f3d59ff0fc285d5f5c5cd84eb3f9d36`; receipt `independent_audit.json` SHA256 `26f6d6e1515788cc9d171b3c9629f6cc202aeabfd1ce0452b423dbf5cf027290`. All primary inputs and primary verification receipt were preserved byte for byte; no old minor receipt was rewritten.
+
+All64 ordered near orientations are present exactly once, with near points8,10,11,12,14,15. A separate packed3×3 implementation rebuilds all actual matrix radicals and all1,664 full opposite slot domains from the literal tight and zero-side near constraints. Every domain equals its complete binary membership set, including zero and every full lift. The exact disjoint case union is48 linear negatives, six paired-point capacities and ten retained old-minor orientations.
+
+The48 supplied196-bit functionals pair to one with the actual quotient target and to zero with all10,168 full rectangular slot-matrix generators. They replace44 old capacity cases and the four old linear cases. Their arbitrary-matrix relaxation is necessary for ordinary products; no Gaussian negative or solver output is trusted.
+
+The six residual orientation indices are exactly12,14,17,46,49,51. Their whole full-domain capacities are two at physical pairs66/67 or98/99. Direct actual eight-by-eight matrices have ranks4/6. Inside factors annihilate x, so their evaluations agree on the pair; the five original outside factors evaluate one at x, so their paired evaluations are complementary. Thus paired full weights sum2j+5, at most9 for j<=2, contrary to the actual rank sum10. All84 j,k scalar cases were replayed. No common outside line, eight-way line split, inside-live-eleven or neighbor-inside-six theorem is needed.
+
+The exact ten retained choices are18,19,21,27,28,35,36,42,44,45. They equal the previously reviewed original minor-leaf set. This supplement does not recheck those chains and alone is not a whole-representative exclusion; composing it with those immutable original leaves closes that representative. No original factor or full extension is discarded, and the certified global interval remains18–19. Lean composition is pending; no solver, production or global rank claim is added.

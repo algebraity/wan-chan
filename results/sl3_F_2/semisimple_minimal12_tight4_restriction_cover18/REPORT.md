@@ -1,0 +1,9 @@
+# Complete six-core cover for a tight SEM12 family
+
+For an actual ordinary at-most-eighteen decomposition with selected SEM radical-live count twelve and selected point weight four, the full selected restriction belongs to one of six explicit local cores after justified actual tensor transports and whole-term permutations. All48selected full-factor extension bits and all six outside full factors remain free.
+
+The [full necessity and completeness proof](../../../proofs/sl3_F_2/semisimple_minimal12_tight4_restriction_cover18/README.md) derives both opposite eight-slot remainder ranks exactly six before invoking the P5 pattern cover. It retains every projected zero and repeated type. The complete840-frame cover gives59representatives;241,625literal rank-four minors reject frame pencils, leaving39with ranks(3,3). The complete4,284projected patterns and all168invertible3x3lift transforms leave18exact local algorithms; twelve have stated six-outside pencil deficits and six genuine local cores remain.
+
+The [independent review](../../../proofs/sl3_F_2/semisimple_minimal12_tight4_restriction_cover18/INDEPENDENT_REVIEW.md) and [root complete replay](parent_audit.json) passed. Root replay ran from 2026-10-15T13:54:21.499101+00:00 to 2026-10-15T13:54:37.570470+00:00 (16.0714seconds), preserving the original frozen receipts. Reproduce with the [root auditor](../../../code/sl3_F_2/verify_sem12_tight4_cover_parent.py).
+
+The six local algorithms remain genuine restriction controls. Their full completion is excluded by the separately checked [outside-space separator proof](../semisimple_minimal12_tight4_obstruction18/REPORT.md). This cover itself is a necessary classification for the stated full-completion branch, not a global restriction classification or rank endpoint. No no-FLAG-five, minimum-six or solver premise is used. Lean composition remains pending; global rank stays18–19.

@@ -1,0 +1,59 @@
+{
+  "status": "MATHEMATICAL_REVIEW_PRIMARY_AND_INDEPENDENT_ROOT_REPLAY_PASS_LEAN_PENDING",
+  "started_utc": "2026-10-16T15:29:36.243249+00:00",
+  "stopped_utc": "2026-10-16T15:31:11.233463+00:00",
+  "elapsed_s": 94.99021742888726,
+  "frozen_pins": {
+    "verify.py": "732cc4fee65be08a5196b6a438da00c9c7546fac0bee0f3fb25a228065c05668",
+    "data.json": "8ee200ee1dc378e9b6fe4dde043373ad8989efda7e8b021ab0d5523a14e70576",
+    "README.md": "26828085385756dc7ac9d07fd3e6b48038b43654e7e9c327a59cd90f903a0b72",
+    "independent_audit.py": "9f306d4b363643a1613dcb7eef9d872a4c22cf7f370e3b5140f1c62afb10edea",
+    "independent_audit.json": "6f6a0b8c573320e126339c8129fa85badaf3c535d071606d7f539167491e4021",
+    "verification.json": "0cae2b244c336ed8dff3886fe71b360d1caa3710cc4d4e57b3d2325ee1f50255",
+    "dependency_graph.py": "24863c504b5ced04d8acb531131d74f44fd374a554eb3a64598900c3b767fd79",
+    "INDEPENDENT_REVIEW.md": "a4b38839a9845f71b2f7bdd3e7934ec8d51aedd59d2749c6f20f251b7cd798cf"
+  },
+  "runs": [
+    {
+      "script": "verify.py",
+      "status": "COMPLETE_PRECISE_MU1_P3_H6_CARTAN_OBSTRUCTION_PASS",
+      "elapsed_s": 52.19466541497968,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "d765d6deed3007e940b6c84b790b385c4e8e1e2c95ed477bdb3de28a875ba522"
+    },
+    {
+      "script": "independent_audit.py",
+      "status": "SEPARATE_COMPLETE_PRECISE_MU1_P3_H6_ORIGINAL_FACTOR_REVIEW_PASS",
+      "elapsed_s": 42.711456064134836,
+      "complete_semantic_receipt_match": true,
+      "stdout_sha256": "e00239f12a8f0510bdfd7ebce171e3c2238360cbd5aecc1a2d69972481ecfe09"
+    }
+  ],
+  "full_primary_specification_source_helpers_and_peer_read": true,
+  "full_mathematical_original_factor_scope_review_pass": true,
+  "historical_frozen_bytes_and_receipts_preserved": true,
+  "scope": "Whole precise ordinary binary mu-one P3/H6/G7 original-factor branch is impossible, all actual S dimensions inherited down to s4/b2, no J-image-rank or provided-product-independence premise. P4/P5 H6 and higher H remain separate.",
+  "finite_census": {
+    "full_S4": 11811,
+    "all_outside_frames": 20160,
+    "actual_middle_planes": 35,
+    "Cartan_planes": 3,
+    "original_E_words": 16384,
+    "floor_compatible_E_words": 1680,
+    "original_P3_H6_support_maps": 17160,
+    "exact_reciprocal_B5_support_maps": 21,
+    "composed_reciprocal_support_checks": 360360,
+    "centers": 28,
+    "mode_symmetry_cells": 3072
+  },
+  "review_contribution_disclosure": "Agent2 authored the full original Cartan-pencil proof and primary finite calibration. Agent4 separately checked original-factor scopes of MAX9, the restored complete zero-mu H9 theorem and SEM12 completion-live floor, and rebuilt every physical frame, plane, support and transport using explicit matrices without importing primary code. Root independently read the full current proof, source, peer report/audit and inherited geometry/graph helpers, and checked the reciprocal family roles and early one-zero-slot exclusion. No H5 count-specific negative is reused.",
+  "formal_pending": true,
+  "production_admitted": false,
+  "whole_H5_excluded": false,
+  "global_rank_claim": null,
+  "extension_field_tensor_rank_claim": null,
+  "certified_interval": [
+    18,
+    19
+  ]
+}

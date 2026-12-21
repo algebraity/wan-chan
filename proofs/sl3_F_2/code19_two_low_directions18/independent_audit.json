@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "source_data_sha256": "571473038a3318d807fc3d96260583097c97fa1567eeb8bf89b766febf00a67d",
+  "independent_verifier_sha256": "e6f2d5830c542121c807ab6fbe61279767c4b355925cf5ec5ca44f4880ff37c5",
+  "independent_array_core_sha256": "e73ac42125fc56243691f6227d2fe4f1706b7f24b71c3672b3ad00c1b4ca9325",
+  "cases": [
+    {
+      "exceptional_input": 1,
+      "diagonal_variables": 24,
+      "diagonal_row_certificates": 23,
+      "independent_pair_tests": 324,
+      "exceptional_full_input_isolators": 6,
+      "epsilon_row_certificates": 17,
+      "epsilon_assignments": [
+        212778,
+        49365
+      ],
+      "rank_two_input": 31,
+      "rank_two_rows": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        192,
+        160,
+        96
+      ]
+    },
+    {
+      "exceptional_input": 6,
+      "diagonal_variables": 22,
+      "diagonal_row_certificates": 21,
+      "independent_pair_tests": 252,
+      "exceptional_full_input_isolators": 4,
+      "epsilon_row_certificates": 17,
+      "epsilon_assignments": [
+        212778,
+        49365
+      ],
+      "rank_two_input": 31,
+      "rank_two_rows": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        192,
+        160,
+        96
+      ]
+    }
+  ],
+  "scope": "selected code19 requires>=2 rank4 low6 inputs",
+  "other_families_minimum6_assumed": false,
+  "global_rank18_excluded": false,
+  "formal_composition_pending": true,
+  "solver_calls": 0,
+  "seconds": 0.050017
+}

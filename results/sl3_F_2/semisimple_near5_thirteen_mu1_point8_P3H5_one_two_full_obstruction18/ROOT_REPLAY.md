@@ -1,0 +1,9 @@
+# Root mathematical review and fresh replay
+
+The complete original-factor argument, primary checker, independent checker and independent semantic review have been read and reviewed. Fresh primary and independent replays pass with all frozen data, source and receipt bytes preserved. The certified global ordinary tensor-rank interval remains **18–19**.
+
+Complete precise point8 original P3/H5 active(1,2) exclusion: full AH ranks2/3, unique actual t, both offsets, all original A(t) weights and both c(t) values. Explicit FLAG5 cut precedes SEM point5 transfer. Complete declared predecessor schemas and aliases give208 JSON payload vertices,904 full/658 direct edges,384 pins without cycles; ancillary controls and receipts are not mathematical negative premises. All original full lifts, projected zeros and repeats retained; other point8 supports and global rank remain open.
+
+The replay began at 2026-10-16T06:52:59.598246+00:00 and finished at 2026-10-16T06:53:19.224474+00:00, taking 19.626237 seconds. No solver was called; variable and clause counts do not apply. This is a scoped analytic proof and finite-certificate result. Full actual Lean composition and production admission remain pending, and no global exact-rank or algebraic-closure conclusion is made.
+
+See the [complete proof](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_one_two_full_obstruction18/README.md), [independent semantic review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_one_two_full_obstruction18/INDEPENDENT_REVIEW.md), [primary source](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_one_two_full_obstruction18/verify.py), [independent source](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_one_two_full_obstruction18/independent_audit.py), [root receipt](parent_audit.json), and [fresh replay utility](../../../code/sl3_F_2/verify_sem_finite_parent.py).

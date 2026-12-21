@@ -1,0 +1,350 @@
+{
+  "format": "T72_RESIDUAL_LOW_INPUT_CAPS_V1",
+  "source_certificate": {
+    "path": "proofs/T_7_2/rank_16_lower_bound/certificate.json",
+    "sha256": "33399dadc722527f849035a63260bec8576414089e7127905fdf3813a582a19c"
+  },
+  "source_edge_coordinates": {
+    "path": "proofs/T_7_2/rank_16_lower_bound/edge_coordinates.json",
+    "sha256": "62a2aa062bf6b81850e717df524e514df027ce0b0e918c8fc6c1a3faf10a90cb"
+  },
+  "formula_length": 17,
+  "parent_basis": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "tail_positions": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "prefix_first_masks": [
+    64,
+    1
+  ],
+  "prefix_second_masks": [
+    1,
+    64
+  ],
+  "rows": [
+    {
+      "covector": 1,
+      "parent": 199,
+      "position": 0,
+      "child": 198,
+      "child_dimension": 6,
+      "child_basis": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "map": 0,
+      "actual_map": {
+        "index": 0,
+        "P": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "Q": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "H": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "P_inverse": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "Q_inverse": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "H_inverse": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ]
+      },
+      "kernel_coordinates": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "support_lower": 13,
+      "full_inactive_cap": 4,
+      "prefix_equal_occurrences": {
+        "first": 1,
+        "second": 1
+      },
+      "prefix_active_occurrences": {
+        "first": 1,
+        "second": 1
+      },
+      "tail_cap": 3
+    },
+    {
+      "covector": 2,
+      "parent": 199,
+      "position": 1,
+      "child": 197,
+      "child_dimension": 6,
+      "child_basis": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "map": 0,
+      "actual_map": {
+        "index": 0,
+        "P": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "Q": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "H": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "P_inverse": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "Q_inverse": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "H_inverse": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ]
+      },
+      "kernel_coordinates": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "support_lower": 14,
+      "full_inactive_cap": 3,
+      "prefix_equal_occurrences": {
+        "first": 0,
+        "second": 0
+      },
+      "prefix_active_occurrences": {
+        "first": 2,
+        "second": 2
+      },
+      "tail_cap": 3
+    },
+    {
+      "covector": 3,
+      "parent": 199,
+      "position": 2,
+      "child": 197,
+      "child_dimension": 6,
+      "child_basis": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "map": 3,
+      "actual_map": {
+        "index": 3,
+        "P": [
+          3,
+          6,
+          12,
+          24,
+          48,
+          96,
+          64
+        ],
+        "Q": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "H": [
+          127,
+          126,
+          124,
+          120,
+          112,
+          96,
+          64
+        ],
+        "P_inverse": [
+          127,
+          126,
+          124,
+          120,
+          112,
+          96,
+          64
+        ],
+        "Q_inverse": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "H_inverse": [
+          3,
+          6,
+          12,
+          24,
+          48,
+          96,
+          64
+        ]
+      },
+      "kernel_coordinates": [
+        3,
+        12,
+        24,
+        48,
+        96,
+        64
+      ],
+      "support_lower": 14,
+      "full_inactive_cap": 3,
+      "prefix_equal_occurrences": {
+        "first": 0,
+        "second": 0
+      },
+      "prefix_active_occurrences": {
+        "first": 2,
+        "second": 2
+      },
+      "tail_cap": 3
+    }
+  ],
+  "clause_scope": {
+    "families": [
+      "first",
+      "second"
+    ],
+    "queries": [
+      1,
+      2,
+      3
+    ],
+    "tail_count": 15,
+    "subset_size": 4,
+    "word_coordinates": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "negative_literal_condition": "the corresponding covector bit equals one",
+    "clauses": 8190,
+    "literals": 196560,
+    "literals_per_clause": 24,
+    "new_variables": 0
+  }
+}

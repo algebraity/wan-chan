@@ -1,0 +1,67 @@
+{
+  "status": "GENERIC_NEAR_MINIMAL_BINARY_TWO_ZERO_SLICES_COMMON_ORIGINAL_SLOT_LEAN_PASS",
+  "started_utc": "2026-10-16T05:27:03.133500+00:00",
+  "stopped_utc": "2026-10-16T05:27:14.330211+00:00",
+  "elapsed_seconds": 11.19671095116064,
+  "records": [
+    {
+      "source": "lean/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18/MinimalPairs.lean",
+      "seconds": 3.3918594231363386,
+      "source_sha256": "68e745ab164afcd5c74d2fb0305523cf0554ac1d40fa420165924ed71fca184e",
+      "rebuilt_olean_sha256": "53f29b7471078010f33bd9b7b30673c7efa64d153df3c692e6fbe884a39ced2b",
+      "compile_log_sha256": "bbbd59a800b41de47efaa505db60ff104246bea1cd8449a6a3e54599fb598141",
+      "exact_standard_three_axiom_gates": 3
+    },
+    {
+      "source": "lean/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18/ZeroSlices.lean",
+      "seconds": 3.179327931953594,
+      "source_sha256": "478a645aef115618bf2d2714c1e977dc13630848fe5879d454714a4535d1c24d",
+      "rebuilt_olean_sha256": "14726d51fca76763b17d06d6388223034ebfaa9130fb42edf62e485cc3b7f905",
+      "compile_log_sha256": "0b94fae5f27c2b87bdf4dc63118aa92f4fb96db0f47dec1a03a6db1c7d99c968",
+      "exact_standard_three_axiom_gates": 3
+    },
+    {
+      "source": "lean/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18/Absorption.lean",
+      "seconds": 4.622003548080102,
+      "source_sha256": "ef44c7da8bf02ad7b2a231a749034153b6609887a355837cdac691b2df3d547e",
+      "rebuilt_olean_sha256": "b20244661de42f7914a82e509dd8648976293e837470f6ed71dc3ca69d6bf281",
+      "compile_log_sha256": "d9c7902741324494ee93f41a88226553b0dfbd128ff1338722ecabfb1d0cb18e",
+      "exact_standard_three_axiom_gates": 3
+    }
+  ],
+  "formal_source_hashes": {
+    "lean/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18/Absorption.lean": "ef44c7da8bf02ad7b2a231a749034153b6609887a355837cdac691b2df3d547e",
+    "lean/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18/ZeroSlices.lean": "478a645aef115618bf2d2714c1e977dc13630848fe5879d454714a4535d1c24d",
+    "lean/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_radical_pair_pencil_obstruction18/MinimalPairs.lean": "68e745ab164afcd5c74d2fb0305523cf0554ac1d40fa420165924ed71fca184e",
+    "lean/sl3_F_2/minimal_pair_products18/Basic.lean": "faaba009a29b11c4f1708c31c958d5ced0da5c73a1da68fe825e3e3fe7108ea8",
+    "lean/Sl3Rank/Complement.lean": "d62cf972f85bd38f401706dff83146592bed5baf296f71da0694fc03b3461fa8",
+    "lean/Sl3Rank/SliceRadical.lean": "ee743f7979ffcd5f920a1aa07380ace524b07cce9385f3e7091108d24b82c829",
+    "lean/Sl3Rank/Restrict.lean": "9100e5517db45112b48feefdb0f1747c21e6b848fa9d5a15e4f2e1b7fb693fdd",
+    "lean/Sl3Rank/Tensor.lean": "5e5c336a3826b50429c91af006c7cd2c115d4df985ff87e3feabe85bf857799c",
+    "lean/Sl3Rank/Basic.lean": "d704d04858566f85129f91be4dc6178f43f919126432401946a8d3e614e89e65"
+  },
+  "reproducer_source_hashes": {
+    "code/sl3_F_2/verify_two_zero_slice_absorption_lean.py": "3bd9112016485a9928411519fb423c62e03541e46a8cd01ad451eeda84ba13bd",
+    "code/sl3_F_2/verify_cartan_graph_lean.py": "216c65a91a9417beda7df11bbb59196b11fa0b08b5c30f11b3c61532ae85391c"
+  },
+  "qualified_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_native_premises": 0,
+  "theorem": "Sl3Rank.Decomp.two_zero_slices_force_common_single_slot",
+  "hypotheses": [
+    "ordinary binary D has r terms and rank(D.eval)>=r-1",
+    "D.eval has zero contractions at middle x and third z",
+    "both original B(x) and C(z) evaluation words are nonzero"
+  ],
+  "conclusion": "Both original words have the same unique support slot k, and original A_k=0",
+  "explicit_absorption_preserves_all_retained_A_and_C": true,
+  "all_three_full_pair_families_linear_independent_under_minimality": true,
+  "actual_P3H4_geometric_embedding_and_rank8_bridge_formalized": false,
+  "complete_actual_P3H4_obstruction_formalized": false,
+  "production_changed": false,
+  "extension_field_formalization": false,
+  "global_rank_claim": null
+}

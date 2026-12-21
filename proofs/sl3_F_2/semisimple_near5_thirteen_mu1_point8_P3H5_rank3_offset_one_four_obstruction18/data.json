@@ -1,0 +1,5712 @@
+{
+  "scope": "Complete offset-one A(t)=4 obstruction in precise point8 P3/H5 active(1,2) fullAHrank3 form. Not the remaining offset-one weight5 or globalrank.",
+  "source_sha256": "6e610784c0f308c9fa655aeb0b6a632b82fb6d387f4e64147508b397b69c7a37",
+  "immutable_dependencies": {
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_kernel_form18/data.json": "a79e060400781a7df068a772580b5bfada85dab3ff75dfea9c6a441666efc8a3",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_rank3_kernel_form18/verify.py": "936dbc0af8483cba33f4a743461002ec7753f81b51a02920ed48979a5e405ab4",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_Hrank3_code18/data.json": "5c68a128315845a40115be32b8d0e09f7edc8e8a08762e16071ef34af7bfb271",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_point8_P3H5_Hrank3_code18/verify.py": "987e44fda84db17a8d2bef7d828a8be3bada97bed0f0f8b414b4c9d7f26b3e7f",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_G_P5_group_form18/data.json": "4fcef3d8d667497497681419aae39635052c598e991b207b08602902e9cdff70",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P3H4_G_P5_group_form18/verify.py": "eb5ed6dc46e67c6e3b52576b5566dcabda132e688023cf06c7147fb13b46086b",
+    "proofs/sl3_F_2/semisimple_near5_thirteen_mu1_P4H3_high_profile_obstruction18/independent_audit.py": "ec94d8c3cb9b88e08b7884952afc59f4225be60d2d211a61a8f6d91d41dfac47"
+  },
+  "all135_actual_cross_first3_third_atleast2_geometries": [
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        16
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        32,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        66048,
+        0,
+        16
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        16
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        32,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        65536,
+        0,
+        512,
+        1
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        16
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        32,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        65536,
+        66048,
+        512,
+        17
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        16
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        32,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        8,
+        256,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        16
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        32,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        524552,
+        256,
+        128
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        16
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        32,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524416,
+        8,
+        256,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        16
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        32,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        264,
+        0,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        16
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        32,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        524552,
+        0,
+        128
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        16
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        32,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524416,
+        264,
+        256,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        32
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        16,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        65536,
+        512,
+        528
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        32
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        16,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66048,
+        0,
+        0,
+        1
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        32
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        16,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66048,
+        65536,
+        512,
+        529
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        32
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        16,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        8,
+        0,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        32
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        16,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        524296,
+        256,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        32
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        16,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524672,
+        8,
+        0,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        32
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        16,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        8,
+        256,
+        256
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        32
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        16,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        524296,
+        256,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        32
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        16,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524672,
+        8,
+        256,
+        264
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        48
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        48,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        66048,
+        512,
+        528
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        48
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        48,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66048,
+        0,
+        512,
+        1
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        48
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        48,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66048,
+        66048,
+        0,
+        529
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        48
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        48,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        8,
+        256,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        48
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        48,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        524552,
+        0,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        48
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        48,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524672,
+        8,
+        256,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        48
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        48,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        264,
+        256,
+        256
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        48
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        48,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        524552,
+        256,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        8,
+        48
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        48,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524672,
+        264,
+        0,
+        264
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        32
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        8,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        65536,
+        1024,
+        16
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        32
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        8,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66560,
+        0,
+        0,
+        1
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        32
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        8,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66560,
+        65536,
+        1024,
+        17
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        32
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        8,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        8,
+        512,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        32
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        8,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        524296,
+        512,
+        128
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        32
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        8,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524928,
+        8,
+        512,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        32
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        8,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        8,
+        0,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        32
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        8,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        524296,
+        512,
+        128
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        32
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        8,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524928,
+        8,
+        0,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        40
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        40,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        66048,
+        1024,
+        16
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        40
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        40,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66560,
+        0,
+        512,
+        1
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        40
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        40,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66560,
+        66048,
+        1536,
+        17
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        40
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        40,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        8,
+        768,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        3,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        40
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        40,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        524552,
+        768,
+        128
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        40
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        40,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524928,
+        8,
+        768,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        40
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        40,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        264,
+        0,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        40
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        40,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        524552,
+        512,
+        128
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        16,
+        40
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        40,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524928,
+        264,
+        256,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        32
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        24,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        65536,
+        1536,
+        528
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        32
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        24,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        67072,
+        0,
+        0,
+        1
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        6
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        32
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        24,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        67072,
+        65536,
+        1536,
+        529
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        32
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        24,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        8,
+        512,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        32
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        24,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        524296,
+        768,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        32
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        24,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        525184,
+        8,
+        512,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        32
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        24,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        8,
+        256,
+        256
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        32
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        24,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        524296,
+        768,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        32
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        24,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        525184,
+        8,
+        256,
+        264
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        40
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        56,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        66048,
+        1536,
+        528
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        40
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        56,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        67072,
+        0,
+        512,
+        1
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        40
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        56,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        67072,
+        66048,
+        1024,
+        529
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        40
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        56,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        8,
+        768,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        40
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        56,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        524552,
+        512,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        40
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        56,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        525184,
+        8,
+        768,
+        8
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        3,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        40
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        56,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        264,
+        256,
+        256
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        40
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        56,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        524552,
+        768,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        2,
+        24,
+        40
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        56,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        525184,
+        264,
+        0,
+        264
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        32
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        2,
+        4,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        65600,
+        0,
+        256
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        32
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        2,
+        4,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        65536,
+        0,
+        64,
+        65
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        32
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        2,
+        4,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        65536,
+        65600,
+        64,
+        321
+      ],
+      "actual_first_image_basis3": [
+        2,
+        5,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        32
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        2,
+        4,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        2048,
+        40,
+        0,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        32
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        2,
+        4,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        2048,
+        524328,
+        0,
+        2048
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        32
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        2,
+        4,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        526336,
+        40,
+        32,
+        40
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        20
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        32
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        2,
+        4,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        2048,
+        8,
+        32,
+        32
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        32
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        2,
+        4,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        2048,
+        524328,
+        32,
+        2080
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        32
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        2,
+        4,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        526336,
+        8,
+        32,
+        40
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        20
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        34
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        34,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        67072,
+        0,
+        16
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        6
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        34
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        34,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        65536,
+        0,
+        1536,
+        1025
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        34
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        34,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        65536,
+        67072,
+        1536,
+        1041
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        34
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        34,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        520,
+        256,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        34
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        34,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        525064,
+        256,
+        128
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        34
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        34,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524416,
+        520,
+        768,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        34
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        34,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        264,
+        512,
+        512
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        34
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        34,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        525064,
+        512,
+        640
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        16,
+        34
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        34,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524416,
+        264,
+        768,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        32
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        18,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        66560,
+        512,
+        528
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        32
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        18,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66048,
+        0,
+        1024,
+        1025
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        32
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        18,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66048,
+        66560,
+        1536,
+        1553
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        32
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        18,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        520,
+        0,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        32
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        18,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        524808,
+        256,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        32
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        18,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524672,
+        520,
+        512,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        32
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        18,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        8,
+        768,
+        768
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        3,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        32
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        18,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        524808,
+        768,
+        896
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        32
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        18,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524672,
+        8,
+        768,
+        776
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        34
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        50,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        67072,
+        512,
+        528
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        34
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        50,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66048,
+        0,
+        1536,
+        1025
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        34
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        50,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66048,
+        67072,
+        1024,
+        1553
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        34
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        50,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        520,
+        256,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        34
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        50,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        525064,
+        0,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        34
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        50,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524672,
+        520,
+        768,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        34
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        50,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        264,
+        768,
+        768
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        34
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        50,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        525064,
+        768,
+        896
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        3,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        8,
+        18,
+        34
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        50,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524672,
+        264,
+        512,
+        776
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        32
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        10,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        66560,
+        1024,
+        16
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        32
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        10,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66560,
+        0,
+        1024,
+        1025
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        32
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        10,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66560,
+        66560,
+        0,
+        1041
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        32
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        10,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        520,
+        512,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        32
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        10,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        524808,
+        512,
+        128
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        32
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        10,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524928,
+        520,
+        0,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        32
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        10,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        8,
+        512,
+        512
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        32
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        10,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        524808,
+        0,
+        640
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        32
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        10,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524928,
+        8,
+        512,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        34
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        42,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        67072,
+        1024,
+        16
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        34
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        42,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66560,
+        0,
+        1536,
+        1025
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        34
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        42,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        66560,
+        67072,
+        512,
+        1041
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        34
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        42,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        520,
+        768,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        34
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        42,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        128,
+        525064,
+        768,
+        128
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        3,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        34
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        42,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524928,
+        520,
+        256,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        34
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        42,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        264,
+        512,
+        512
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        34
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        42,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        525064,
+        0,
+        640
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        16,
+        34
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        42,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        524928,
+        264,
+        768,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        32
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        26,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        66560,
+        1536,
+        528
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        32
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        26,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        67072,
+        0,
+        1024,
+        1025
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        32
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        26,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        67072,
+        66560,
+        512,
+        1553
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        32
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        26,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        520,
+        512,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        32
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        26,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        524808,
+        768,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        32
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        26,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        525184,
+        520,
+        0,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        32
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        26,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        8,
+        768,
+        768
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        32
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        26,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        524808,
+        256,
+        896
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        32
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        26,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        525184,
+        8,
+        768,
+        776
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        3,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        34
+      ],
+      "common_point_t": 1,
+      "AnnS_basis5": [
+        1,
+        4,
+        58,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        1,
+        2,
+        32,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        0,
+        67072,
+        1536,
+        528
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        34
+      ],
+      "common_point_t": 4,
+      "AnnS_basis5": [
+        1,
+        4,
+        58,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        4,
+        8,
+        16,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        67072,
+        0,
+        1536,
+        1025
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        4
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        34
+      ],
+      "common_point_t": 69,
+      "AnnS_basis5": [
+        1,
+        4,
+        58,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        5,
+        10,
+        48,
+        64
+      ],
+      "literal_middle_slices_5_by4": [
+        67072,
+        67072,
+        0,
+        1553
+      ],
+      "actual_first_image_basis3": [
+        3,
+        4,
+        16
+      ],
+      "actual_third_image_basis": [
+        1,
+        6
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        34
+      ],
+      "common_point_t": 128,
+      "AnnS_basis5": [
+        1,
+        4,
+        58,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        32,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        520,
+        768,
+        0
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        34
+      ],
+      "common_point_t": 129,
+      "AnnS_basis5": [
+        1,
+        4,
+        58,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        32,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        384,
+        525064,
+        512,
+        384
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        16
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        34
+      ],
+      "common_point_t": 132,
+      "AnnS_basis5": [
+        1,
+        4,
+        58,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        8,
+        48,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        525184,
+        520,
+        256,
+        520
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        2,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        34
+      ],
+      "common_point_t": 192,
+      "AnnS_basis5": [
+        1,
+        4,
+        58,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        16,
+        64,
+        128
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        264,
+        768,
+        768
+      ],
+      "actual_first_image_basis3": [
+        1,
+        2,
+        4
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        32
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        34
+      ],
+      "common_point_t": 193,
+      "AnnS_basis5": [
+        1,
+        4,
+        58,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        2,
+        48,
+        64,
+        129
+      ],
+      "literal_middle_slices_5_by4": [
+        640,
+        525064,
+        256,
+        896
+      ],
+      "actual_first_image_basis3": [
+        2,
+        4,
+        17
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        8,
+        48
+      ]
+    },
+    {
+      "full_S3_basis": [
+        10,
+        18,
+        34
+      ],
+      "common_point_t": 196,
+      "AnnS_basis5": [
+        1,
+        4,
+        58,
+        64,
+        128
+      ],
+      "Wt_basis4": [
+        10,
+        16,
+        64,
+        132
+      ],
+      "literal_middle_slices_5_by4": [
+        525184,
+        264,
+        512,
+        776
+      ],
+      "actual_first_image_basis3": [
+        1,
+        4,
+        18
+      ],
+      "actual_third_image_basis": [
+        1,
+        2,
+        8
+      ],
+      "actual_Nx_intersect_Nt_basis2": [
+        10,
+        32
+      ]
+    }
+  ],
+  "actual_third_image_rank_census": {
+    "2": 63,
+    "3": 72
+  },
+  "complete_binary_rankone_three_circuit_calibration": [
+    {
+      "products": [
+        1,
+        2,
+        3
+      ],
+      "first_rank": 1,
+      "third_rank": 2,
+      "common_first": true,
+      "common_third": false
+    },
+    {
+      "products": [
+        1,
+        3,
+        2
+      ],
+      "first_rank": 1,
+      "third_rank": 2,
+      "common_first": true,
+      "common_third": false
+    },
+    {
+      "products": [
+        1,
+        4,
+        5
+      ],
+      "first_rank": 2,
+      "third_rank": 1,
+      "common_first": false,
+      "common_third": true
+    },
+    {
+      "products": [
+        1,
+        5,
+        4
+      ],
+      "first_rank": 2,
+      "third_rank": 1,
+      "common_first": false,
+      "common_third": true
+    },
+    {
+      "products": [
+        2,
+        3,
+        1
+      ],
+      "first_rank": 1,
+      "third_rank": 2,
+      "common_first": true,
+      "common_third": false
+    },
+    {
+      "products": [
+        2,
+        8,
+        10
+      ],
+      "first_rank": 2,
+      "third_rank": 1,
+      "common_first": false,
+      "common_third": true
+    },
+    {
+      "products": [
+        2,
+        10,
+        8
+      ],
+      "first_rank": 2,
+      "third_rank": 1,
+      "common_first": false,
+      "common_third": true
+    },
+    {
+      "products": [
+        3,
+        12,
+        15
+      ],
+      "first_rank": 2,
+      "third_rank": 1,
+      "common_first": false,
+      "common_third": true
+    },
+    {
+      "products": [
+        3,
+        15,
+        12
+      ],
+      "first_rank": 2,
+      "third_rank": 1,
+      "common_first": false,
+      "common_third": true
+    },
+    {
+      "products": [
+        4,
+        5,
+        1
+      ],
+      "first_rank": 2,
+      "third_rank": 1,
+      "common_first": false,
+      "common_third": true
+    },
+    {
+      "products": [
+        4,
+        8,
+        12
+      ],
+      "first_rank": 1,
+      "third_rank": 2,
+      "common_first": true,
+      "common_third": false
+    },
+    {
+      "products": [
+        4,
+        12,
+        8
+      ],
+      "first_rank": 1,
+      "third_rank": 2,
+      "common_first": true,
+      "common_third": false
+    },
+    {
+      "products": [
+        5,
+        10,
+        15
+      ],
+      "first_rank": 1,
+      "third_rank": 2,
+      "common_first": true,
+      "common_third": false
+    },
+    {
+      "products": [
+        5,
+        15,
+        10
+      ],
+      "first_rank": 1,
+      "third_rank": 2,
+      "common_first": true,
+      "common_third": false
+    },
+    {
+      "products": [
+        8,
+        10,
+        2
+      ],
+      "first_rank": 2,
+      "third_rank": 1,
+      "common_first": false,
+      "common_third": true
+    },
+    {
+      "products": [
+        8,
+        12,
+        4
+      ],
+      "first_rank": 1,
+      "third_rank": 2,
+      "common_first": true,
+      "common_third": false
+    },
+    {
+      "products": [
+        10,
+        15,
+        5
+      ],
+      "first_rank": 1,
+      "third_rank": 2,
+      "common_first": true,
+      "common_third": false
+    },
+    {
+      "products": [
+        12,
+        15,
+        3
+      ],
+      "first_rank": 2,
+      "third_rank": 1,
+      "common_first": false,
+      "common_third": true
+    }
+  ],
+  "complete_G8_multiplicity_profiles": 2548,
+  "complete_three_inactive_group_configurations": 4676,
+  "all_original_group_parity_word_cases": 9352,
+  "group_word_cover_digest": "5290abba76d5be97c4309b8762fe7298d746d6962e6657a8fcf7ef49b719b69b",
+  "original_fourth_zero_or_positive_repeat_branch_census": {
+    "fourth_projected_zero_with_original_Bx_free": 1960,
+    "fourth_positive_inactive_group_repeat": 7392
+  },
+  "tight_K4_full_B_C_images_Nt_and_original_BZ_t_nonzero": true,
+  "original_Z_pair_relation_forced_weight3_common_nonzero_third": true,
+  "common_third_t_value1_and_three_distinct_inactive_P5_points_derived": true,
+  "fourth_zero_product_original_Bx_kept_free_and_killed_separately": true,
+  "full_group_tau_x0_derived_from_original_active_group": true,
+  "old_Bx6_forced_Hweight4_and_positive_repeated_G_pair": true,
+  "full_first_rank5_and_third_rank5_forces_active_CG_in_Nx_contradiction": true,
+  "entire_offset_one_weight4_excluded": true,
+  "offset_one_weight5_not_excluded": true,
+  "all_original_full_lifts_projected_zero_products_and_repeats_retained": true,
+  "solver_calls": 0,
+  "formal_pending": true,
+  "global_rank_claim": null
+}

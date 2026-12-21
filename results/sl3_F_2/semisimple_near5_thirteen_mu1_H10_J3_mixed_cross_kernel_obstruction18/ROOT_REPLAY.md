@@ -1,0 +1,11 @@
+# Final root mathematical and finite review
+
+The [full specification](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H10_J3_mixed_cross_kernel_obstruction18/README.md), complete primary source and helpers, [separate review](../../../proofs/sl3_F_2/semisimple_near5_thirteen_mu1_H10_J3_mixed_cross_kernel_obstruction18/INDEPENDENT_REVIEW.md), separate source and helpers were read in full before these fresh replays. The original-factor mathematical scope was reviewed separately from its finite counts.
+
+Both complete implementations passed in 116.172437 seconds total, with complete semantic receipts matching the historical receipts except timing. Every frozen pin and historical receipt was restored and authenticated. The [root receipt](parent_audit.json) records exact pins and individual runtimes.
+
+Scope: Binary actual mixed-J3 local ten-column cross factorization impossible with same original AH rank6, nonzero BH_Wx rank4, ABtransposezero; precise original H10/G3 mixed-J3 application for all27 contexts, without source-weight4/5 split. Nine regular/regular J3, J2, wholeH10 and global rank remain separate.
+
+Agent2 supplied the same-original-column algebraic reduction and full specification; root supplied exploratory model/orbit work and the clean primary. Agent4 read the complete mathematics and independently rebuilt tuple-matrix geometry, descending physical bases, all27 cross spaces, complete capped multisets and low-pivot D with60 direct orthogonal equations; the displayed96-row codec was shared only as a published-format decoder after full independent row-space equivalence. Root read the full specification, complete474-line primary, full mathematical report, complete separate source/helper and full independent report before final replays. The named-receipt helper1018987... preserves the old339a... helper and supports the independently frozen receipt filename without changing either proof implementation or any historic gate. All40 C bits and original lifts remain; no negative predecessor or exploratory runtime input, independent factor resampling, arbitraryGL4 tensor identification, Lean result or production admission is used.
+
+Actual Lean assembly and production admission remain pending. No global or extension-field rank result follows. The certified ordinary binary interval remains18–19.

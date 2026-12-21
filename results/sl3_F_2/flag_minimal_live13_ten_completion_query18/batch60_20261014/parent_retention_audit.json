@@ -1,0 +1,94 @@
+{
+  "status": "ROOT_RETAINED_RAM_HASHES_AND_STATIC_STRICT_REPLAY_PASS",
+  "started_utc": "2026-10-14T22:39:54.113137+00:00",
+  "holder_pid": 1713706,
+  "parent_auditor_sha256": "ff78f1c72a0cada11ce902a93941a7124ca9dff2f5308d375b82e2a56e0f3769",
+  "global_rank_claim": null,
+  "release_file": "/hdd/math/sl3_tensor_rank/.work/sl3_F_2/release_flag_ten_completion60",
+  "negative_cases": [
+    {
+      "case_index": 3,
+      "cnf_sha256": "7d2d8df78bdd17989338ba4312133012fd6ea2b53efb3807b99e548f2d1d9fc3",
+      "proof_sha256": "8126013f89c4702a98b866d6373c568bcae4df6aec9f962fea162d76d8b0f479",
+      "proof_bytes": 52388041,
+      "proof_path": "/proc/1713706/fd/15",
+      "cnf_path": "/proc/1713706/fd/14",
+      "root_strict_checker_exit": 0,
+      "root_strict_checker_output": "c VERIFIED_POSITIVE_LRAT original=11763 derived=244707 deleted=244150\n"
+    },
+    {
+      "case_index": 4,
+      "cnf_sha256": "6d8364b5c3015bf3ab2a912f7e41a746a4a5ac78a65a91eb7335f60197241300",
+      "proof_sha256": "60629aba797706fa566378720d3590652f0a93f53cc4fdbe0b38035820663cb0",
+      "proof_bytes": 79746308,
+      "proof_path": "/proc/1713706/fd/9",
+      "cnf_path": "/proc/1713706/fd/6",
+      "root_strict_checker_exit": 0,
+      "root_strict_checker_output": "c VERIFIED_POSITIVE_LRAT original=11959 derived=442894 deleted=437126\n"
+    },
+    {
+      "case_index": 14,
+      "cnf_sha256": "87176e3021360608fbbb0d45690620ca4c745487580921dc18ad28b010b711e6",
+      "proof_sha256": "bc013dd763ba2b3af24ad0ea76e211f0834970e7bb4bf98d895ae8f035f5e971",
+      "proof_bytes": 47908335,
+      "proof_path": "/proc/1713706/fd/18",
+      "cnf_path": "/proc/1713706/fd/17",
+      "root_strict_checker_exit": 0,
+      "root_strict_checker_output": "c VERIFIED_POSITIVE_LRAT original=11763 derived=237112 deleted=244373\n"
+    }
+  ],
+  "other_cases": [
+    {
+      "case_index": 0,
+      "status": "UNKNOWN_TIMEOUT",
+      "elapsed_s": 60.081,
+      "cnf_sha256": "b2524edf9d30fe9a2db8f3e6e483e654b0ee6ab11eb63e53084c5d14300cfbe4"
+    },
+    {
+      "case_index": 1,
+      "status": "UNKNOWN_TIMEOUT",
+      "elapsed_s": 60.027,
+      "cnf_sha256": "38ff5266e9ba33908d103ace3a046cfd22e48f45dd0e95f4e851b7e2eace6f99"
+    },
+    {
+      "case_index": 2,
+      "status": "UNKNOWN_TIMEOUT",
+      "elapsed_s": 60.246,
+      "cnf_sha256": "049ce2bb29a5904f7338ef7b7aeda929619861bb47d3868e8d268f8989ac1c0c"
+    },
+    {
+      "case_index": 5,
+      "status": "UNKNOWN_TIMEOUT",
+      "elapsed_s": 60.039,
+      "cnf_sha256": "9693cf9de5011844de8b3c954f8a3d0d79b6f8a4240acd41bcbfc60c4a45a827"
+    },
+    {
+      "case_index": 10,
+      "status": "UNKNOWN_TIMEOUT",
+      "elapsed_s": 60.03,
+      "cnf_sha256": "88691e13b8377aeb49a0602433837a7cb5b74d67bc9c0f3fc4536c214bc17307"
+    },
+    {
+      "case_index": 26,
+      "status": "UNKNOWN_TIMEOUT",
+      "elapsed_s": 60.05,
+      "cnf_sha256": "b310dfc8fdd5fc84bba0e57055ae243645c817dc027298ad51b14f54f34507c4"
+    },
+    {
+      "case_index": 27,
+      "status": "UNKNOWN_TIMEOUT",
+      "elapsed_s": 60.015,
+      "cnf_sha256": "bacbb3f2b8572c911e21657bdf03cbbe10d907795a50b4befb02dfc3fac6b72b"
+    }
+  ],
+  "formal_status": "PENDING_LEAN_ENCODER_REPLAY_AND_COMPLETE_CASE_COVER",
+  "all_case_formulae_rebuilt": true,
+  "retained_proofs": 3,
+  "retained_proof_bytes": 180042684,
+  "no_remaining_worker_processes": true,
+  "proof_holder_alive": true,
+  "production_admitted": false,
+  "branch_exclusion_claim": false,
+  "stopped_utc": "2026-10-14T22:39:58.357512+00:00",
+  "elapsed_s": 4.244337
+}

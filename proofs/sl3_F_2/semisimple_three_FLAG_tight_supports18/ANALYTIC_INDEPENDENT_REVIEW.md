@@ -1,0 +1,5 @@
+# Agent2 independent support review
+
+PASS. In a tight decomposition of a rank-four alternating matrix the two opposite column maps are injective. A vector dual to one first column proves that its paired second column cannot be proportional: otherwise the alternating diagonal has a nonzero value. A common active slot at two FLAGs in the same SEM radical would put both columns in their one-dimensional common image, contradicting this lemma. Thus the supports are disjoint; summing the three FLAG inputs gives the SEM input and weight twelve. None of this uses a term limit or the new no-FLAG-five conclusion.
+
+The separate packed 3x3 [audit](analytic_independent_audit.py) imports no primary verifier and reconstructs all 16,320 contraction entries, the 28 SEM radicals and all 84 common-image/intersection facts. It passed in 0.842 seconds. The original data/source remain unchanged. The optional exact-zero-set corollary correctly requires the separate at-most-eighteen/all-FLAG-live-fourteen premise. No SEM12 branch or global rank is excluded by the support lemma alone.
