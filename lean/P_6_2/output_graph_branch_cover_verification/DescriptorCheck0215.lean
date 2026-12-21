@@ -1,8 +1,0 @@
-import P_6_2.output_graph_branch_cover_verification.ConcreteNumeric
-namespace TanukiP62.OutputGraphBranchCover.ConcreteNumeric
-open Chunked
-set_option maxHeartbeats 0
-set_option maxRecDepth 100000
-theorem descriptor_check_0215 : descriptorBlockCheck descriptorBlock0215=true := by decide +kernel
-#print axioms descriptor_check_0215
-end TanukiP62.OutputGraphBranchCover.ConcreteNumeric

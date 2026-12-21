@@ -2,6 +2,13 @@
 
 Run commands from the repository root. Generated objects, logs and new audit files belong in a new directory under ignored `.work`.
 
+In a scratch checkout, restore the generated certificate sources first.
+[Source pack instructions](../../../lean/README.md).
+
+```sh
+python3 lean/source_packs.py restore P_6_2 --into .
+```
+
 ## Fresh public Lean verification
 
 [The release entry point](../../../code/P_6_2/verify_rank17_release.py) freshly compiles every transitive public repository dependency of [Complete.lean](../../../lean/P_6_2/rank_17_certification/Complete.lean). It uses no retained project objects or private proof audits. It requires Lean 4.34.1, commit `5045d0056413266e57c625dcd7c365b10e377c52`, and a matching built mathlib at revision `d13f23b723b8a846827a245b89c10fc7d3f11612`. `--lean` and `--mathlib` can select matching installations.

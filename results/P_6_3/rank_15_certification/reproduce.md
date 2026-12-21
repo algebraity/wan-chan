@@ -5,6 +5,13 @@ belong in ignored `.work`; derived clausal proof bytes stay in RAM.
 The [summary](../SUMMARY.md) explains the actual mathematical statement,
 historical search, completed new certificate and implementation boundaries.
 
+In a scratch checkout, restore the generated Lean data first.
+[Source pack instructions](../../../lean/README.md).
+
+```sh
+python3 lean/source_packs.py restore P_6_3 --into .
+```
+
 ## Unconditional mathematical theorem
 
 The verifier defaults to the retained Lean 4.34.1 installation and pinned

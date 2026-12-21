@@ -1,7 +1,0 @@
-import P_6_2.output_graph_branch_cover_verification.ConcreteTransition
-namespace TanukiP62.OutputGraphBranchCover.Agent4TransitionCertificates
-set_option maxHeartbeats 0
-set_option maxRecDepth 100000
-theorem block0014 : ConcreteNumeric.transitionBlockCheck Chunked.spanTransitionBlock0014 = true := by decide +kernel
-#print axioms block0014
-end TanukiP62.OutputGraphBranchCover.Agent4TransitionCertificates
